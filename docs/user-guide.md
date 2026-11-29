@@ -54,8 +54,9 @@ your shelf, so keep your original files.
 
 On your bookshelf, tap **Find books online**.
 
-- **Internet Archive:** search, tap **Show files**, then **Get EPUB** or **Get PDF**. Only
-  books published before 1930 are listed. Their advice on health, chemicals and safety may be
+- **Internet Archive:** search, then tap **Add to bookshelf**. The app picks the smaller of
+  the EPUB and PDF, shows its progress, and offers **Read** when it is there. You can leave
+  the screen while it downloads. Only books published before 1930 are listed. Their advice on health, chemicals and safety may be
   wrong or dangerous, and EPUBs made from scans often contain reading errors.
 - **Other catalogues:** paste the address of an OPDS catalogue, from a library or your own
   book server. Only secure (https) addresses and free EPUB and PDF files work.

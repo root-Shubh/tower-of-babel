@@ -26,6 +26,7 @@ import { doneSections, guidePath, loadDone, neighbours, saveDone } from "../prog
 import { useShelf } from "../shelf/useShelf";
 import { loadSaved, storeSaved, toggleSaved } from "../progress/saved";
 import { OnlineLibrary } from "../online/OnlineLibrary";
+import { useDownloads } from "../online/useDownloads";
 import { SearchView } from "../search/SearchView";
 import { loadVisitedFloors, saveVisitedFloors } from "../progress/visitedFloors";
 import { FloorView } from "../tower/FloorView";
@@ -71,6 +72,7 @@ export function App() {
     });
   }, []);
   const shelf = useShelf();
+  const downloads = useDownloads(shelf.add);
   const { books: ownBooks, texts: ownTexts, loadTexts } = shelf;
   const [layout, setLayout] = useState(loadLayout);
   const changeLayout = useCallback((change: (layout: ShelfLayout) => ShelfLayout) => {
@@ -195,11 +197,18 @@ export function App() {
         onLayout={changeLayout}
         onOpen={open}
         onBack={() => navigate({ type: "back" })}
+        downloads={downloads.jobs}
         onFindOnline={() => navigate({ type: "push", location: { screen: "online" } })}
       />
     );
   } else if (location.screen === "online") {
-    screen = <OnlineLibrary onAdd={shelf.add} onBack={() => navigate({ type: "back" })} />;
+    screen = (
+      <OnlineLibrary
+        downloads={downloads}
+        onOpen={open}
+        onBack={() => navigate({ type: "back" })}
+      />
+    );
   } else if (location.screen === "own") {
     const book = ownBooks.find((b) => b.id === location.bookId);
     screen = book ? (
