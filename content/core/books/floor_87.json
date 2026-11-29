@@ -1,0 +1,1496 @@
+[
+  {
+    "id": "f87_radiation_physics_understand",
+    "floorId": "floor_87",
+    "subjectId": "f87_radiation_physics",
+    "shelf": "Understand",
+    "title": "How radiation physics works",
+    "description": "What ionising radiation is, how it arises and how it is detected.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f87_radiation_physics_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f87_radiation_physics_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An atomic nucleus holds protons and neutrons, as introduced in [[Electrons and Nuclei]]. Some combinations are unstable and change spontaneously, releasing energy as particles or electromagnetic waves. This is radioactivity. Radiation energetic enough to remove electrons from atoms is called ionising, and it can damage living cells."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The main kinds differ greatly. Alpha particles are heavy helium nuclei stopped by paper or the dead outer skin, yet damaging if a source is breathed in or swallowed. Beta particles are fast electrons stopped by a few millimetres of metal or somewhat more plastic. Gamma rays and X-rays are penetrating photons reduced by thick lead, concrete, earth or water. Neutrons are uncharged, are slowed best by hydrogen-rich materials, and can make other materials radioactive."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each unstable isotope decays with a characteristic half-life, the time for half of a large population to change. After ten half-lives about a thousandth remains. Activity is counted in becquerels, one decay per second. Absorbed energy per kilogram is measured in grays, and sieverts weight that dose for biological effect."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decay changes the nucleus. Alpha emission lowers the number of protons by two, producing a different element, and beta emission changes a neutron into a proton or the reverse. The product may itself be unstable, so some natural materials contain a whole chain of decaying elements, including radon gas. Temperature, pressure and ordinary chemistry have practically no useful effect on these rates."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_radiation_physics_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f87_radiation_physics_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Radiation cannot be seen, smelled or felt at ordinary levels. Natural background comes from rocks, radon gas, cosmic rays, food and the body itself, typically totalling a few millisieverts a year with large regional variation. Detectors make it visible."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Cloud chamber: shows short thick alpha tracks and thinner, longer or wandering beta-like tracks",
+                  "Geiger counter: clicks for ionising events; sensitivity depends on tube type",
+                  "Film or electronic personal dosimeter: records accumulated dose",
+                  "Scintillation detector: light flashes, useful for measuring energy in [[Spectroscopy]]",
+                  "Warning signs: the three-bladed trefoil symbol, heavy shielded containers, thick metal capsules in instruments"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Salvaged detectors should be checked for an intact tube window, clean battery contacts and a response to normal background. Learn what each scale on the dial means before recording anything, and note the instrument serial number beside every measurement."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_radiation_physics_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f87_radiation_physics_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A count rate is not a dose. Two instruments can show very different counts in the same place. Radioactive decay is random, so short readings scatter; for N counts the typical spread is about the square root of N. A source emitting only alpha particles may be missed entirely if the detector window is too thick or too far away. Contamination, meaning radioactive material where it should not be, differs from irradiation, which stops when you leave or shield the source."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "An unidentified metal capsule or shielded container may hold a source able to cause severe injury within minutes of handling. Do not touch, open, move or pocket it. Withdraw, keep others away and report it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Everyday objects do not become radioactive just because gamma rays or X-rays passed through them. Claims to the contrary cause needless fear and wasted food."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f87_radiation_physics_build",
+    "floorId": "floor_87",
+    "subjectId": "f87_radiation_physics",
+    "shelf": "Build",
+    "title": "Building a radiation observation station from scratch",
+    "description": "What ionising radiation is, how it arises and how it is detected.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f87_radiation_physics_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f87_radiation_physics_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Glass or clear plastic tank, metal base plate and felt from floors 38 and 45",
+                  "Dry ice made or supplied through [[Refrigeration]] plant (floor 63) and high-purity isopropyl alcohol from [[Separation Methods]] (floor 46)",
+                  "A strong lamp from [[Lighting]] (floor 67)",
+                  "A salvaged Geiger counter, or counting electronics built using floor 76 and floor 79 skills",
+                  "Notebook, clock and statistics from [[Statistics]] (floor 74)"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use only natural background. Do not seek out, collect or concentrate radioactive minerals or salvaged sources. If dry ice is unavailable, run the counter exercises alone."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan two sessions: one to build and test the apparatus, one to record. Prepare a data sheet with columns for date, place, duration, counts, counts per minute, uncertainty, instrument and observer. Have fresh air available, keep food away from the bench, and wash hands afterward. Adults handle the dry ice and alcohol, with learners watching and tallying."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_radiation_physics_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f87_radiation_physics_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare the chamber",
+                    "detail": "Glue a strip of felt inside the top of a clear box about 20 by 30 centimetres. Fit a black-painted metal plate as the floor and seal the edges so little air leaks."
+                  },
+                  {
+                    "title": "Charge the felt",
+                    "detail": "In a ventilated room with no flames, moisten the felt evenly with isopropyl alcohol without letting it drip, then close the chamber."
+                  },
+                  {
+                    "title": "Cool the base",
+                    "detail": "Wearing insulated gloves, set the metal plate flat on a layer of dry ice in a tray with an open path for gas to escape. Wait about 10 minutes."
+                  },
+                  {
+                    "title": "Observe tracks",
+                    "detail": "Darken the room and shine the lamp sideways just above the plate. A fine mist of falling droplets shows the sensitive layer; threads appearing and fading within it are particle tracks. If there is only fog, wait or improve the temperature difference; if nothing, add a little alcohol and check the seal."
+                  },
+                  {
+                    "title": "Classify",
+                    "detail": "For 10 minutes, tally short broad tracks, long straight thin tracks and crooked faint ones. State the classification as probable, since appearance alone does not prove identity."
+                  },
+                  {
+                    "title": "Record background counts",
+                    "detail": "Place the counter at 1 metre height in one spot and count for 10 minutes, three times on different days. Calculate counts per minute and the square-root uncertainty."
+                  },
+                  {
+                    "title": "Survey places",
+                    "detail": "Repeat indoors, outdoors, near stone walls and in a cellar. Compare differences with the statistical spread before calling any of them real."
+                  },
+                  {
+                    "title": "Model decay",
+                    "detail": "Throw 100 dice or marked seeds; remove every one showing six, count the survivors and repeat. Plot survivors against throws and read off the number of throws needed to halve them, which should be near four."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Dry ice causes cold burns and releases carbon dioxide that can suffocate in cellars, vehicles and closed rooms. Never seal it in a closed container, which can burst."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Alcohol vapour is flammable. Keep the lamp cool and sparks away, and store the bottle capped."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Graph the scatter",
+                    "detail": "Take thirty separate one-minute counts in one place. Draw a histogram and calculate the mean. Most values should fall within about two square roots of the mean, and the spread shows why a single high minute proves little."
+                  },
+                  {
+                    "title": "Test shielding with background",
+                    "detail": "Place the counter inside a ring of full water containers or dry bricks and count for longer periods. The drop may be small and partial, because some background arises in the instrument, the shield and from cosmic rays. Report exactly what you saw."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_radiation_physics_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f87_radiation_physics_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Your repeated background counts should mostly agree within about two square roots of the count. A dice experiment should halve repeatedly, with growing scatter as numbers fall. Compare the cloud chamber on two days under the same lighting; similar track rates show a stable method."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Action"],
+                "rows": [
+                  ["No mist", "Plate too warm or felt dry", "Improve contact and add alcohol"],
+                  ["Fogged walls", "Warm room or leaks", "Seal and wipe"],
+                  [
+                    "Sudden high counts",
+                    "Electrical noise or a real source",
+                    "Move away, test elsewhere, treat as real until explained"
+                  ],
+                  [
+                    "Zero counts",
+                    "Dead tube or flat battery",
+                    "Check power; never trust a silent instrument"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "If a reading stays several times above your usual background, leave the area, mark it from a distance and seek competent assessment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Swap observers and have each tally the same period of cloud chamber viewing. Large disagreement means the track categories need clearer written descriptions with drawings. Check that every entry in the notebook has units and that crossed-out values remain readable with a reason beside them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_radiation_physics_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f87_radiation_physics_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A measured baseline lets your community recognise abnormal contamination, check scrap before it enters [[Material Recycling]], and teach students real statistics. It supports the dose control in [[Radiation Protection]] and the energy analysis behind [[Spectroscopy]] and [[Particle Physics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Students who understand random counting are better able to judge medical tests, quality inspections and weather records. The cloud chamber also gives a memorable first sight of particles arriving from space, inviting questions that later floors in [[Cosmology]] help to answer."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f87_radiation_protection_understand",
+    "floorId": "floor_87",
+    "subjectId": "f87_radiation_protection",
+    "shelf": "Understand",
+    "title": "How radiation protection works",
+    "description": "Keeping dose low through time, distance, shielding and sound organisation.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f87_radiation_protection_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f87_radiation_protection_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ionising radiation harms in two broad ways. Large doses in a short time kill many cells and cause predictable injuries such as skin burns and radiation sickness, appearing only above a threshold. Smaller doses raise the long-term chance of cancer; the size of the risk at very low doses is uncertain, so protection assumes that less is better."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Three practical rules control external exposure. Shorten the time near a source. Increase distance, because for a small source the intensity falls roughly with the square of distance, so doubling distance quarters it. Put suitable shielding between source and people. For loose material, the priority is containment: stop it being inhaled, swallowed, carried on clothes or spread."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good programmes justify each use, keep exposure as low as reasonably achievable and apply dose limits. Widely used international guidance sets about 20 millisieverts a year averaged for workers and about 1 for the public beyond natural and medical sources; verify against current standards if any survive."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dose rate is dose per unit time, often given in microsieverts per hour. Multiplying by hours spent gives an estimate of total external dose. A reading of 10 microsieverts per hour held for 100 hours gives about 1 millisievert. Internal dose from swallowed or inhaled material is much harder to estimate and needs specialist methods."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_radiation_protection_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f87_radiation_protection_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Shielding: earth, concrete, brick and water for gamma; plastic for beta; water or polyethylene for neutrons",
+                  "Protective clothing: coveralls, gloves and boot covers stop contamination but do not stop gamma rays",
+                  "Likely hazard locations: old hospitals, industrial gauges, radiography equipment, laboratories, damaged nuclear sites",
+                  "Radon: a natural gas that accumulates in poorly ventilated lower rooms on some rock types",
+                  "Medical exposure: X-ray equipment emits only while powered, but still requires trained operators"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check labels for an isotope name, activity and date. A strong-sounding old label may overstate or understate the present condition, since decay lowers activity while damaged shielding raises exposure. Only measurement from a safe approach can settle it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_radiation_protection_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f87_radiation_protection_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "People trust lead aprons against all radiation, or assume that a mask protects from gamma rays. Neither is true. Others delay life-saving care for a contaminated casualty; in general, treating severe injuries comes first, since removing outer clothing and washing greatly reduces contamination and the risk to helpers is usually low. A detector that reads off scale can sometimes show a misleading low value on poor designs, so check it behaves sensibly."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never improvise recovery of a lost or damaged source. Without trained people and calibrated instruments, the correct action is evacuation, barriers, records and guarding from a distance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fear can injure more than radiation. Hasty evacuation of frail people carries real risk, so weigh sheltering indoors for a limited time against moving, using measurements wherever possible."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f87_radiation_protection_build",
+    "floorId": "floor_87",
+    "subjectId": "f87_radiation_protection",
+    "shelf": "Build",
+    "title": "Building a radiation protection programme from scratch",
+    "description": "Keeping dose low through time, distance, shielding and sound organisation.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f87_radiation_protection_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f87_radiation_protection_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Detectors and baseline records from [[Radiation Physics]] (this floor)",
+                  "Mapping from [[Mapping the Area]] (floor 9) and record systems from [[Health Records]] (floor 52)",
+                  "Casualty care from [[Wound Care]] (floor 10) and [[Nursing Care]] (floor 54)",
+                  "Radio alerts from [[Emergency Radio Nets]] (floor 69)",
+                  "Sealable bags, plastic sheet, soap, plentiful water, spare clothing, tape, signs"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Name a radiation safety officer and a deputy with authority to stop work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write the plan on no more than two pages for responders, with a one-page picture version for everyone. Store spare batteries, bags, tags, soap and clothing in a marked box away from likely hazard sites. Agree radio call words in advance so that alerts are short and calm."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_radiation_protection_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f87_radiation_protection_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make an inventory",
+                    "detail": "List known and suspected sources, equipment and sites, with location, label text copied from a safe distance, condition and keeper. Do not open housings to find out more."
+                  },
+                  {
+                    "title": "Secure sites",
+                    "detail": "Lock rooms, fence outdoor areas, post the trefoil and a plain warning picture, and restrict keys. Mark records so future residents understand the danger."
+                  },
+                  {
+                    "title": "Set action levels",
+                    "detail": "Using your background baseline, agree that any sustained reading above about two or three times normal triggers investigation, and that strongly rising readings mean immediate withdrawal. These are cautious local triggers, not safety limits."
+                  },
+                  {
+                    "title": "Train responders",
+                    "detail": "Teach the sequence: stop, move away, warn others, note time and place, gather exposed people at a clean point, and call the officer."
+                  },
+                  {
+                    "title": "Prepare decontamination",
+                    "detail": "At the clean point, remove outer clothing into labelled bags, then wash skin and hair gently with lukewarm water and soap without scrubbing it raw. Flush wounds and cover them. Keep a name list."
+                  },
+                  {
+                    "title": "Control food and water",
+                    "detail": "After any release, use covered stored food and protected water, wash produce, and restrict gathering from affected ground until it is measured."
+                  },
+                  {
+                    "title": "Test for radon",
+                    "detail": "If equipment exists, measure lower rooms over months. Where uncertain on susceptible ground, increase ventilation, seal floor cracks and vent the space beneath floors."
+                  },
+                  {
+                    "title": "Record doses",
+                    "detail": "Give each regular worker a dosimeter where available and keep lifetime records. Exclude children from controlled areas and arrange safer duties during pregnancy."
+                  },
+                  {
+                    "title": "Drill and review",
+                    "detail": "Practise a mock lost-source alert twice a year, timing evacuation and noting confusion."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Nausea, vomiting, burns without heat or unexplained weakness after possible exposure need skilled medical care urgently. Record the time symptoms began."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Iodine tablets protect only the thyroid against radioactive iodine, carry their own risks and need qualified direction. They are not a general antidote."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Approach with the instrument on",
+                    "detail": "When authorised responders check an alert, they switch on and test the meter before leaving a safe area, watch it continuously, set a turn-back reading in advance, and retreat immediately if it rises sharply. Nobody goes alone."
+                  },
+                  {
+                    "title": "Communicate honestly",
+                    "detail": "Announce what was found or suspected, where not to go, what to do with food and water, and when the next update will come. Say plainly what is unknown."
+                  },
+                  {
+                    "title": "Plan sheltering",
+                    "detail": "Identify solid central rooms or cellars with stored water. Close windows and vents during an outside release for the time advised, remembering that cellars on radon-prone ground should be ventilated again afterward."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_radiation_protection_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f87_radiation_protection_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ask a person who has not studied the plan to follow a warning sign and the posted instructions; confusion shows what to rewrite. Check that barriers are intact monthly and after storms, that detectors respond to their built-in or established check, and that dose records are complete."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Response"],
+                "rows": [
+                  ["Public wanders into area", "Improve fencing, explain in person, add a guard"],
+                  ["Instrument disagreement", "Compare at background and seek calibration"],
+                  ["Rumour and panic", "Publish measurements and plain explanations"],
+                  ["Missing inventory item", "Treat as urgent, search records, warn the community"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "After each drill, count how long it took for the officer to be told and whether every exposed person was listed. Verify that bags are labelled, that runoff from washing has a planned destination away from drinking water and that medical helpers know to treat serious injuries first. Review the action levels yearly against the accumulated background log and any surviving standards."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a short lessons book after every drill and real alert. Assign each correction to a named person with a date, and open the next drill by confirming that earlier corrections were actually completed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_radiation_protection_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f87_radiation_protection_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A working programme permits safer use of [[Medical Imaging]], informs any decision about [[Reactor Principles]], and protects the workers who sort salvage. It also builds habits of honest measurement and public reporting that strengthen [[Pollution Control]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clear roles, practised alarms and honest announcements are directly reusable for chemical spills, fires and epidemics, linking this work to [[Quarantine and Isolation]] and later to [[Disaster Preparedness]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It also gives clinics and workshops a model for written permits: who may enter, for how long, with what instrument and clothing, and who checks them out again. Once practised on radiation, the same permit suits tanks, tunnels and other places where danger is hard to see."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f87_reactor_principles_understand",
+    "floorId": "floor_87",
+    "subjectId": "f87_reactor_principles",
+    "shelf": "Understand",
+    "title": "How reactors work",
+    "description": "How fission reactors work, what keeps them safe and what society must have first.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f87_reactor_principles_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f87_reactor_principles_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Some very heavy nuclei split when they absorb a neutron, releasing a great deal of energy and a few new neutrons. If on average exactly one of these causes another fission, the chain reaction is steady. More than one makes power rise and fewer makes it fall. A reactor holds this balance under control while a coolant carries heat to turbines like those in [[Steam Engines]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A small fraction of neutrons are released after a delay of seconds or more. This delay makes controlled operation possible. Designs also seek natural feedback, so that rising temperature reduces reactivity without anyone acting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stopping the chain reaction does not stop heating. Radioactive fission products keep producing decay heat, several percent of full power at first, falling over hours and days. Cooling must therefore continue long after shutdown. Most serious reactor accidents involve failure to control reactivity, cool the fuel or contain radioactive material."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Defence in depth means several successive barriers and systems, each assuming the previous one may fail: sound design, careful operation, automatic shutdown, backup cooling, containment and emergency plans outside the fence. Independence matters, since two pumps fed by one power cable are really one safeguard."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_reactor_principles_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f87_reactor_principles_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In general terms a power reactor has fuel in sealed cladding, a coolant, often a moderator that slows neutrons, control absorbers, a strong vessel and a containment building. These require extraordinary purity, precision and oversight. This guide deliberately gives no information on obtaining or preparing nuclear fuel."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Abandoned sites: large containment domes or halls, cooling towers, fenced fuel storage and radiation signs",
+                  "Cooling towers alone are not proof of a nuclear plant, since coal and other works use them",
+                  "Surviving documents and former staff are valuable and should be preserved"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Valuable salvage at a site includes drawings, operating logs, maintenance histories, monitoring data and warning maps. These help specialists judge conditions without opening anything. Equipment from controlled areas may be contaminated and must not be reused."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_reactor_principles_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f87_reactor_principles_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "It is a mistake to treat a reactor as a bigger boiler. It needs reliable outside power, spare parts, trained crews day and night, an independent regulator, emergency planning and a waste plan lasting far beyond any lifetime. A small society can rarely supply these, and renewable sources from [[Grid Integration]] are far safer choices. A power reactor cannot explode like a nuclear weapon, but it can release dangerous material through steam, fire or melting."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never attempt to build, restart, modify or experiment with a reactor or nuclear fuel. Guard abandoned facilities, keep their records and seek qualified specialists and legitimate authorities."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Human factors have contributed to serious accidents: disabled safety systems, confusing indications, schedule pressure and cultures where juniors feared to object. Technology alone cannot remove these weaknesses."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f87_reactor_principles_build",
+    "floorId": "floor_87",
+    "subjectId": "f87_reactor_principles",
+    "shelf": "Build",
+    "title": "Building understanding and readiness for reactors from scratch",
+    "description": "How fission reactors work, what keeps them safe and what society must have first.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f87_reactor_principles_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f87_reactor_principles_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "This is a study and governance project using no radioactive material. You need the following."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Probability from [[Probability]] and calculus from [[Calculus]] (floor 74)",
+                  "Heat transfer ideas from [[Laws of Thermodynamics]] (floor 63)",
+                  "Control loops from [[Feedback and Control]] (floor 85)",
+                  "Protection programme from [[Radiation Protection]] (this floor)",
+                  "Public institutions from [[Councils and Voting]] (floor 31)",
+                  "Dice or counters, graph paper, a water tank, thermometer and a safe low-power electric heater"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Allow several weeks of classes. Assign one student to question every assumption and one to keep the list of limitations. State at the first session that no radioactive material, fuel, absorber experiment or pressure vessel will be involved, and that the water tank stays open to the air."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Collect a few honest case descriptions of industrial failures of any kind from your library or from memory of local events, labelling uncertain details as such. These give students real patterns to compare with their models."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_reactor_principles_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f87_reactor_principles_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Model a chain",
+                    "detail": "Start with 20 counters representing neutrons. For each generation roll a die per counter and let faces decide whether it yields none, one or two successors. Choose odds averaging 0.9, 1.0 and 1.1 and plot 20 generations of each."
+                  },
+                  {
+                    "title": "Observe randomness",
+                    "detail": "Repeat the balanced case ten times. Small populations may die out or grow by chance, showing why averages and monitoring matter."
+                  },
+                  {
+                    "title": "Add feedback",
+                    "detail": "Reduce the chance of two successors as the counter population rises. Record how the system settles, then weaken the feedback and compare."
+                  },
+                  {
+                    "title": "Imitate decay heat",
+                    "detail": "In the tank, heat water electrically, then reduce power in timed steps instead of switching straight off. Calculate how much heat still had to leave and how temperature rose when the stirring or cooling flow stopped. Keep well below boiling."
+                  },
+                  {
+                    "title": "Analyse failures",
+                    "detail": "Draw a table of what removes heat, what powers it, what backs it up and what single event, such as flood or earthquake, could disable several at once."
+                  },
+                  {
+                    "title": "Define prerequisites",
+                    "detail": "Write the conditions a society would need before even considering nuclear power: stable law, independent regulator, educated workforce, secure funding, waste route and public consent."
+                  },
+                  {
+                    "title": "Safeguard sites",
+                    "detail": "For any existing facility, preserve documents, maintain security fences, monitor from agreed boundary points and request specialist help."
+                  },
+                  {
+                    "title": "Debate openly",
+                    "detail": "Hold a public session comparing nuclear with renewable options on risk, cost, land, fuel, waste and the people required."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not bring heaters and water together without insulation, earthing and residual-current protection, and never leave the experiment unattended."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Practise independent oversight",
+                    "detail": "Divide the class into operators and regulators. Operators propose a change to the model cooling plan under time pressure; regulators must identify the new risk, demand evidence and may refuse. Swap roles and record which arguments were persuasive."
+                  },
+                  {
+                    "title": "Review a failure honestly",
+                    "detail": "Have each group write a blame-free account of any mistake made during the games, listing what the person saw, why the action seemed sensible and what design change would prevent a repeat."
+                  }
+                ]
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw the single-line picture",
+                    "detail": "On one sheet, sketch heat source, coolant loop, turbine, generator, condenser and final heat sink as plain boxes, with no engineering dimensions. Trace where heat goes in normal operation and after shutdown, and mark each point that depends on electricity from outside."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_reactor_principles_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f87_reactor_principles_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Your below-one model should usually die out and the above-one model usually grow quickly. With feedback the population should hover near a level. Students should explain without notes why shutdown does not end the need for cooling."
+              },
+              {
+                "kind": "table",
+                "columns": ["Difficulty", "Remedy"],
+                "rows": [
+                  ["Results look contradictory", "Run more trials and average"],
+                  [
+                    "Students think control is instant",
+                    "Add a delayed response to the game and watch overshoot"
+                  ],
+                  ["Debate becomes slogans", "Ask for stated assumptions and evidence"],
+                  ["Facility records are unclear", "Mark unknowns and avoid guessing"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Have a second teacher check calculations and clearly label every model as a simplification that cannot be used to design equipment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask learners to name the three essential safety functions, which are controlling the reaction, removing heat and containing radioactive material, and to give a way each could fail. Compare their prerequisite list with what the community actually has today, marking each item present, partial or absent. Any absent item is a clear reason to choose other energy sources."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Give a new group the failure table without explanation and ask them to find a common cause that disables two safeguards. If they cannot read it, redraw it. Verify that the written public summary distinguishes facts, assumptions and unknowns, and that minority views from the debate appear in the record."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_reactor_principles_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f87_reactor_principles_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "These studies produce citizens who can question experts sensibly and regulators who understand defence in depth. The same reasoning applies to [[Waste Stewardship]], [[Fusion Research]], large dams and chemical plants described in [[Process Design]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The habit of layered safeguards and independent checking improves boilers, hospitals and water works. It also prepares students to read complex technical proposals critically, a foundation for [[Institutions and Accountability]] and [[Ethics of Technology]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A written record of the debate helps later generations revisit the decision when institutions, skills and measurements have changed, without repeating the same arguments from nothing."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f87_waste_stewardship_understand",
+    "floorId": "floor_87",
+    "subjectId": "f87_waste_stewardship",
+    "shelf": "Understand",
+    "title": "How waste stewardship works",
+    "description": "Caring for radioactive and other persistent wastes across generations.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f87_waste_stewardship_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f87_waste_stewardship_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Radioactive waste cannot be destroyed by burning, burial or chemicals. Only decay removes radioactivity, and that may take days for some medical isotopes or many thousands of years for some materials in used reactor fuel. Short-lived waste can be stored until it decays. Long-lived waste needs isolation relying on several independent barriers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The principles are to create as little as possible, keep different classes separate, keep it solid and contained, record it, monitor it and never dilute or abandon it to make it seem to disappear. Specialists generally favour deep stable geological disposal for the most dangerous long-lived material, though few such facilities have operated and long-term performance relies on modelling with real uncertainty."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fairness matters. People who inherit a store did not choose it, so records, funds and warnings must be designed for them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Barriers may include a stable waste form, a durable container, surrounding material that slows water, and the rock or building itself. Water is the main way contamination travels, so keeping waste dry is usually the most valuable single measure. Retrievability, the ability to recover waste later, helps future experts but can also make intrusion easier, and the choice should be stated openly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Responsibility has no natural end date for long-lived material, so each custodian should leave the site safer, better described and better funded than it was received."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_waste_stewardship_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f87_waste_stewardship_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Sealed sources in industrial or medical devices, often small and heavily shielded",
+                  "Lightly contaminated items such as clothing, tools and rubble",
+                  "Used fuel and process residues at nuclear sites, which require expert institutions and remote handling",
+                  "Natural residues concentrated by mining or water treatment, sometimes mildly radioactive",
+                  "Containment signs of trouble: rust, bulging, staining, cracked concrete, standing water"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect containers by sight from the permitted distance. White or rust-coloured deposits, swollen lids and damp patches suggest corrosion, gas build-up or leakage. A tidy exterior proves nothing about the contents."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_waste_stewardship_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f87_waste_stewardship_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Scrap recyclers have historically melted lost sources, spreading contamination into many products. Others mix wastes, lose labels or assume an old container is empty. Storage is not disposal: it relies on continued attention. Wise planners also admit that a rebuilding community may be unable to move some material safely, and that guarding it in place is better than a hurried transfer."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never move, repackage, open, burn or bury suspected high-activity material yourself. Distance, barriers and expert help are the only safe community actions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Symbols may lose meaning over centuries, and written languages change. No marker can be guaranteed to work for thousands of years, so long-term stewardship depends on teaching each generation why the place matters."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Optimism is another hazard. A report that says a store will certainly last should be questioned, and plans should state what will be done if a barrier fails earlier than expected, including who is warned and which wells are checked."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f87_waste_stewardship_build",
+    "floorId": "floor_87",
+    "subjectId": "f87_waste_stewardship",
+    "shelf": "Build",
+    "title": "Building a waste stewardship system from scratch",
+    "description": "Caring for radioactive and other persistent wastes across generations.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f87_waste_stewardship_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f87_waste_stewardship_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "The inventory and safety officer from [[Radiation Protection]]",
+                  "Durable inks, paper and archive practice from [[Libraries and Archives]] (floor 26)",
+                  "Maps from [[Surveying]] (floor 29) and rock study from [[Reading Rocks]] (floor 33)",
+                  "Concrete and drainage from [[Concrete and Cement]] (floor 42) and [[Foundations and Drainage]] (floor 19)",
+                  "Database methods from [[Databases]] (floor 82), printed copies included",
+                  "Approval from the community council and neighbours downstream"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold a public meeting to explain what is known and unknown, and record objections. Gather waterproof folders, numbered tags, fencing materials and a measured site plan. Decide who may authorise any change to a store, requiring two named people so that no single person can quietly move or discard an item."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rehearse the record format on a harmless dummy item, such as a labelled drum of sand, so that errors in numbering, mapping and filing are found before real entries depend on them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_waste_stewardship_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f87_waste_stewardship_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Classify without touching",
+                    "detail": "Group entries as known short-lived, known long-lived, unknown or ordinary hazardous waste. Treat unknown as the more dangerous class until a qualified assessment says otherwise."
+                  },
+                  {
+                    "title": "Write each record",
+                    "detail": "Give a unique number, location with two independent survey references, description, any copied label, date, measured boundary reading with instrument used, and the responsible keeper."
+                  },
+                  {
+                    "title": "Protect in place",
+                    "detail": "For items found in buildings, keep the roof weathertight, divert water away, lock access and post warnings. Make repairs only from positions shown by measurement to be at normal or acceptably low levels."
+                  },
+                  {
+                    "title": "Plan a store for minor items",
+                    "detail": "Under specialist advice, house low-level items in a dry, locked, above-flood building on firm ground, with sealed floor, drum spacing for inspection and no combustible clutter."
+                  },
+                  {
+                    "title": "Mark for the future",
+                    "detail": "Combine written warnings in several languages with pictures showing harm, durable stone or metal markers and entries in settlement land records so nobody builds or digs there."
+                  },
+                  {
+                    "title": "Monitor",
+                    "detail": "Quarterly, measure fixed boundary points, sample nearby well water if analysis exists, and photograph or sketch container condition."
+                  },
+                  {
+                    "title": "Fund and transfer",
+                    "detail": "Set aside labour and materials each year. When keepers change, walk the site together and sign the handover."
+                  },
+                  {
+                    "title": "Review disposal options",
+                    "detail": "Every few years, re-examine whether competent national or regional help now exists, and keep geological and water records that would assist them."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Concrete dust, old asbestos, solvents and heavy metals are often found beside radioactive items. Do not disturb damaged building materials, and treat unknown powders and liquids as toxic."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Check the water path",
+                    "detail": "Trace where rain, groundwater and floodwater would travel from each store to wells, gardens and rivers, using contour maps and old flood marks. Rank sites by that risk and spend repair effort on the highest first."
+                  },
+                  {
+                    "title": "Prevent salvage",
+                    "detail": "Tell metal workers and scavengers which markings, heavy capsules and locations are forbidden, reward reporting, and never punish a person for bringing news of something already disturbed."
+                  }
+                ]
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Rehearse failure",
+                    "detail": "Once a year, imagine a flood, fire or collapse at each store and walk through the response. Decide who measures, from where, who closes wells and how neighbours downstream are told. Add any missing equipment to the next budget."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_waste_stewardship_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f87_waste_stewardship_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Choose one record at random and ask a new member to locate the item's boundary without help. Check that the archive has copies in two separate buildings and that measurements at fixed points show no upward trend."
+              },
+              {
+                "kind": "table",
+                "columns": ["Finding", "Action"],
+                "rows": [
+                  ["Rising boundary reading", "Widen exclusion and report at once"],
+                  ["Water entering store", "Divert drainage from outside"],
+                  ["Faded sign", "Replace and record"],
+                  ["Unrecorded item", "Stop, secure, add to inventory"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "At the annual review, compare the inventory with a physical check made from approved positions, read monitoring results as a time series, and test that gates, locks and drains work. Record disagreements between inspectors and resolve them with repeat measurement rather than by discarding the inconvenient value. Confirm that the youngest keeper can explain the hazard in plain words."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare the survey references with fresh measurements from permanent benchmarks, since buildings and landmarks disappear. If two references no longer agree, resolve the position carefully before the older surveyors are gone."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, confirm that the budgeted labour was actually spent. A store that is inspected only on paper is not being kept, and any missed quarter should be reported openly to the council."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_waste_stewardship_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f87_waste_stewardship_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The same inventory, marking, monitoring and handover habits serve landfill, chemical and mine waste in [[Pollution Control]] and protect aquifers studied in [[Hydrology]]. A society able to keep promises across generations is better prepared for [[Planning the Next Century]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reliable records spanning decades teach a community to manage cemeteries of old industry, closed mines and ash heaps responsibly. They also supply evidence for discussions of [[Ethics]] and give future specialists a trustworthy starting point."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The archive itself becomes a pattern for any long-duration duty, including seed collections, dam inspections and burial of hazardous industrial residues, where the people who benefit and the people who must keep watch are often generations apart."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f87_fusion_research_understand",
+    "floorId": "floor_87",
+    "subjectId": "f87_fusion_research",
+    "shelf": "Understand",
+    "title": "How fusion works",
+    "description": "The physics of joining light nuclei and how to study it responsibly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f87_fusion_research_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f87_fusion_research_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Fusion joins light nuclei into heavier ones and releases energy because the product is more tightly bound. It powers the sun, as explored in [[Stars]]. Nuclei repel each other electrically, so they must collide very fast, which means extremely high temperatures, enough that matter becomes a plasma of ions and electrons."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A useful power source needs a hot enough plasma, dense enough and held long enough, so that the energy produced greatly exceeds the energy supplied to the whole plant. Two main research routes exist. Magnetic confinement holds plasma in ring-shaped fields; inertial confinement compresses a tiny target very rapidly. The fuel mixture easiest to react also releases energetic neutrons, which damage and activate materials."
+              },
+              {
+                "kind": "paragraph",
+                "text": "As of the knowledge behind this guide, laboratory experiments had reported important gains by some measures, but practical electricity generation had not been achieved. Treat claims of cheap or simple fusion with strong doubt."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Energy released per reaction is measured in millions of electron volts, far above the few electron volts of chemical bonds. Fusion of nuclei lighter than iron generally releases energy, while splitting very heavy nuclei does so from the other direction. Temperatures discussed for earthly fusion reach around one hundred million degrees, held away from walls by fields or lasting only an instant."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Energy must also leave the plasma in a controlled way, and losses by radiation and escaping particles set the demands on confinement."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_fusion_research_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f87_fusion_research_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Serious fusion devices need strong or superconducting magnets, high vacuum, large pulsed power supplies, precise diagnostics and materials able to withstand intense heat. Safe teaching analogues are much humbler."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Plasma you can observe: commercial fluorescent or neon indicator lamps used at their rated supply",
+                  "Spectral lines from sealed lamps, viewed with a diffraction grating",
+                  "Magnetic field patterns shown with iron filings around permitted low-voltage coils",
+                  "Energy balance records from computer or paper models"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Research papers and manuals are a material too. Preserve those that describe measurement methods, error estimates and failures. Note dates, because results in an active field are soon revised."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_fusion_research_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f87_fusion_research_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Hobby devices that fuse small numbers of nuclei use dangerous high voltage and can emit X-rays and neutrons while producing no useful power. This guide gives no construction method for them. Another error is confusing plasma temperature with total heat content, or quoting gain for the plasma alone and ignoring the electricity used by the plant."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "High voltage supplies and vacuum glassware can kill or implode. Do not build plasma discharge or fusion apparatus. Use only intact commercial lamps in enclosed, rated fittings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Research can absorb scarce skilled labour for decades without delivering power. A rebuilding society should fund it as science and education, not rely on it for tomorrow's energy."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Small errors in a simulation can look like new physics, so test against cases with known answers first."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f87_fusion_research_build",
+    "floorId": "floor_87",
+    "subjectId": "f87_fusion_research",
+    "shelf": "Build",
+    "title": "Building a fusion study programme from scratch",
+    "description": "The physics of joining light nuclei and how to study it responsibly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f87_fusion_research_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f87_fusion_research_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Algebra, calculus and statistics from floor 74",
+                  "Electromagnetism from [[Electromagnetism]] (floor 65)",
+                  "Spectroscope skills using floor 45 optics and [[Spectroscopy]] (floor 77)",
+                  "Low-voltage supplies, coils and meters from floors 64 and 65",
+                  "Computers and programs from [[Algorithms]] (floor 81)",
+                  "A library shelf for surviving technical books and a reviewer who was not involved in each piece of work"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree a syllabus of about ten sessions and state the boundaries clearly: calculations, simulations, low-voltage magnetism and observation of sealed commercial lamps only. Choose a mass table and constants from a surviving reference, copy them with their stated units, and note any values you cannot verify as uncertain."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the computer, power supply and fuse before the first class, and print the key formulas with units so lessons continue during a power cut."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_fusion_research_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f87_fusion_research_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Calculate binding energy",
+                    "detail": "Using a trusted table of nuclear masses, find the mass difference for one fusion reaction and convert it with the energy equals mass times light speed squared relation. Have two students work independently and compare."
+                  },
+                  {
+                    "title": "Compare fuels",
+                    "detail": "For equal mass, set the result beside the heat of burning wood or coal. It should be larger by a factor of millions."
+                  },
+                  {
+                    "title": "Study confinement",
+                    "detail": "With a coil powered at 12 volts or less through a fuse, map the field using compasses at a grid of points spaced 2 centimetres apart. Draw field lines and note where they spread."
+                  },
+                  {
+                    "title": "Model particle motion",
+                    "detail": "Write a short program that moves a charged particle in a uniform field in small time steps. Check that its speed stays nearly constant and its path is circular; shrinking the time step should reduce drift."
+                  },
+                  {
+                    "title": "Observe spectra",
+                    "detail": "View intact rated lamps and sketch line positions. Never open lamps, which may contain mercury, or look at intense ultraviolet sources."
+                  },
+                  {
+                    "title": "Build an energy account",
+                    "detail": "For a hypothetical plant, list heating power, fusion power, conversion efficiency and the plant's own consumption. Find the gain at which net electricity becomes positive."
+                  },
+                  {
+                    "title": "Review claims",
+                    "detail": "Take any report of success and ask what was measured, what was left out, whether it was repeated and who checked it."
+                  },
+                  {
+                    "title": "Archive results",
+                    "detail": "Keep code, data and assumptions together using [[Version Control]], with printed summaries."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Coils carrying current heat up. Limit current, allow cooling and keep magnets away from medical implants and magnetic storage."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Explore density and time",
+                    "detail": "In the particle program, scatter many particles in a box and count close encounters while changing speed, number and duration. Discuss why a real reaction needs sufficient speed, density and confinement together, while noting that this toy model omits quantum effects and radiation losses."
+                  },
+                  {
+                    "title": "Present findings",
+                    "detail": "Each pair gives a short talk with one graph, one uncertainty and one thing the model cannot show. Listeners must ask at least one question about evidence."
+                  }
+                ]
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Check units at each line",
+                    "detail": "For every calculation write units beside the numbers and cancel them explicitly. A result whose units do not reduce to energy, force or length as expected reveals an error before it spreads into later work."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_fusion_research_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f87_fusion_research_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Independent binding energy calculations should agree to within rounding. The simulated orbit radius should double when speed doubles and halve when the field doubles. The energy account should show clearly that plasma gain above one is not enough for a working power station."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Action"],
+                "rows": [
+                  [
+                    "Orbit spirals outward",
+                    "Poor numerical method or large step",
+                    "Reduce step or use a rotation update"
+                  ],
+                  ["Compass readings erratic", "Nearby steel or wiring", "Move the bench"],
+                  [
+                    "Mass difference negative",
+                    "Wrong table entries",
+                    "Check reactants and products"
+                  ],
+                  ["Students expect quick power", "Missing plant losses", "Rework the account"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run the orbit program with ten times smaller time steps and confirm that results hardly change. Test it with zero field, where motion should be a straight line, and with zero velocity, where the particle should stay still. Repeat field mapping with the current reversed; compass directions should reverse where the coil field dominates the natural one."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask the independent reviewer to rerun one program from the archive using only the written instructions. Missing files, unexplained constants or unclear steps should be corrected and recorded. Revisit conclusions whenever better reference data appear."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask each student to explain one limitation of their own model aloud. If they cannot name any, revisit the assumptions together before the work is archived or presented to others."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_fusion_research_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f87_fusion_research_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The study strengthens numerical modelling, magnet design and critical reading. It leads into plasma astronomy through [[Stars]] and [[Particle Physics]], and gives honest context for energy planning alongside [[Solar Power]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Confidence with simulation and error checking supports [[Orbital Mechanics]], semiconductor design and weather modelling. Students who learn to separate demonstrated results from hopes become careful guides for public investment and for research on later frontier floors."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The programme also leaves a small, organised technical library and a habit of reviewed work, both useful to any later laboratory, whatever question it studies."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

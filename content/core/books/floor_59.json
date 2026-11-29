@@ -1,0 +1,1534 @@
+[
+  {
+    "id": "f59_factory_layout_understand",
+    "floorId": "floor_59",
+    "subjectId": "f59_factory_layout",
+    "shelf": "Understand",
+    "title": "How factory layout works",
+    "description": "Arranging buildings, machines, stores and people so work flows safely with little wasted motion.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f59_factory_layout_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f59_factory_layout_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A factory turns materials into products through a series of operations. Every metre carried, every pile waiting and every search for a tool costs labour without adding value. A good layout places operations in the order the material needs them, keeps routes short and unobstructed, and gives each machine room for operation, repair and escape."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Three arrangements are common. A process layout groups similar machines, such as all lathes together, and suits varied small orders. A product layout sets machines in the sequence for one product and suits steady large output. A fixed-position layout keeps a large object, such as a boiler or hull, in place while workers and tools come to it. Many works combine them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Power, light, water and air shape the plan as much as material flow. Line shafting driven by a steam engine or waterwheel favours long narrow rooms with machines in rows beneath the shaft. Daylight limits useful room width unless roof windows are added."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_factory_layout_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f59_factory_layout_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The planner reads the works as flows. Draw the path of material, of people, of power, of waste and of fire spreading. Crossing paths, backtracking and doors where carts queue are visible signs of poor arrangement. Piles of half-finished goods mark the slowest operation, called the bottleneck."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A suitable site has firm ground, drainage, water, access to road, rail or boat, room to expand and distance from homes if there is smoke, noise or fire risk. Floors must bear machine weight and vibration; heavy engines and hammers need separate masonry foundations. Roof trusses, brick walls and iron columns allow open spans, but exposed iron weakens quickly in fire."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fire load matters: cotton fibre, oily waste, wood shavings and flour dust burn fiercely, and fine dust in air can explode. Such processes need separate rooms, thorough cleaning and no open flames."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_factory_layout_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f59_factory_layout_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common faults are filling every space, leaving no aisle for repairs; placing the boiler under or beside crowded workrooms; storing finished goods in the only exit route; and building to suit today's machine alone. Moving heavy equipment later is costly and dangerous, so test plans on paper and with floor outlines first."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Many early mills locked doors to prevent theft or absence and crowded workers on upper floors with a single wooden stair. Fires there killed large numbers. Never lock people in."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Flow diagrams simplify. They do not show noise, heat, glare, fatigue or friendship between workers, all of which affect results. A line arranged for maximum speed becomes fragile, because one broken machine stops everything. Small buffers between key operations and a spare route cost space but keep work moving. Measure before and after a change rather than assuming that a tidy drawing means better work."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f59_factory_layout_build",
+    "floorId": "floor_59",
+    "subjectId": "f59_factory_layout",
+    "shelf": "Build",
+    "title": "Building a factory layout from scratch",
+    "description": "Arranging buildings, machines, stores and people so work flows safely with little wasted motion.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f59_factory_layout_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f59_factory_layout_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Write a short statement of need: product, quantity per week, likely growth, materials arriving, waste leaving, number of workers on each shift, and the hours of operation. Walk through any existing workshop making the same goods and note where people queue, carry, search or stumble. Ask workers, carters, repairers and neighbours what troubles them. Cut paper shapes of each machine to the same scale, including its swing and repair space, so schemes can be rearranged quickly on a table before anything heavy moves."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Settle what will be made, in what weekly quantity, and for whom."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Measured site plan and levels, from [[Surveying]] and [[Levelling]] (floor 29)",
+                  "Scale drawings, from [[Scale Drawing]] (floor 29) and [[Technical Drawing]] (floor 57)",
+                  "Structural knowledge for floors and roofs, from [[Loads and Stresses]] (floor 42)",
+                  "A power source, from [[Steam Engines]] (floor 58) or [[Waterwheels]] (floor 40), with transmission from [[Gears and Shafts]] (floor 40)",
+                  "Water supply and drains, from [[Water Works]] and [[Sewer Design]] (floor 41)",
+                  "Project schedule and cost record, from [[Project Planning]] (floor 42) and [[Accounting]] (floor 30)"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A boiler explosion destroys buildings and kills. House boilers in a separate strong room or building, away from work areas, stores and homes, run only by trained attendants following [[Boiler Safety]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_factory_layout_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f59_factory_layout_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Plan on paper, test on the ground, then build."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "List operations",
+                    "detail": "For one product write every step, the machine, the time per piece and the space needed. Time at least ten pieces by a skilled worker and note the range."
+                  },
+                  {
+                    "title": "Calculate machine numbers",
+                    "detail": "Divide available minutes per week, allowing around a fifth for cleaning, repairs and rest, by required output to get the minutes allowed per piece. Divide each step's time by this and round up. The step with least spare capacity is the bottleneck."
+                  },
+                  {
+                    "title": "Draw the flow",
+                    "detail": "Arrange steps from receiving to dispatch in a straight, U-shaped or L-shaped path. Count crossings and carrying distance and compare at least three schemes."
+                  },
+                  {
+                    "title": "Allow clearances",
+                    "detail": "Leave working space around each machine, usually at least 1 m at operator and repair sides and more where long stock swings. Main aisles of about 1.5 to 2 m let carts pass walkers; mark them on the floor."
+                  },
+                  {
+                    "title": "Plan exits",
+                    "detail": "Provide two separate ways out from every workroom, doors opening outward, wide stone or protected stairs and clear signs. Aim for short travel to safety and check it by walking the route in dim light."
+                  },
+                  {
+                    "title": "Place hazards",
+                    "detail": "Isolate boiler, forge, paint, solvents and dusty processes. Put them downwind of homes where possible and give each water, sand and its own exit."
+                  },
+                  {
+                    "title": "Mock up full size",
+                    "detail": "Peg and cord the walls and machines in a field or empty hall. Have workers carry dummy loads through a full cycle and record collisions, reaches and waits. Move pegs and repeat."
+                  },
+                  {
+                    "title": "Build and review",
+                    "detail": "Install the bottleneck machine first on a sound base, check shaft alignment, run empty, then with material. After a month, redraw the actual flow and correct it."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_factory_layout_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f59_factory_layout_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Measure the things the plan promised: output per week, carrying distance per batch, space filled by unfinished goods and the number of times a route had to be cleared. Compare them with the figures written before building. Stand in each workstation at the darkest working hour and in the hottest month, because a layout that works on a cool bright day may fail through glare, heat or smoke. Record changes on the drawing the day they are made."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Follow one marked batch from entry to dispatch and record the distance travelled, the time worked on and the time waiting. Waiting often dwarfs working time and shows where to act."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  ["Pile before one machine", "Bottleneck", "Add capacity or shift hours safely"],
+                  ["Carts block aisles", "No marked storage", "Set bays and limits"],
+                  ["Repairs need machine moved", "Clearance too small", "Rearrange at next stop"],
+                  ["Workers detour past exits", "Exit obstructed", "Clear daily and assign duty"],
+                  ["Bearings run hot", "Shaft misaligned", "Level and realign"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold a fire drill without warning once the staff know the routes. Everyone should be outside and counted within a few minutes. Note where people hesitated, which door stuck and who could not hear the alarm. Inspect floors and columns for cracks, sagging or loosened bolts after the first weeks of vibration, and call a builder if any are found."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_factory_layout_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f59_factory_layout_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The plan also becomes a safety and maintenance document. Show valve positions, shaft disconnects, load limits for each floor and the assembly point outside. Before adding a new machine, check floor strength, power demand, exits and dust, not merely whether it fits. Teach a few apprentices to read and redraw the plan so that expansion decisions do not depend on the memory of whoever built the first works."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A sound layout makes [[Textile Mills]], [[Division of Labour]] and [[Quality Control]] practical and reduces the dangers addressed in [[Worker Safety]]. The habit of mapping flows carries into [[Logistics]], [[Process Design]] and eventually [[Systems Thinking]]. Keep the drawings current, mark every pipe, drain and shaft on them, and store a copy away from the works so that repairers and fire crews can use it when the building itself cannot be entered."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f59_textile_mills_understand",
+    "floorId": "floor_59",
+    "subjectId": "f59_textile_mills",
+    "shelf": "Understand",
+    "title": "How textile mills work",
+    "description": "Powered preparation, spinning and weaving of fibre into cloth.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f59_textile_mills_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f59_textile_mills_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cloth production is a chain: sorting and cleaning fibre, opening it, carding it into a parallel web, drawing the soft ribbon thinner and more even, spinning it with twist into yarn, preparing warp and weft, weaving and finishing. Each stage depends on the evenness of the one before. A thin place made early becomes a broken thread later."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spinning draws fibres out between rollers turning at increasing speeds and then adds twist so friction holds them together. If the front rollers move six times faster at the surface than the back ones, the strand becomes about six times finer. More twist gives strength up to a point, beyond which yarn kinks and weakens."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A power loom repeats the actions of a hand loom: shedding, which lifts some warp threads; picking, which passes the weft; and beating up. It adds devices to feed warp at steady tension, wind cloth and stop when the weft fails or the shuttle misses."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_textile_mills_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f59_textile_mills_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cotton is short, fine and soft, burns quickly with a papery smell and leaves light ash. Wool is crimped, springy and scaly, burns slowly with a smell of hair and leaves a crushable bead. Flax is long, strong, smooth and cool to touch, with little stretch. Silk is fine continuous filament. Burn tests only on tiny samples, over a noncombustible dish, well away from stored fibre."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good raw fibre is clean, dry, reasonably uniform in length and free of rot. Pull a tuft apart repeatedly and lay the fibres on dark cloth to judge length. Cotton spins best in moist air; wool needs a little oil; flax is often spun damp."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Machines need rollers that are truly round, often fluted iron below and leather-covered above, spindles that run without wobble, and tough timber or iron frames. These depend on the skills in [[Machine Tools]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_textile_mills_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f59_textile_mills_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Running faster than fibre preparation allows causes endless breakages. Uneven roller weight, worn leather, dirty flutes and dry air each leave recognisable faults. Roller spacing must suit fibre length: too close breaks fibres, too wide lets short ones float and form lumps."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Open gears, belts, carding cylinders and shuttles tear off fingers, scalps and limbs and can kill. Guard them, stop power before clearing or cleaning, tie back hair and forbid loose clothing."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early mills employed young children to clean beneath moving machinery. Many were maimed or killed. Children must not work in mills."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fibre dust damages lungs over years, and workers may not link the illness to the dust. Mechanised spinning also displaces home workers; plan retraining and fair sharing of gains. A small mill needs reliable fibre supply, spare parts and repairers, or it stands idle while hand producers, who cost less to equip, carry on."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f59_textile_mills_build",
+    "floorId": "floor_59",
+    "subjectId": "f59_textile_mills",
+    "shelf": "Build",
+    "title": "Building a small textile mill from scratch",
+    "description": "Powered preparation, spinning and weaving of fibre into cloth.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f59_textile_mills_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f59_textile_mills_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Calculate whether supply matches capacity. Estimate how many kilograms of clean fibre the area can produce in a year after losses, and how much yarn one spindle makes in a day at a cautious speed. Build no more machines than the fibre, power and repairers can support. Make spare rollers, spindles, belts and shuttles along with the first machines, and train at least two people to set clearances. Prepare labelled bins that keep different fibres and grades apart."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prove the process with hand methods before powering it."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Skill in hand work from [[Spinning]] and [[Looms and Weaving]] (floor 21)",
+                  "Fibre supply from [[Wool and Eggs]] (floor 15) or flax and cotton crops from [[Seed Cultivation]] (floor 12)",
+                  "Rollers, spindles, gears and frames made with [[The Lathe]] (floor 37) and [[Interchangeable Parts]] (floor 39)",
+                  "Wire for card teeth from [[Wire Drawing]] (floor 38) and leather from [[Leather Tanning]] (floor 21)",
+                  "Power from [[Powered Mills]] (floor 40) or [[Steam Engines]] (floor 58)",
+                  "A guarded, ventilated, two-exit building planned under [[Factory Layout]] (this floor)"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never allow lamps, pipes, forges or sparking iron in carding and opening rooms. Loose fibre and dust flash into fire within seconds. Remove nails and stones from fibre before it enters machines."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_textile_mills_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f59_textile_mills_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Install one stage at a time and make it dependable."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare fibre",
+                    "detail": "Sort by length and cleanliness, scour wool in warm soapy water and dry fully, and beat or open cotton to loosen trash. Damp bales can rot or heat spontaneously, so never store them wet; separate oily rags and store them in closed metal vessels or remove them daily."
+                  },
+                  {
+                    "title": "Build the carding engine",
+                    "detail": "Cover wooden or iron cylinders with leather set with fine bent wire. Set clearances by thin gauges so teeth nearly meet without touching. Enclose it fully. A good web is thin, even and free of knots."
+                  },
+                  {
+                    "title": "Draw the sliver",
+                    "detail": "Pass several ribbons together through roller pairs with a total draft near the number combined, so thickness stays similar while unevenness averages out. Repeat two or three times."
+                  },
+                  {
+                    "title": "Set up one spinning frame",
+                    "detail": "Start with a few spindles. Space roller pairs slightly more than typical fibre length. Compute draft from roller surface speeds and twist from spindle turns divided by yarn length delivered."
+                  },
+                  {
+                    "title": "Trial the yarn",
+                    "detail": "Spin at low speed for an hour. Wind 100 m on a reel and weigh it to give yarn fineness. Hang weights on short lengths until they break and record ten results."
+                  },
+                  {
+                    "title": "Warp and size",
+                    "detail": "Wind hundreds of ends at equal tension on a beam, keeping order with crossed leases. Coat cotton or linen warp with thin starch paste and dry it, to reduce abrasion."
+                  },
+                  {
+                    "title": "Start one power loom",
+                    "detail": "Turn by hand through many cycles, checking shed, shuttle path and beat. Fit shuttle guards and a quick belt shifter. Run slowly under power, then raise speed in small steps."
+                  },
+                  {
+                    "title": "Finish cloth",
+                    "detail": "Inspect over a bright frame, mend, wash, full wool by working it damp, then dry stretched. Measure width, length, weight and shrinkage on a test piece."
+                  },
+                  {
+                    "title": "Maintain daily",
+                    "detail": "Stop, lock the belt off, brush out fluff, oil bearings sparingly and check guards before restarting."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_textile_mills_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f59_textile_mills_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Weigh fibre in, yarn out, cloth out and waste at each stage so losses can be traced. Heavy waste at carding may mean poor cleaning or damaging settings; heavy waste at spinning points to weak sliver or dry air. Stretch finished cloth against the light to find bars and thin places, then follow batch labels back to the frame and date. Wash a measured square twice and record how much it shrinks before promising sizes to tailors."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare machine yarn with good hand yarn for weight per length and breaking load, and track end breaks per hundred spindles per hour."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Thick and thin places",
+                    "Uneven sliver or slipping roller",
+                    "More doubling, renew leather"
+                  ],
+                  ["Frequent breaks", "Dry air or excess draft", "Raise humidity, reduce draft"],
+                  ["Kinked yarn", "Too much twist", "Slow spindle or speed delivery"],
+                  ["Gaps across cloth", "Weft ran out or take-up faulty", "Fix stop motion"],
+                  ["Warp breaks in streaks", "Rough reed or weak sizing", "Polish, adjust paste"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record output per frame and per loom with stoppage reasons each day. After two weeks, attack the largest cause first. Check workroom air by looking for dust in a shaft of light and by asking about cough and tightness; improve extraction and wet cleaning where either appears."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_textile_mills_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f59_textile_mills_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Agree early how the mill relates to home spinners and weavers. Some may move to sorting, mending, dyeing, sewing or machine care, and training should begin before their income falls. Shared ownership or fixed arrangements for supply can spread the benefit. Publish cloth standards for width, weight and strength so that sailmakers, healers and sack makers can order what they need and report faults back in terms the spinner understands."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cheap even cloth supplies clothing, sacks, sails, belts, filters and dressings. The mill's rollers, timing and stop motions teach [[Mechanisms]] and anticipate [[Feedback and Control]]. Patterned weaving controlled by punched cards is a historic step toward stored instructions, useful when students later meet [[Programming Languages]]. Keep machine drawings, gear tables and fault records so that a second mill can be built with fewer mistakes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f59_textile_mills_foundations",
+    "floorId": "floor_59",
+    "subjectId": "f59_textile_mills",
+    "shelf": "Foundations",
+    "title": "Textile Mills: Foundations",
+    "description": "How raw fibres become finished cloth in a mill, and the machinery and hazards that shaped the industry.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f59_textile_mills_foundations_c1",
+        "title": "From Fibre to Cloth",
+        "pages": [
+          {
+            "id": "f59_textile_mills_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A textile mill converts natural or synthetic fibres into yarn and then into fabric. Each stage prepares the material for the next one.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Fibre preparation cleans, opens and aligns the raw material.",
+                  "Spinning twists fibres into a continuous yarn.",
+                  "Weaving interlaces warp and weft threads on a loom.",
+                  "Finishing treats the cloth for colour, texture and durability."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cotton, wool, flax and silk have different fibre lengths and strengths, which affects how each must be processed. Matching the process to the fibre is a basic principle of mill work.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_textile_mills_foundations_c2",
+        "title": "Mill Machinery",
+        "pages": [
+          {
+            "id": "f59_textile_mills_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Spinning frames and looms are driven by shafts and belts that run through the building. Their speed and tension must be carefully set to produce even yarn and cloth.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early mills relied heavily on child labour in hazardous conditions. Later factory legislation limited working hours and introduced safety rules, a change that shaped modern workplace regulation."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Cotton lint and fine fibre dust can build up and ignite, and moving belts can entangle clothing or hair. Keep work areas clean, never clear lint near running machinery, and follow posted fire procedures."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f59_textile_mills_practice",
+    "floorId": "floor_59",
+    "subjectId": "f59_textile_mills",
+    "shelf": "Practice",
+    "title": "Textile Mills: Practice",
+    "description": "Practical loom basics and quality checks, including the care needed when handling dyes and finishing chemicals.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f59_textile_mills_practice_c1",
+        "title": "Loom Basics",
+        "pages": [
+          {
+            "id": "f59_textile_mills_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A loom holds the warp threads under tension while the weft is passed through them. The pattern of raised and lowered warp threads determines the weave.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Set the warp",
+                    "detail": "Wind parallel threads of equal length onto the beam."
+                  },
+                  {
+                    "title": "Thread the heddles",
+                    "detail": "Pass each warp thread through its eye in the planned order."
+                  },
+                  {
+                    "title": "Tension evenly",
+                    "detail": "Adjust tension so all threads sit at the same level."
+                  },
+                  {
+                    "title": "Weave and check",
+                    "detail": "Pass the weft and inspect the first few centimetres."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plain, twill and satin weaves differ in how often weft crosses warp, which changes strength, drape and sheen. Learning these structures makes problems easier to diagnose.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_textile_mills_practice_c2",
+        "title": "Quality Control",
+        "pages": [
+          {
+            "id": "f59_textile_mills_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Quality control checks yarn evenness, fabric density and colour consistency. Thread count, the number of threads per unit length, is one simple measure of density.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Look for knots, slubs and broken ends.",
+                  "Check colour under daylight-equivalent light.",
+                  "Record defects by position so the cause can be traced."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Many dyes and mordants are irritants, and some are harmful if inhaled or swallowed. Work in ventilated areas, wear gloves and eye protection, and never eat or drink where chemicals are handled."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recording test results over time shows whether a process change genuinely improved quality. Single results can mislead when conditions vary.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f59_division_of_labour_understand",
+    "floorId": "floor_59",
+    "subjectId": "f59_division_of_labour",
+    "shelf": "Understand",
+    "title": "How division of labour works",
+    "description": "Splitting work into parts matched to people and machines, without destroying skill or health.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f59_division_of_labour_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f59_division_of_labour_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Division may follow the stages of one product, the skills of different trades or the care of particular machines. Setting up, repairing and checking are tasks too and need time in the plan, because a line whose only setter is overloaded stands idle however well its operators are balanced. The right degree of division depends on the quantity wanted: a dozen chairs may be best made whole by one joiner, while a thousand identical brackets repay careful splitting and special tools."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When one person does every step of a product, time is lost changing tools and positions, and each skill is practised rarely. Splitting the work lets each person become quick at a smaller set of actions, allows special tools and makes training shorter. Output per worker can rise greatly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The speed of a chain is set by its slowest station. If cutting handles 60 pieces an hour and finishing 40, the line makes 40 and the surplus piles up. Balancing means sharing tasks so that every station needs about the same time, measured against the pace that demand requires."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The gains have costs. Narrow repeated motions injure joints and tendons, boredom increases errors, and a worker who knows one step cannot cover another or spot faults elsewhere. Rotation, wider tasks and shared knowledge counter these."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_division_of_labour_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f59_division_of_labour_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The raw material of this work is a task list. A task is a group of actions with a clear start, end and check, such as drilling two holes in a bracket and confirming them with a gauge. Times come from watching skilled and average workers across a full shift, including fetching, adjusting and resting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Signs of poor division include idle hands beside overloaded ones, half-finished goods heaped between stations, disputes over who owns a fault, and one person whose absence stops the works. Signs of strain include rubbing wrists, shoulders held raised, makeshift padding on tools and frequent small injuries."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Standard written instructions with drawings let knowledge survive absences. Jigs and gauges from [[Gauges and Jigs]] allow a newer worker to produce accurate parts, while skilled people design, set up and repair."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_division_of_labour_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f59_division_of_labour_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Planners often time the fastest worker on a good morning and demand that pace all day. The result is rushing, hidden defects and injury. Another error is paying only for count, which rewards skipping checks and discourages helping others."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Some early factories timed every motion, fined small lapses and treated people as replaceable parts. Turnover, sickness and unrest followed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Not all work divides well. Repair, design, teaching and care of the sick rely on judgement across the whole problem. Very fine division also raises the cost of handovers and communication. A small market may not use the full output of a specialised line, leaving people idle. Division should be agreed openly with those doing the work, who usually know where time is truly lost and which shortcuts are dangerous."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f59_division_of_labour_build",
+    "floorId": "floor_59",
+    "subjectId": "f59_division_of_labour",
+    "shelf": "Build",
+    "title": "Building a divided work system from scratch",
+    "description": "Splitting work into parts matched to people and machines, without destroying skill or health.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f59_division_of_labour_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f59_division_of_labour_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Explain the purpose to everyone involved and agree in advance what happens to time saved. People who fear losing their place will reasonably hide knowledge. Promise that timing is used to fix methods, not to shame individuals, and keep that promise. Gather the tools for one complete unit at each of two benches, check that materials are plentiful enough that nobody waits for supplies during the trial, and mark the floor where trays will stand."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose one product made often, with a stable design."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Interchangeable parts and gauges, from [[Interchangeable Parts]] and [[Gauges and Jigs]] (floor 39)",
+                  "Timing devices, from [[Timekeeping]] (floor 28)",
+                  "Ruled sheets and printed instructions, from [[Printing Presses]] and [[Technical Drawing]] (floor 57)",
+                  "Fair pay and account records, from [[Accounting]] (floor 30)",
+                  "A forum for agreeing rules and hearing complaints, from [[Councils and Voting]] and [[Rights and Duties]] (floor 31)",
+                  "Training by demonstration and practice, from [[Apprenticeship]] (floor 32)"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Faster work raises injury risk. Set the pace for sustained safe effort, give regular breaks, and give every worker the right to stop the line for danger without penalty."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_division_of_labour_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f59_division_of_labour_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Work through one product with the whole crew."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make it whole",
+                    "detail": "Have two experienced people each make the product start to finish while others record steps, tools, checks and difficulties. Agree the best method from both."
+                  },
+                  {
+                    "title": "Time the steps",
+                    "detail": "Time each step at least ten times across the day. Record the typical middle value and the spread. Add an allowance, often around 15 per cent but adjusted by experience, for rest, adjustment and delays."
+                  },
+                  {
+                    "title": "Set the required pace",
+                    "detail": "Divide productive minutes per shift by units needed. A 450 minute productive shift needing 90 units gives 5 minutes per unit."
+                  },
+                  {
+                    "title": "Group tasks",
+                    "detail": "Combine steps in order until each station approaches but does not exceed the pace. Total work time divided by pace, rounded up, gives the least number of stations."
+                  },
+                  {
+                    "title": "Write station sheets",
+                    "detail": "One page each with drawing, sequence, tools, gauge checks, hazards and what to do on failure. Test it with someone unfamiliar."
+                  },
+                  {
+                    "title": "Arrange handovers",
+                    "detail": "Pass work in small lots, such as five pieces, in marked trays. A full tray signals the earlier station to stop and help instead of piling up more."
+                  },
+                  {
+                    "title": "Train and rotate",
+                    "detail": "Each worker learns at least three stations and each station has at least two trained people. Rotate every couple of hours between different body motions."
+                  },
+                  {
+                    "title": "Review weekly",
+                    "detail": "In a short meeting, compare output, defects, injuries and complaints. Try one change at a time for a week and keep it only if results support it."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_division_of_labour_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f59_division_of_labour_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Compare results fairly: the same product, similar materials and workers who have practised each method long enough to settle. First days are always slow. Check also how the line copes with trouble by letting one station stop for a short period and watching how others respond. A good arrangement has a known plan, such as helping the stopped station or switching to maintenance, instead of piling unfinished goods around it until nobody can move."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count finished good units per labour hour, including time of setters, cleaners and checkers, and compare with the earlier method over at least two weeks."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Meaning", "Action"],
+                "rows": [
+                  ["One tray always full", "Slow station follows it", "Move a small task away"],
+                  ["Defects rise late in shift", "Fatigue or pace", "Add breaks, slow line"],
+                  ["Line halts when one is absent", "Too few trained", "Cross-train"],
+                  [
+                    "Same sore joints at one post",
+                    "Repetition or posture",
+                    "Change tool, height or rotation"
+                  ],
+                  ["Faults found only at end", "No station checks", "Add gauge at source"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask workers privately what makes the job harder than it needs to be and report back what was done about each point. Higher output achieved by unrecorded overtime, skipped cleaning or removed guards is not a gain, so audit those first. Check that savings reach workers through pay, shorter hours or better conditions as agreed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_division_of_labour_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f59_division_of_labour_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Written task sheets let a second shift or a distant workshop make matching parts, provided gauges are shared. They also show which skills are scarce and should be taught next. Preserve routes for advancement from simple stations to setting, repair, inspection and design, so the arrangement grows capable people instead of fixing them in one motion for life. Ask each year whether any divided task is now better done by a machine or reunited into a fuller job."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Balanced work supports [[Quality Control]], makes large orders for [[Railways]] and shipyards possible, and informs [[Cooperatives and Firms]]. Breaking a large task into small defined steps with clear inputs and outputs is also the root habit behind [[Algorithms]]. Keep station sheets under version dates, retain old versions, and invite apprentices to learn the whole product at least once so that understanding of the complete work is never lost to the community."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f59_quality_control_understand",
+    "floorId": "floor_59",
+    "subjectId": "f59_quality_control",
+    "shelf": "Understand",
+    "title": "How quality control works",
+    "description": "Checking and steering production so goods meet a stated need consistently.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f59_quality_control_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f59_quality_control_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Three questions organise the work. Can the process meet the requirement at all, given how much it naturally scatters? Is it behaving today as it usually does? Does the finished item serve the person who uses it? A steady process can still be steadily wrong if aimed at the wrong target, and an accurate aim is useless if scatter is wider than the allowed band. In the first case reset the process; in the second improve the machine, material or method, or openly reconsider the tolerance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quality means fitness for the intended use, stated in terms that can be checked. A bolt has diameter, thread, length and strength; cloth has width, thread count, weight and colour. Each gets a target and a tolerance, the allowed variation. Tighter tolerance costs more, so set it from what use truly requires."
+              },
+              {
+                "kind": "paragraph",
+                "text": "All processes vary. Many small causes produce ordinary scatter, while a special cause, such as a worn tool, a new material batch or a loosened guide, shifts or widens it. Adjusting a machine after every single piece in response to ordinary scatter makes results worse. Plotting measurements over time separates the two."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspection finds defects but does not prevent them. The cheapest correction is at the source: sound materials, capable machines, clear instructions and a check by the maker before the part moves on."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_quality_control_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f59_quality_control_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Measuring tools include rules, calipers, screw micrometers, go and no-go gauges, balances, surface plates and test weights. Each must be compared at intervals with a protected reference and labelled with the check date. A gauge that has been dropped is suspect until proven."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Defects are best defined with real examples. Keep boards of accepted and rejected samples: cracks, porosity in castings, burrs, short threads, streaks, uneven dye. Sort them as critical, which could cause injury; major, which prevents use; and minor, which affects appearance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Material evidence includes fracture surfaces, ring from a tapped casting, spark patterns of steel and stretch before breaking. These help but vary with observer skill, so confirm important cases with destructive tests on samples."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_quality_control_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f59_quality_control_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Rushed inspectors pass what they expect to pass, and attention falls sharply during long repetitive checking. Pressure to ship leads to relaxed limits that become the new normal. Records written to please a manager are worthless."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sampling saves effort but can miss rare faults. If one item in a hundred is bad, a sample of ten will usually contain none. Critical features on boilers, lifting gear, axles and rails need checks on every piece and proof tests by competent people."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Proof testing stores energy. Pull tests, pressure tests and spinning tests can throw fragments. Shield the area, stand clear, use water rather than air or steam for pressure tests and increase load slowly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measurement itself has error. If the gauge varies almost as much as the product, decisions are guesswork. Repeat readings on one part to find this out, applying [[Error and Repeatability]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f59_quality_control_build",
+    "floorId": "floor_59",
+    "subjectId": "f59_quality_control",
+    "shelf": "Build",
+    "title": "Building quality control from scratch",
+    "description": "Checking and steering production so goods meet a stated need consistently.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f59_quality_control_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f59_quality_control_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Gather broken and returned goods and ask users how they failed. Sort the failures by harm and frequency, then pick the two or three features that explain most of them. Make sure inspection benches are well lit, clean and free from vibration, and that parts and gauges can rest long enough to reach the same temperature, since warm metal measures larger. Decide beforehand who may reject work and who settles disputes, so that decisions do not change with whoever shouts loudest."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pick one product and talk with those who use it about failures."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Community standards for length and mass, from [[Length and Volume Standards]] and [[Weights and Balances]] (floor 28)",
+                  "Gauges and reference flats, from [[Gauges and Jigs]] and [[Flat Surfaces]] (floor 39)",
+                  "Material tests from [[Quality Testing]] (floor 36)",
+                  "Drawings with dimensions, from [[Technical Drawing]] (floor 57)",
+                  "Ruled charts and a numbering stamp, from [[Recording Observations]] (floor 9) and [[Blacksmith Tools]] (floor 35)",
+                  "Agreement that anyone may stop faulty work, linked to [[Division of Labour]] (this floor)"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_quality_control_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f59_quality_control_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Keep the work visible. Post the current chart beside the machine so that the operator sees drift early and can act, and write on it every tool change, repair and material change. Those notes are often what reveals the cause."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start with the few features whose failure matters most."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Write the specification",
+                    "detail": "For each key feature give target, tolerance, method of measurement and severity, for example shaft diameter 25.00 mm plus or minus 0.05 mm measured at both ends."
+                  },
+                  {
+                    "title": "Verify the gauge",
+                    "detail": "Two people each measure the same ten parts twice without seeing earlier readings. The disagreement should be small, ideally under about a tenth of the tolerance band; accept more only with awareness that borderline parts will be uncertain."
+                  },
+                  {
+                    "title": "Check incoming material",
+                    "detail": "Label each delivery with a batch number, test samples and quarantine failures in a marked place."
+                  },
+                  {
+                    "title": "Approve the first piece",
+                    "detail": "After every setup or tool change, measure all features of the first part before the run continues."
+                  },
+                  {
+                    "title": "Chart the process",
+                    "detail": "Every hour take five consecutive parts, record each, the average and the range. Plot both against time with lines for the target and the tolerance."
+                  },
+                  {
+                    "title": "Set action limits",
+                    "detail": "From 20 or more stable groups, find the usual band of averages and ranges. Investigate any point outside it, or a run of about seven on one side or steadily rising. These rules are practical guides, not certainty."
+                  },
+                  {
+                    "title": "Contain faults",
+                    "detail": "Stop, mark parts since the last good check, inspect them all, find the cause, correct it and approve a new first piece."
+                  },
+                  {
+                    "title": "Trace and learn",
+                    "detail": "Stamp critical parts with batch marks linked to material, maker, date and test results. Review failures from users monthly and amend the specification."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_quality_control_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f59_quality_control_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Compare inspection records with complaints from users. Failures among passed goods mean the limits, method or sampling are inadequate; frequent rejection of goods that would have worked suggests limits tighter than needed, but change them only after evidence from use or testing. Recheck every gauge against references on a fixed schedule. If a gauge is found wrong, trace which batches it passed since its last good check and inspect those again."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Seed a tray with a few known defective parts, unknown to the inspector, and see how many are found. Missed ones point to poor light, vague limits, fatigue or an unsuitable gauge."
+              },
+              {
+                "kind": "table",
+                "columns": ["Chart pattern", "Likely cause", "Remedy"],
+                "rows": [
+                  ["Slow upward drift", "Tool wear", "Reset or sharpen on schedule"],
+                  ["Sudden step", "New batch or knocked setting", "Compare records, readjust"],
+                  ["Wide range", "Loose fixture or bearing", "Repair machine"],
+                  [
+                    "Suspiciously identical values",
+                    "Copied entries",
+                    "Observe measurement, remove blame"
+                  ],
+                  [
+                    "All good but users complain",
+                    "Wrong feature measured",
+                    "Revisit need and specification"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Track scrap, rework and returns in money or labour hours each month. A rising share of good parts at first attempt shows real improvement. If limits are changed, record who approved it, why and the evidence that the product remains safe. Never alter a recorded value; add a corrected reading beside it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_quality_control_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f59_quality_control_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable quality makes trade at a distance possible, because buyers can order by specification instead of inspecting every item in person. It also protects the maker: dated records show what was checked when a dispute arises. Store master drawings, reference samples and the history of specification changes in a dry, secure place, and keep a working copy at the bench so the master is seldom handled."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Traceable, consistent output is essential for [[Boilers]], [[Track and Signals]], [[Steel Ships]] and medical supplies, and later for [[Vaccine Manufacturing Principles]] and [[Integrated Circuit Principles]]. The charts introduce practical [[Statistics]], which gives them a firmer foundation. Share specifications between workshops so that a bolt made in one town fits a nut made in another, and appoint someone to hold the reference gauges apart from daily use."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f59_worker_safety_understand",
+    "floorId": "floor_59",
+    "subjectId": "f59_worker_safety",
+    "shelf": "Understand",
+    "title": "How worker safety works",
+    "description": "Finding hazards in industrial work and removing or controlling them before people are hurt.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f59_worker_safety_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f59_worker_safety_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Safety must be designed in before work starts, since changing a finished machine or building is harder than drawing it correctly. Responsibility follows control: whoever sets the pace, buys the equipment and decides the hours carries the main duty. Unusual moments cause a large share of serious harm, including clearing a jam, starting after a repair, working alone at night or training a newcomer, so rules written only for smooth running miss the greatest dangers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A hazard is something that can cause harm; risk combines how likely harm is with how severe. Injuries arise from moving machinery, falls, falling loads, fire, hot surfaces, pressure, dust, fumes, noise, heat and exhaustion. Most can be foreseen."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Controls are ranked by reliability. First remove the hazard. Next substitute something safer, such as a less toxic material. Then separate people from it with guards, enclosure and ventilation. Then change procedures, training and hours. Protective clothing comes last, because it fails quietly, fits imperfectly and protects only the wearer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Accidents usually have several causes: a missing guard, haste, poor light and unclear instruction together. Stopping at careless worker prevents nothing. Those who do the work have both a right to a safe place and a duty to use safeguards and report danger."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_worker_safety_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f59_worker_safety_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Look for nip points where belts meet pulleys or gears mesh, exposed rotating shafts, flying chips, pinch points, unprotected edges, frayed ropes, cracked ladders, leaking steam joints and blocked exits. Listen for grinding bearings and have normal speech tested at arm's length; if people must shout to be heard, noise is likely damaging hearing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dust settled on beams shows what workers breathe. Headache, dizziness, cough, rashes, blue-lined gums, shaking hands or numb fingers across several people in one area suggest an exposure at work, to be checked by a health worker."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat illness shows as cramps, heavy sweating, weakness and headache, progressing to confusion and collapse. Hot confused workers are an emergency requiring immediate cooling and skilled help."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_worker_safety_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f59_worker_safety_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Guards removed for cleaning are often left off. Rules written by those who never do the task are ignored. Rewards for long periods without reported injury encourage silence. Near misses are free warnings and should be gathered eagerly."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never enter a boiler, tank, pit or flue until it is isolated, cooled, ventilated and judged safe by a trained person, with an attendant outside and a rescue plan. Bad air gives little or no warning and kills rescuers who rush in."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Many harms appear only after years, including lung disease, deafness and metal poisoning, so lack of immediate complaint proves nothing. Without laboratory measurement you can estimate exposure only roughly; err toward more enclosure and ventilation. Asbestos fibre and lead compounds, common in old industry, cause grave delayed disease and should be avoided in new work."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f59_worker_safety_build",
+    "floorId": "floor_59",
+    "subjectId": "f59_worker_safety",
+    "shelf": "Build",
+    "title": "Building a safety system from scratch",
+    "description": "Finding hazards in industrial work and removing or controlling them before people are hurt.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f59_worker_safety_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f59_worker_safety_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Collect what is already known: past injuries, near misses, fires, illnesses and the jobs people dislike or fear. Promise protection from punishment for honest reporting and have leaders state it publicly. Prepare a hazard sheet with columns for task, danger, people exposed, present control, needed action, owner and date. Agree where money and skilled labour for repairs will come from, because a list that nobody can act upon quickly destroys trust."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Give a named person authority to stop work and a budget to fix faults."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Guard materials such as sheet and wire mesh, from [[Sheet Metal]] and [[Wire Drawing]] (floor 38)",
+                  "Workshop rules from [[Workshop Safety]] (floor 37) and [[Metal Fume Safety]] (floor 34)",
+                  "Fire water, sand and alarm bells, from [[Fire Safety]] (floor 3) and [[Water Works]] (floor 41)",
+                  "First aid stations and trained people, from [[Wound Care]] (floor 10) and [[Circulation and Breathing]] (floor 50)",
+                  "Injury and health registers, from [[Health Records]] (floor 52)",
+                  "Boiler rules from [[Boiler Safety]] (floor 58)",
+                  "Agreed legal duties, from [[Law and Governance]] (floor 31)"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Protective cloths and simple masks give limited protection against fine dust and almost none against gases. Do not let them justify leaving a dusty or fume-filled process uncontrolled."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_worker_safety_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f59_worker_safety_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Do not wait for a full survey before acting on the obvious. A missing guard, a locked exit or a frayed hoist rope found on the first walk should be dealt with that day, and the work stopped until it is. Write the interim measure and the date by which a permanent remedy is due."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Survey, fix the worst first, then keep checking."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Walk every task",
+                    "detail": "With the workers, watch start-up, normal running, jams, cleaning, repair and shutdown. List each hazard and who is exposed."
+                  },
+                  {
+                    "title": "Rank the risks",
+                    "detail": "Score likelihood and severity from 1 to 3 and multiply. Treat any chance of death or lost limb as urgent regardless of score. Stop work that is immediately dangerous."
+                  },
+                  {
+                    "title": "Engineer controls",
+                    "detail": "Enclose gears and belts, rail edges higher than about 1 m with a middle rail and toe board, light stairs, extract dust at source and fit a stop control within each operator's reach."
+                  },
+                  {
+                    "title": "Isolate for repair",
+                    "detail": "Disconnect belt or close and secure the steam valve, release stored pressure and lower raised weights. Each worker hangs their own tag or lock and only they remove it. Try the start control to prove it is dead."
+                  },
+                  {
+                    "title": "Set limits on work",
+                    "detail": "Fix maximum hours, rest breaks, water, shade, lifting limits agreed by task, and a ban on child labour in hazardous work and on drink or severe fatigue at machines."
+                  },
+                  {
+                    "title": "Train by demonstration",
+                    "detail": "New workers shadow an experienced one, then perform each task while watched, and explain its dangers back before working alone."
+                  },
+                  {
+                    "title": "Prepare emergencies",
+                    "detail": "Mark exits, appoint wardens and first aiders per shift, keep stretchers ready and drill at least twice a year."
+                  },
+                  {
+                    "title": "Report and investigate",
+                    "detail": "Log injuries and near misses within the day. Ask what allowed it, why more than once, assign a fix with an owner and date, and verify completion."
+                  },
+                  {
+                    "title": "Inspect regularly",
+                    "detail": "Daily operator checks, weekly walk-round and scheduled competent inspection of ropes, hoists and pressure parts."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_worker_safety_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f59_worker_safety_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ask newcomers to show how they would stop a machine, raise an alarm and leave the building. Hesitation shows that training or marking has failed. Test hearing, breathing and skin problems through willing periodic health checks, keeping individual results private. Review overtime records beside injury records, since clusters late in long shifts argue for shorter hours more clearly than any speech."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A working system shows reports arriving, faults closing and severe injuries falling. A sudden drop in minor reports with unchanged serious injuries suggests people have stopped speaking."
+              },
+              {
+                "kind": "table",
+                "columns": ["Finding", "Problem", "Response"],
+                "rows": [
+                  ["Guard tied open", "Guard obstructs the job", "Redesign with workers"],
+                  ["Same hazard repeats", "Cause not fixed", "Escalate to owner or council"],
+                  ["Drill is slow", "Routes or alarm weak", "Clear, add exits or bells"],
+                  ["Cough in one room", "Dust exposure", "Improve extraction, seek health review"],
+                  ["Tags removed by others", "Rule not trusted", "Enforce personal tags"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test three controls at random each week: press a stop, open an exit, check a first aid box. Publish results where everyone can read them. Care for injured workers and their families as agreed in advance, and never punish good-faith reporting."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_worker_safety_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f59_worker_safety_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Write the rules into agreements between owners and workers and give an outside inspector, answerable to the council, the right to enter and examine. Exchange accident accounts between works so that one injury teaches many places. Keep each account factual: what happened, what allowed it, what was changed and whether the change held after several months."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Safe works keep skilled people alive and willing, which every later floor depends on, from [[Coal]] and [[Process Design]] to [[Electrical Safety]] and [[Radiation Protection]]. The ranking of controls applies equally on farms, in homes and in laboratories. Review the hazard list whenever a machine, material or shift pattern changes, and teach apprentices that stopping unsafe work is part of doing it well."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

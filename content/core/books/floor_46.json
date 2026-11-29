@@ -1,0 +1,1462 @@
+[
+  {
+    "id": "f46_laboratory_practice_understand",
+    "floorId": "floor_46",
+    "subjectId": "f46_laboratory_practice",
+    "shelf": "Understand",
+    "title": "How laboratory practice works",
+    "description": "Setting up a safe, clean, well-recorded workplace for small-scale chemical work.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f46_laboratory_practice_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f46_laboratory_practice_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A laboratory is not a special building; it is a set of habits. Work is done on a small scale, in known vessels, with measured quantities, one change at a time, and everything is written down as it happens. These habits come straight from [[Scientific Method]] and [[Experiment Records]], applied to substances that can burn skin or poison air."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Small scale is the strongest safety measure you have. A test with a spoonful of material that goes wrong is an inconvenience; the same fault in a bucket can injure several people. Try every new reaction first with amounts of about 1 gram or 5 millilitres, and only enlarge it after it has behaved the same way several times."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Contamination is the second great idea. A trace left in a dirty cup can change a colour, spoil a crystal or start an unwanted reaction. Cleanliness is therefore part of measurement, as much as the accuracy of your balance described in [[Weights and Balances]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A third principle is the control, a second sample treated in the same way except for the one thing being studied. If lye is suspected of changing a glaze colour, fire one tile with it and one without in the same kiln, side by side. Without that comparison you cannot separate the effect of your change from the effect of the day."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_laboratory_practice_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f46_laboratory_practice_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The best vessels are glass and well-fired, glazed stoneware, because they resist most substances and can be cleaned. Glass lets you see colour, cloudiness and bubbles. Annealed glass from [[Glassmaking]] survives gentle heating; unannealed glass rings with a dull or brittle note and may crack hours after it is made. Inspect for stars, chips and trapped stones before heating."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Glazed stoneware: smooth surface, water beads and does not darken the body.",
+                  "Unglazed earthenware: porous, absorbs liquids and keeps old residues; use only for dry work.",
+                  "Copper, iron and lead vessels: react with many acids and salts, so reserve them for known jobs.",
+                  "Wood: useful for stirring rods and racks, but absorbs liquids and burns."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat sources should be controllable. A small charcoal stove with a damper, a sand tray over embers, and a water bath cover most needs. A water bath cannot rise above the boiling point of water, about 100 degrees C at sea level and lower at altitude."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_laboratory_practice_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f46_laboratory_practice_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The usual errors are unlabelled jars, working from memory, tasting or sniffing substances, and heating closed vessels. A sealed container with expanding gas becomes a bomb of flying shards. Another error is changing two things at once, which leaves you unable to say what caused the result."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Your laboratory has limits. Without good fume extraction you should not attempt work that releases choking or coloured gases. Without a reliable balance you can compare but not truly measure. Admit these limits in your records and mark doubtful results as uncertain, as taught in [[Error and Repeatability]]."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never heat a stoppered or sealed vessel. Always leave an open path for gas and steam, and point the mouth away from every person."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Workers also trust a single good result. Repeat any finding at least three times, preferably with a second person doing one of the trials, before it becomes a recipe that others will follow."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f46_laboratory_practice_build",
+    "floorId": "floor_46",
+    "subjectId": "f46_laboratory_practice",
+    "shelf": "Build",
+    "title": "Building a working laboratory from scratch",
+    "description": "Setting up a safe, clean, well-recorded workplace for small-scale chemical work.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f46_laboratory_practice_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f46_laboratory_practice_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Choose a room or open-sided shed apart from kitchens, sleeping places and food stores, with a floor of fired tile or packed earth that will not burn. Cross-ventilation matters most: two openings on opposite sides, so air carries fumes away from your face."
+              },
+              {
+                "kind": "table",
+                "columns": ["Item", "From floor", "Notes"],
+                "rows": [
+                  [
+                    "Glass beakers, flasks, tubes",
+                    "45 (Glassmaking)",
+                    "Annealed, thin and even walls"
+                  ],
+                  ["Glazed jars and basins", "18 (Glazes)", "For storage and large mixtures"],
+                  [
+                    "Balance and weights",
+                    "28 (Weights and Balances)",
+                    "Sensitive to about a grain of rice or better"
+                  ],
+                  [
+                    "Marked volume vessels",
+                    "28 (Length and Volume Standards)",
+                    "Calibrate by weighing water"
+                  ],
+                  ["Charcoal stove", "17 (Charcoal Making)", "With adjustable air"],
+                  ["Lenses", "45 (Lenses and Mirrors)", "For examining crystals and residues"],
+                  ["Bound notebooks", "26 (Bookbinding)", "Never loose scraps"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Also gather two buckets of clean water, a box of dry sand with a scoop, a lid or damp heavy cloth for smothering flames, eye protection made from flat glass in a leather frame, a leather or heavy cloth apron, and tongs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan storage before the first experiment. A shallow shelf with a raised front edge, placed below chest height and away from direct sun, keeps jars from sliding or falling on faces. Keep one empty labelled jar for broken glass and another for waste that must not be poured away. Agree who holds the key, who may take reagents and how each withdrawal is written down, so that quantities on the shelf can always be checked against the book."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_laboratory_practice_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f46_laboratory_practice_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Arrange the room",
+                    "detail": "Put the bench, about waist height (roughly 90 cm), across the airflow so wind passes from your side across the work and out. Keep the doorway unobstructed. Success: smoke from a smouldering twig on the bench drifts steadily away from where you stand. If it swirls toward you, move the bench or open another vent."
+                  },
+                  {
+                    "title": "Make a fume area",
+                    "detail": "Build a three-sided hood of tile or sheet metal over one end of the bench with a chimney at least 2 m above the roof opening, using draught principles from [[Stoves and Chimneys]]. A small ember pan high in the flue helps it draw. Test with smoke before every session."
+                  },
+                  {
+                    "title": "Set up water and sand stations",
+                    "detail": "Keep a pouring jug of clean water within one step for rinsing skin and eyes, and sand beside the stove. Change the water daily so it stays clean enough for eyes."
+                  },
+                  {
+                    "title": "Calibrate volumes",
+                    "detail": "Place an empty vessel on the balance, add 100 units of mass of clean water at room temperature, and scratch or paint the level. Repeat in equal steps. Check by emptying and refilling three times; marks should agree within the thickness of the line."
+                  },
+                  {
+                    "title": "Establish labelling",
+                    "detail": "Every container gets name, date, maker and hazard mark before anything goes in. Use a waxed tag tied on, since paper pasted with water glue falls off when damp. Unknown contents are treated as dangerous and set aside for careful disposal."
+                  },
+                  {
+                    "title": "Write the session rules",
+                    "detail": "No food, drink or children; hair tied; sleeves close; never work alone; clean and check embers before leaving. Post the list beside the door and have each new worker read it aloud."
+                  },
+                  {
+                    "title": "Open a record book",
+                    "detail": "Number pages. For each trial write the date, aim, amounts, steps, observations at timed intervals and conclusion. Cross out errors with a single line so they remain readable."
+                  },
+                  {
+                    "title": "Practise with water",
+                    "detail": "Rehearse measuring, pouring down a glass rod, heating in a water bath and carrying hot vessels using only water. Continue until no drops are spilled over ten transfers."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_laboratory_practice_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f46_laboratory_practice_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Weigh the same object five times, removing it between readings; results should agree closely, and the spread is your balance's uncertainty. Measure the same volume with two different vessels and compare by weight. Hold a smoke taper at the front of the hood: smoke must be drawn inward."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Balance drifts: shield it from draughts, level it and clean the knife edges.",
+                  "Glass cracks on heating: it was poorly annealed, heated unevenly or had a scratch; use a sand tray to spread heat.",
+                  "Results differ between workers: compare written steps line by line and agree on one wording.",
+                  "Residues reappear after washing: scrub, rinse with vinegar or lye as suits the residue, then rinse several times with clean water, never mixing the two cleaners together."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run a drill once each season: one person calls a spill or fire, and others act. Review what was slow. The ideas in [[Chemical Safety]] should be learned before any reagent beyond water, salt and vinegar enters the room."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a short end-of-day inspection: embers out and covered, jars stoppered and labelled, bench wiped with a wet cloth, water vessels refilled, notebook signed and the door secured against children and animals. Rotate this duty among workers and record the name each time, because a signed list shows quickly when the habit is slipping."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the record system itself. Hand an old entry to someone who did not write it and ask them to repeat the trial using only the page. Every question they have to ask marks a missing detail, such as the size of a spoon, the fierceness of the fire or the waiting time. Rewrite the entry until the repeat succeeds without spoken help, and adopt that level of detail from then on."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_laboratory_practice_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f46_laboratory_practice_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A disciplined bench lets you study [[Elements and Compounds]], practise [[Separation Methods]] and weigh reactions for [[Reactions and Balancing]]. It also gives quality control to older crafts: lime, lye, glazes and metal ores can now be compared by test instead of guesswork. Later, the same habits support [[Assaying]] and food or water testing."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f46_elements_and_compounds_understand",
+    "floorId": "floor_46",
+    "subjectId": "f46_elements_and_compounds",
+    "shelf": "Understand",
+    "title": "How elements and compounds work",
+    "description": "Understanding which substances are basic, which are combinations, and how to tell them apart.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f46_elements_and_compounds_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f46_elements_and_compounds_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "All matter you handle is made of a limited set of basic substances called elements, which ordinary chemical methods cannot break into anything simpler. Iron, copper, tin, lead, sulphur, carbon, oxygen and hydrogen are examples. Around ninety occur naturally in meaningful or trace amounts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A compound is two or more elements joined in fixed proportions, with properties unlike its parts. Water is hydrogen and oxygen; table salt is sodium and chlorine, a soft reactive metal and a poisonous gas that together make a food. A mixture, by contrast, keeps the properties of its ingredients and can be of any proportion, such as sand in salt or air itself."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each element consists of its own kind of atom. Atoms are far too small to see even with the instruments of [[Microscopes]]; their existence is inferred from the fixed weight ratios in which substances combine. That evidence is something you can gather yourself."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The fixed ratios are the key observation. However you make a given pure oxide, the weight of oxygen joined to a given weight of metal comes out the same, within your errors. Some pairs of elements form two compounds, as copper does with oxygen in a red form and a black form, and each has its own fixed ratio."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_elements_and_compounds_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f46_elements_and_compounds_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You will recognise substances by a set of properties rather than any single one: colour, lustre, hardness, density, behaviour in water, behaviour on gentle heating and the shape of crystals."
+              },
+              {
+                "kind": "table",
+                "columns": ["Substance", "Type", "Field signs"],
+                "rows": [
+                  ["Copper", "Element", "Reddish metal, bends, green crust in damp air"],
+                  ["Iron", "Element", "Grey, rusts brown, attracted by a lodestone"],
+                  ["Sulphur", "Element", "Yellow brittle solid, melts easily, burns blue"],
+                  ["Carbon", "Element", "Charcoal and graphite, black, burns to gas"],
+                  ["Common salt", "Compound", "Cubic crystals, dissolves in water"],
+                  [
+                    "Limestone",
+                    "Compound",
+                    "Fizzes with vinegar slowly, becomes quicklime when fired"
+                  ],
+                  ["Quartz sand", "Compound", "Hard, scratches glass, does not dissolve"],
+                  ["Brass or bronze", "Mixture (alloy)", "Properties vary with proportion"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Density is especially revealing. Weigh an object dry, then measure the water it displaces; mass divided by volume gives density. Water is about 1 gram per cubic centimetre, quartz about 2.65, iron about 7.9, copper about 8.9 and lead about 11.3. The skills come from [[Measurement]] and [[Length and Volume Standards]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_elements_and_compounds_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f46_elements_and_compounds_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Appearance deceives. Pyrite looks like gold but is brittle and gives a dark streak. Many white powders look identical and some are caustic or poisonous, so never identify by taste. A substance that seems pure may carry impurities that change its melting behaviour or colour."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Your methods cannot prove that something is an element. Chemists in the past listed lime and other oxides as elements because no available heat or reagent could split them; some oxides are separated only with electricity. Treat an inherited element table from a salvaged or copied book as more reliable than your own tests, and record where your evidence ends. The deeper structure of atoms belongs to [[Atomic Models]], far above this floor."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Earlier craftsmen often tasted minerals to identify them. This can poison you with lead, arsenic or caustic compounds and has no place in modern practice."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not grind or heat unknown minerals. Dust and fumes may contain arsenic, mercury, lead or silica; keep unknowns wet, covered and labelled."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f46_elements_and_compounds_build",
+    "floorId": "floor_46",
+    "subjectId": "f46_elements_and_compounds",
+    "shelf": "Build",
+    "title": "Building a substance reference collection from scratch",
+    "description": "Understanding which substances are basic, which are combinations, and how to tell them apart.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f46_elements_and_compounds_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f46_elements_and_compounds_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The goal is a cabinet of labelled samples with a card for each, so any worker can compare an unknown against known material. You need the following."
+              },
+              {
+                "kind": "table",
+                "columns": ["Item", "From floor", "Notes"],
+                "rows": [
+                  [
+                    "Clean glass vials or small jars",
+                    "45 (Glassmaking)",
+                    "With wooden or glass stoppers"
+                  ],
+                  ["Balance and measuring vessel", "28 (Measurement)", "For density"],
+                  ["Magnifying lens", "45 (Lenses and Mirrors)", "About 5 to 10 times"],
+                  ["Mineral samples", "33 (Reading Rocks)", "Collected with location notes"],
+                  [
+                    "Metal samples",
+                    "34 (Copper Smelting), 35 (Bloomery Smelting)",
+                    "Small clean pieces"
+                  ],
+                  ["Streak plate", "18 (Pottery and Kilns)", "Unglazed white tile"],
+                  ["Vinegar, salt, lime, lye", "16, 17", "Known comparison reagents"],
+                  ["Record cards", "26 (Papermaking)", "One per sample"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work on the bench described in [[Laboratory Practice]], and read [[Chemical Safety]] before collecting anything."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide on a hazard rule for specimens. Anything with a heavy metallic look, a bright unusual colour or an origin near old industry is handled with gloves or tongs, stored closed and never ground dry. Wash hands after every handling session, even for ordinary stones."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_elements_and_compounds_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f46_elements_and_compounds_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Agree a card format",
+                    "detail": "Give each card a number, name, source, element or compound or mixture, colour, streak, hardness, density, water behaviour, heating behaviour and hazards. Leave blank what you have not tested rather than copying a guess."
+                  },
+                  {
+                    "title": "Collect clean samples",
+                    "detail": "Select pieces about the size of a thumb, free of soil and other minerals. Wash those that do not dissolve, dry them near gentle warmth and number both jar and card at once."
+                  },
+                  {
+                    "title": "Test hardness",
+                    "detail": "Try scratching in order with fingernail, copper, iron blade and glass. Record the softest tool that marks the sample. Wipe away powder and look with a lens to confirm a real groove rather than a smear."
+                  },
+                  {
+                    "title": "Take streak and lustre",
+                    "detail": "Draw the sample across the unglazed tile and note the powder colour. Describe lustre as metallic, glassy, earthy or waxy."
+                  },
+                  {
+                    "title": "Measure density",
+                    "detail": "Weigh the dry piece. Hang it on a fine thread in a cup of water standing on the balance without touching the sides; the increase in reading equals the mass of water displaced. Divide dry mass by that figure. Repeat three times; they should agree within about one tenth."
+                  },
+                  {
+                    "title": "Test solubility",
+                    "detail": "Stir a pea-sized crushed portion of a known non-hazardous sample into 20 millilitres of water. Wait ten minutes. Filter and evaporate a few drops on glass; a crust shows something dissolved."
+                  },
+                  {
+                    "title": "Test with vinegar",
+                    "detail": "Add two drops to a fresh surface. Slow fizzing suggests a carbonate such as chalk or limestone; watch with the lens since some react only when powdered."
+                  },
+                  {
+                    "title": "Run a combining experiment",
+                    "detail": "Weigh a clean strip of copper, heat it in air until a black coat forms, cool and weigh again. The gain is oxygen joined to the metal. Repeat with longer heating and note that flaking scale causes false loss."
+                  },
+                  {
+                    "title": "File and cross-index",
+                    "detail": "Arrange cards by property as well as by name, for example all heavy metallic samples together, so unknowns can be searched."
+                  },
+                  {
+                    "title": "Observe gentle heating",
+                    "detail": "For known safe samples only, such as sand, chalk, salt, copper or charcoal, heat a rice-grain amount on a fired shard in the open air. Note melting, colour change, glow or crumbling, and compare the cooled residue with an unheated grain."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_elements_and_compounds_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f46_elements_and_compounds_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Give a second worker three samples with their numbers hidden. They should identify them from tests alone using the cards. Disagreement shows a vague description or careless test."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Density too low: air bubbles cling to the sample; brush them off while submerged.",
+                  "Density erratic: sample is porous or a mixture; soak and note the uncertainty.",
+                  "Streak confusing: tile is dirty or the mineral is harder than the tile and leaves only tile powder.",
+                  "Copper gains no weight: balance is too coarse; use a thinner, wider strip."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test your idea of mixture against compound. Mix iron filings and sulphur at room temperature: a lodestone still pulls out the iron, showing nothing has joined. Do not heat this mixture here, because it reacts vigorously and gives off fumes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Audit the cabinet once a year. Re-weigh several samples, since some absorb moisture, rust or crumble, and replace spoiled ones. Where two cards describe samples that tests cannot tell apart, say so on both cards instead of forcing a distinction. Compare your list of elements with any surviving printed table, noting which entries you have seen yourself, which you have prepared from compounds and which you accept on the authority of the book. That three-way marking helps future workers know what remains to be demonstrated."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Have a learner explain, using the cabinet, why water is a compound, why air is a mixture and why bronze can be made in many proportions. A clear spoken explanation supported by samples shows that the idea has been understood and not just memorised, as encouraged in [[Teaching and Memory]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_elements_and_compounds_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f46_elements_and_compounds_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The collection becomes the reference for [[Reactions and Balancing]], where you track how elements move between compounds without being lost. It guides [[Separation Methods]], helps ore buyers practise [[Assaying]], and supplies knowledge for [[Glass and Ceramic Chemistry]] and later [[Alloy Design]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A shared vocabulary also improves trade: a buyer and seller who can agree that a lump is a carbonate of a certain density argue less over its worth."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f46_reactions_and_balancing_understand",
+    "floorId": "floor_46",
+    "subjectId": "f46_reactions_and_balancing",
+    "shelf": "Understand",
+    "title": "How reactions and balancing work",
+    "description": "Describing chemical change as a rearrangement that conserves mass and can be calculated.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f46_reactions_and_balancing_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f46_reactions_and_balancing_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In a chemical reaction, substances change into different substances. The atoms are not created or destroyed; they are regrouped. It follows that the total mass of everything entering equals the total mass of everything leaving, including gases you cannot see."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A chemical equation records this. Using symbols such as C for carbon, O for oxygen, H for hydrogen and Ca for calcium, burning carbon is C + O2 gives CO2. Small numbers inside a formula count atoms in one particle; large numbers in front count particles. Balancing means choosing the front numbers so each element appears equally on both sides. You never alter the small numbers to force a balance, since that would describe a different substance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each element has a relative atomic mass. Rounded values are: hydrogen 1, carbon 12, nitrogen 14, oxygen 16, sodium 23, sulphur 32, chlorine 35.5, calcium 40, iron 56, copper 63.5. Adding them gives the formula mass, which lets you convert particle counts into weighable amounts, using [[Fractions and Ratios]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Chemists group particles into a counting unit called the mole, a very large fixed number, chosen so that a formula mass in grams contains one mole. You do not need the size of the number to use it: 100 grams of calcium carbonate and 56 grams of calcium oxide contain equal counts of their formula units."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_reactions_and_balancing_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f46_reactions_and_balancing_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Signs that a reaction has happened include heat given out or taken in, gas bubbles, a lasting colour change, a new solid appearing in a clear liquid (a precipitate) and a new smell. No single sign is proof; salt dissolving cools water slightly without forming new substances."
+              },
+              {
+                "kind": "table",
+                "columns": ["Reaction", "Balanced form", "Where you meet it"],
+                "rows": [
+                  ["Lime burning", "CaCO3 gives CaO + CO2", "Kilns"],
+                  ["Slaking", "CaO + H2O gives Ca(OH)2", "Mortar making"],
+                  ["Setting of lime", "Ca(OH)2 + CO2 gives CaCO3 + H2O", "Walls hardening"],
+                  ["Charcoal burning", "C + O2 gives CO2", "Stoves"],
+                  ["Ore reduction", "2 CuO + C gives 2 Cu + CO2", "Smelting"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The lime cycle in [[Lime Burning]] is an ideal teaching example because every stage is familiar and the solids can be weighed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_reactions_and_balancing_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f46_reactions_and_balancing_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The most frequent error is forgetting gases. Limestone seems to lose mass in the kiln and wood almost vanishes, but the missing mass has left as gas. Another is assuming reactions go completely. Real batches contain impurities, unreacted lumps and losses to dust, so actual yield is lower than calculated yield."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An equation says what combines in what ratio, not how fast or how violently. Fine powders react far faster than lumps because more surface is exposed, and flour or charcoal dust in air can flash. Rate also rises with heat and concentration. Calculation therefore never replaces the small trial described in [[Laboratory Practice]]. The question of why reactions release energy is taken further in [[Laws of Thermodynamics]]."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Reactions that give off heat can run away when scaled up, because a large batch cannot shed heat as fast as a small one. Increase size gradually and add reagents a little at a time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mixing up units is another trap. Weigh every substance in the same unit, and do not treat volumes of liquids as if they were masses, since strengths and densities differ."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f46_reactions_and_balancing_build",
+    "floorId": "floor_46",
+    "subjectId": "f46_reactions_and_balancing",
+    "shelf": "Build",
+    "title": "Building quantitative chemistry from scratch",
+    "description": "Describing chemical change as a rearrangement that conserves mass and can be calculated.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f46_reactions_and_balancing_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f46_reactions_and_balancing_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You will show conservation of mass and predict a yield. Gather these items."
+              },
+              {
+                "kind": "table",
+                "columns": ["Item", "From floor", "Notes"],
+                "rows": [
+                  ["Balance with graded weights", "28 (Weights and Balances)", "Best you have"],
+                  [
+                    "Pure limestone or chalk",
+                    "20 (Quarrying Stone)",
+                    "White, few visible impurities"
+                  ],
+                  [
+                    "Kiln or very hot charcoal furnace",
+                    "34 (Furnaces and Bellows)",
+                    "Needs about 900 degrees C for lime"
+                  ],
+                  ["Crucibles with loose lids", "36 (Crucible Steel)", "Dry and pre-weighed"],
+                  ["Glazed jars and tongs", "18 (Glazes)", "Long handles"],
+                  ["Vinegar", "16 (Salting and Fermenting)", "Dilute acid"],
+                  ["Arithmetic and ratio skill", "27 (Arithmetic)", "Use written working"]
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Quicklime reacts hotly with water, including the moisture in eyes and on sweaty skin. Wear eye protection and gloves, work out of the wind, and keep it dry in a labelled lidded jar."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a worksheet with fixed columns: reaction, formula masses, planned starting mass, predicted product, actual product and percentage obtained. Working in the same layout each time makes arithmetic errors easy to spot, and a second person should check the sums before any large batch."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_reactions_and_balancing_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f46_reactions_and_balancing_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Learn to balance on paper",
+                    "detail": "Write the unbalanced reaction, count each element on both sides in a small table, then adjust front numbers one element at a time, leaving oxygen and hydrogen until last. Example: CH4 + O2 gives CO2 + H2O becomes CH4 + 2 O2 gives CO2 + 2 H2O. Practise ten examples."
+                  },
+                  {
+                    "title": "Compute formula masses",
+                    "detail": "For calcium carbonate add 40 + 12 + three times 16 to get 100. Calcium oxide is 56 and carbon dioxide 44. The sum 56 + 44 equals 100, confirming conservation."
+                  },
+                  {
+                    "title": "Predict the yield",
+                    "detail": "Dry about 50 grams of limestone chips near a fire for an hour. If you load exactly 50.0 grams of pure stone, expect 28.0 grams of quicklime and 22.0 grams of gas escaping. Write the prediction before firing."
+                  },
+                  {
+                    "title": "Fire the sample",
+                    "detail": "Weigh the empty crucible, then crucible plus chips. Set the lid ajar and hold at bright orange heat for one to two hours. Pieces 1 cm across convert much faster than large lumps. Cool in a covered dry pot to limit moisture uptake."
+                  },
+                  {
+                    "title": "Weigh promptly",
+                    "detail": "As soon as it can be handled safely, weigh. Refire for thirty minutes and weigh again. Repeat until two weighings agree; this is called constant mass."
+                  },
+                  {
+                    "title": "Calculate purity",
+                    "detail": "Divide actual mass lost by predicted loss for pure stone. Losing 19.8 grams instead of 22.0 suggests about 90 percent carbonate, assuming firing was complete and no water was trapped."
+                  },
+                  {
+                    "title": "Slake carefully",
+                    "detail": "Put the cold oxide in a heavy glazed basin and add water drop by drop, standing upwind. Predicted gain is 18 grams of water per 56 grams of oxide. Dry gently below red heat and weigh; excess water makes the figure high."
+                  },
+                  {
+                    "title": "Demonstrate a closed system",
+                    "detail": "Put chalk in a small open cup inside a stoutly made, loosely covered jar with vinegar, weigh the whole, then tip them together. Mass falls only as gas escapes. Do not seal the jar, since pressure could burst it; explain the loss in your record."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_reactions_and_balancing_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f46_reactions_and_balancing_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Repeat the firing three times with samples from the same pile. Purity figures within a few parts in a hundred show a sound method; wider scatter points to weighing or heating faults."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Loss smaller than expected on first firing: core is unburnt; break a piece and test with vinegar, where fizzing means carbonate remains.",
+                  "Mass rises while waiting: the oxide is taking in water and carbon dioxide from air.",
+                  "Loss larger than theory: sample held moisture, organic matter or spattered fragments, or the stone contains magnesium carbonate which loses proportionally more.",
+                  "Equation will not balance: a formula is written wrongly or a product is missing."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask a learner to scale the calculation to a kiln charge of 500 kg of stone at your measured purity, and compare with the next real kiln output."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Close the account for each trial by listing every place mass could have gone or come from: gas released, moisture driven off, powder left on the tongs, scale on the crucible, air gained during cooling. Estimate the size of each by a small separate test, for instance by heating an empty crucible through the same cycle and seeing whether its own weight changes. A trial whose differences are all explained is more valuable than one that happens to match theory by chance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "As a second check, apply the method to the setting of lime mortar. A thin tile of fresh lime putty, weighed dry, slowly gains mass over weeks as it takes carbon dioxide from the air. Weigh it weekly. The rise levels off, and a broken edge that no longer feels caustic or fizzes with vinegar throughout shows how deep the change has reached. This explains why thick walls harden so slowly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_reactions_and_balancing_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f46_reactions_and_balancing_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You can now plan batches with little waste for [[Soda Ash]] and [[Glass and Ceramic Chemistry]], understand [[Oxidation and Reduction]] in furnaces, and judge ore value in [[Assaying]]. Mass accounting also underlies [[Process Design]] much higher in the tower."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Costing becomes possible too, because fuel, ore and reagent needs can be estimated before a job begins, linking chemistry to [[Accounting]] and shared stores."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f46_separation_methods_understand",
+    "floorId": "floor_46",
+    "subjectId": "f46_separation_methods",
+    "shelf": "Understand",
+    "title": "How separation works",
+    "description": "Splitting mixtures into useful, purer parts using differences in physical properties.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f46_separation_methods_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f46_separation_methods_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A mixture can be separated whenever its parts differ in some property: particle size, density, solubility, boiling point, melting point, magnetism or how strongly they cling to a surface. The skill lies in choosing the largest difference available and using it with the least labour and risk."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Methods are usually chained. Rock salt is crushed, dissolved, settled, filtered, evaporated and recrystallised. Each stage removes a different class of impurity. No stage is perfect, so repeating a good step often helps more than inventing a clever new one."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Two ideas help in planning. Recovery is the share of the wanted substance that you actually obtain, and purity is the share of your product that is the wanted substance. They usually pull against each other: rejecting more doubtful material raises purity but lowers recovery. Decide which matters for the use. Salt for hides may be rough, while salt for a test reagent should be clean even if much is held back."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Saturation is also central. At a given temperature, water holds only a limited amount of each solid. Evaporating water or cooling the liquid pushes past that limit, and the excess appears as crystals. Impurities present in small amounts stay below their own limits and remain dissolved."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_separation_methods_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f46_separation_methods_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Method", "Property used", "Example"],
+                "rows": [
+                  ["Sieving", "Particle size", "Sand from gravel"],
+                  ["Settling and decanting", "Density", "Mud from water"],
+                  ["Washing or panning", "Density", "Heavy ore from light sand"],
+                  ["Magnet", "Magnetism", "Iron fragments from slag"],
+                  ["Filtration", "Particle size", "Solids from solution"],
+                  ["Evaporation", "Volatility", "Salt from brine"],
+                  ["Crystallisation", "Solubility changes", "Purifying salts"],
+                  ["Distillation", "Boiling point", "Pure water from salty water"],
+                  [
+                    "Extraction",
+                    "Preference between liquids or solvents",
+                    "Pigment or oil recovery"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Filters can be washed sand graded fine to coarse, tightly woven cloth, felt or unsized paper. A good laboratory paper lets water pass steadily and holds back fine clay. Crystals show their purity by uniform shape and colour; cloudy, wet or mixed shapes signal trapped liquid or other substances."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good adsorbents, such as well-washed fine charcoal, cling to some colours and smells. Test them on a small portion first, because they do not remove salt and may add ash if poorly washed. Decanting works when a settled layer is firm, shown by a sharp boundary between clear liquid and sludge."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_separation_methods_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f46_separation_methods_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Haste is the main fault. Pouring off before solids settle, forcing a filter until it tears, boiling dry so that all impurities end up in the product, or cooling a hot solution so fast that tiny dirty crystals form. Another is discarding the wrong portion; keep every fraction, labelled, until you have verified the product."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clear liquid is not necessarily pure. Filtration does not remove dissolved salts or poisons, and does not reliably remove germs, so drinking water still needs the treatment taught in [[Water Disinfection]]. Distillation removes most dissolved solids but carries over substances that boil near or below water. Mixtures with very similar properties may be beyond your methods; record this plainly."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never distil or heat flammable liquids over an open flame, and never distil unknown liquids. Vapour travels along a bench to a flame and flashes back. This floor's distillation work uses water only."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mixing the tools of different jobs spoils results: a funnel or dish used for dye or metal salts should not be used for anything eaten or drunk."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f46_separation_methods_build",
+    "floorId": "floor_46",
+    "subjectId": "f46_separation_methods",
+    "shelf": "Build",
+    "title": "Building a separation bench from scratch",
+    "description": "Splitting mixtures into useful, purer parts using differences in physical properties.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f46_separation_methods_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f46_separation_methods_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You will purify dirty salt and make distilled water. Both are harmless and teach most methods."
+              },
+              {
+                "kind": "table",
+                "columns": ["Item", "From floor", "Notes"],
+                "rows": [
+                  ["Cloth and paper filters", "7, 21, 26", "Clean, unsized paper is best"],
+                  ["Funnels in glass or glazed clay", "18, 45", "With smooth spouts"],
+                  ["Settling jars, tall and clear", "45 (Glassmaking)", "At least two"],
+                  ["Evaporating dish", "18 (Pottery and Kilns)", "Wide and shallow"],
+                  ["Sieves", "7 (Basketry), 38 (Wire Drawing)", "Two or three mesh sizes"],
+                  [
+                    "Coiled or straight metal condenser tube",
+                    "34 (Coppersmithing)",
+                    "Clean copper or tin, no lead solder"
+                  ],
+                  ["Still pot with vented lid joint", "34, 18", "Open outlet at all times"],
+                  [
+                    "Salt source and clean water",
+                    "47 is next; use rock salt, sea water or trade salt",
+                    "Any impure salt"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work as laid out in [[Laboratory Practice]], with sand and water at hand."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set the vessels out in the order of use from one side of the bench to the other, each labelled for its fraction: raw material, sediment, filtrate, crystals, mother liquor. Weigh each empty and write the weight on its tag so that contents can be found later by subtraction. Boil cloth filters and let them dry before use, and discard any with holes or old stains."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_separation_methods_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f46_separation_methods_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Sieve and pick",
+                    "detail": "Crush 200 grams of dirty salt to rice-grain size, pass through a coarse sieve and remove stones, roots and shell by hand."
+                  },
+                  {
+                    "title": "Dissolve",
+                    "detail": "Stir into about 700 millilitres of warm water for ten minutes. Salt dissolves to roughly 36 grams per 100 millilitres, changing little with temperature, so 700 millilitres leaves a comfortable margin."
+                  },
+                  {
+                    "title": "Settle and decant",
+                    "detail": "Stand covered for one to several hours until the upper liquid is nearly clear. Pour gently down a glass rod, leaving the last finger-depth with the sediment."
+                  },
+                  {
+                    "title": "Filter",
+                    "detail": "Fold paper into a cone, wet it, seat it in the funnel and fill to no more than three quarters. Do not stir or poke. If the first liquid is cloudy, pour it through again."
+                  },
+                  {
+                    "title": "Evaporate",
+                    "detail": "Warm the filtrate in the wide dish on a sand tray without vigorous boiling. As crystals form, scoop them out. Stop while some liquid remains; this mother liquor holds many bitter impurities."
+                  },
+                  {
+                    "title": "Drain and dry",
+                    "detail": "Rinse crystals with a spoonful of cold saturated clean brine, drain on cloth and dry in warmth until grains no longer stick."
+                  },
+                  {
+                    "title": "Set up the still",
+                    "detail": "Half fill the pot with water, add a few clean pot shards to calm boiling, and slope the tube downward through a trough of cold water. Check the outlet is clear by blowing through it before connecting."
+                  },
+                  {
+                    "title": "Distil and collect",
+                    "detail": "Heat steadily. Discard the first small cupful, which rinses the tube. Collect until about one third remains in the pot, then stop. Refresh cooling water when it grows warm."
+                  },
+                  {
+                    "title": "Try crystal purification",
+                    "detail": "With a salt whose solubility rises sharply with heat, such as alum if available and identified, make a hot saturated solution, filter hot with a warmed funnel and cool slowly overnight. Large clear crystals indicate good purification."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_separation_methods_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f46_separation_methods_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Evaporate a few drops of distilled water on clean glass: little or no ring should remain. Compare with well water, which usually leaves a white film. Dissolve a pinch of purified salt in clean water: the solution should be clear and leave no grit. Weigh product against the starting 200 grams to find recovery, and record where losses occurred."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Filter blocked: settle longer, or use a coarser pre-filter.",
+                  "Cloudy filtrate: paper torn or filled above the edge.",
+                  "Grey salt: sediment was disturbed while decanting.",
+                  "Still spurts liquid into the tube: pot too full or heat too fierce.",
+                  "Steam leaves the outlet: cooling is inadequate; lower heat and add cold water."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never let the still run dry or the outlet become blocked. Water distilled through lead-containing joints must not be drunk."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw up a balance sheet for the salt. Add the dried weights of picked stones, settled mud, product crystals and the solids obtained by drying the mother liquor. The total should come close to the 200 grams taken, allowing for trapped moisture and what clung to vessels. A large shortfall usually points to spills or spatter during evaporation, while an excess shows that something was weighed damp."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Time each stage and note the fuel used, since evaporation is usually the costliest step. Where sun and wind are available, shallow covered pans can do much of that work. Test whether a longer settling period saves enough filter paper to justify the wait, changing only that one thing between two matched batches. Keep a small sealed sample of every finished batch with its date, so that later batches can be compared by colour, grain and the clearness of a solution made from a measured pinch."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_separation_methods_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f46_separation_methods_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "These methods feed [[Salt Production]] and [[Soda Ash]], clean samples for [[Assaying]], recover metals in [[Material Recycling]] and give clean water for sensitive tests and medicine. The same logic grows into industrial plants described in [[Petroleum Refining Principles]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It also teaches planning in stages, with each fraction followed to its end use or safe disposal."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f46_chemical_safety_understand",
+    "floorId": "floor_46",
+    "subjectId": "f46_chemical_safety",
+    "shelf": "Understand",
+    "title": "How chemical safety works",
+    "description": "Recognising chemical hazards and preventing, containing and treating accidents.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f46_chemical_safety_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f46_chemical_safety_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Harm needs a hazard and a route to a person. The routes are breathing, skin and eye contact, swallowing and injury from heat, fire or flying fragments. Block the route and the hazard stays contained. Protection is ranked: remove the hazard or substitute a milder one; reduce the amount; enclose or ventilate; change how the job is done; and only then rely on clothing and eye protection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dose and time matter. Some poisons act at once, others such as lead and mercury build up over months and show themselves as tiredness, stomach pain, tremor or changes in mood. Because slow harm is easy to miss, record who works with what."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Think before each task in three questions: what can escape, where would it go and who is in the way. Heat, grinding, pouring and cleaning up are the moments of greatest release. Planning the end of a job, including waste and washing, is as much part of safety as planning the start."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_chemical_safety_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f46_chemical_safety_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Hazard class", "Examples at this level", "Warning signs"],
+                "rows": [
+                  [
+                    "Corrosive",
+                    "Strong lye, quicklime, concentrated acids",
+                    "Soapy feel or burning skin, damaged cloth"
+                  ],
+                  ["Flammable", "Alcohol, oils, charcoal dust", "Smell, catches from a distance"],
+                  ["Toxic metal", "Lead, mercury, arsenic minerals", "Often no immediate sign"],
+                  [
+                    "Asphyxiating gas",
+                    "Charcoal fumes, carbon dioxide in pits",
+                    "Headache, drowsiness, flame goes out"
+                  ],
+                  ["Irritant gas", "Sulphur smoke, chlorine, ammonia", "Sharp smell, coughing"],
+                  ["Dust", "Silica, lime, ash", "Cough, long-term lung damage"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Carbon monoxide from charcoal has no smell or colour and is among the most dangerous things in a small settlement. A burning flame does not prove air is safe from it. This extends the warnings of [[Fire Safety]] and [[Kiln Safety]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some hazards come from combinations. Saltpetre-like substances and other oxidisers make fuels burn fiercely, so they are stored apart and never mixed experimentally. Damp quicklime near straw or wood can become hot enough to start a fire. Old unlabelled jars may have changed with age, grown crusts or built up pressure, and should be treated with extra caution."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_chemical_safety_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f46_chemical_safety_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "People are injured by familiar substances more than exotic ones. Typical faults are storing chemicals in food or drink containers, mixing cleaning agents, pouring water into concentrated acid, working indoors with a charcoal brazier, and going into a pit or vat after a collapsed companion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Neutralising a burn on skin with the opposite chemical is a mistake, since it adds heat and delay. Flood with plenty of clean water. Smell is a poor detector because the nose tires and some dangerous gases have none. Cloth masks reduce coarse dust but give no protection against gases. Be honest that you lack tests for many poisons."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never enter a pit, tank, kiln or closed room to rescue a collapsed person without strong ventilation first and a plan that does not put the rescuer in the same air. Many deaths are of rescuers."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Mixing bleaching agents with acids or with ammonia releases poisonous gas. Never mix cleaners or unknown chemicals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Familiarity is the last trap: after months without accidents people remove eye protection for quick jobs, which is when splashes reach eyes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f46_chemical_safety_build",
+    "floorId": "floor_46",
+    "subjectId": "f46_chemical_safety",
+    "shelf": "Build",
+    "title": "Building a chemical safety system from scratch",
+    "description": "Recognising chemical hazards and preventing, containing and treating accidents.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f46_chemical_safety_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f46_chemical_safety_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "This is a system of rules, equipment and training that must exist before reagents accumulate."
+              },
+              {
+                "kind": "table",
+                "columns": ["Item", "From floor", "Notes"],
+                "rows": [
+                  [
+                    "Eye protection with flat glass",
+                    "45 (Glassmaking)",
+                    "Fitted frame, side shields of leather"
+                  ],
+                  ["Gloves and apron", "21 (Leather Tanning)", "Inspect for holes"],
+                  ["Clean water jars and pouring jug", "4 (Water Disinfection)", "Refreshed daily"],
+                  ["Sand, lids, damp cloth", "3 (Fire Safety)", "Beside every heat source"],
+                  ["Locked store with ventilation", "20 (Walls)", "Cool, shaded, dry floor"],
+                  [
+                    "First aid supplies and trained helper",
+                    "10 (Wound Care)",
+                    "Present during work"
+                  ],
+                  ["Incident book", "9 (Recording Observations)", "Includes near misses"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Name one safety keeper with a deputy, who holds the substance list, checks supplies and has authority to halt work. Agree the rules openly through the councils described in [[Councils and Voting]], so that neighbours understand what is stored near them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_chemical_safety_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f46_chemical_safety_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "List every substance",
+                    "detail": "Write name, quantity, location, hazards, what it must not meet and what to do on spill or contact. Review monthly and remove items no one needs."
+                  },
+                  {
+                    "title": "Mark containers",
+                    "detail": "Paint a simple agreed symbol for corrosive, flammable and poison, plus words. Teach the symbols to every resident, including those who cannot read."
+                  },
+                  {
+                    "title": "Separate storage",
+                    "detail": "Keep acids away from lyes and lime, and flammables away from heat and from oxidising substances such as saltpetre. Put corrosive liquids low, in basins deep enough to hold the full contents if a jar breaks."
+                  },
+                  {
+                    "title": "Prepare dilutions safely",
+                    "detail": "Always add acid or strong lye slowly into water in a heavy vessel, stirring with a glass rod, with cooling around it. Never the reverse, because local boiling throws the liquid out."
+                  },
+                  {
+                    "title": "Set exposure rules",
+                    "detail": "Do fume-producing work outdoors or under a tested draught, with the wind at your back. Wet dusty materials before moving them. Wash hands and face before eating, and leave work clothes at the workplace."
+                  },
+                  {
+                    "title": "Plan spill responses",
+                    "detail": "Ring the area with sand, keep others upwind, collect into a labelled glazed jar and only then rinse. For liquid on a person, remove soaked clothing while pouring water."
+                  },
+                  {
+                    "title": "Train first aid",
+                    "detail": "Eyes: hold lids open and flood with gentle clean water for at least twenty minutes, then seek skilled care. Skin burns: flush for at least twenty minutes. Gas exposure: move to fresh air without endangering yourself, watch breathing and start rescue measures only if trained. Swallowed poison: do not force vomiting; rinse the mouth and get skilled help with the container."
+                  },
+                  {
+                    "title": "Arrange disposal",
+                    "detail": "Keep a waste log. Collect metal-bearing wastes in sealed labelled jars; do not pour into drains, fields or streams. Choose a lined, marked store far from wells, guided by [[Drinking Water Protection]]."
+                  },
+                  {
+                    "title": "Drill and review",
+                    "detail": "Each month rehearse one event, timing how quickly water reaches the casualty. After any near miss, change the method and not merely the warning."
+                  },
+                  {
+                    "title": "Prepare an emergency card",
+                    "detail": "Hang beside the door a card giving the building's contents, the location of water and sand, the assembly point upwind, the name of the first aider and the order of actions: raise the alarm, get people out, count them, then deal with the hazard only if safe."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_chemical_safety_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f46_chemical_safety_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An inspector who does not work in the room should walk through with the list. Every jar must match an entry and every entry a jar. Ask any worker where water is, then ask them to reach it with eyes closed under supervision; it should take only a few seconds."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Frequent headaches or cough among workers: stop the task and improve air flow; seek skilled medical assessment.",
+                  "Reddened hands: gloves leak or washing is poor.",
+                  "Unlabelled jar found: quarantine it, never sniff or taste, and record how it happened.",
+                  "Rules ignored: simplify them, and give a named person authority to stop work."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Children and pregnant people should be kept away from lead, mercury and solvent work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the incident book each quarter, looking for repeats: the same shelf, task, hour or tired worker. Reward the reporting of near misses and avoid blame for honest accounts, or the book will fall silent while risks continue. Test water sources downhill of the workplace at intervals for colour, taste-free residue on evaporation and any change reported by users, while remembering that your tests cannot detect most dissolved poisons. Health complaints from neighbours deserve investigation even if the bench seems orderly. Record what was changed after each review and check at the next one that the change is still in use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, check disposal. Count the waste jars against the waste log, inspect each for cracks, leaking stoppers and faded labels, and confirm that the store floor is dry. Any jar that cannot be accounted for is a serious finding that should be reported to the whole settlement."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_chemical_safety_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f46_chemical_safety_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "With protection and habits in place, the settlement may responsibly proceed to [[Acids and Bases]], [[Assaying]] work and salt trades. The same ranking of controls shapes [[Worker Safety]] in factories and [[Pollution Control]] for whole regions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A trusted safety record also earns public consent for new trades, which grow only when neighbours believe that their water, air and children are protected."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

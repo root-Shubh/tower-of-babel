@@ -1,0 +1,1500 @@
+[
+  {
+    "id": "f74_algebra_understand",
+    "floorId": "floor_74",
+    "subjectId": "f74_algebra",
+    "shelf": "Understand",
+    "title": "How algebra works",
+    "description": "Use symbols and equations to state general rules and find unknown quantities.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f74_algebra_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f74_algebra_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Algebra lets a letter stand for a number that is unknown or free to vary. A single statement such as area equals length times width, written A = l x w, then covers every rectangle. It grows directly from the operations in [[Arithmetic]] and the proportions in [[Fractions and Ratios]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An equation says two expressions are equal. It stays true if the same operation is applied to both sides: adding, subtracting, multiplying, or dividing by any number except zero. Solving means using these moves to leave the unknown alone. For 3x + 5 = 20, subtract 5 to get 3x = 15, then divide by 3 to get x = 5."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The order of operations is brackets, powers, multiplication and division, then addition and subtraction. Multiplying out brackets uses the distributive rule: a(b + c) = ab + ac. Factorising reverses it. Powers add when like bases are multiplied: x squared times x cubed is x to the fifth."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Linear equation: unknown appears only to the first power",
+                  "Quadratic equation: highest power is two and there may be two answers",
+                  "Simultaneous equations: several unknowns need several independent statements"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_algebra_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f74_algebra_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The materials of algebra are symbols and clear conventions. Agree that 3x means three times x, that a raised small number is a power and that a fraction bar groups everything above and below it. Where printing cannot show raised figures, write x^2."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recognise the type of problem from its wording. Phrases such as costs a fixed fee plus a rate indicate a linear form. An area that depends on a side length suggests a square term. Two conditions on two unknowns suggest simultaneous equations."
+              },
+              {
+                "kind": "table",
+                "columns": ["Form", "Example", "Method"],
+                "rows": [
+                  ["ax + b = c", "4x + 7 = 31", "Undo addition then multiplication"],
+                  ["Two unknowns", "x + y = 10 and x - y = 4", "Add the equations"],
+                  ["x^2 = k", "x^2 = 49", "Take both square roots"],
+                  ["General quadratic", "x^2 - 5x + 6 = 0", "Factorise or use the formula"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The quadratic formula solves a x^2 + b x + c = 0: x equals minus b, plus or minus the square root of b^2 - 4ac, all divided by 2a. A negative value under the root means no ordinary number solves it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_algebra_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f74_algebra_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Frequent errors include changing only one side, losing a minus sign when removing brackets, and treating the square of a + b as a^2 + b^2. The correct result is a^2 + 2ab + b^2. Test with small numbers whenever in doubt."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dividing by an expression that might be zero can destroy a solution or create nonsense. Squaring both sides may introduce false answers, so substitute every answer into the original equation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Algebra only follows the assumptions you wrote down. A correct solution to a wrong model is still wrong. Keep units with every quantity, following [[Measurement]]; adding metres to kilograms signals a mistake. Real answers may also need to be whole or positive."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inequalities follow nearly the same rules as equations, with one important exception: multiplying or dividing both sides by a negative number reverses the direction. Since -x < 3 means x > -3, ignoring this turns a safety limit upside down. Test a value from the claimed range in the original statement."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f74_algebra_build",
+    "floorId": "floor_74",
+    "subjectId": "f74_algebra",
+    "shelf": "Build",
+    "title": "Building an algebra course and problem book from scratch",
+    "description": "Use symbols and equations to state general rules and find unknown quantities.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f74_algebra_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f74_algebra_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Learners should be confident with negative numbers, fractions and ratios from [[Fractions and Ratios]] and with checking work as practised in [[Practical Problem Solving]]. You need slates or paper from [[Papermaking]], a balance with matched weights from [[Weights and Balances]], small bags, counters and a measuring tape."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Collect real questions from builders, farmers, traders and engineers. Real problems show why symbols are worth learning."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A bound problem book with answers kept separately",
+                  "Squared paper or ruled boards",
+                  "Several identical containers able to hide counters"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan about two or three lessons for each new idea, with short daily practice between them. Give mixed review questions so that learners must choose a method instead of repeating the last one shown. Pair a confident solver with a beginner, but require the beginner to hold the chalk for at least half the time."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_algebra_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f74_algebra_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Show balance",
+                    "detail": "Put three identical closed bags, each holding the same unknown number of counters, and five loose counters on one pan, and twenty counters on the other. Let learners remove equal amounts from both pans and find the contents of one bag. Correct for bag weight by using an empty bag on the other side."
+                  },
+                  {
+                    "title": "Introduce letters",
+                    "detail": "Write each physical move beside its symbol: 3x + 5 = 20. Practise twenty examples, increasing from one step to three. Success means learners state what they did to both sides."
+                  },
+                  {
+                    "title": "Translate words",
+                    "detail": "Give statements such as a cart fee of 4 units plus 2 per kilometre came to 18. Learners define the letter with its unit, write the equation, solve and answer in a sentence."
+                  },
+                  {
+                    "title": "Rearrange formulas",
+                    "detail": "Take a known rule such as rectangle area or lever balance from [[Levers and Pulleys]] and solve for each quantity in turn. Check by substituting numbers."
+                  },
+                  {
+                    "title": "Expand and factorise",
+                    "detail": "Cut cardboard squares and strips to show that (x + 2)(x + 3) covers x^2 + 5x + 6. Then reverse the process by finding two numbers with a given sum and product."
+                  },
+                  {
+                    "title": "Solve pairs",
+                    "detail": "Pose two purchases with the same two prices. Show elimination, where one unknown is removed by adding or subtracting multiples, and substitution. Both should agree."
+                  },
+                  {
+                    "title": "Tackle quadratics",
+                    "detail": "Find the sides of a field with perimeter 100 m and area 600 square metres. With sides x and 50 - x, the equation x(50 - x) = 600 gives x = 20 or 30. Discuss why both answers describe one field."
+                  },
+                  {
+                    "title": "Compile and review",
+                    "detail": "Enter each solved problem with diagram, assumptions, working and check. Have a second solver attempt it without seeing the working."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_algebra_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f74_algebra_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Substitute every solution into the original wording as well as the equation. Estimate first so that an answer ten times too large stands out. Try special values such as zero or one to test a rearranged formula."
+              },
+              {
+                "kind": "table",
+                "columns": ["Error seen", "Cause", "Correction"],
+                "rows": [
+                  [
+                    "Answer fails check",
+                    "Operation on one side only",
+                    "Write each step on its own line"
+                  ],
+                  ["Wrong sign", "Minus before bracket", "Multiply every inner term"],
+                  ["Units do not match", "Mixed quantities", "Define each letter with unit"],
+                  ["One root missing", "Divided by the unknown", "Factorise instead"],
+                  ["Negative length", "Model allows impossible root", "Reject and explain why"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A learner is ready to move on when they can set up an unfamiliar problem, solve it, check it and explain it to another person. Revisit weak points a week later, since memory fades without practice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask learners to build their own check by a second route. A purchase problem can be tested by counting out coins or tokens, an area problem by laying out pegs and cord, and a lever problem by hanging real weights. When the physical result disagrees, examine the written assumptions first, then the arithmetic."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use deliberate errors as a teaching tool. Present a worked solution that contains one mistake, such as a lost sign or division of only one term, and ask pairs to find it and explain why the line does not follow. This builds the habit of reading each step critically, which matters when a calculation will decide the size of a beam or the amount of seed to store."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a short test for each stage: two routine equations, one rearrangement and one word problem not seen before. Record which kind fails. A learner who solves equations but cannot set them up needs more translation practice, while one who sets them up but slips in solving needs slower written steps. Retest after a fortnight, using new numbers, and mark the method as well as the answer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, review the problem book itself. Remove questions whose wording admits two meanings, or rewrite them and record why. Every entry should state units, give a checked answer and name the person who verified it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_algebra_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f74_algebra_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Algebra is the working language of [[Functions and Graphs]] and [[Calculus]]. It simplifies calculations in [[Loads and Stresses]], [[Circuits]] and [[Pressure and Flow]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Symbolic rules followed step by step also prepare learners for [[Binary Numbers]] and [[Algorithms]]. Store the problem book in the library and add new problems from each trade every season."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A community with this skill can write one rule on a workshop wall that serves every size of job, such as materials per square metre or rope length per span. State the limits of each rule beside it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f74_functions_and_graphs_understand",
+    "floorId": "floor_74",
+    "subjectId": "f74_functions_and_graphs",
+    "shelf": "Understand",
+    "title": "How functions and graphs work",
+    "description": "Describe how one quantity depends on another and display that dependence clearly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f74_functions_and_graphs_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f74_functions_and_graphs_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A function is a rule that gives exactly one output for each allowed input. The tank depth at each time or the cost for each distance are examples. We write y = f(x), where x is the independent variable and y depends on it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A graph places the input along a horizontal axis and the output along a vertical axis. Each pair is a point. The shape shows trends, peaks and sudden changes much faster than a table. This builds on [[Geometry]] and [[Scale Drawing]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A straight line has the form y = mx + c. The slope m is the change in y divided by the change in x, and c is the value when x is zero. Other important families curve: squares, inverse relations, exponential growth or decay and repeating waves."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Direct proportion: y = kx, a line through the origin",
+                  "Inverse proportion: y = k / x, one falls as the other rises",
+                  "Quadratic: a parabola with one turning point",
+                  "Exponential: constant multiplying factor in equal intervals",
+                  "Periodic: the pattern repeats, as in tides and alternating current"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The allowed inputs form the domain and the resulting outputs form the range. A spring formula may be valid only from zero to a tested load, and that limit is part of the function in practice. Composite functions apply one rule to the result of another, and an inverse function reverses a rule where each output arises from only one input."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_functions_and_graphs_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f74_functions_and_graphs_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need ruled paper, a straight edge and measured data. Identify the family from a table. If equal steps in x give equal differences in y, it is linear. If the second differences are constant, it is quadratic. If equal steps multiply y by the same factor, it is exponential. If x times y stays constant, it is inverse."
+              },
+              {
+                "kind": "table",
+                "columns": ["Pattern in table", "Likely family", "Example"],
+                "rows": [
+                  ["Constant difference", "Linear", "Fee plus rate"],
+                  ["Constant second difference", "Quadratic", "Falling distance"],
+                  ["Constant ratio", "Exponential", "Cooling excess temperature"],
+                  ["Constant product", "Inverse", "Gas volume against pressure"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A logarithm answers what power produces a number: the base ten logarithm of 1000 is 3. Plotting the logarithm of y against x straightens exponential data, which makes the rate easy to measure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Logarithmic scales, with equal spacing for equal ratios, show quantities that span many powers of ten. Label them clearly, because readers easily mistake them for ordinary scales."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_functions_and_graphs_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f74_functions_and_graphs_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Graphs mislead when axes are unlabelled, scales are uneven or the vertical axis starts far above zero without notice. Joining points with straight lines claims knowledge between them that you may not have."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interpolation, estimating between measured points, is usually safer than extrapolation beyond them. A spring that stretches in proportion to load will eventually yield. A growth curve cannot continue forever on limited land."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Two quantities that rise together need not cause one another. Both may depend on a third, such as season. Establishing cause requires controlled comparison as in [[Scientific Method]]. Real data scatter, so a fitted line represents a trend and some points should lie on each side."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rounding data heavily before plotting can hide a real trend or invent steps. Keep the recorded precision and round only the final conclusion."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f74_functions_and_graphs_build",
+    "floorId": "floor_74",
+    "subjectId": "f74_functions_and_graphs",
+    "shelf": "Build",
+    "title": "Building calibration graphs from scratch",
+    "description": "Describe how one quantity depends on another and display that dependence clearly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f74_functions_and_graphs_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f74_functions_and_graphs_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need squared paper or the means to rule it, a rigid straight edge, a sharp pencil, a clock from [[Timekeeping]], measuring vessels from [[Length and Volume Standards]], weights, a coil spring from [[Springs]] and a thermometer if available."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Learners should handle linear equations from [[Algebra]] and understand repeatability from [[Error and Repeatability]]. Prepare a data table before each experiment with columns for input, three trial outputs and notes."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A tall container with a small outlet",
+                  "A stand with a fixed pointer",
+                  "Mug of hot water and a safe table"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide beforehand which quantity you will control and which you will read. Keep other conditions steady and write them down. Practise reading the rule or clock several times so that the reading method is settled before real data are collected."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_functions_and_graphs_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f74_functions_and_graphs_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Set up the spring",
+                    "detail": "Hang it from a firm support beside a vertical rule. Record the pointer position with no load. Place a tray under the weights and keep feet clear."
+                  },
+                  {
+                    "title": "Collect data",
+                    "detail": "Add equal masses, for example 100 g, up to a safe limit well below permanent stretch. Read at eye level. Remove the loads in reverse order and record again. Return to the first position shows no damage."
+                  },
+                  {
+                    "title": "Choose scales",
+                    "detail": "Put load across and extension upward. Use steps of 1, 2 or 5 per square and let the data fill at least half the page. Label quantity and unit on each axis."
+                  },
+                  {
+                    "title": "Plot points",
+                    "detail": "Mark each with a small cross. Where trials differ, draw a short vertical bar spanning the range."
+                  },
+                  {
+                    "title": "Fit a line",
+                    "detail": "Place a transparent or thread straight edge through the cloud with points balanced above and below. Do not force it through the origin unless theory and data support that."
+                  },
+                  {
+                    "title": "Read the constants",
+                    "detail": "Pick two widely separated points on the line, not raw data. Divide rise by run for the slope and read the intercept. Write the equation with units."
+                  },
+                  {
+                    "title": "Use it in reverse",
+                    "detail": "Hang an unknown object, read the extension and find its mass from the graph. Compare with a balance and record the difference."
+                  },
+                  {
+                    "title": "Try a curve",
+                    "detail": "Drain the tall container and record depth every 20 seconds. Plot it, draw a smooth curve and note how the slope flattens. Repeat once and compare."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Hot water used in cooling experiments can scald. Use modest temperatures, a stable cup and an adult supervisor for children."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_functions_and_graphs_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f74_functions_and_graphs_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A second person should plot the same table independently. Their slope should agree with yours within the scatter of the measurements. Test three new inputs not used in fitting and record prediction errors."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Remedy"],
+                "rows": [
+                  ["Points crowded in a corner", "Poor scale", "Redraw using more of the sheet"],
+                  ["Curve at high load", "Spring beyond linear range", "Limit the stated range"],
+                  ["Intercept unexpected", "Zero error or slack coils", "Re-zero or preload"],
+                  ["One point far off", "Misread or disturbance", "Repeat it and keep a note"],
+                  ["Up and down readings differ", "Friction or damage", "Inspect and retest"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write on every calibration chart the instrument identity, date, tested range and observer. Never quietly erase an awkward point; mark it and explain any exclusion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Examine the differences between each measured point and the fitted line, called residuals. Plot them against the input on a second small graph. Random scatter above and below zero suggests that the chosen form is reasonable. A bow shape suggests a curve was forced into a line, and a steady drift suggests that something such as temperature changed during the run."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Straighten a suspected curve to test it. For the draining vessel, plot the square root of depth against time; under a simple outflow model it should be roughly linear, although shape of the outlet and a narrow tube can make the real behaviour differ. For cooling, plot the logarithm of the temperature excess above the room. A straight section supports constant proportional cooling over that range only."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check a calibration at intervals using three fixed reference points near the bottom, middle and top. Write the new readings on the chart with the date. If any differs by more than the original scatter, withdraw the instrument and repeat the full calibration. Springs creep, containers dent and scales wear, so an old chart cannot be trusted indefinitely."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask a learner unfamiliar with the experiment to read an output from your graph and then state its uncertainty. If they cannot tell what the axes mean, which instrument it belongs to or where the tested range ends, improve the labels until they can."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_functions_and_graphs_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f74_functions_and_graphs_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Calibration graphs turn improvised sensors into instruments, which supports [[Electrical Measurement]], [[Test Instruments]] and [[Quality Control]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Slopes lead naturally to [[Calculus]], and the study of scatter leads to [[Statistics]]. Wave graphs help later with [[Oscillators]] and signal work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "File finished charts with their raw tables, indexed by instrument. Copy those used daily onto durable boards near the equipment, keeping the master in the library. A shared format lets one workshop interpret another's results."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f74_calculus_understand",
+    "floorId": "floor_74",
+    "subjectId": "f74_calculus",
+    "shelf": "Understand",
+    "title": "How calculus works",
+    "description": "Calculate rates of change and accumulated totals, and use them to find best values.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f74_calculus_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f74_calculus_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Calculus studies change. The first idea, the derivative, is the rate at which one quantity changes with another at a particular point. On a graph it is the slope of the tangent, the line that just follows the curve there. Speed is the derivative of distance with time; acceleration is the derivative of speed, as met in [[Motion]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "To find it, take the slope between two nearby points and let the gap shrink. For y = x^2, the slope between x and x + h is 2x + h. As h approaches zero this approaches 2x. In general the derivative of x^n is n times x to the power n - 1."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The second idea, the integral, adds up many small pieces. The area under a graph of flow rate against time is the total volume. The fundamental theorem joins the two: integrating a rate recovers the change in the quantity, so integration reverses differentiation."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "At a smooth maximum or minimum inside a range the derivative is zero",
+                  "The integral of x^n is x^(n+1) divided by n + 1, plus a constant, except when n is -1",
+                  "A rate proportional to the amount present gives exponential growth or decay"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rules extend these ideas. The derivative of a sum is the sum of the derivatives, and a constant factor stays in front. A product needs the derivative of the first times the second plus the first times the derivative of the second. For a function inside another, multiply the outer rate by the inner rate, called the chain rule."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_calculus_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f74_calculus_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Calculus problems announce themselves with words such as rate, fastest, largest, total or accumulated where the value keeps changing. If a rate is constant, ordinary multiplication is enough."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Data may come as a formula or as a table. For tables, estimate slopes from differences, and areas by the trapezium rule: multiply the width of each strip by the average of its two heights and add. Narrower strips usually improve the estimate."
+              },
+              {
+                "kind": "table",
+                "columns": ["Quantity", "Its derivative", "Its integral over time"],
+                "rows": [
+                  ["Distance", "Speed", "Rarely needed"],
+                  ["Speed", "Acceleration", "Distance"],
+                  ["Flow rate", "Change of flow", "Volume"],
+                  ["Power", "Change of power", "Energy"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The special number e, about 2.718, arises from continuous growth. The function e to the power x equals its own derivative, which explains its frequent use for decay, cooling and charging."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_calculus_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f74_calculus_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common errors include forgetting the constant of integration, applying a power rule to a product, and losing units. A derivative has units of output divided by input; an integral has output times input."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A zero derivative may mark a maximum, a minimum or merely a flat step, so check values on both sides and at the ends of the allowed range. Jumps and sharp corners have no single slope."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Slopes taken from noisy measurements magnify error badly. Integration tends to smooth random error but accumulates any steady offset. A mathematical optimum may also be impractical or unsafe, so compare it with materials, labour and margins of strength."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Formulas also have domains. A model of draining or cooling that predicts negative depth or a temperature below the surroundings has been pushed beyond the conditions it describes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f74_calculus_build",
+    "floorId": "floor_74",
+    "subjectId": "f74_calculus",
+    "shelf": "Build",
+    "title": "Building practical calculus skills from scratch",
+    "description": "Calculate rates of change and accumulated totals, and use them to find best values.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f74_calculus_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f74_calculus_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need fluency with [[Algebra]] and graphs from [[Functions and Graphs]]. Collect squared paper, a straight edge, a clock, a measuring vessel, a container with an outlet, a wheeled trolley with a gentle ramp from [[Inclined Planes and Screws]] and stiff card with scissors."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare tables with one column for each measurement and further columns for differences. Work in pairs so one person times while another reads."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Marked water jug in equal divisions",
+                  "Chalk and a tape measure",
+                  "A balance for weighing cut paper areas"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rehearse each timing method before collecting data. Human reaction adds roughly a few tenths of a second, so lengthen the experiment or lower the ramp until timing error is small compared with the intervals. Record at least three trials."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_calculus_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f74_calculus_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Measure average speed",
+                    "detail": "Mark a ramp every 20 cm. Release the trolley from rest and time it to each mark, three trials each. Compute average speed over each interval and notice that it increases."
+                  },
+                  {
+                    "title": "Find slopes",
+                    "detail": "Plot distance against time. Draw tangents at three times and calculate their slopes. Compare with the interval speeds centred on those times."
+                  },
+                  {
+                    "title": "Shrink the gap",
+                    "detail": "With y = x^2 at x = 3, compute slopes for h = 1, 0.1, 0.01 and 0.001. The results 7, 6.1, 6.01 and 6.001 approach 6. Learners then derive 2x with letters."
+                  },
+                  {
+                    "title": "Count area",
+                    "detail": "Plot the flow from the outlet in equal time intervals. Add strip areas using the trapezium rule. Compare the total with the water actually collected."
+                  },
+                  {
+                    "title": "Halve the strips",
+                    "detail": "Repeat with intervals half as wide and see how much the estimate changes. Stop refining when changes are smaller than measurement error."
+                  },
+                  {
+                    "title": "Optimise a box",
+                    "detail": "Take a 30 cm square of card, cut equal squares of side x from corners and fold. Volume is x(30 - 2x)^2. Its derivative is zero at x = 5 and x = 15. The first gives 2000 cubic centimetres; the second gives nothing. Build boxes at 3, 5 and 7 cm to confirm."
+                  },
+                  {
+                    "title": "Model decay",
+                    "detail": "Time the falling depth in the draining vessel or the cooling of warm water. Check how the rate relates to the amount remaining, and note where the simple model fits poorly."
+                  },
+                  {
+                    "title": "Apply to a real task",
+                    "detail": "Choose a fence of fixed length against a wall. With width x and total fence L, area is x(L - 2x), largest at x = L / 4. Lay it out with rope and compare other widths."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_calculus_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f74_calculus_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Differentiate your integral and confirm that you recover the original rate. Check numerical answers against a rough bound: the area under a curve lies between the smallest and largest heights times the width."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Fix"],
+                "rows": [
+                  [
+                    "Tangent slopes erratic",
+                    "Judged by eye on a small graph",
+                    "Enlarge and use symmetric differences"
+                  ],
+                  ["Area disagrees with jug", "Timing offset or spills", "Repeat and check zero"],
+                  ["Optimum outside range", "Constraint ignored", "Test the end values"],
+                  ["Units odd", "Axes mixed", "Write units beside every figure"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask learners to explain in words what each slope and area means in the experiment. A formula recited without that meaning is not yet understood."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare experimental slopes with a model. For a trolley under steady acceleration, speed against time should be close to a straight line and distance against the square of time should also be straight. Friction, bumps and a twisting wheel create departures; describe them instead of adjusting figures to fit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check the area method on a shape with a known answer. Under y = x^2 between 0 and 3 the exact integral is 9. The trapezium rule with strips one unit wide gives 9.5, and with strips half as wide gives 9.125. The error falls to about a quarter when width is halved, which learners can confirm with a further halving."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test every optimum on both sides. Compute the box volume at 4.5 and 5.5 cm and confirm that both are smaller than at 5 cm. Then ask whether the largest volume is truly the aim: a shallower tray may be easier to lift, stack and clean. State the quantity optimised and the constraints in the written answer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a one page summary for each project containing the question, variables with units, data, graph, calculation, check and decision. Another learner should reproduce the number from that page. Where they cannot, the missing step belongs in the record. Revisit the summaries when better instruments are available and note how far the earlier estimates were from the new ones."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_calculus_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f74_calculus_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Calculus underlies the analysis of [[Heat Engines]], changing currents in [[Induction]], beam bending in [[Strength and Failure]] and orbits in [[Astronomy]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It later supports [[Feedback and Control]] and continuous probability. Keep worked examples with the original data so that future engineers can test both method and measurements."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start a shared table of derivatives and integrals, each verified by a learner both by the rule and numerically. This lets engineers check formulas without relying on memory or on a single expert."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f74_probability_understand",
+    "floorId": "floor_74",
+    "subjectId": "f74_probability",
+    "shelf": "Understand",
+    "title": "How probability works",
+    "description": "Measure uncertainty and combine chances correctly when making decisions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f74_probability_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f74_probability_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Probability is a number from zero to one that expresses how likely an event is. Zero means impossible, one means certain. When outcomes are equally likely, it is the number of favourable outcomes divided by the total. A fair six-sided die shows a three with probability one sixth."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Where outcomes are not equally likely, estimate it from long-run frequency: if 18 of 200 seeds fail to sprout under stated conditions, the estimated failure probability is 0.09. The estimate becomes more stable with more trials, but past results do not force independent future trials to balance out."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The chance of an event not happening is one minus its chance. For events that cannot occur together, add probabilities. For independent events both happening, multiply. In general the chance of both A and B is the chance of A times the chance of B given that A occurred."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Independent: one result tells nothing about the other",
+                  "Conditional: probability within a narrower group",
+                  "Expected value: each outcome times its probability, added together"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Counting methods help when lists grow long. If one choice has m options and the next has n, together they have m times n. Arrangements count order, while combinations do not: five people can fill chair and clerk in 20 ways, but form a pair in only 10."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_probability_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f74_probability_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Coins, dice, numbered tokens drawn from a bag and spinners make good teaching tools. Test them before trusting them. Real records such as weather logs, germination trials and breakdown books provide frequencies."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask what the reference group is. The chance that a sick person has a cough differs greatly from the chance that a person with a cough has a particular illness."
+              },
+              {
+                "kind": "table",
+                "columns": ["Words in problem", "Operation", "Condition"],
+                "rows": [
+                  ["Either one or other", "Add", "Cannot both happen"],
+                  ["Both", "Multiply", "Independent"],
+                  ["At least one", "One minus chance of none", "Define independence"],
+                  ["Given that", "Restrict the group", "Use counts"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Randomness is a property of the process, not of how irregular a short list looks. True chance produces runs and clusters. People asked to invent random sequences usually avoid them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_probability_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f74_probability_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The gambler's mistake is believing that after several heads a tail is due. Another is multiplying chances for events with a shared cause: two pumps fed from one clogged intake do not fail independently."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rare conditions make positive test results surprising. Suppose 10 in 1000 people have a condition, a test finds 9 of them, and it wrongly flags 50 of the 990 without it. Only 9 of 59 positives, about 15 percent, truly have it. These are illustrative numbers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Probabilities from small or biased samples are uncertain. Very rare disasters cannot be estimated well from short records, so keep safety margins larger than the figures suggest. Expected value ignores that one catastrophic loss may be unacceptable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "State every probability with its time span and conditions. A one in a hundred chance of flood in any year is not a promise of a hundred quiet years; assuming independence between years, the chance of at least one in thirty years is about 26 percent."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f74_probability_build",
+    "floorId": "floor_74",
+    "subjectId": "f74_probability",
+    "shelf": "Build",
+    "title": "Building probability tools and risk tables from scratch",
+    "description": "Measure uncertainty and combine chances correctly when making decisions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f74_probability_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f74_probability_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need coins, dice or tokens, a cloth bag, tally sheets using methods from [[Tallies and Counting]], fractions from [[Fractions and Ratios]] and records kept under [[Experiment Records]]. Choose one community question, such as spare pump parts or seed germination."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree definitions before counting. Decide exactly what counts as a failure, over what period and under which conditions."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Tokens of two colours, identical to touch",
+                  "Grid paper for outcome tables",
+                  "Historical logs from workshop, farm or weather post"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set up a prediction book. Before each trial, learners write the probability they expect and the reasoning behind it. Writing first prevents hindsight from reshaping the forecast."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_probability_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f74_probability_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "List outcomes",
+                    "detail": "For two dice, draw a six by six grid. Show that there are 36 equally likely pairs and that a total of seven occurs six times, probability one sixth, while two occurs once."
+                  },
+                  {
+                    "title": "Test by trial",
+                    "detail": "Have groups each roll 100 times and tally totals. Compare each group and the pooled results with the grid. Larger totals should usually lie closer to theory."
+                  },
+                  {
+                    "title": "Draw with and without replacement",
+                    "detail": "With 3 red and 7 white tokens, find the chance of two reds: 0.3 x 0.3 = 0.09 with replacement, 3/10 x 2/9, about 0.067, without. Verify with repeated draws."
+                  },
+                  {
+                    "title": "Build a tree",
+                    "detail": "Draw branches for each stage and write probabilities on them. Branches leaving one point must total one. Multiply along paths and add the paths that satisfy the question."
+                  },
+                  {
+                    "title": "Use natural counts",
+                    "detail": "Convert a testing problem to 1000 imagined cases in a two by two table. Learners read the conditional answers straight from it."
+                  },
+                  {
+                    "title": "Estimate from records",
+                    "detail": "Count pump seal failures across months of operation. State the number of events and total exposure, and do not report more precision than the data allow."
+                  },
+                  {
+                    "title": "Calculate redundancy",
+                    "detail": "If each of two truly independent pumps is unavailable 5 percent of the time, both are unavailable 0.25 percent. Then list shared causes such as flood or fuel that break this assumption."
+                  },
+                  {
+                    "title": "Make a risk table",
+                    "detail": "For each hazard record estimated likelihood, consequence, evidence quality and action. Review it with the people affected and the council."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_probability_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f74_probability_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "All possible exclusive outcomes must sum to one. Recalculate at least one result by an independent method, such as full listing, and compare with repeated trials."
+              },
+              {
+                "kind": "table",
+                "columns": ["Warning sign", "Cause", "Correction"],
+                "rows": [
+                  ["Probability above one", "Added overlapping events", "Subtract the overlap"],
+                  ["Trials far from theory", "Biased tool or small number", "Inspect and repeat"],
+                  ["Backup fails with main", "Shared cause", "Separate supplies"],
+                  ["Alarm mostly false", "Rare condition", "Confirm with second check"],
+                  ["Estimate swings widely", "Few events", "Report a range"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "After a season, compare forecasts with what happened. Among days given a 30 percent chance of rain, rain should occur on roughly three in ten over many cases."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never use a low calculated probability to justify skipping guards, earthing, testing or evacuation. Serious hazards require protection even when rare, and the estimate may be badly wrong."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test random tools for bias. Toss a coin or roll a die many times, count each outcome and compare with the expected count. Some difference is normal. For 600 rolls each face is expected 100 times, and counts commonly vary by around ten either way; a face appearing 140 times deserves inspection and a repeat trial."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check conditional reasoning by sorting real tokens. Mark 1000 slips, or a scaled 100, according to the two by two table, mix them, then pull out only the positive results and count how many truly have the condition. Handling the counts makes clear why the group under discussion changes the answer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For the risk table, ask two groups to estimate each hazard separately before sharing views. Large disagreement shows where evidence is thin. Label every entry as measured, estimated or guessed, and set a review date. After any incident or near miss, update the counts and ask whether a barrier failed, whether failures were linked and whether the consequence had been understated."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Verify stock decisions against experience. If the plan holds two spare seals for an expected one failure per season, record how often stock runs short over several seasons. Adjust gradually, allowing for delivery delay and for the cost of being without the part, which may far exceed the cost of storing it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record the date and source beside every figure, so that old estimates are not treated as current ones after tools, crops or routines have changed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_probability_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f74_probability_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Probability supports sensible stock levels in [[Logistics]], genetic prediction in [[Heredity]] and risk reasoning in [[Radiation Protection]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It is the basis of [[Statistics]] and [[Clinical Trials]], and later helps with reliability and [[Backups and Recovery]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach households the natural count method, since a phrase such as three in a hundred is understood more reliably than an abstract decimal. Clear risk language helps people take part in decisions about floods, illness and stored food."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f74_statistics_understand",
+    "floorId": "floor_74",
+    "subjectId": "f74_statistics",
+    "shelf": "Understand",
+    "title": "How statistics works",
+    "description": "Collect, summarise and interpret data so that conclusions match the evidence.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f74_statistics_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f74_statistics_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Statistics turns many varying observations into usable knowledge. The population is the whole group of interest; a sample is the part measured. A sample represents the whole well only if its selection does not favour particular results, which random choice helps to ensure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Centre is described by the mean, the total divided by the count, or the median, the middle value in order. The median resists extreme values. Spread is shown by the range, the interquartile range containing the middle half, or the standard deviation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a sample standard deviation, subtract the mean from each value, square, add, divide by one less than the count and take the square root. The standard error of a mean, standard deviation divided by the square root of the count, shrinks as samples grow. Four times as many observations roughly halves it."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "In roughly bell shaped data about two thirds lie within one standard deviation",
+                  "About 95 percent lie within two",
+                  "Averages vary less than single values"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Variation has two broad sources. Random variation scatters results unpredictably and averages down with repetition. Systematic error pushes results in one direction, as with a misaligned scale, and no amount of repetition removes it. A study design must address both, using calibration for one and sufficient numbers for the other."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_statistics_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f74_statistics_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Data may be counts, categories, ordered ratings or measurements. Each needs suitable summaries. Averaging colour codes is meaningless. Reliable raw data have units, dates, method, observer and conditions."
+              },
+              {
+                "kind": "table",
+                "columns": ["Display", "Best for", "Watch for"],
+                "rows": [
+                  ["Tally table", "Counts", "Overlapping categories"],
+                  ["Bar chart", "Comparing groups", "Axis not from zero"],
+                  ["Histogram", "Shape of measurements", "Choice of interval width"],
+                  ["Time chart", "Drift and seasons", "Changed methods"],
+                  ["Scatter plot", "Relations", "Hidden third factor"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quartiles divide ordered data into four parts. A box drawn from the lower to the upper quartile with the median marked gives a compact comparison of several groups on one page."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_statistics_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f74_statistics_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Large samples do not cure biased selection. Asking only market visitors about travel excludes people who cannot travel. Removing inconvenient values, stopping when the answer looks pleasing or testing many ideas and reporting one all create false confidence."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An observed difference may arise by chance. A confidence interval gives a range produced by a method that captures the true value in a stated proportion of repeated studies; it does not guard against bias. A statistically detectable effect may be too small to matter, and an inconclusive study does not prove there is no effect."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Records about people can harm them. Collect only what is needed, protect names and obtain consent, as discussed in [[Digital Ethics]] and [[Health Records]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Percentages need their base. A rise from 2 to 4 cases is a doubling, yet only two extra cases. Report counts alongside ratios, and say how many were examined."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparisons over time can be confounded by season, new staff or changed definitions. Keeping an untouched comparison group over the same period is one of the strongest protections."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f74_statistics_build",
+    "floorId": "floor_74",
+    "subjectId": "f74_statistics",
+    "shelf": "Build",
+    "title": "Building a community data study from scratch",
+    "description": "Collect, summarise and interpret data so that conclusions match the evidence.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f74_statistics_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f74_statistics_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Pick one decision, such as whether a new seed store reduces losses. You need counting and recording skills from [[Recording Observations]], graphs from [[Functions and Graphs]], chance from [[Probability]], measuring tools and permission from those whose goods or lives are studied."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write a one-page plan before collecting anything. State question, population, measurement, sample size, comparison and what result would change your decision."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Numbered record forms",
+                  "A bag of numbered tokens for random selection",
+                  "Locked storage for personal details"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Explain the study to participants in plain words, including what will be recorded, who may see it and how to withdraw. Where the work involves health or children, seek review by trusted people who are not running it, and stop if it causes harm."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_statistics_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f74_statistics_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Define measures",
+                    "detail": "For grain loss, specify dry weight of damaged and sound grain from a fixed sample, for example 500 g, and who sorts it. Practise until two sorters agree closely."
+                  },
+                  {
+                    "title": "Choose units at random",
+                    "detail": "Number all stores or sacks and draw tokens. Where conditions differ, such as wet and dry sites, sample within each group."
+                  },
+                  {
+                    "title": "Make fair comparisons",
+                    "detail": "Assign old and new methods by lot to similar stores, ideally in pairs. Keep crop, filling date and inspection the same."
+                  },
+                  {
+                    "title": "Pilot",
+                    "detail": "Try forms on three units. Fix unclear wording and impractical steps, and do not mix pilot data into the final result if the method changed."
+                  },
+                  {
+                    "title": "Collect and preserve",
+                    "detail": "Record raw values at once in ink. Correct errors with a single line, initials and reason. Copy the sheets for a second location."
+                  },
+                  {
+                    "title": "Summarise",
+                    "detail": "For each group calculate count, median, mean and standard deviation. For values 4, 6, 7, 7 and 11 percent, the mean is 7, the median 7 and the sample standard deviation about 2.5."
+                  },
+                  {
+                    "title": "Draw graphs",
+                    "detail": "Plot every point for small samples, with groups side by side on the same scale. Mark paired units with joining lines."
+                  },
+                  {
+                    "title": "Report honestly",
+                    "detail": "State the difference, its uncertainty, missing data, deviations from plan and practical meaning. Recommend further work if the result is unclear."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_statistics_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f74_statistics_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Have a second person recompute totals and reenter a tenth of records. Investigate impossible values at their source. See whether one extreme observation changes the conclusion, and report both analyses if so."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Response"],
+                "rows": [
+                  ["Groups differ at start", "Chance or poor assignment", "Pair or repeat"],
+                  ["Many missing records", "Burdensome method", "Simplify and report loss"],
+                  ["Observers disagree", "Vague definition", "Retrain with examples"],
+                  [
+                    "Trend appears after tool change",
+                    "Calibration shift",
+                    "Compare old and new tools"
+                  ],
+                  ["Result fails to repeat", "Chance or local condition", "Study the difference"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a regular process, plot measurements in time order with the usual centre and limits about three standard deviations either side, based on stable past data. Investigate points outside them or long runs on one side."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check the measuring tool before, during and after the study with the same reference weights or lengths. Where possible, let the person scoring samples remain unaware of which treatment each received, using coded labels held by someone else. This reduces unconscious favouring of the hoped-for answer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimate uncertainty for the main difference. With paired stores, compute the difference within each pair, then its mean and standard error. A rough 95 percent range for moderately large samples is the mean plus and minus two standard errors; with fewer than about twenty pairs the multiplier should be larger, so treat narrow conclusions from tiny studies with caution."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hand the raw sheets and the written plan to someone outside the team. Ask them to reproduce the summaries and to name another explanation for the result. Possible answers include location, timing, observer, losses from the sample and chance. Address each openly in the report."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Present findings to those affected using a graph of all the points and a short statement in natural terms, such as grams lost per kilogram stored. Record the decision taken, its cost and a date for checking whether the expected benefit appeared in ordinary practice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan a repeat before treating the finding as settled. Use different stores, a different observer and if possible another season, keeping the definitions unchanged. Agreement strengthens confidence. Disagreement is also useful, since it may reveal a condition such as humidity, container type or handling that decides whether the method works, and that condition can become the subject of the next study."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_statistics_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f74_statistics_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Sound statistics improve [[Quality Control]], breeding in [[Plant Breeding]], disease tracking in [[Epidemics]] and fair testing of treatments in [[Clinical Trials]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A culture of publishing methods and raw tables lets others check claims, strengthening [[Libraries and Archives]] and public decisions made under [[Councils and Voting]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A standing record of studies prevents the community from repeating failed trials and shows which questions remain open. Index each report by subject, place and season, including those that found no clear difference."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

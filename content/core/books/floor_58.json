@@ -1,0 +1,1539 @@
+[
+  {
+    "id": "f58_boilers_understand",
+    "floorId": "floor_58",
+    "subjectId": "f58_boilers",
+    "shelf": "Understand",
+    "title": "How boilers work",
+    "description": "Raising steam in a strong, well-fed vessel heated by a controlled fire.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f58_boilers_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f58_boilers_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A boiler passes heat from a fire through metal into water. At normal air pressure water boils near 100 degrees C. In a closed vessel the pressure rises and so does the boiling temperature, reaching roughly 120 degrees C at 1 bar above the atmosphere and about 144 degrees C at 3 bar above it. Turning water into steam absorbs far more heat than warming it, as [[Heat and Temperature]] explains."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The hot water itself is the main danger. If the shell tears, pressure falls suddenly and part of the superheated water flashes into a huge volume of steam, throwing metal and masonry long distances. The stored energy grows with water volume and pressure, and the force on a wall grows with pressure times diameter. Small diameters and low pressures are therefore far safer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Steam output depends on grate area, draught, heating surface and cleanliness. Fire tube boilers send hot gas through tubes surrounded by water; they are simple but hold much water. Water tube boilers hold water in small tubes in the hot gas; they hold less but need clean water and skilled construction."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boilers_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f58_boilers_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Pressure parts need ductile low-carbon steel or good wrought iron, which stretch and give warning before breaking. [[Carbon and Steel]] and [[Quality Testing]] show how to judge them. A sample strip should bend double cold without cracking."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Never use cast iron, salvaged gas bottles, drums, pipes of unknown history or brazed copper vessels as improvised boilers.",
+                  "Plate: uniform thickness, no layered splits at cut edges, no deep pits; a hammer tap should ring clearly.",
+                  "Rivets: soft ductile iron or steel, from [[Nails and Rivets]], driven hot in drilled holes.",
+                  "Tubes: seamless where possible, from one known batch.",
+                  "Furnace lining: fired refractory brick from [[Bricks and Tiles]] with clay mortar.",
+                  "Water: clear and soft. Hard water that leaves white crust when boiled away will scale the heating surfaces."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fuel may be dry wood or charcoal from [[Charcoal Making]]; coal is treated in [[Coal]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boilers_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f58_boilers_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The classic causes of failure are low water exposing hot metal, which softens it; safety valves stuck, tied down or overloaded; corrosion and cracking hidden under brickwork or scale; and pressure raised beyond the design to get more work. Pumping cold water onto red-hot dry plates can burst the boiler."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Home calculation cannot account for hidden flaws. Thickness formulas rely on known material strength and joint efficiency, with a large safety factor, commonly four or more over breaking stress. If you cannot test materials and inspect joints, do not build a pressure boiler. Water power from [[Waterwheels]] remains the better choice until you can."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f58_boilers_build",
+    "floorId": "floor_58",
+    "subjectId": "f58_boilers",
+    "shelf": "Build",
+    "title": "Building a boiler plant from scratch",
+    "description": "Raising steam in a strong, well-fed vessel heated by a controlled fire.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f58_boilers_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f58_boilers_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Tested iron or steel plate from [[Iron Ores]] through [[Steel and Foundry Work]] knowledge (floors 35 and 36).",
+                  "Riveting, sheet bending and soldering knowledge from floor 38.",
+                  "Drilling, threads and machine tools (floors 37 and 39).",
+                  "Load calculation from [[Loads and Stresses]] (floor 42) and [[Pressure and Flow]] (floor 41).",
+                  "Furnace brickwork and chimneys from [[Stoves and Chimneys]] (floor 19).",
+                  "Signed drawings from [[Technical Drawing]] (floor 57).",
+                  "The full rules in [[Boiler Safety]], which you must read before cutting any metal."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Appoint a designer, an independent inspector and a trained operator; one person should not hold all three roles. Choose a very low working pressure, such as 1 to 2 bar, for a first plant."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A boiler explosion kills people nearby and in neighbouring rooms. Do not fire any pressure vessel that has not passed an independent design check, a water pressure test and a safety valve test. If no experienced person can inspect it, build an open, unsealed water heater only."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boilers_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f58_boilers_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Define the duty",
+                    "detail": "Estimate engine power and steam use, and choose the smallest boiler that meets it. Note working pressure, water volume, fuel and where people will stand."
+                  },
+                  {
+                    "title": "Design with margin",
+                    "detail": "A small vertical or horizontal cylinder is easiest to analyse. Wall stress is pressure times radius divided by thickness. Reduce allowable strength for riveted joints, add corrosion allowance and have the inspector recalculate separately."
+                  },
+                  {
+                    "title": "Site the boiler house",
+                    "detail": "Build it apart from dwellings and the main workshop, with a light roof, two doors opening outward, good ventilation and no sleeping inside."
+                  },
+                  {
+                    "title": "Prepare plate",
+                    "detail": "Roll cold and evenly, avoid sharp hammer bends, drill rather than punch holes, and remove burrs. Mark each plate with its batch."
+                  },
+                  {
+                    "title": "Rivet and caulk",
+                    "detail": "Use two rows on lengthwise seams, which carry twice the stress of circular ones. Draw plates tight, drive rivets at bright red heat to a full head, and close seam edges with a blunt tool."
+                  },
+                  {
+                    "title": "Fit mountings",
+                    "detail": "Provide two safety valves, two independent means of reading water level, a pressure gauge, two independent feed methods with non-return valves, a drain cock at the lowest point, inspection openings and a fusible plug above the furnace."
+                  },
+                  {
+                    "title": "Pressure test with water",
+                    "detail": "Fill completely, bleeding out all air. Raise pressure slowly by hand pump to about one and a half times working pressure and hold for 30 minutes while all stand behind shelter between brief inspections. Any drop, bulge or weep means release, repair and retest. Never test with air or steam."
+                  },
+                  {
+                    "title": "Set in brick",
+                    "detail": "Support on saddles that allow expansion, keep joints and drain accessible, and make sure flames reach only surfaces covered by water."
+                  },
+                  {
+                    "title": "First firing",
+                    "detail": "Fill to mid-gauge, open a vent, light a small fire and warm over several hours. Close the vent after steady steam appears and watch every joint."
+                  },
+                  {
+                    "title": "Prove the safety valves",
+                    "detail": "With the inspector present, raise pressure gradually and confirm each valve lifts at its set point and that pressure stops rising with a full fire."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boilers_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f58_boilers_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Compare pressure gauge readings against a master reference, such as a column of known height or a weighted piston, before use. Record feed water used and fuel burned per hour; sudden changes mean leaks, scale or poor combustion."
+              },
+              {
+                "kind": "table",
+                "columns": ["Sign", "Meaning", "Action", "—"],
+                "rows": [
+                  [
+                    "Water level falling despite feeding",
+                    "Leak or failed feed pump",
+                    "Damp fire, use second feed, never refill if level is lost",
+                    ""
+                  ],
+                  [
+                    "White crust inside",
+                    "Scale from hard water",
+                    "Cool fully, descale, treat water",
+                    ""
+                  ],
+                  ["Weeping seam", "Loose caulking or crack", "Shut down; inspector decides", ""],
+                  [
+                    "Black smoke",
+                    "Too little air or wet fuel",
+                    "Open damper, fire thinner layers",
+                    ""
+                  ],
+                  ["Poor steaming", "Soot, scale or weak draught", "Clean flues; check chimney", ""]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A boiler that passes once is not safe for life. Enter every test, repair and abnormal event in its own bound book."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boilers_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f58_boilers_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable steam drives [[Steam Engines]], heats vats for [[Textile Mills]] and sterilising chambers for [[Sterilisation]], and later powers [[Locomotives]], [[Steel Ships]] and the turbines that turn [[Alternators]]. The disciplines of tested material, independent inspection and written limits apply to every later pressure system, including [[Process Design]] in chemical works."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f58_boiler_safety_understand",
+    "floorId": "floor_58",
+    "subjectId": "f58_boiler_safety",
+    "shelf": "Understand",
+    "title": "How boiler safety works",
+    "description": "The rules, instruments, inspections and emergency actions that prevent boiler disasters.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f58_boiler_safety_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f58_boiler_safety_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Safety rests on layers so that one failure does not become a disaster: sound design, tested construction, working protective devices, a trained attentive operator, periodic inspection and a culture where anyone may order a shutdown. Never remove one layer because another seems reliable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Four things must always be true: water covers every heated surface, pressure stays below the limit, metal remains sound and the furnace burns under control. Low water is especially treacherous because the pressure gauge may read normal while an exposed plate overheats and weakens. A safety valve protects against excess pressure but not against low water or thinned metal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hazards also include scalding steam, burns from lagging and pipes, furnace flashback when doors are opened, poisonous carbon monoxide, and being enclosed in a drum or flue. [[Fire Safety]], [[Kiln Safety]] and [[Worker Safety]] share the same principles."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boiler_safety_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f58_boiler_safety_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Device", "Purpose", "Sign it is healthy", "—"],
+                "rows": [
+                  [
+                    "Safety valve",
+                    "Releases excess pressure",
+                    "Lifts at set mark, reseats cleanly",
+                    ""
+                  ],
+                  [
+                    "Gauge glass",
+                    "Shows water level",
+                    "Level bobs gently and returns after draining",
+                    ""
+                  ],
+                  ["Try cocks", "Second level check", "Low cock gives water, high cock steam", ""],
+                  ["Pressure gauge", "Shows pressure", "Rests at zero cold, red line marked", ""],
+                  [
+                    "Fusible plug",
+                    "Melts if furnace crown runs dry",
+                    "Clean on both faces, renewed on schedule",
+                    ""
+                  ],
+                  ["Feed check valve", "Stops water running back", "Pipe beyond it stays cool", ""]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Warning signs of damage include rust streaks, white salt trails at joints, damp brickwork, bulges, new ticking or hissing, and flame that turns suddenly dull from water leaking into the furnace."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boiler_safety_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f58_boiler_safety_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The worst mistake is defeating a protective device: wedging or adding weight to a valve, plugging a leaking fusible plug with a solid bolt, or ignoring a blocked gauge glass. Others are leaving a fired boiler unattended, relying on memory at shift change, and restarting after an unexplained fault."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspection has limits. Cracks around rivet holes and corrosion beneath fittings can hide from the eye, and hammer testing depends on skill. An old boiler of unknown history should be treated as unsafe and permanently opened up so that no one can pressurise it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f58_boiler_safety_build",
+    "floorId": "floor_58",
+    "subjectId": "f58_boiler_safety",
+    "shelf": "Build",
+    "title": "Building a boiler safety system from scratch",
+    "description": "The rules, instruments, inspections and emergency actions that prevent boiler disasters.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f58_boiler_safety_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f58_boiler_safety_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "A designed and tested vessel from [[Boilers]] (this floor).",
+                  "Pressure reasoning from [[Pressure and Flow]] (floor 41).",
+                  "Burn and trauma first aid from [[Wound Care]] (floor 10) and nursing from floor 54.",
+                  "Printed forms and notices from floor 57.",
+                  "Reliable timekeeping (floor 28).",
+                  "Rules with legal force from [[Law and Governance]] (floor 31)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree in advance that an operator who shuts down in doubt will never be punished."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boiler_safety_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f58_boiler_safety_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Write operating limits",
+                    "detail": "Paint on the boiler house wall the maximum pressure, lowest safe water level, test dates and names of authorised operators. Mark the gauge with a red line and the glass with a fixed low mark."
+                  },
+                  {
+                    "title": "Train operators",
+                    "detail": "Require several months beside an experienced person, then a spoken and practical test on starting, feeding, firing, blowdown, shutdown and every emergency."
+                  },
+                  {
+                    "title": "Start of shift",
+                    "detail": "Before touching the fire, read the log, drain and refill the gauge glass, try both cocks, confirm both feed methods and check the pressure gauge. Hand over face to face."
+                  },
+                  {
+                    "title": "Routine watch",
+                    "detail": "Record water level and pressure at least every 30 minutes. Keep level near the middle by small frequent feeding. Never let anyone distract the operator during firing."
+                  },
+                  {
+                    "title": "Test safety valves",
+                    "detail": "Ease each valve gently by its lever at the start of the day when under pressure, standing clear of the outlet, and confirm it reseats. Full set-point tests are made by the inspector at set intervals."
+                  },
+                  {
+                    "title": "Blow down",
+                    "detail": "Open the drain valve briefly, as water treatment requires, to remove sludge, watching the glass the whole time and discharging into a guarded pit where no one can be scalded."
+                  },
+                  {
+                    "title": "Low water action",
+                    "detail": "If water is out of sight and cannot be confirmed by the lower cock, stop the draught, smother the fire with damp ash or earth if this can be done without leaning into the furnace, do not add water, do not touch the safety valves or other valves suddenly, evacuate and allow to cool completely."
+                  },
+                  {
+                    "title": "Overpressure action",
+                    "detail": "Close dampers, stop firing, keep feeding only if water level is confirmed normal, draw steam by running the engine if safe, and leave if pressure still climbs."
+                  },
+                  {
+                    "title": "Annual inspection",
+                    "detail": "Cool and drain, ventilate, remove scale and soot, examine and hammer test every surface, measure suspect thickness, renew the fusible plug, then repeat the water pressure test. Reduce the pressure limit or condemn the boiler as findings require."
+                  },
+                  {
+                    "title": "Rehearse",
+                    "detail": "Practise evacuation and each emergency action cold, at least every few months."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never enter a boiler or flue unless the fire is out and cold, steam and feed valves from any other boiler are closed and locked, air has been moved through for hours, and a watcher stays outside with a way to call help. Foul air can kill without smell."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "For a scald or burn, cool with clean running water for about 20 minutes, remove rings and loose clothing, cover with a clean cloth and get skilled care for large, deep, facial or airway burns."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boiler_safety_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f58_boiler_safety_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Audit the log without warning. Gaps, identical copied readings or unsigned handovers show that the system exists only on paper. Ask an operator to explain the low water action without looking."
+              },
+              {
+                "kind": "table",
+                "columns": ["Finding", "Risk", "Remedy", "—"],
+                "rows": [
+                  ["Valve weeps or sticks", "May fail to lift", "Shut down and reface; retest", ""],
+                  ["Gauge glass level motionless", "Blocked passage", "Clear or shut down", ""],
+                  ["Feed pump rarely tried", "Fails when needed", "Alternate pumps daily", ""],
+                  ["Operators work double shifts", "Lapses of attention", "Train relief staff", ""],
+                  ["Repairs undocumented", "Unsafe patches", "Require signed record and retest", ""]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "After any incident or near miss, gather the facts without blame, change the design or routine and print the lesson for other plants."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boiler_safety_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f58_boiler_safety_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A trusted inspection system lets [[Steam Engines]], [[Textile Mills]] and [[Locomotives]] expand without repeated disasters. The method of independent inspection, logged tests and layered protection becomes the model for [[Quality Control]], [[Electrical Safety]], [[Reactor Principles]] and other hazardous work. Keep the logbooks permanently, since they show which materials and joints age badly."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f58_steam_engines_understand",
+    "floorId": "floor_58",
+    "subjectId": "f58_steam_engines",
+    "shelf": "Understand",
+    "title": "How steam engines work",
+    "description": "Turning steam pressure into rotating work with cylinders, pistons, valves and condensers.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f58_steam_engines_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f58_steam_engines_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An engine admits steam to one side of a piston in a closed cylinder. Pressure pushes the piston, valves then release the used steam and admit fresh steam to the other side. A rod and crank turn this to and fro motion into rotation, and a heavy flywheel carries the crank past the dead points where the push has no turning effect."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work per stroke is average effective pressure times piston area times stroke length. A 15 cm piston has an area near 0.018 square metres, so 1 bar of average pressure gives about 1.8 kilonewtons; over a 25 cm stroke that is near 440 joules, and doubled for push on both sides. At two revolutions a second this is under 2 kilowatts, before friction and leaks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cutting off admission early lets the trapped steam expand and do more work per kilogram. A condenser cools exhaust back to water, lowering back pressure and recovering clean feed water. Efficiency of small engines is low, often only a few percent, for reasons explored in [[Heat Engines]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_steam_engines_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f58_steam_engines_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Cylinder: close-grained cast iron from [[Cast Iron]], free of blow holes, bored round and parallel.",
+                  "Piston and rings: cast iron rings spring outward to seal; packing of greased plant fibre serves early engines but wears fast.",
+                  "Piston rod and crankshaft: forged wrought iron or steel without seams or cracks.",
+                  "Bearings: bronze, split so wear can be taken up.",
+                  "Valve and seat: flat cast iron faces scraped together until marking dye spreads evenly.",
+                  "Flywheel: cast iron with sound spokes; tap for dull notes that suggest cracks.",
+                  "Lubricant: tallow or suitable heavy oil; thin vegetable oils break down in hot steam."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_steam_engines_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f58_steam_engines_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Frequent faults are tapered cylinder bores, valves timed late or early, water collecting in a cold cylinder and cracking the cover, loose big end bearings that knock, and flywheels driven too fast. A cracked or overspeeding wheel can burst with lethal force."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Large engines exceed early workshop capacity. Accuracy of bore and fit sets the pressure and power you can use, so improve [[Machine Tools]] first. Where a river is steady, a waterwheel may do the same job with far less fuel and risk. Cutting forests for engine fuel quickly outruns [[Replanting]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f58_steam_engines_build",
+    "floorId": "floor_58",
+    "subjectId": "f58_steam_engines",
+    "shelf": "Build",
+    "title": "Building a steam engine from scratch",
+    "description": "Turning steam pressure into rotating work with cylinders, pistons, valves and condensers.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f58_steam_engines_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f58_steam_engines_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "A tested boiler and its safety system (this floor).",
+                  "Boring and turning on [[The Lathe]] and machine tools (floors 37 and 39).",
+                  "Castings from [[Sand Casting]] (floor 36).",
+                  "Forgings and heat treatment (floor 35).",
+                  "Measuring tools and flat plates from [[Flat Surfaces]] (floor 39).",
+                  "Gear, shaft and belt knowledge from [[Gears and Shafts]] (floor 40).",
+                  "Complete drawings from [[Technical Drawing]] (floor 57)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Build first a small single-cylinder engine with a bore near 8 to 10 cm for low pressure, and learn from it before scaling up."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_steam_engines_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f58_steam_engines_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw and model",
+                    "detail": "Draw cylinder, ports, valve, piston, rod, crosshead, connecting rod, crank, bearings and flywheel. Make a card or wooden model to check that nothing collides through a full turn."
+                  },
+                  {
+                    "title": "Cast and age",
+                    "detail": "Make patterns with shrinkage allowance of roughly 1 percent for iron. Cast, fettle and reject porous castings. Rough machine first, then finish after the metal has rested."
+                  },
+                  {
+                    "title": "Bore the cylinder",
+                    "detail": "Fix the casting rigidly and pass a stiff boring bar through in light cuts. Gauge at both ends and middle in two directions, aiming within a few hundredths of a millimetre."
+                  },
+                  {
+                    "title": "Fit piston and rings",
+                    "detail": "Turn the piston slightly under bore size, cut ring grooves, and fit rings with a small end gap to allow for heat. The piston should slide by hand with light oil and no rocking."
+                  },
+                  {
+                    "title": "Scrape valve faces",
+                    "detail": "Rub the slide valve on its port face with marking colour, scraping high spots until contact is spread over the whole surface."
+                  },
+                  {
+                    "title": "Build the frame",
+                    "detail": "Bolt cylinder and bearings to one rigid bedplate on a masonry foundation. Align the cylinder axis square to the crankshaft with a stretched wire or straight edge."
+                  },
+                  {
+                    "title": "Join the motion",
+                    "detail": "Fit piston rod with a packed gland, crosshead in guides, connecting rod and crank. Turn the flywheel by hand through many revolutions to find tight spots."
+                  },
+                  {
+                    "title": "Set the valve",
+                    "detail": "Place the eccentric ahead of the crank by 90 degrees plus a small advance, adjusted so each port begins to open just before the piston starts that stroke, with equal opening both ends."
+                  },
+                  {
+                    "title": "Add governor and stop valve",
+                    "detail": "Fit a spinning weight governor linked to a throttle, tested by hand, and a main stop valve within reach."
+                  },
+                  {
+                    "title": "Warm and run",
+                    "detail": "Open drain cocks, admit a little steam to warm the cylinder for several minutes, turn the flywheel to a starting position with a bar kept clear of the spokes, then open gently. Close drains when dry steam appears."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Moving cranks, belts, governors and flywheels crush and kill. Fence them completely, never wipe or oil a part within reach of motion, and never stand in line with the flywheel during early runs. An engine without a working governor and reachable stop valve must not be run."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Pipes, covers and exhaust cause deep burns. Lag them with a safe non-flaking insulation such as clay and plant fibre held by wooden slats, and keep fibre away from furnace heat. Do not use fibrous mineral insulation of unknown type, since some are asbestos."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_steam_engines_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f58_steam_engines_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run unloaded for an hour, then load gradually with a wooden friction brake on a wheel, cooled and guarded. Multiply the pull at a measured radius by the angle turned per second to find useful power."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy", "—"],
+                "rows": [
+                  [
+                    "Knock once per half turn",
+                    "Loose bearing or water",
+                    "Open drains; adjust bearing",
+                    ""
+                  ],
+                  [
+                    "Steam blows from exhaust constantly",
+                    "Leaking rings or valve",
+                    "Rescrape or refit",
+                    ""
+                  ],
+                  ["Uneven beats", "Valve timing unequal", "Adjust rod length and advance", ""],
+                  ["Speed surges", "Sticky governor", "Clean, balance and damp linkage", ""],
+                  ["Hot bearing", "Tight, dry or misaligned", "Stop, cool naturally, correct", ""]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record power against fuel burned. Better lagging, earlier cutoff and tight fits should show measurable savings."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_steam_engines_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f58_steam_engines_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Engines drive [[Textile Mills]] and machine shops, pump mines and water works, and move [[Locomotives]] and [[Steel Ships]]. Their performance raises the questions answered by [[Laws of Thermodynamics]], and later they turn [[Dynamos]] for electricity. Keep patterns, gauges and drawings together so that a second engine costs far less than the first."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f58_mechanisms_understand",
+    "floorId": "floor_58",
+    "subjectId": "f58_mechanisms",
+    "shelf": "Understand",
+    "title": "How mechanisms work",
+    "description": "Using linkages, cams, gears, ratchets and belts to shape motion for a task.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f58_mechanisms_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f58_mechanisms_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A mechanism is a set of connected parts in which moving one forces the others to move in a defined way. The main kinds of motion are rotation, straight sliding, swinging and intermittent steps, and design consists of converting one into another. A joint that allows only turning is a pivot; one that allows only sliding is a guide."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Force and speed trade against each other. A gear pair with 20 teeth driving 60 turns the output at one third speed with about three times the torque, less friction losses. [[Levers and Pulleys]] and [[Gears and Shafts]] give the basics."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simple building blocks include the slider crank, the four-bar linkage, the cam and follower, the ratchet and pawl, the escapement, the screw, belt drives and clutches. In a four-bar linkage the shortest bar can turn fully when the sum of the shortest and longest is no more than the sum of the other two and the shortest is next to, or is, the fixed bar in the right position; otherwise it only rocks."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_mechanisms_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f58_mechanisms_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Mechanism", "Converts", "Typical use", "—"],
+                "rows": [
+                  ["Slider crank", "Rotation and straight motion", "Engine, pump", ""],
+                  ["Four-bar linkage", "Swing into a shaped path", "Valve gear, treadle", ""],
+                  ["Cam and follower", "Rotation into timed lifts", "Hammers, looms", ""],
+                  ["Ratchet and pawl", "To and fro into one direction", "Hoists, feeds", ""],
+                  ["Centrifugal governor", "Speed into position", "Engine control", ""],
+                  ["Screw and nut", "Turning into slow strong push", "Presses, adjusters", ""]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use hard steel on sliding edges, bronze bushes at pivots, iron for bulky bodies and tough hardwood for slow light parts. Dissimilar rubbing materials usually seize less than two alike. Signs of wear are shiny stripes, black paste, new play and noise."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_mechanisms_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f58_mechanisms_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Over-constraining is common: two guides fixing the same motion fight each other and bind unless perfectly aligned. Others include ignoring the momentum of fast reciprocating parts, long thin links that buckle in compression, and pivots with no way to lubricate or renew them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Play adds up across many joints, so a long linkage may lose much of its input movement. Cams wear quickly under heavy loads, and every added part adds friction and a point of failure. The simplest mechanism that does the job is generally the best."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f58_mechanisms_build",
+    "floorId": "floor_58",
+    "subjectId": "f58_mechanisms",
+    "shelf": "Build",
+    "title": "Building mechanisms from scratch",
+    "description": "Using linkages, cams, gears, ratchets and belts to shape motion for a task.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f58_mechanisms_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f58_mechanisms_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Geometry and drawing instruments from [[Geometry]] (floor 29) and [[Technical Drawing]] (floor 57).",
+                  "Ideas of motion and force from [[Motion]] and [[Forces]] (floor 44).",
+                  "Lathe, drills and files from floor 37.",
+                  "Fasteners and springs from [[Springs]] (floor 38).",
+                  "Gauges and interchangeable pins from floor 39.",
+                  "Card, thin wood, pins and string for models."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "State the requirement in writing: input motion, output path, force, speed, space and life."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_mechanisms_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f58_mechanisms_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Sketch the motion",
+                    "detail": "Draw the starting, middle and end positions of the output. Mark fixed points that the machine frame can offer."
+                  },
+                  {
+                    "title": "Choose a family",
+                    "detail": "Select the fewest parts that give the motion, comparing at least three ideas."
+                  },
+                  {
+                    "title": "Draw positions",
+                    "detail": "For a linkage, plot the input at every 30 degrees using compasses and trace the output point. Check that angles between connected links stay roughly between 40 and 140 degrees so force passes well."
+                  },
+                  {
+                    "title": "Model",
+                    "detail": "Cut links from card or lath, join with pins on a board, and move through the whole cycle. Note jams, collisions and points where motion could go either way."
+                  },
+                  {
+                    "title": "Lay out a cam",
+                    "detail": "Divide a circle into equal angles, mark the required follower rise at each from a base circle, join smoothly and avoid sudden steps. A roller follower reduces wear."
+                  },
+                  {
+                    "title": "Size the parts",
+                    "detail": "Estimate peak force including shock and apply a generous safety factor, at least four for parts whose breakage could injure."
+                  },
+                  {
+                    "title": "Make jigs",
+                    "detail": "Drill both ends of matching links in one fixture so centre distances agree."
+                  },
+                  {
+                    "title": "Assemble with adjustment",
+                    "detail": "Provide slotted or threaded length adjusters, locking nuts, washers, oil holes and guards."
+                  },
+                  {
+                    "title": "Run in slowly",
+                    "detail": "Turn by hand for many cycles, then run unloaded at low speed. Feel for heat only after stopping and clean away early wear debris."
+                  },
+                  {
+                    "title": "Balance and document",
+                    "detail": "Add counterweights opposite heavy cranks, adjusting by trial until shaking falls, and record final dimensions."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Linkages, gears and cams form pinch points that sever fingers even when turned by hand. Guard them, remove drive power and block stored weights or springs before reaching in."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A compressed or stretched spring can fly out. Contain it with a rod or cage and release load gradually."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_mechanisms_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f58_mechanisms_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mark the output position on a scale for each input angle and compare with the drawing. Rock the input back and forth and measure lost movement."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Cause", "Remedy", "—"],
+                "rows": [
+                  [
+                    "Binds at one angle",
+                    "Over-constraint or links collide",
+                    "Add joint freedom; reshape link",
+                    ""
+                  ],
+                  [
+                    "Output reverses unpredictably",
+                    "Passes a dead point",
+                    "Add flywheel or offset second linkage",
+                    ""
+                  ],
+                  ["Excess play", "Loose pins summing", "Bush and refit joints", ""],
+                  [
+                    "Cam follower jumps",
+                    "Speed too high or weak spring",
+                    "Soften profile; adjust spring",
+                    ""
+                  ],
+                  [
+                    "Frame shakes",
+                    "Unbalanced mass or soft mounting",
+                    "Counterweight; stiffen and bolt down",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count cycles or hours to the first adjustment and use that to set maintenance intervals."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_mechanisms_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f58_mechanisms_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mechanism design creates the looms of [[Textile Mills]], valve gear for [[Locomotives]], signals and points in [[Track and Signals]] and improved [[Printing Presses]]. The governor is an early example of [[Feedback and Control]], and linkages and drives return in [[Actuators]] and [[Robotics]]. Keep a labelled shelf of models as a design library for apprentices."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f58_mechanisms_foundations",
+    "floorId": "floor_58",
+    "subjectId": "f58_mechanisms",
+    "shelf": "Foundations",
+    "title": "Mechanisms: Foundations",
+    "description": "The simple machines that make up most mechanisms, and how gears and linkages transfer motion and force.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f58_mechanisms_foundations_c1",
+        "title": "Levers, Wheels and Gears",
+        "pages": [
+          {
+            "id": "f58_mechanisms_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A mechanism is a combination of parts that transmits motion and force in a controlled way. Most mechanisms are built from a small set of simple machines.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Lever: a rigid bar turning about a pivot.",
+                  "Pulley: a wheel with a rope or belt that changes the direction of a pull.",
+                  "Wheel and axle: a larger wheel turning a smaller axle, or the reverse.",
+                  "Inclined plane: a slope that reduces the force needed to raise a load.",
+                  "Wedge and screw: adaptations of the inclined plane."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Gears, belts and linkages create pinch points where fingers and clothing can be trapped. Keep hands clear of moving parts and do not test a mechanism by reaching into it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_mechanisms_foundations_c2",
+        "title": "Motion Transfer",
+        "pages": [
+          {
+            "id": "f58_mechanisms_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The gear ratio compares the number of teeth on a driving gear with the number on a driven gear. A ratio greater than one reduces speed and increases turning force.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The Antikythera mechanism, a geared device recovered from a Greek shipwreck, dates to roughly the second or first century BCE. It is thought to have modelled astronomical cycles, though its exact function is still studied by researchers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Friction and backlash reduce how exactly a gear train transmits motion. Good lubrication and well-cut teeth help keep these losses small.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f58_mechanisms_practice",
+    "floorId": "floor_58",
+    "subjectId": "f58_mechanisms",
+    "shelf": "Practice",
+    "title": "Mechanisms: Practice",
+    "description": "Methods for calculating gear and pulley ratios and for designing a simple four-bar linkage.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f58_mechanisms_practice_c1",
+        "title": "Calculating Ratios",
+        "pages": [
+          {
+            "id": "f58_mechanisms_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ratios let you predict how a mechanism will behave before building it. They are calculated from the sizes or tooth counts of the connected parts.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Count the teeth",
+                    "detail": "Record the number of teeth on each gear in the train."
+                  },
+                  {
+                    "title": "Divide driven by driving",
+                    "detail": "For a single pair, the ratio is driven teeth divided by driving teeth."
+                  },
+                  {
+                    "title": "Multiply stages",
+                    "detail": "For a chain of gears, multiply the ratio of each pair."
+                  },
+                  {
+                    "title": "Check direction",
+                    "detail": "Each meshing pair reverses direction, so count the stages."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pulley ratios follow the same logic using wheel diameters. Belt slip can make real output slightly lower than the calculated value.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_mechanisms_practice_c2",
+        "title": "Designing Linkages",
+        "pages": [
+          {
+            "id": "f58_mechanisms_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A four-bar linkage has four rigid links joined by pivots, and it converts rotation into a defined path for another point. Its behaviour depends on the relative lengths of the links.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Sketch the links to scale.",
+                  "Test the range of motion by hand at slow speed.",
+                  "Mark any position where the linkage locks or jams."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Springs and elastic bands store energy and can release it suddenly, causing injury. Release tension slowly and wear eye protection when testing spring-loaded parts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A design that works on paper may still need adjustment because of clearances and wear. Testing a physical model is the most reliable check.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f58_maintenance_routines_understand",
+    "floorId": "floor_58",
+    "subjectId": "f58_maintenance_routines",
+    "shelf": "Understand",
+    "title": "How maintenance works",
+    "description": "Scheduled inspection, lubrication, repair and records that keep machines safe and working.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f58_maintenance_routines_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f58_maintenance_routines_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Machines decline through wear, corrosion, fatigue, loosening, dirt and misuse. Maintenance acts before failure interrupts work or injures someone. There are three approaches: repair after breakdown, replacement or service at fixed intervals, and action based on measured condition. Cheap harmless parts can be run to failure; parts protecting life cannot."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fatigue deserves special respect. Repeated loading grows small cracks, often from sharp corners or notches, until a part breaks suddenly at ordinary load. [[Strength and Failure]] explains this later, but inspection around keyways, threads and corners starts now."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lubrication keeps surfaces apart with a film of oil or grease, carries heat away and excludes dirt. Most early bearing failures come from too little lubricant, the wrong one or contamination."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_maintenance_routines_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f58_maintenance_routines_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Oils: thin for light fast spindles, heavy for slow loaded bearings; reject oil that is gritty, sour, gummy or milky with water.",
+                  "Greases: tallow or oil thickened with soap, for open gears and places that fling thin oil.",
+                  "Clean rags, brushes, funnels with strainers and lidded cans.",
+                  "Rust protection: oil, wax, paint made with drying oil from [[Glues and Finishes]].",
+                  "Spares: pins, bolts, belts, gaskets, packing, bearing shells.",
+                  "Sensing tools: a listening rod, straight edge, feeler leaves, chalk, thermometer, hammer for ring testing."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Normal machines have a familiar sound, smell and warmth. New knocking, squealing, hot oil smell, glittering metal in oil or a dull note from a tapped wheel are early alarms."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_maintenance_routines_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f58_maintenance_routines_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "People oil what is easy to reach and miss hidden points, mix incompatible lubricants, over-tighten bearings, replace a failed part without finding why it failed and skip records. Dismantling a healthy machine too often introduces dirt and assembly errors."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No schedule predicts every failure. Intervals begin as guesses and must be corrected by experience. A worn-out machine may cost more to keep than to rebuild, and unsafe equipment must be withdrawn however badly output is needed."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f58_maintenance_routines_build",
+    "floorId": "floor_58",
+    "subjectId": "f58_maintenance_routines",
+    "shelf": "Build",
+    "title": "Building a maintenance system from scratch",
+    "description": "Scheduled inspection, lubrication, repair and records that keep machines safe and working.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f58_maintenance_routines_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f58_maintenance_routines_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Paper, record books and printed forms (floors 26 and 57).",
+                  "Calendar and clocks from [[Timekeeping]] (floor 28).",
+                  "Workshop tools and rules from [[Workshop Safety]] (floor 37).",
+                  "Oils and fats from [[Oils and Fats]] (floor 22).",
+                  "Spare parts made with [[Gauges and Jigs]] (floor 39).",
+                  "Drawings for every machine from [[Technical Drawing]] (floor 57)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Give each machine a number painted on its frame and a named person responsible."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_maintenance_routines_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f58_maintenance_routines_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "List assets",
+                    "detail": "Record each machine, location, maker, drawings, critical parts and what happens if it fails."
+                  },
+                  {
+                    "title": "Rank risk",
+                    "detail": "Mark safety-critical items such as boilers, hoists, brakes, guards and flywheels first, then items that stop production, then the rest."
+                  },
+                  {
+                    "title": "Make lubrication charts",
+                    "detail": "Draw each machine, number every oil point, state lubricant and frequency, and paint a matching coloured dot at each point."
+                  },
+                  {
+                    "title": "Set intervals",
+                    "detail": "Begin with daily checks for leaks, noise, guards and oil; weekly tightening and belts; monthly alignment and wear measurements; yearly strip inspection. Shorten or lengthen according to findings."
+                  },
+                  {
+                    "title": "Write checklists",
+                    "detail": "Each line names a part, how to test it and the acceptable limit, such as belt deflection of about 1 to 2 cm under thumb pressure on a medium span."
+                  },
+                  {
+                    "title": "Lock out",
+                    "detail": "Before work, stop the drive, remove belt or close and chain the steam or water valve, release stored pressure, block raised weights, hang a tag and keep the key with the worker. Try to start it to prove it is dead."
+                  },
+                  {
+                    "title": "Service cleanly",
+                    "detail": "Lay parts in order on a clean cloth, mark mating pieces, inspect for cracks by cleaning, oiling, wiping and dusting with chalk, which draws out oil from a crack."
+                  },
+                  {
+                    "title": "Reassemble and test",
+                    "detail": "Use new locking pins, turn by hand, remove tools, refit guards, remove tags only by their owners and run unloaded."
+                  },
+                  {
+                    "title": "Record",
+                    "detail": "Note date, hours run, findings, parts used, cause of any failure and next due date."
+                  },
+                  {
+                    "title": "Review monthly",
+                    "detail": "Count breakdowns by machine and cause and change design, training or interval."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Unexpected starting or release of stored energy during repair kills. Never rely on another person remembering that you are inside or beneath a machine; use the physical lock and tag every time."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Used oily rags can ignite by themselves; keep them in lidded metal bins and dispose of them safely. Do not wash hands or parts in volatile solvents near flame, and keep waste oil out of drains and streams."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_maintenance_routines_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f58_maintenance_routines_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A working system shows fewer unplanned stops, checklists completed on time and spares in stock when needed. Spot check by finding three listed oil points and testing whether they are actually wet and clean."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Remedy", "—"],
+                "rows": [
+                  [
+                    "Same part fails repeatedly",
+                    "Root cause unaddressed",
+                    "Examine fracture, load and alignment",
+                    ""
+                  ],
+                  [
+                    "Checks skipped in busy weeks",
+                    "Too long or no time reserved",
+                    "Trim list; schedule stop hours",
+                    ""
+                  ],
+                  ["Spares missing", "No minimum stock", "Set reorder levels", ""],
+                  [
+                    "Knowledge held by one person",
+                    "No written procedure",
+                    "Write, illustrate and train a deputy",
+                    ""
+                  ],
+                  ["Injury during repair", "Isolation ignored", "Enforce lockout and review", ""]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep failed parts labelled for teaching, since a real fatigue crack teaches more than any description."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_maintenance_routines_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f58_maintenance_routines_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Planned maintenance makes [[Factory Layout]], continuous mills and timetabled [[Railways]] possible, because production and transport depend on machines that work when expected. The same records feed [[Quality Control]], [[Motor Maintenance]] and [[Vehicle Maintenance]] and later [[Statistics]] on failure rates."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

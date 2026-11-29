@@ -1,0 +1,1830 @@
+[
+  {
+    "id": "f65_magnetism_understand",
+    "floorId": "floor_65",
+    "subjectId": "f65_magnetism",
+    "shelf": "Understand",
+    "title": "How magnetism works",
+    "description": "Find, make, test and care for permanent magnets and map the fields around them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f65_magnetism_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f65_magnetism_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Magnetism is a force that acts between certain materials and between moving electric charges. Every magnet has two ends, called the north-seeking pole and the south-seeking pole. Like poles push apart and unlike poles pull together. Cutting a magnet in two never isolates one pole; each piece has both."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The space around a magnet where the force can be felt is called the field. Iron filings sprinkled on a card over a bar magnet line up into curved paths from one pole to the other, crowded where the field is strong. By convention the field direction is the way the north end of a small compass needle points."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Iron, steel, nickel and cobalt contain tiny regions, called domains, that each behave as a small magnet. In unmagnetised metal they point in random directions and cancel. An outside field turns them into line. In soft iron they fall back into disorder when the field is removed; in hardened steel many stay aligned, giving a permanent magnet."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Soft iron: easy to magnetise, loses it quickly, ideal for electromagnet cores",
+                  "Hard steel: harder to magnetise, keeps it, ideal for compass needles and permanent magnets",
+                  "Saturation: once nearly all domains are aligned, extra field adds little"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_magnetism_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f65_magnetism_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Lodestone is a naturally magnetised form of magnetite, a heavy black iron oxide with a black streak. A good piece picks up iron filings or small tacks. Most magnetite attracts a magnet but is not itself magnetised. The ore knowledge from [[Iron Ores]] helps you search for it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Salvaged magnets are usually the best source. Look in old loudspeakers, small motors, door catches and instrument movements. Dark brittle ring magnets are usually ceramic ferrite. Small, very strong silvery magnets are often rare earth types, which are plated and break easily."
+              },
+              {
+                "kind": "paragraph",
+                "text": "To tell steel types apart, heat a test strip of tool steel to bright red, quench it in water and file it. If the file skates over it, the steel is hardened and will hold magnetism, as described in [[Heat Treatment]]. Copper, brass, aluminium, wood and glass are not noticeably attracted and make good non-magnetic fittings."
+              },
+              {
+                "kind": "table",
+                "columns": ["Material", "Attracted", "Keeps magnetism", "Typical use"],
+                "rows": [
+                  ["Soft iron", "Strongly", "Very little", "Cores and armatures"],
+                  ["Hardened carbon steel", "Strongly", "Moderately", "Needles and bar magnets"],
+                  ["Ferrite ceramic", "Itself a magnet", "Strongly", "Salvaged field magnets"],
+                  ["Copper or brass", "No", "No", "Non-magnetic frames"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_magnetism_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f65_magnetism_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Heat destroys magnetism. Above a temperature called the Curie point, about 770 degrees Celsius for iron, the domains lose order entirely, and many ceramic and rare earth magnets weaken at far lower temperatures. Hard blows, long storage with like poles together and strong opposing fields also weaken magnets."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Home-made carbon steel magnets are weak compared with modern salvaged ones, and they fade faster when short and stubby. Long thin shapes or horseshoes with an iron keeper hold their strength better. Do not expect lodestone to power a useful machine."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The earth's magnetic field does not point exactly to true north. The difference varies from place to place and slowly over years, so measure it against the sun and stars as taught in [[The Compass]]."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Strong salvaged magnets can snap together, crush fingers and shatter into sharp chips. Handle one at a time, slide them apart, wear eye protection and keep them far from children, who can be fatally injured by swallowing more than one."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f65_magnetism_build",
+    "floorId": "floor_65",
+    "subjectId": "f65_magnetism",
+    "shelf": "Build",
+    "title": "Building magnets and field tests from scratch",
+    "description": "Find, make, test and care for permanent magnets and map the fields around them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f65_magnetism_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f65_magnetism_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Gather hardened steel from [[Heat Treatment]]: strips or rods about 100 mm long and 3 to 6 mm thick. Old files, springs and knitting needles work. Collect soft iron from bloomery or wrought stock made in [[Forging]], fine iron filings from the workshop described in [[Files and Chisels]], and stiff card or glass."
+              },
+              {
+                "kind": "paragraph",
+                "text": "You need one strong salvaged magnet or a good lodestone. If you have neither, you can use a coil fed by the cells from [[Batteries and Cells]], which gives the strongest result. Cork, silk or fine cotton thread and a wooden bowl complete the kit."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Eye protection for filing and quenching",
+                  "A non-magnetic bench: wood with no iron nails near the test area",
+                  "A notebook for records as in [[Experiment Records]]"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan one afternoon for shaping and hardening and a second for magnetising and testing. Make at least three blanks of each shape, because some will crack or prove soft, and comparing them teaches more than a single success."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_magnetism_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f65_magnetism_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Shape the blanks",
+                    "detail": "Cut or grind steel to 100 mm lengths. For a compass needle use a strip 50 to 80 mm long, about 0.5 to 1 mm thick, pointed at both ends and drilled or dimpled at the balance point."
+                  },
+                  {
+                    "title": "Harden the steel",
+                    "detail": "Heat evenly to cherry red, where a magnet no longer sticks, and quench lengthwise in water. A file should skate over it. If it cracks, quench in oil next time. Temper very lightly or not at all, since harder steel keeps magnetism better but breaks more easily."
+                  },
+                  {
+                    "title": "Magnetise by stroking",
+                    "detail": "Lay the blank flat. Draw one pole of the strong magnet from the middle to one end, lift it high, return to the middle and repeat 30 times. Then do the other half with the opposite pole. Turn the blank over and repeat. Rubbing back and forth undoes the work."
+                  },
+                  {
+                    "title": "Magnetise with a coil",
+                    "detail": "For a stronger result, place the blank inside a coil of about 200 turns of insulated wire and connect it to two or three cells for only one or two seconds, using a switch. Longer connection heats the wire and drains the cells without adding strength."
+                  },
+                  {
+                    "title": "Identify the poles",
+                    "detail": "Float the magnet on a cork in a wooden bowl of water or hang it from a single thread. Let it settle for a few minutes away from iron. Mark the north-seeking end with a notch or paint."
+                  },
+                  {
+                    "title": "Mount a needle",
+                    "detail": "Rest the dimple on a sharp hardened steel or hard brass point. File a little from the heavy end until it sits level. Enclose it in a wooden or brass case with a glass cover to stop draughts."
+                  },
+                  {
+                    "title": "Map the field",
+                    "detail": "Place card over a bar magnet, sprinkle filings thinly from 20 cm height and tap gently. Sketch the pattern. Then trace lines with a small compass, marking dots at the needle tip and moving the compass along."
+                  },
+                  {
+                    "title": "Store properly",
+                    "detail": "Keep bar magnets in pairs, side by side with unlike poles adjacent and a soft iron keeper across each end. Keep them dry and lightly oiled."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Quenching can spit water and crack hard steel. Hold the work with tongs, stand to one side and wear eye protection. Never heat salvaged magnets in a fire; some coatings give off harmful fumes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_magnetism_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f65_magnetism_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A good magnet 100 mm long should lift several small nails end to end. Count how many tacks or what weight it holds and write it down. Repeat the same test monthly to see how fast it fades."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check a compass needle by pushing it aside and letting it return five times. It should settle on the same bearing within two or three degrees. If it sticks, polish the pivot and dimple; if it dips, rebalance it, remembering that the dip changes with latitude."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Barely lifts anything",
+                    "Soft steel or poor hardening",
+                    "Reharden or choose higher carbon stock"
+                  ],
+                  [
+                    "Same pole at both ends",
+                    "Stroked back and forth",
+                    "Remagnetise in one direction only"
+                  ],
+                  [
+                    "Compass gives odd bearings",
+                    "Iron or wire current nearby",
+                    "Move at least a metre away and retest"
+                  ],
+                  [
+                    "Strength fades in days",
+                    "Blank too short and thick",
+                    "Use a longer shape and a keeper"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run a comparison between your blanks. Magnetise them with the same number of strokes, then measure how far from a compass each one must be to turn the needle by 10 degrees. A greater distance means a stronger magnet. Note the steel source beside each result so that you can choose the same stock again."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the effect of treatment on a spare piece: measure it, tap it firmly twenty times with a wooden mallet while it lies east to west, and measure again. Then heat it red, cool it and confirm that the magnetism has gone. These results show users why compasses and instrument magnets must not be dropped or left beside the forge."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a compass in daily use, compare its reading against a known north line laid out from observations of the sun. Write the difference on the case with the date and place, and check it again each season."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_magnetism_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f65_magnetism_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable magnets give you compasses for [[Mapping the Area]] and field detectors for faint currents. The idea of a field leads directly to [[Electromagnetism]], where current replaces the permanent magnet, and to [[Induction]], where a changing field produces current."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Magnets and soft iron are also the working parts of meters, telephone receivers, [[Dynamos]] and [[Electric Motors]]. Keep a labelled store of tested magnets and note the source and strength of each one."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f65_magnetism_foundations",
+    "floorId": "floor_65",
+    "subjectId": "f65_magnetism",
+    "shelf": "Foundations",
+    "title": "Magnetism: Foundations",
+    "description": "An introduction to magnetic fields, magnetic materials and the link between magnetism and electric current.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f65_magnetism_foundations_c1",
+        "title": "Magnets and Their Poles",
+        "pages": [
+          {
+            "id": "f65_magnetism_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A magnet has two poles, usually called north and south, and it creates a magnetic field around itself. Like poles repel and unlike poles attract. Breaking a magnet in two does not isolate a single pole; each piece still has its own north and south.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lodestone, a naturally magnetized iron ore, was known in several ancient cultures, and it was used in early navigation. The compass needle that resulted showed that the Earth itself has a magnetic field that aligns freely suspended magnets.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Magnetic field lines run from north to south outside a magnet",
+                  "Iron, nickel and cobalt are the common magnetic metals",
+                  "Heat or a strong opposing field can weaken a magnet",
+                  "The Earth's field is weak but steady over large areas"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_magnetism_foundations_c2",
+        "title": "Current and Magnetism",
+        "pages": [
+          {
+            "id": "f65_magnetism_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In the early nineteenth century, experiments showed that an electric current in a wire deflects a nearby compass needle. This discovery revealed that electricity and magnetism are connected rather than separate subjects.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The field around a straight wire carrying current forms circles around the wire. Coiling the wire concentrates the field inside the coil, which is why coils are used to build electromagnets. Their strength can be changed simply by adjusting the current.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The discovery of current-induced deflection spread quickly among researchers, and it encouraged further experiments on the reverse effect, in which a changing field produces current."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Magnetic materials are grouped by how they respond to a field. Ferromagnetic materials such as iron become strongly magnetized and can stay magnetized after the field is removed. Other materials are only weakly affected, and some are repelled slightly by a strong field. Understanding these groups helps explain why only certain metals are used in magnets.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f65_magnetism_practice",
+    "floorId": "floor_65",
+    "subjectId": "f65_magnetism",
+    "shelf": "Practice",
+    "title": "Magnetism: Practice",
+    "description": "Practical ideas for predicting magnetic forces and induced currents in simple devices.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f65_magnetism_practice_c1",
+        "title": "Reading Field Patterns",
+        "pages": [
+          {
+            "id": "f65_magnetism_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Magnetic field lines are a drawing aid that shows direction and relative strength. The lines are closer together where the field is stronger, and they never cross. A compass placed in the field will align its needle with the local line direction.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The right-hand rule gives the direction of the field around a current-carrying wire. Pointing the thumb along the current, the fingers curl in the direction of the field. Practicing this rule with a simple diagram helps avoid sign errors later.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Mark the direction of current",
+                  "Apply the right-hand rule",
+                  "Sketch circles around the wire",
+                  "Check how the field changes with distance"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_magnetism_practice_c2",
+        "title": "Induction in Practice",
+        "pages": [
+          {
+            "id": "f65_magnetism_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Electromagnetic induction produces a voltage in a conductor when the magnetic field through a loop of wire changes. Moving a magnet into a coil or changing the current in a nearby coil can both drive this effect. The induced voltage is larger when the change is faster and the coil has more turns.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Strong magnets can pinch fingers hard, can damage pacemakers and some medical devices, and can erase magnetic storage. Keep them away from sensitive equipment and never test them on yourself."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Induction is the principle behind transformers and many generators. Engineers choose core materials and coil geometry to control losses and efficiency, and they test designs under realistic loads before use.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Magnetic field strength is often given in teslas, and the field of a laboratory magnet is much stronger than the Earth's field. Measurements are usually taken with a Hall probe or a compass for rough work. Readings near iron objects can be distorted, so the measurement setup should be kept clear of nearby metal.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f65_electromagnetism_understand",
+    "floorId": "floor_65",
+    "subjectId": "f65_electromagnetism",
+    "shelf": "Understand",
+    "title": "How electromagnetism works",
+    "description": "Use electric current to create controllable magnetic fields and mechanical movement.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f65_electromagnetism_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f65_electromagnetism_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A wire carrying current is surrounded by a circular magnetic field. A compass held near a straight wire turns when the circuit closes and swings the other way when the current is reversed. If you grip the wire with your right hand, thumb along the conventional current from positive to negative, your fingers curl in the field direction."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Winding the wire into a coil adds the fields of many turns together. The coil behaves like a bar magnet with a pole at each end. Strength rises with the current and with the number of turns; their product is called ampere-turns. One ampere through 100 turns gives about the same effect as a tenth of an ampere through 1000 turns."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A soft iron core inside the coil multiplies the field many times because its domains line up. When the current stops, most of the magnetism disappears. This switchable force is the basis of relays, bells and cranes. A current-carrying wire placed across a magnet's field also feels a sideways push, which is what turns motors and moves meter needles."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "More turns raise field strength but add resistance",
+                  "More current raises strength but heats the wire in proportion to the square of the current",
+                  "A closed iron path gives far more force than an open one"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_electromagnetism_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f65_electromagnetism_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Winding wire is copper with a thin insulating skin, made as described in [[Wire and Insulation]]. Salvaged transformers, motors and relays yield good enamelled wire. Scrape one end: bright reddish metal under a clear or brown film is copper; silvery metal may be aluminium, which is harder to join."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cores should be soft iron. Test a candidate by magnetising it with a coil, switching off and trying to pick up a tack. Soft iron drops it; steel holds on. Anneal doubtful iron by heating it to red and cooling it very slowly in ash, as taught under [[Forging]] and [[Heat Treatment]]."
+              },
+              {
+                "kind": "table",
+                "columns": ["Part", "Good material", "Poor material"],
+                "rows": [
+                  ["Core", "Annealed soft iron", "Hardened steel"],
+                  ["Coil former", "Dry wood, card, hard fibre", "Closed metal tube"],
+                  ["Wire", "Insulated copper", "Bare or cracked wire"],
+                  ["Return spring", "Springy brass or steel", "Soft copper"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_electromagnetism_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f65_electromagnetism_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The most common failure is a short between turns, where insulation is damaged and current skips part of the coil. The coil then runs hot and pulls weakly. Another is connecting a few turns of thick wire straight across a cell, which is nearly a short circuit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Force falls off very quickly with distance. A magnet that holds several kilograms in contact may barely move the same iron across a gap of 5 mm. Design mechanisms with small gaps and use levers to enlarge the movement. Iron also saturates, so doubling the current in a strong magnet may add little."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Switching off a coil with many turns produces a brief voltage far higher than the supply. It sparks at the switch, burns contacts and can give a sharp shock. [[Circuits]] and [[Electrical Safety]] explain how to treat it."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A coil wired across a battery that can deliver large currents, such as a lead acid vehicle battery, can glow, burn insulation and start a fire. Always include a fuse sized just above the expected current and a switch you can open quickly."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f65_electromagnetism_build",
+    "floorId": "floor_65",
+    "subjectId": "f65_electromagnetism",
+    "shelf": "Build",
+    "title": "Building electromagnets from scratch",
+    "description": "Use electric current to create controllable magnetic fields and mechanical movement.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f65_electromagnetism_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f65_electromagnetism_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need insulated copper wire from [[Wire and Insulation]] or salvage, about 0.3 to 0.6 mm diameter and 20 to 50 m long. You need soft iron bar 8 to 12 mm thick from [[Forging]], cells from [[Batteries and Cells]], a switch and fuse as in [[Circuits]], and meters from [[Electrical Measurement]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Woodworking tools from [[Woodworking Basics]] let you make bases and coil cheeks. A hand drill or lathe from [[The Lathe]] makes a simple winder: clamp the core in the chuck and turn slowly while guiding the wire."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Cloth or paper strip to wrap the core",
+                  "Wax or shellac to fix turns",
+                  "Small known weights for testing"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Allow a full day for the first unit. Decide before winding what the magnet must do, such as moving a light armature on a relay or holding a few kilograms, because that sets the core size, turn count and number of cells. Write the intended voltage on the drawing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_electromagnetism_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f65_electromagnetism_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare the core",
+                    "detail": "Cut a soft iron rod 80 to 100 mm long, or bend a U shape with legs 60 mm long and 30 mm apart. Anneal it after bending. File the pole faces flat and level with each other."
+                  },
+                  {
+                    "title": "Insulate the core",
+                    "detail": "Wrap two layers of paper or cloth tape around the winding area. Glue card or wooden discs at each end to keep turns in place. Check that no sharp edge can cut the wire."
+                  },
+                  {
+                    "title": "Wind the coil",
+                    "detail": "Leave a 15 cm tail. Wind 300 to 500 turns in neat layers, putting thin paper between layers. On a U core, wind half on each leg so that the two free ends become opposite poles; the winding directions look reversed when viewed end on."
+                  },
+                  {
+                    "title": "Secure and label",
+                    "detail": "Tie off the last turn with thread, leave another tail, and coat with melted wax or shellac. Write turns, wire size and measured resistance on a tag."
+                  },
+                  {
+                    "title": "Measure before powering",
+                    "detail": "Check resistance. Divide the supply voltage by it to predict current, for example 3 V across 6 ohms gives 0.5 A. If the prediction exceeds about 1 A for thin wire, add cells of lower voltage or more turns."
+                  },
+                  {
+                    "title": "Test briefly",
+                    "detail": "Connect through a switch and fuse. Close for five seconds, check with a compass which end is north, then open. Feel the coil; warm is acceptable, too hot to keep a finger on is not."
+                  },
+                  {
+                    "title": "Fit a keeper and armature",
+                    "detail": "Make a flat soft iron bar that bridges both poles. Hinge it on a wooden frame with a gap of 1 to 3 mm and a light spring to pull it back."
+                  },
+                  {
+                    "title": "Make a relay or buzzer",
+                    "detail": "Add a contact on the armature. As a relay it closes a second circuit. As a buzzer, wire the coil through a contact that opens when the armature is pulled, so it vibrates. Adjust with a screw until it sounds steadily."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Contacts that spark must never be operated near petrol vapour, hydrogen from charging batteries, grain dust or other flammable atmospheres."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_electromagnetism_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f65_electromagnetism_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Hang weights from the keeper and add them gradually over a padded tray until it drops. Record load at several currents and plot the results; the curve should rise steeply at first and then flatten as the iron saturates."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After switching off, the keeper should fall away. If it sticks, glue one layer of paper to the pole face or anneal the core again. Measure resistance after use and compare it with the tag."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Fix"],
+                "rows": [
+                  [
+                    "No pull",
+                    "Broken wire or unscraped ends",
+                    "Test continuity and scrape terminals"
+                  ],
+                  ["Weak and hot", "Shorted turns", "Rewind with paper between layers"],
+                  [
+                    "One leg cancels the other",
+                    "Legs wound to the same pole",
+                    "Swap the connections of one coil"
+                  ],
+                  [
+                    "Relay chatters",
+                    "Spring too strong or weak supply",
+                    "Loosen spring or recharge cells"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run an endurance test before putting a device into service. Operate it for the longest period it will see in use while touching the coil every few minutes with the back of a finger, and disconnect at once if it becomes uncomfortable. A coil meant to stay energised needs far less current than one pulsed for a second."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare two coils on the same core, one with few turns of thick wire and one with many turns of thin wire. Measure the current each draws and the load each holds. This shows that a line with high resistance, such as a long signal wire, works better with many turns and small current, while a short heavy circuit can use fewer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test relay action by operating it one hundred times and counting failures. Dirty contacts can be drawn clean with a strip of paper; deeply pitted ones should be filed flat or replaced. Connecting a small salvaged capacitor or a resistor across the contacts or coil reduces sparking, and its value is best found by cautious trial."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_electromagnetism_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f65_electromagnetism_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A switchable magnet lets a small current control a distant action. That is the heart of [[Telegraphy]] and of [[Exchanges]], and it later supplies relays for [[Industrial Controllers]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The sideways force on a conductor leads to meter movements and [[Electric Motors]]. The next section, [[Induction]], reverses the process and obtains electricity from changing magnetism, while [[Coils and Transformers]] refines winding practice."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f65_electromagnetism_foundations",
+    "floorId": "floor_65",
+    "subjectId": "f65_electromagnetism",
+    "shelf": "Foundations",
+    "title": "Electromagnetism: Foundations",
+    "description": "The basic link between electric current and magnetism, and how it is used in motors and coils.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f65_electromagnetism_foundations_c1",
+        "title": "Current and Field",
+        "pages": [
+          {
+            "id": "f65_electromagnetism_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An electric current flowing through a wire produces a magnetic field around it. The field forms closed circles centred on the wire.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "In 1820, Hans Christian Orsted noticed a compass needle deflect near a current-carrying wire, the first clear link between electricity and magnetism."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Winding a wire into a coil strengthens the field inside it. Adding an iron core strengthens it further, producing an electromagnet that can be switched on and off.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Coils and wires carrying current can overheat. Do not leave a current running through a coil unattended."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_electromagnetism_foundations_c2",
+        "title": "Induction",
+        "pages": [
+          {
+            "id": "f65_electromagnetism_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Electromagnetic induction produces a voltage when a conductor moves through a changing magnetic field. Michael Faraday demonstrated this principle in the 1830s.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "A stronger field gives a larger voltage.",
+                  "Faster movement gives a larger voltage.",
+                  "More turns in the coil give a larger voltage."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Generators and transformers both rely on induction. Lenz's law states that the induced current opposes the change that produced it.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Strong magnets can crush fingers and damage electronics. Keep them away from pacemakers and storage media."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f65_electromagnetism_practice",
+    "floorId": "floor_65",
+    "subjectId": "f65_electromagnetism",
+    "shelf": "Practice",
+    "title": "Electromagnetism: Practice",
+    "description": "Explores building a simple electromagnet and measuring how its strength changes with current and turns.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f65_electromagnetism_practice_c1",
+        "title": "Building an Electromagnet",
+        "pages": [
+          {
+            "id": "f65_electromagnetism_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A simple electromagnet needs an insulated wire, an iron nail or bolt as the core, and a low-voltage supply. Winding the wire evenly around the core makes the field more uniform.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Wind the coil",
+                    "detail": "Make neat layers of insulated wire around the core."
+                  },
+                  {
+                    "title": "Connect a low-voltage cell",
+                    "detail": "Use a small battery pack, not mains power."
+                  },
+                  {
+                    "title": "Test with small items",
+                    "detail": "Count paperclips held to see how strength changes."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Batteries can overheat or leak if shorted. Never connect the terminals directly with bare wire."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_electromagnetism_practice_c2",
+        "title": "Measuring the Effect",
+        "pages": [
+          {
+            "id": "f65_electromagnetism_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Field strength generally rises with the current and with the number of turns in the coil. Keeping other variables fixed makes it possible to see each effect separately.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recording results in a table helps reveal patterns. Repeating each measurement reduces the influence of small mistakes.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Vary the current with a variable resistor.",
+                  "Count the objects held at each setting.",
+                  "Plot the count against current."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Mains electricity can kill. Never build circuits from household sockets, and keep wet hands away from any powered apparatus."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f65_induction_understand",
+    "floorId": "floor_65",
+    "subjectId": "f65_induction",
+    "shelf": "Understand",
+    "title": "How induction works",
+    "description": "Produce voltage from changing magnetic fields and learn what controls its size and direction.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f65_induction_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f65_induction_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A voltage appears in a conductor when the magnetic field passing through its circuit changes. Push a magnet into a coil and a sensitive meter jumps; hold the magnet still and it returns to zero; pull the magnet out and it jumps the other way. Movement or change is essential."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The voltage grows with the number of turns, the strength of the magnet and the speed of change. Moving the magnet twice as fast roughly doubles the peak voltage. It does not matter whether the magnet moves, the coil moves, or a nearby current is switched or varied."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The induced current always flows in the direction whose own field opposes the change that caused it. This is known as Lenz's rule. It is why a generator becomes harder to turn when it supplies more current: the energy delivered electrically must be supplied mechanically, in keeping with [[Energy and Work]]."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Mutual induction: changing current in one coil induces voltage in a neighbour",
+                  "Self induction: a coil resists changes in its own current",
+                  "Eddy currents: loops induced inside solid metal that waste energy as heat"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_induction_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f65_induction_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A detector is the key instrument. A galvanometer from [[Electrical Measurement]], with a centre zero, shows direction as well as size. If you have none, lay a compass inside a flat coil of 30 turns, align the turns with the needle, and place it a metre or more from your magnet."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Copper makes the best coils because of low resistance. Thin sheets of soft iron, each coated with varnish or oxide, make laminated cores that block eddy currents. Salvaged transformer plates, usually E and I shaped, are ready made for this."
+              },
+              {
+                "kind": "paragraph",
+                "text": "You can see eddy current braking by dropping a strong magnet through a vertical copper or aluminium tube: it descends noticeably slowly. Through a plastic or bamboo tube it falls normally. This is a quick test for non-magnetic conducting metals."
+              },
+              {
+                "kind": "table",
+                "columns": ["Change made", "Effect on induced voltage"],
+                "rows": [
+                  ["Double the turns", "About double"],
+                  ["Move twice as fast", "About double peak"],
+                  ["Stronger magnet", "Higher"],
+                  ["Add iron core", "Much higher coupling"],
+                  ["Magnet held still", "Zero"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_induction_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f65_induction_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Beginners often expect a steady current from a stationary magnet. No change means no voltage. Another mistake is placing the meter so close to the magnet that the needle responds to the magnet directly. Use long twisted leads and repeat each test with the coil disconnected to be sure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Induction cannot create energy. A small hand-moved magnet yields only a few millivolts to perhaps a volt for a fraction of a second. Useful power needs continuous rotation, strong fields and well-made machines, covered on the floor that teaches [[Alternators]]."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Interrupting current in a coil with many turns on an iron core can produce hundreds of volts from a small battery. Never hold bare ends while breaking such a circuit, do not use it to shock people or animals, and discharge nothing through the body."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f65_induction_build",
+    "floorId": "floor_65",
+    "subjectId": "f65_induction",
+    "shelf": "Build",
+    "title": "Building induction demonstrations from scratch",
+    "description": "Produce voltage from changing magnetic fields and learn what controls its size and direction.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f65_induction_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f65_induction_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need two coils wound as in [[Electromagnetism]], one of about 200 turns and one of 500 or more, each on a hollow former that lets one slide inside the other. You need a strong bar magnet from [[Magnetism]], a centre zero meter, cells, a switch and a soft iron rod."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Build formers from rolled card glued in layers, about 30 and 45 mm in diameter and 80 mm long. Keep the cells and meter on a wooden bench. Review [[Electrical Safety]] before connecting anything."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Insulated leads at least 1 m long",
+                  "Thin iron wire or varnished plates for a laminated core",
+                  "A table prepared for results, following [[Scientific Method]]"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set aside two sessions, one for building the coils and detector and one for measurements. Work in pairs so that one person moves the magnet or switch while the other reads the meter, and swap roles to check that the observer is not influencing the readings."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_induction_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f65_induction_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make a sensitive detector",
+                    "detail": "Connect the meter to a single cell through a high resistance to learn which deflection corresponds to which polarity. Mark the terminals. A resistance of several thousand ohms protects a delicate movement."
+                  },
+                  {
+                    "title": "Move a magnet",
+                    "detail": "Connect the 500 turn coil to the meter. Plunge the north pole in over about half a second. Note direction and size. Withdraw it. Repeat with the south pole and record all four results."
+                  },
+                  {
+                    "title": "Vary the speed",
+                    "detail": "Move slowly over three seconds, then quickly. Take at least five readings for each speed and average them. The quick movement should give a clearly larger swing with a shorter duration."
+                  },
+                  {
+                    "title": "Couple two coils",
+                    "detail": "Slide the 200 turn primary inside the secondary. Connect the primary to two cells through a switch. Watch the meter at the instant of closing, while closed and on opening. Expect a kick, nothing, then an opposite kick."
+                  },
+                  {
+                    "title": "Add iron",
+                    "detail": "Insert a bundle of short iron wires, each varnished, into the primary. Repeat the switching test. The deflection should increase several times. Protect the meter by adding resistance if it hits the stop."
+                  },
+                  {
+                    "title": "Vary the primary current",
+                    "detail": "Place a variable resistance, such as a sliding contact on a length of iron wire on a wooden board, in the primary circuit. Slide it smoothly and observe a voltage only while the current is changing."
+                  },
+                  {
+                    "title": "Show eddy currents",
+                    "detail": "Swing a copper plate like a pendulum between the poles of a strong magnet and count swings. Then cut slots in the plate and repeat. The slotted plate should swing longer."
+                  },
+                  {
+                    "title": "Record and explain",
+                    "detail": "Write each observation, then state the rule that links them. Have a student repeat the tests from your notes to check the notes are complete."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "The resistance wire used as a variable resistor can become hot enough to burn skin or scorch wood. Mount it on stone, tile or with air gaps, and disconnect it between trials."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_induction_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f65_induction_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reversing either the magnet pole or the direction of motion must reverse the deflection. Reversing both must restore it. If it does not, the needle is probably responding to stray magnetism; move the meter farther off."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interchange the coils so the larger one is the primary and compare. The secondary with more turns gives the larger voltage kick, though it can supply less current."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Fix"],
+                "rows": [
+                  [
+                    "No deflection",
+                    "Open circuit or insensitive meter",
+                    "Check joints and add turns"
+                  ],
+                  ["Deflection with coil disconnected", "Magnet affects meter", "Lengthen leads"],
+                  [
+                    "Needle sluggish",
+                    "Pivot friction or heavy needle",
+                    "Clean pivot or rebuild movement"
+                  ],
+                  ["Results vary widely", "Uneven hand speed", "Use a pendulum to carry the magnet"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Turn the results into a table with columns for turns, magnet, speed, core and deflection. Change only one quantity in each series. When the numbers disagree with the expected pattern, check connections first, then repeat the trial before drawing any conclusion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "As a stronger test, mount the magnet on a wooden shaft so that it spins close to the face of a coil with an iron core. Turn it slowly by a hand crank and watch the needle swing back and forth once for each turn. Faster turning makes the voltage larger but the needle may no longer follow, which is the first sign that you are producing alternating current."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, close the secondary circuit through a short wire instead of the meter and feel the difference in effort while spinning the magnet with a larger coil. The effect may be slight, but it shows that drawing current loads the source."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_induction_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f65_induction_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Induction is the working principle of [[Dynamos]], [[Alternators]] and induction motors, and therefore of [[Hydroelectric Plants]] and [[Transmission]]. Continuous change of flux, produced by rotation or alternating current, turns a curiosity into a power source."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It also explains how [[Telephones]] turn speech into current and how [[Radio Waves]] can be received. Apply it next in [[Coils and Transformers]] to change voltage deliberately."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f65_wire_and_insulation_understand",
+    "floorId": "floor_65",
+    "subjectId": "f65_wire_and_insulation",
+    "shelf": "Understand",
+    "title": "How conductors and insulators work",
+    "description": "Produce, insulate, join and test copper conductors suitable for windings and low-voltage wiring.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f65_wire_and_insulation_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f65_wire_and_insulation_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A conductor lets charge move easily; an insulator resists it strongly. Resistance of a wire rises in proportion to length and falls in proportion to cross-sectional area. Doubling the diameter gives four times the area and a quarter of the resistance. Resistance of copper also rises with temperature."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Current heats a wire. A thin wire in the open can shed more heat than the same wire buried deep in a coil, so windings must carry less current than hanging leads. A cautious figure for small coils is about 2 to 3 amperes per square millimetre of copper; treat it as a starting guide and check temperature by test."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Insulation must keep conductors apart despite heat, damp, bending and rubbing. Thin coatings save space in coils. Thick coverings protect cables that people may touch or walk over. No insulation is good at every voltage or temperature."
+              },
+              {
+                "kind": "table",
+                "columns": ["Diameter", "Area in square mm", "Cautious coil current"],
+                "rows": [
+                  ["0.3 mm", "0.07", "about 0.15 A"],
+                  ["0.5 mm", "0.20", "about 0.4 A"],
+                  ["1.0 mm", "0.79", "about 1.5 to 2 A"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_wire_and_insulation_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f65_wire_and_insulation_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Copper is reddish, bends repeatedly and conducts excellently. Aluminium is light and silvery, with about 60 percent of copper's conductivity for the same area, and it forms an oxide skin that spoils joints. Iron conducts roughly six times worse than copper, which suits it only to resistors and short rustic lines."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pure copper from [[Electrorefining Principles]] conducts better than smelted copper containing impurities. Brittle or dull grey fractures suggest contamination. Anneal work-hardened wire by heating to dull red and cooling."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Traditional insulators include cotton, silk or linen wrapping soaked in wax, drying oil or shellac; natural rubber and gutta-percha latex where those trees exist, supported by [[Rubber and Plastics Basics]]; and glass or glazed ceramic supports from [[Pottery and Kilns]]. Shellac is a resin from lac insects. Dry paper is a fair insulator but fails when damp."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Good: dry glass, glazed porcelain, rubber, shellacked cotton, waxed paper",
+                  "Poor or variable: damp wood, unglazed clay, ordinary paper in humid air",
+                  "Never rely on: soot-covered, charred or cracked material"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_wire_and_insulation_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f65_wire_and_insulation_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Varnish applied thickly in one coat traps solvent and stays soft. Several thin dried coats work far better. Wrapping with gaps leaves bare spots that only fail after the coil is finished. Acid soldering fluxes left on wire corrode it slowly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Home-made insulation suits low voltages, such as cells up to a few tens of volts. It should not be trusted for mains-level wiring, where failure causes electrocution or fire. Salvaged certified cable, inspected carefully, is much safer for that purpose."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Old cable and equipment may contain asbestos braid or lead sheathing, and burning insulation off wire releases toxic smoke. Strip mechanically, damp any suspect fibrous material and leave it sealed, and wash hands after handling lead."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Insulation also ages. Inspect it at intervals and replace anything that has become brittle, sticky or discoloured by heat."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f65_wire_and_insulation_build",
+    "floorId": "floor_65",
+    "subjectId": "f65_wire_and_insulation",
+    "shelf": "Build",
+    "title": "Building insulated wire from scratch",
+    "description": "Produce, insulate, join and test copper conductors suitable for windings and low-voltage wiring.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f65_wire_and_insulation_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f65_wire_and_insulation_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Obtain copper rod from [[Copper Smelting]] and [[Casting]], or salvaged heavy conductor. Use draw plates, pickling and annealing methods from [[Wire Drawing]]. For coverings you need fine spun thread from [[Spinning]], beeswax or drying oil, and resin or shellac if available."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Build a covering frame: a horizontal wooden spindle with a hollow guide, a bobbin of thread that circles the wire, and a take-up drum turned by hand crank. Gearing from [[Gears and Shafts]] keeps thread rotation and wire feed in fixed proportion."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A measuring wheel or marked bench",
+                  "A small oven or warm drying cabinet away from open flame",
+                  "A cell, meter and basin of salted water for testing"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start with a short batch of a few metres to settle drawing reductions, wrapping speed and coating thickness before committing scarce copper. Keep the covering area clean and free from metal filings, which can bury themselves in the thread and cause hidden shorts."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_wire_and_insulation_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f65_wire_and_insulation_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw the wire",
+                    "detail": "Reduce the diameter in small steps, lubricating each pass with tallow or soap. Anneal whenever the wire stiffens, typically after several passes. Stop if it squeals or necks."
+                  },
+                  {
+                    "title": "Clean the surface",
+                    "detail": "Wipe off lubricant with hot soapy water or lye solution, rinse and dry fully. Grease prevents varnish from sticking. Run the wire through a cloth and feel for splinters of metal."
+                  },
+                  {
+                    "title": "Wrap with thread",
+                    "detail": "Feed wire steadily through the frame so that each turn of thread touches or slightly overlaps the previous one. For coil wire one layer is enough; for leads apply a second layer in the opposite direction."
+                  },
+                  {
+                    "title": "Impregnate",
+                    "detail": "Draw the covered wire slowly through molten wax kept just above melting, or through thin varnish, then through a felt wiper. Heat wax over a water bath, never directly over flame."
+                  },
+                  {
+                    "title": "Dry or cure",
+                    "detail": "Hang in loose loops that do not touch. Wax sets in minutes. Drying oil may need several days per coat. Apply two or three thin coats, testing that each is no longer tacky."
+                  },
+                  {
+                    "title": "Test the insulation",
+                    "detail": "Immerse the coiled wire, ends held clear and dry, in salted water. Connect one cell and meter between one end and a metal plate in the water. Any steady deflection means a bare spot. Find it by lifting loops out."
+                  },
+                  {
+                    "title": "Test continuity and resistance",
+                    "detail": "Measure end to end. Compare with a known length of the same wire. A high or flickering reading means a crack or bad joint."
+                  },
+                  {
+                    "title": "Join and store",
+                    "detail": "Scrape ends, twist tightly for 20 mm, solder with rosin flux as in [[Welding and Soldering]], and cover the joint with overlapping varnished cloth. Wind finished wire on labelled spools."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Hot wax, oils and varnish solvents catch fire easily, and oily rags can ignite on their own. Use a water bath, keep a lid ready to smother flames, ventilate well and store rags flat outdoors or under water in a metal container. See [[Fire Safety]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_wire_and_insulation_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f65_wire_and_insulation_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Wrap a sample tightly around a rod about five times its own diameter. The covering should not split or expose metal. Warm another sample to the temperature of hot bath water and check that it does not stick to itself."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Leave samples in a damp place for a week and retest. Record resistance per metre for every batch so coil designers can predict current."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Fix"],
+                "rows": [
+                  [
+                    "Wire breaks while drawing",
+                    "Reduction too large or no annealing",
+                    "Smaller steps and anneal"
+                  ],
+                  ["Coating flakes off", "Greasy surface", "Clean and recoat"],
+                  ["Leaks in water test", "Gaps in thread", "Adjust feed ratio"],
+                  [
+                    "Tacky after days",
+                    "Coats too thick or cold room",
+                    "Thinner coats and gentle warmth"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check diameter by winding twenty turns tightly side by side on a rod, measuring the total width and dividing by twenty. Do this at the start, middle and end of a spool; a worn draw plate gradually produces thicker wire and shifts every later calculation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run a heat trial by wrapping a sample into a small coil, passing a known current from low-voltage cells through a fused circuit and noting the temperature after ten minutes. Increase the current in small steps on fresh samples and record where wax softens or varnish smells. Set working limits well below that point."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect stored spools every few months for green corrosion, insect or rodent damage and sticky coatings. Reject damaged lengths from winding use, strip them mechanically and return the copper to the scrap store. Label each spool with date, diameter, covering and test result so that a failure can be traced to its batch."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_wire_and_insulation_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f65_wire_and_insulation_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A dependable wire supply sets the pace of the whole electrical age. It feeds [[Coils and Transformers]], [[Dynamos]], [[Cables]] and later [[Distribution and Wiring]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep standard sizes, as recommended in [[Length and Volume Standards]], so that a coil can be rewound from the written record. Salvage and sort scrap copper using [[Material Recycling]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f65_coils_and_transformers_understand",
+    "floorId": "floor_65",
+    "subjectId": "f65_coils_and_transformers",
+    "shelf": "Understand",
+    "title": "How coils and transformers work",
+    "description": "Design, wind and test coils and small low-voltage transformers with predictable behaviour.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f65_coils_and_transformers_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f65_coils_and_transformers_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A coil stores energy in its magnetic field and opposes changes in current. This property is called inductance and rises roughly with the square of the number of turns, and greatly with an iron core. With alternating current, which reverses direction regularly, a coil limits current more strongly as frequency rises."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A transformer is two or more windings sharing a changing magnetic field. The voltage ratio is close to the turns ratio. A primary of 400 turns and a secondary of 100 turns gives about one quarter of the input voltage, with up to about four times the current available. Power out is always somewhat less than power in."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Transformers do not work on steady direct current. After the first instant, no change in field means no output, and the primary draws a large current limited only by wire resistance. It will overheat."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Step down: fewer secondary turns, lower voltage, higher current",
+                  "Step up: more secondary turns, higher voltage, lower current",
+                  "Losses: wire heating, eddy currents, core magnetisation and leaked field"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_coils_and_transformers_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f65_coils_and_transformers_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Iron cores for low frequencies must be laminated: thin sheets or wires insulated from each other and running along the field direction. Salvaged E and I plates are excellent. High frequency coils for radio use air cores or ferrite, a grey-black ceramic that is magnetic but barely conducts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A good salvaged transformer shows no scorch marks, smells clean and has windings with unbroken continuity but no connection between primary, secondary and core. Typically the high voltage winding has many turns of fine wire and a higher resistance."
+              },
+              {
+                "kind": "table",
+                "columns": ["Core type", "Used for", "Note"],
+                "rows": [
+                  ["Air", "Radio tuning coils", "Low loss, low inductance"],
+                  ["Iron wire bundle", "Induction demonstrations", "Easy to make"],
+                  ["Laminated plates", "Power transformers", "Clamp tightly"],
+                  ["Ferrite", "Radio frequencies", "Brittle, salvage only"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Insulating materials between layers matter as much as the wire. Waxed paper suits cool coils, while varnished cloth tolerates handling and mild warmth better."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_coils_and_transformers_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f65_coils_and_transformers_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Too few primary turns is the classic error. The core saturates, current soars and the transformer hums loudly and burns even with nothing connected. For small iron cores at 50 to 60 cycles per second, a rough rule is turns per volt equal to about 45 divided by the core cross-section in square centimetres. Treat it as approximate and verify by measuring idle current and temperature."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Loose plates buzz and waste energy. Poor insulation between windings can pass dangerous input voltage to the output that users believe is safe. A home-made transformer must therefore never be connected to a mains or grid supply."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Mains voltage can kill, and transformers can step low voltage up to lethal levels even from a battery driving an interrupter. Build and test only with an extra-low alternating source, below about 25 V, and keep outputs equally low. Leave grid transformers to trained people with proper test equipment, as discussed in [[Electrical Safety]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f65_coils_and_transformers_build",
+    "floorId": "floor_65",
+    "subjectId": "f65_coils_and_transformers",
+    "shelf": "Build",
+    "title": "Building a low-voltage transformer from scratch",
+    "description": "Design, wind and test coils and small low-voltage transformers with predictable behaviour.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f65_coils_and_transformers_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f65_coils_and_transformers_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need insulated wire in two sizes from [[Wire and Insulation]], thin soft iron sheet from [[Sheet Metal]] or salvaged plates, varnish, waxed paper and wooden clamps. You need a safe alternating source: a salvaged certified low-voltage adapter or a small hand-cranked alternator giving under 12 V. You will build better sources after studying [[Alternators]] (covered later, on floor 66)."
+              },
+              {
+                "kind": "paragraph",
+                "text": "You also need the meters from [[Electrical Measurement]], with a way to read alternating voltage, such as a salvaged meter with that range. A fuse belongs in the primary lead."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Core cross-section target: about 4 square centimetres",
+                  "Primary for 12 V: roughly 130 to 150 turns of 0.6 mm wire",
+                  "Secondary for 6 V: roughly 70 to 80 turns of 0.8 mm wire, with a little extra for losses"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before cutting any metal, write a design sheet giving input voltage, wanted output voltage and current, core area, turns, wire sizes and the estimated space the winding will fill. Insulated wire often takes half again the room that bare copper area suggests, so leave spare space in the window."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_coils_and_transformers_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f65_coils_and_transformers_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Cut the laminations",
+                    "detail": "Cut identical E and I shapes with a centre leg 20 mm wide, enough to stack 20 mm deep. Flatten, deburr and anneal them. Brush each with thin varnish or leave an even oxide skin."
+                  },
+                  {
+                    "title": "Make the bobbin",
+                    "detail": "Build a rectangular tube of stiff varnished card that slides over the centre leg, with end cheeks. Check that the finished winding will fit inside the core window before winding."
+                  },
+                  {
+                    "title": "Wind the primary",
+                    "detail": "Count every turn with a tally, marking each fifty. Lay turns side by side and put waxed paper between layers. Bring both leads out on the same cheek, sleeved with extra insulation."
+                  },
+                  {
+                    "title": "Insulate between windings",
+                    "detail": "Wrap at least three layers of varnished cloth or heavy waxed paper, overlapping the cheeks so no secondary turn can slip down to the primary."
+                  },
+                  {
+                    "title": "Wind the secondary",
+                    "detail": "Wind in the same careful manner and bring leads out on the opposite cheek. Label both windings with turns and wire size."
+                  },
+                  {
+                    "title": "Assemble the core",
+                    "detail": "Insert E plates alternately from each side and fill the gaps with I plates so joints overlap. Clamp the stack firmly with wooden strips and bolts that do not form a closed conducting loop around the core."
+                  },
+                  {
+                    "title": "Test unpowered",
+                    "detail": "Check continuity of each winding. Check that no reading exists between primary and secondary or between either winding and core, using the most sensitive range available. Fix any leak before applying power."
+                  },
+                  {
+                    "title": "Power up cautiously",
+                    "detail": "Connect through the fuse for one minute with the secondary open. Listen, smell and feel after disconnecting. Measure output voltage, then connect a small lamp or resistor and measure again. Run for 15 minutes, checking temperature every five."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Disconnect immediately if you smell hot varnish, see smoke or the core becomes too hot to touch. Never leave an untested transformer powered and unattended."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_coils_and_transformers_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f65_coils_and_transformers_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Open circuit output should be within about 10 percent of the turns ratio. Under load it falls somewhat; a drop beyond a quarter suggests wire that is too thin or loose coupling. Compute power in and power out to estimate efficiency; small hand-built units may reach only half to three quarters."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Fix"],
+                "rows": [
+                  [
+                    "Hot with no load",
+                    "Too few primary turns or bare plates",
+                    "Add turns, insulate laminations"
+                  ],
+                  ["Loud buzz", "Loose stack", "Tighten clamps and varnish"],
+                  ["No output", "Broken lead", "Repair at the bobbin exit"],
+                  ["Low output", "Wrong turn count or shorted turns", "Recount and rewind"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure idle current in the primary and compare it between units. A well-built transformer draws little with nothing connected. If the figure is large, add primary turns in the next version or check that the I plates close the magnetic path without gaps."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check regulation by recording output voltage at no load, half load and full load, using lamps or resistors of known value. Mark on the case the largest current at which temperature stays comfortable to the touch after half an hour. That figure, not the hoped-for design value, is the rating."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repeat the insulation tests after the first heating trial and again after a week, because wax can soften and let turns move. A unit that shows any new leakage between windings or to the core must be dismantled and rebuilt."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_coils_and_transformers_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f65_coils_and_transformers_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mastery of windings prepares you to build [[Dynamos]], repair motors under [[Motor Maintenance]] and understand why [[Transmission]] uses high voltages to cut line losses. Telephone induction coils in [[Telephones]] use the same method."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Air-cored coils with careful turn counts become the tuners of [[Crystal Receivers]]. Keep a winding book with core size, turns, wire and test results for every unit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Store spare bobbins and plates dry, and rust-free, so that later repairs can use matching parts. Teach a second person to rewind one unit from the written record alone, and correct the record wherever they had to guess."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

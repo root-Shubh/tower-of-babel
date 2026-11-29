@@ -1,0 +1,1377 @@
+[
+  {
+    "id": "f71_bicycles_understand",
+    "floorId": "floor_71",
+    "subjectId": "f71_bicycles",
+    "shelf": "Understand",
+    "title": "How bicycles work",
+    "description": "Build, fit and maintain a pedal bicycle, the most efficient vehicle a person can power.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f71_bicycles_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f71_bicycles_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A bicycle turns the strong, steady push of the legs into forward motion with very little waste. The rider's weight rests on two wheels, so almost no energy goes into holding the body up, and rolling resistance on a firm surface is small. A person who walks all day can usually cover three or four times that distance by bicycle for the same food."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Balance comes mainly from steering. When the machine leans left, the rider (or the front end by itself) turns left, which moves the wheels back under the centre of mass. The backward slope of the steering axis, and the resulting trail (the distance the tyre contact point sits behind the point where the steering axis meets the ground), helps this self-correction. Gyroscopic effects of the wheels add a little but are not essential."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gearing sets how far the bicycle travels for one turn of the pedals. Divide front chainwheel teeth by rear sprocket teeth, then multiply by the wheel circumference. A 44 tooth chainwheel driving an 18 tooth sprocket on a wheel 2.1 m around gives about 5.1 m per pedal turn, a good single gear for mixed ground. These ideas extend [[Wheels and Axles]] and [[Levers and Pulleys]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_bicycles_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f71_bicycles_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The frame is two triangles of thin walled tube, which carry load mostly in tension and compression. Good tube is straight, of even wall thickness, free of deep rust, and rings clearly when tapped. Mild steel tube of about 25 to 32 mm diameter with 1 to 1.5 mm wall is heavy but forgiving and easy to braze. Bamboo can serve if joints are carefully wrapped and the culm is fully seasoned and uncracked."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wheels depend on spokes in tension. The hub hangs from the upper spokes, so a light wheel with 32 to 36 evenly tightened wires can carry a rider and load. Spoke wire should be hard drawn steel from [[Wire Drawing]], which keeps its length under load. Bearings need hardened balls and races; case hardening from [[Heat Treatment]] gives a hard skin over a tough core. A bearing that feels gritty or has pitted races will fail soon."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tyres matter greatly. A pneumatic tyre with an inner tube needs rubber and cord, covered in [[Rubber and Plastics Basics]]. Solid rubber is simpler and puncture proof but harsher and slower. Chain links must be accurate to the same pitch, commonly 12.7 mm, or they ride up the teeth and jump."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_bicycles_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f71_bicycles_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The commonest building fault is poor alignment. If the two wheels are not in one plane, the bicycle pulls to one side and wears tyres. Twisted rear dropouts, a bent fork and unevenly tensioned spokes all cause this."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Another fault is overheating thin tube while joining it, which burns the metal and leaves a joint that looks sound but cracks later. Brakes are often treated as an afterthought, yet stopping distance rises with the square of speed and roughly doubles or worse on wet metal rims."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Limits are real. A loaded bicycle struggles on slopes steeper than about 1 in 12, on deep mud and on sand. A rider doing heavy transport work needs extra food and water, as described in [[Balanced Diets]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f71_bicycles_build",
+    "floorId": "floor_71",
+    "subjectId": "f71_bicycles",
+    "shelf": "Build",
+    "title": "Building bicycles from scratch",
+    "description": "Build, fit and maintain a pedal bicycle, the most efficient vehicle a person can power.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f71_bicycles_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f71_bicycles_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need accurate tube and wire, a way to join metal, and basic machine tools. Gather everything before cutting."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Steel tube or drawn bar from foundry and rolling work built on [[Carbon and Steel]] (floor 36), or sound salvaged frames (floor 2).",
+                  "A lathe for hubs, axles and bottom bracket parts, from [[The Lathe]] (floor 37), and thread cutting from [[Screw Threads]] (floor 37).",
+                  "Spoke wire (floor 38), brazing or welding equipment from [[Welding and Soldering]] (floor 38).",
+                  "Gauges and a jig from [[Gauges and Jigs]] (floor 39), so frames come out alike.",
+                  "Rubber for tyres and brake blocks (floor 62) or leather and wood for temporary brake blocks (floor 21)."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Brazing and welding give off fumes and can ignite nearby material. Galvanised or plated tube releases zinc or cadmium fumes that cause serious illness; never heat unknown coatings. Work in moving air, wear eye protection and follow [[Metal Fume Safety]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set up a clean bench with a vice, a flat reference surface and trays for small parts. Make three or four bicycles to one pattern rather than a single special machine, because shared sizes let any wheel, crank or axle serve as a spare. Write the chosen tube sizes, thread forms and bearing ball diameter on a drawing that stays in the workshop."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_bicycles_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f71_bicycles_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw the frame full size",
+                    "detail": "On a flat floor or board, draw wheel centres about 1.0 to 1.1 m apart. Set the head tube and seat tube at roughly 70 to 73 degrees to the ground, and aim for fork offset giving 50 to 70 mm of trail. Seat tube length of about 50 to 56 cm suits most adults."
+                  },
+                  {
+                    "title": "Build a jig",
+                    "detail": "Fix blocks to a flat steel or heavy timber table to hold the head tube, bottom bracket shell and rear dropouts in one plane. Check with a stretched cord and a square. Any error in the jig is copied into every frame."
+                  },
+                  {
+                    "title": "Cut and fit tubes",
+                    "detail": "File each tube end to a saddle shape so gaps are under 0.2 mm for brazing. Clean to bright metal. Drill a small vent hole in closed sections so hot gas can escape."
+                  },
+                  {
+                    "title": "Join in sequence",
+                    "detail": "Tack all joints, remove nothing from the jig, recheck alignment, then finish opposite sides alternately to balance shrinkage. A good brazed joint shows a smooth, continuous fillet drawn fully round. Pits or balls of filler mean dirty metal or too little heat."
+                  },
+                  {
+                    "title": "Make bearings and axles",
+                    "detail": "Turn cups and cones, harden and temper them, polish the ball tracks and pack with clean grease. Adjust until the axle spins freely with no side play."
+                  },
+                  {
+                    "title": "Lace and true wheels",
+                    "detail": "Lace 36 spokes crossing three times, tighten a half turn at a time all round, and spin against a fixed pointer. Aim for side wobble and out of round under 1 to 2 mm. Spokes of equal tension ring at nearly the same note."
+                  },
+                  {
+                    "title": "Fit drive and brakes",
+                    "detail": "Line chainwheel and sprocket within 2 mm, leave about 10 mm of up and down chain slack, and fit two independent brakes, front and rear, with levers or a rod linkage. Secure every nut with a lock washer or second nut."
+                  },
+                  {
+                    "title": "Fit the rider",
+                    "detail": "Set saddle height so the knee stays slightly bent when the heel rests on the lowest pedal. Insert at least 60 mm of seat post and handlebar stem inside the frame."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_bicycles_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f71_bicycles_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test in stages, first without a rider, then slowly on level ground, then with load."
+              },
+              {
+                "kind": "table",
+                "columns": ["Test", "Good result", "If it fails"],
+                "rows": [
+                  [
+                    "Sight wheels from behind",
+                    "One plane within a few millimetres",
+                    "Straighten dropouts or fork"
+                  ],
+                  [
+                    "Lift and spin each wheel",
+                    "Slows gently, no grinding",
+                    "Readjust or replace bearings"
+                  ],
+                  [
+                    "Push with front brake on",
+                    "Wheel locks, bars stay tight",
+                    "Adjust blocks, tighten stem"
+                  ],
+                  ["Ride with light grip", "Tracks straight", "Check fork and frame alignment"],
+                  ["Climb hard in gear", "Chain stays on teeth", "Check wear and slack"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "After the first 50 km, re-tension spokes and retighten all fasteners. Inspect weekly for hairline cracks around the head tube, fork crown and cranks; a fine rust line through paint often marks one. A cracked part must be replaced or properly repaired before further use."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A fork or steerer that breaks throws the rider head first. Never straighten a sharply creased fork cold and reuse it, and replace it if any crack appears."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Troubleshooting follows the symptom. A click once per pedal turn usually means a loose crank, pedal or bottom bracket. A chain that jumps under load points to a stretched chain or hooked sprocket teeth; measure 24 links, which should be close to 305 mm when new, and replace a chain that has grown by more than about 1 percent. A wheel that goes out of true repeatedly has spokes that are too slack or a rim bent beyond recovery. Wet rims that barely slow call for new block material and a warning to riders to brake early."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_bicycles_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f71_bicycles_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cheap personal transport lets nurses, messengers and teachers reach far more people, and cargo tricycles move goods without fuel. Bicycle making trains workers in thin tube, bearings, chains and wheel truing, which feed directly into [[Motor Vehicles]] and the light structures of [[Aircraft Principles]]. Postal rounds in [[Postal Systems]] become faster, and clear rules from [[Road Safety Engineering]] protect the riders who now fill the roads."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A small repair post with a pump, patches, spare chain links and a truing stand keeps the whole fleet moving. Train riders to check tyres, brakes and bars before each journey, and record repairs so that weak designs show up and can be corrected in the next batch."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f71_motor_vehicles_understand",
+    "floorId": "floor_71",
+    "subjectId": "f71_motor_vehicles",
+    "shelf": "Understand",
+    "title": "How motor vehicles work",
+    "description": "Assemble a simple, repairable road vehicle around an engine, with sound steering, brakes and structure.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f71_motor_vehicles_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f71_motor_vehicles_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A motor vehicle is a frame carrying a power source, a drivetrain, suspension, steering and brakes. The engine from [[Engine Cycles]] makes torque at high rotation speed; gears from [[Gearboxes]] trade speed for force so the wheels can start a heavy load or cruise efficiently."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Three resistances oppose motion. Rolling resistance is roughly proportional to weight and is far larger on soft ground than on sealed road. Gradient force equals weight times the slope, so a 1000 kg vehicle on a 1 in 10 hill needs about 1000 newtons just to hold against gravity. Air drag rises with the square of speed, so power to overcome it rises with the cube."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When wheels turn through a corner, the outer wheel travels farther than the inner one. A differential splits drive so both wheels can turn at different speeds. Ackermann steering geometry angles the inner front wheel more than the outer so both roll without scrubbing. Braking converts motion energy into heat, and weight shifts forward as the vehicle slows, so front brakes do most of the work."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_motor_vehicles_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f71_motor_vehicles_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Chassis rails are usually steel channel or box section. Sound material is straight, evenly thick and free of cracks, heavy pitting or old poor welds. Axles, steering arms and stub axles need tough alloy or medium carbon steel, properly heat treated; cast iron must not be used where a part could snap under shock."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Leaf springs are stacked strips of spring steel that give both suspension and axle location. A good leaf returns to its shape after loading; a sagging or snapped leaf needs replacement. Drum brakes use an iron drum and curved shoes lined with friction material. Hydraulic brakes use sealed cylinders and a suitable fluid that does not boil easily or rot the seals; seal and fluid compatibility matters and should be tested."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Old brake and clutch linings, gaskets and insulation may contain asbestos. The fibres cause fatal lung disease years later. Never sand, grind or blow dust out of unknown linings; keep them damp, bag waste and replace with non asbestos material."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_motor_vehicles_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f71_motor_vehicles_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Overloading is the most common abuse. It bends frames, overheats brakes and lengthens stopping distance sharply. Mark a maximum load on every vehicle and enforce it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Builders often fit a powerful engine to weak brakes, or use a single brake circuit whose one leak removes all stopping ability. Steering joints held by plain bolts without locking devices shake loose. Top heavy loads cause rollover: a vehicle tips when the sideways force in a turn times the height of the centre of mass exceeds the weight times half the track width."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Homemade vehicles will be slower, thirstier and less crash resistant than mature factory designs. Salvaged proven assemblies, kept as matched sets, are usually safer than improvised ones. Keep speeds modest until testing and records show reliability."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Maintenance neglect is as dangerous as bad design. Worn tyres, dim lamps, leaking fuel joints and loose wheel nuts cause failures that careful daily inspection from [[Vehicle Maintenance]] would catch."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f71_motor_vehicles_build",
+    "floorId": "floor_71",
+    "subjectId": "f71_motor_vehicles",
+    "shelf": "Build",
+    "title": "Building motor vehicles from scratch",
+    "description": "Assemble a simple, repairable road vehicle around an engine, with sound steering, brakes and structure.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f71_motor_vehicles_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f71_motor_vehicles_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Begin with a utility vehicle of low top speed, around 30 to 40 km/h, with an open ladder frame and as few parts as possible."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A working engine and fuel system from [[Fuel Systems]] (floor 70) and cooling and ignition from [[Ignition and Cooling]] (floor 70).",
+                  "Gearbox and clutch (floor 70), differential or paired drive built with [[Gears and Shafts]] (floor 40).",
+                  "Steel sections from floor 36 and machine tools from [[Machine Tools]] (floor 39).",
+                  "Springs from [[Springs]] (floor 38), tyres from rubber work (floor 62), refined or biological fuel (floor 61).",
+                  "Lifting gear and rated stands, using [[Ropes and Cranes]] (floor 24)."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A vehicle that slips off a jack can crush a person to death. Never work under a vehicle held only by a jack. Use solid stands on firm level ground, block the wheels and shake the vehicle before going underneath."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Engines run indoors produce carbon monoxide, which has no smell and kills quickly. Run engines only outdoors or with a sealed exhaust pipe leading fully outside."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide before building who may drive, where the vehicle may go and who signs it fit for use. Gather matched spares for belts, hoses, bearings, brake linings and fuses. Draw the frame, axle positions and centre of mass on paper, and calculate the load on each axle when full, so that springs, tyres and bearings can be chosen with a generous margin of at least two to three times the static load."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_motor_vehicles_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f71_motor_vehicles_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Fix the specification",
+                    "detail": "Write down load, passengers, top speed, steepest hill and typical road. A 500 kg payload hauler at 35 km/h might need an engine of roughly 8 to 15 kW; treat this as an estimate to be confirmed by trial."
+                  },
+                  {
+                    "title": "Build the ladder frame",
+                    "detail": "Join two rails with at least four cross members on a flat jig. Keep diagonals equal within 3 mm. Reinforce spring mounts with doubling plates, and avoid welds or holes across the top and bottom flanges at highly stressed points."
+                  },
+                  {
+                    "title": "Mount axles and springs",
+                    "detail": "Set both axles square to the centre line; measure from a front centre mark to each rear wheel hub. Use U bolts with locking nuts. Provide bump stops so springs cannot bottom metal to metal."
+                  },
+                  {
+                    "title": "Install steering",
+                    "detail": "Use a proper steering gear and track rod with ball joints. Lines extended from the angled steering arms should meet near the middle of the rear axle. Set the front wheels pointing very slightly inward, a few millimetres, and lock every joint with split pins."
+                  },
+                  {
+                    "title": "Fit brakes",
+                    "detail": "Fit brakes to all wheels if possible, with two separate circuits or a hydraulic service brake plus an independent mechanical parking brake. Route pipes high, clip them every 30 to 40 cm and keep them away from exhaust heat."
+                  },
+                  {
+                    "title": "Mount the powertrain",
+                    "detail": "Bolt engine and gearbox on rubber or leather faced pads. Align shafts and use universal joints wherever the axle moves. Guard every rotating shaft."
+                  },
+                  {
+                    "title": "Secure fuel and wiring",
+                    "detail": "Place the fuel tank away from the exhaust and crash exposed corners, vent it, and fit a shutoff tap. Fuse electrical circuits close to the battery and protect wires where they pass through metal."
+                  },
+                  {
+                    "title": "Add body, lights and seats",
+                    "detail": "Fit lamps front and rear, a mirror, horn, mudguards, anchored seats and seat belts bolted through reinforced plates. Mark the load limit on the side."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_motor_vehicles_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f71_motor_vehicles_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test progressively on closed, level ground with a helper and a fire extinguishing means such as dry sand ready."
+              },
+              {
+                "kind": "table",
+                "columns": ["Check", "Pass sign", "Likely fault"],
+                "rows": [
+                  [
+                    "Fuel and coolant after 20 minutes idle",
+                    "No drips, stable temperature",
+                    "Loose joint, air lock"
+                  ],
+                  ["Steering lock to lock", "No binding or tyre rubbing", "Geometry or clearance"],
+                  [
+                    "Brake from 20 km/h",
+                    "Straight stop within about 6 m on dry firm ground",
+                    "Uneven adjustment, air in lines"
+                  ],
+                  ["Parking brake on slope", "Holds loaded vehicle", "Worn lining, slack linkage"],
+                  [
+                    "After 100 km",
+                    "No cracks, loose bolts or hot hubs",
+                    "Poor torque or dry bearing"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record every fault and repair in a logbook following [[Maintenance Routines]]. Feel hubs and drums carefully after a run; one far hotter than the rest indicates a dragging brake or failing bearing. A soft or sinking brake pedal means the vehicle must not move until fixed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If the vehicle wanders, check tyre pressures, toe setting, loose steering joints and a shifted axle in that order. Overheating usually traces to low coolant, a slipping fan belt, a blocked radiator or ignition timing. A clutch that slips under load needs free play adjusted or new facing. Gear noise that grows with speed suggests poor shaft alignment or lack of oil. Weigh the loaded vehicle on a lever balance at each axle if possible, and compare with the design figures."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never open a hot radiator cap. Scalding coolant can erupt. Wait until the system is cool, then turn the cap slowly with a thick cloth."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_motor_vehicles_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f71_motor_vehicles_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Motor transport shortens journeys to clinics, carries harvests before they spoil and supports construction crews. It also creates demand for fuel, spare parts, trained drivers and maintained roads. The habits learned here, such as inspection logs, load limits and matched parts, are essential for [[Road Safety Engineering]] and even more so for [[Aircraft Principles]]. Larger transport planning connects back to [[Logistics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Standardising on one engine and axle pattern lets a few mechanics support many vehicles. Pair each driver with the daily inspection list: tyres, fluids, brakes, steering, lamps and load security. A signed list builds responsibility and catches faults while they are still cheap to repair."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f71_road_safety_engineering_understand",
+    "floorId": "floor_71",
+    "subjectId": "f71_road_safety_engineering",
+    "shelf": "Understand",
+    "title": "How road safety engineering works",
+    "description": "Design roads, junctions and rules so that ordinary human mistakes do not become deaths.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f71_road_safety_engineering_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f71_road_safety_engineering_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "People make errors: they misjudge speed, look away, or tire. A safe system accepts this and arranges roads, vehicles and rules so that errors rarely cause severe injury. Speed is the central variable, because crash energy grows with the square of speed. A person on foot struck at about 30 km/h usually survives, while survival becomes much less likely around 50 km/h and poor above that."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stopping distance has two parts. Reaction distance is speed multiplied by reaction time, often taken as 1.5 to 2.5 seconds for design. Braking distance is speed squared divided by twice the deceleration. At 50 km/h (about 14 m/s) with 2 seconds reaction and 5 m/s per second braking, the total is about 28 plus 19, or 47 m. A driver must be able to see at least that far."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Conflict points are places where paths cross or merge. Fewer and slower conflicts mean fewer severe crashes. Separation by space, time or speed is the main tool, building on [[Roads and Bridges]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protection after impact also matters. Seat belts, helmets, anchored loads and fast access to first aid all reduce harm once a crash has begun, so prevention and survival should be planned together."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_road_safety_engineering_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f71_road_safety_engineering_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The working materials are the road surface, markings, signs, barriers and lighting. A good surface drains within minutes, offers grip when wet and has no loose gravel at bends. Polished smooth stone that shines in sunlight tends to be slippery."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Signs should use consistent shapes and strong contrast: for example, one shape for warnings, another for orders, as agreed locally and taught in schools. Letters about 10 cm high can be read from roughly 40 to 50 m by someone with ordinary sight. Paint mixed with fine glass beads reflects lamp light; glass work comes from [[Glassmaking]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Crash data is also a material. Keep records of place, time, weather, vehicles, injuries and a sketch, using the methods of [[Recording Observations]] and [[Statistics]]. Clusters on a map reveal faults in design."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_road_safety_engineering_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f71_road_safety_engineering_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A frequent mistake is widening and straightening a village road, which invites speed where people walk. Another is placing signs to excuse a dangerous layout instead of fixing it. Education and enforcement help but cannot fully compensate for a blind bend or an unprotected crossing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Small numbers of crashes fluctuate by chance. A bad year at one junction does not prove it is worse than another, and an improvement after any change may partly be luck. Compare several years and watch near misses as well."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rules lose force if applied unfairly. Connect traffic rules to the principles of [[Courts and Fairness]], and expect that measures which people understand will be obeyed more often."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fatigue and drink are easy to overlook because they leave no mark on the road. Rules on rest and sobriety need as much attention as engineering."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f71_road_safety_engineering_build",
+    "floorId": "floor_71",
+    "subjectId": "f71_road_safety_engineering",
+    "shelf": "Build",
+    "title": "Building a road safety programme from scratch",
+    "description": "Design roads, junctions and rules so that ordinary human mistakes do not become deaths.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f71_road_safety_engineering_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f71_road_safety_engineering_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need people who can survey, record and build, and a council willing to act."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Surveying and levelling skill from [[Surveying]] (floor 29) and plans from [[Scale Drawing]] (floor 29).",
+                  "Road building materials and drainage from [[Paths and Roads]] (floor 25) and civil works (floor 42).",
+                  "A measured tape or chain and timing device from [[Timekeeping]] (floor 28).",
+                  "A public works process from [[Public Works Administration]] (floor 31).",
+                  "Signs, paint and lamps from workshop, pigment (floor 62) and lighting (floor 67) skills."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Surveying and repairs beside moving traffic kill workers. Close or narrow the lane first, place warnings well before the site, wear bright clothing, post a lookout who faces the traffic, and never work with your back to vehicles without one."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Begin small. Pick the one route used by most children and sick people, usually between homes, school, water and clinic. A visible success there builds support for wider work. Appoint one person to hold the crash and near miss register and report to the council at set intervals, perhaps every three months, so that findings turn into decisions and budgets."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_road_safety_engineering_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f71_road_safety_engineering_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Map the network",
+                    "detail": "Draw roads at a scale such as 1 to 2500. Mark schools, markets, clinics, crossings, bends, slopes and every known crash."
+                  },
+                  {
+                    "title": "Measure speeds",
+                    "detail": "Mark two lines 50 m apart and time vehicles. Speed in km/h equals 180 divided by seconds. Time at least 50 vehicles and note the speed that 85 in 100 stay below."
+                  },
+                  {
+                    "title": "Assign road roles",
+                    "detail": "Label each road as a living street (about 20 to 30 km/h), a local road (40 to 50) or a through route (higher only where people on foot are separated)."
+                  },
+                  {
+                    "title": "Check sight distance",
+                    "detail": "At each junction and bend, a helper holds a rod at driver eye height, about 1.1 m, while another walks away until it disappears. Compare with stopping distance. Cut vegetation, move walls or lower the limit where sight is short."
+                  },
+                  {
+                    "title": "Slow traffic by shape",
+                    "detail": "Use narrower lanes of about 2.75 to 3 m, gentle raised crossings roughly 75 to 100 mm high with long sloped sides, and small roundabouts that force a curve. Trial with temporary markers first."
+                  },
+                  {
+                    "title": "Protect walkers and cyclists",
+                    "detail": "Provide a raised or fenced footway at least 1.5 m wide, crossing islands about 2 m deep, and separate cycle space on faster routes."
+                  },
+                  {
+                    "title": "Forgive run off errors",
+                    "detail": "Clear rigid objects from fast roadsides, flatten ditch slopes, and fit barriers before deep drops with ends turned down or protected so they cannot spear a vehicle."
+                  },
+                  {
+                    "title": "Set rules and training",
+                    "detail": "Agree side of travel, priority, lamps after dusk, load limits, licensing, sober driving and maximum driving hours. Teach and test them."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_road_safety_engineering_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f71_road_safety_engineering_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Measure before and after every change, using the same method and similar days."
+              },
+              {
+                "kind": "table",
+                "columns": ["Measure", "Sign of success", "If not"],
+                "rows": [
+                  ["85th percentile speed", "Falls to near the target", "Add physical calming"],
+                  ["Near misses in one hour watched", "Fewer", "Review sight lines and priority"],
+                  [
+                    "Water on road after rain",
+                    "Drains quickly",
+                    "Regrade camber to about 2 to 4 percent"
+                  ],
+                  ["Night inspection", "Signs and edges visible", "Add reflectors or lamps"],
+                  ["Injury records over years", "Downward trend", "Study remaining clusters"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Drive, cycle and walk each altered section by day and night. Ask older people and children's carers where they feel unsafe. After any serious crash, hold a blame-light review asking what in the road, vehicle, rule or person allowed it, and record the action taken. For injuries at the scene, first protect against further traffic, then give care as in [[Warmth and First Aid]] and send for skilled help."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A new crossing can give walkers false confidence if drivers cannot see it. Place crossings only where sight distance, lighting and approach speed have all been verified."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Troubleshoot by asking why the road user behaved as they did. If walkers ignore a crossing, it is probably off their natural line, so move it. If drivers swerve around a raised hump onto the footway, add posts and extend the hump. If a sign is routinely missed, check whether foliage, glare or clutter hides it, and whether a change in layout would make it unnecessary. Keep dated sketches of the site before and after each change so later builders can see what was tried."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_road_safety_engineering_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f71_road_safety_engineering_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Safe roads let motor vehicles and bicycles deliver their benefits without a steady toll of death and disability. The habit of collecting data, testing changes and learning from failure transfers to [[Worker Safety]], aviation in [[Aircraft Principles]] and [[Disaster Preparedness]]. Records gathered here give real material for the study of [[Probability]] and [[Statistics]] on later floors."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Publish results openly on notice boards using [[Newspapers and Notices]]. People who see that their reports lead to repairs keep reporting. Over time the community builds design standards for lane width, gradient, sight distance and signs, so that every new road starts safe and does not need correcting after someone is hurt."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f71_aerodynamics_understand",
+    "floorId": "floor_71",
+    "subjectId": "f71_aerodynamics",
+    "shelf": "Understand",
+    "title": "How aerodynamics works",
+    "description": "Measure and predict the forces that moving air places on shapes.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f71_aerodynamics_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f71_aerodynamics_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Air has mass, about 1.2 kg per cubic metre near sea level, and a body moving through it must push it aside. Forces arise from pressure differences and from friction along the surface. They are usually split into drag, along the flow, and lift, at right angles to it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A wing set at a small angle to the flow, especially with a curved surface, turns the air downward. By Newton's laws from [[Forces]], pushing air down gives an upward reaction. At the same time pressure is lower over the top surface, where flow is faster. These are two descriptions of one process, and the popular claim that air on top must meet air from below at the trailing edge is false."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Both forces follow the same form: force equals one half times air density times speed squared times area times a coefficient. Doubling speed quadruples the force. The coefficient depends on shape, angle of attack and surface condition, and must be measured. Behaviour also depends on the Reynolds number, which combines speed, size and viscosity, so small models do not copy large wings exactly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Friction acts within a thin sheet of slowed air next to the surface, called the boundary layer. Smooth layered flow in it gives low friction but separates easily; turbulent flow gives more friction but clings better around curves."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_aerodynamics_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f71_aerodynamics_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Useful flow indicators are cheap. Light wool tufts of 3 to 5 cm taped to a surface lie flat in attached flow and flutter or reverse where flow separates. Thin smoke from a smouldering incense-like stick shows streamlines. A U shaped tube of coloured water measures pressure difference: 10 mm of water height equals about 98 pascals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good test models are smooth, accurate and stiff. Seasoned fine grained timber works well; check both halves against a card template. A small difference at the leading edge, even 1 mm on a 10 cm chord, can change results noticeably."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Streamlined shapes have a rounded front and long tapering tail. A teardrop section can have a small fraction of the drag of a flat plate of the same frontal area."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_aerodynamics_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f71_aerodynamics_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Beyond a critical angle, often near 12 to 18 degrees for simple wings, the flow separates, lift falls sharply and drag climbs. This is the stall. It depends on angle, not on a particular speed alone, although a slow aircraft must fly at a higher angle and so approaches it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Experimenters often measure in turbulent air from a fan, forget to subtract forces on the support, or compare runs at different speeds without correcting for speed squared. Finite wings leak air around the tips, creating vortices and extra drag; long slender wings reduce this but need more strength."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The simple formula assumes speeds well below that of sound, about 340 m/s. At high speeds compression changes the behaviour and these methods no longer apply. Rough hand calculations are guides, to be confirmed by test."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f71_aerodynamics_build",
+    "floorId": "floor_71",
+    "subjectId": "f71_aerodynamics",
+    "shelf": "Build",
+    "title": "Building a wind tunnel and test practice from scratch",
+    "description": "Measure and predict the forces that moving air places on shapes.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f71_aerodynamics_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f71_aerodynamics_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A small open tunnel with a test section about 30 cm square is enough to learn a great deal."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A fan and electric motor from [[Electric Motors]] (floor 66) on a protected supply (floor 67).",
+                  "Thin boards or sheet metal (floor 38), clear glass for a window (floor 45).",
+                  "A balance from [[Weights and Balances]] (floor 28) and glass tube for a manometer (floor 45).",
+                  "Templates and drawings from [[Technical Drawing]] (floor 57).",
+                  "Record sheets as in [[Experiment Records]] (floor 32)."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "An unguarded fan can sever fingers or throw broken blades. Enclose it in strong mesh, balance the blades, stand out of the plane of rotation and disconnect power before reaching inside. Use an earthed, fused circuit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a room with steady temperature and enough space for air to leave the fan and return gently, ideally with at least a metre of clear space at each end. Wind outdoors disturbs readings. A tunnel about 2 m long can be carried by two people. Sand and seal all inside surfaces, since ridges at joints trip the flow, and make corners airtight with glued cloth strips."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before building, write down the questions the tunnel should answer, such as which of three wing sections gives the most lift for its drag, or how much a rounded fairing helps a cart. A clear question decides how large the models must be and how sensitive the balance needs to be."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_aerodynamics_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f71_aerodynamics_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Build the settling section",
+                    "detail": "Make an intake box about 60 cm square. Fill the mouth with a honeycomb of thin tubes or card cells about 1 cm across and 8 cm long, followed by one or two fine mesh screens, to remove swirl."
+                  },
+                  {
+                    "title": "Shape the contraction",
+                    "detail": "Narrow smoothly from 60 cm to 30 cm over about 50 cm with no sharp corners. This speeds and evens the flow."
+                  },
+                  {
+                    "title": "Make the test section and diffuser",
+                    "detail": "Build 60 cm of straight square duct with a sealed window, then widen gently, no more than about 7 degrees per side, toward the fan. The fan draws air through so its swirl stays downstream."
+                  },
+                  {
+                    "title": "Fit speed measurement",
+                    "detail": "Connect a small wall hole in the test section to one leg of a tilted water manometer and leave the other open to the room. Speed is approximately the square root of twice the pressure difference divided by 1.2. A tilt of 1 in 5 magnifies the reading five times."
+                  },
+                  {
+                    "title": "Check the flow",
+                    "detail": "Move a tufted wire around the section. Tufts should lie steady and parallel except within a centimetre or two of the walls."
+                  },
+                  {
+                    "title": "Make a force balance",
+                    "detail": "Mount the model on a thin streamlined stem passing through the floor to a pivoted arm. Use one arm for lift and another arrangement for drag, with counterweights on a beam balance."
+                  },
+                  {
+                    "title": "Measure tares",
+                    "detail": "Run the fan with the stem alone and record its forces at each speed. Subtract them from every later reading."
+                  },
+                  {
+                    "title": "Sweep the angle",
+                    "detail": "Test from minus 4 to plus 20 degrees in 2 degree steps at one speed. Record lift, drag, pressure and tuft behaviour, then repeat twice."
+                  },
+                  {
+                    "title": "Standardise the record",
+                    "detail": "For every run write date, air temperature, model name, area, chord, manometer reading, balance weights and tuft notes in one table, so another person can recompute each coefficient. The coefficient equals force divided by the product of dynamic pressure and area, where dynamic pressure is half of air density times speed squared."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_aerodynamics_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f71_aerodynamics_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good data repeat within a few percent. A flat plate held face on should give a drag coefficient somewhere near 1.1 to 1.3, which is a useful sanity check, although wall effects in a small tunnel raise readings."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Meaning", "Remedy"],
+                "rows": [
+                  ["Forces jitter widely", "Turbulent or surging flow", "Add screens, seal leaks"],
+                  [
+                    "Lift at zero angle on symmetric wing",
+                    "Misaligned model or flow",
+                    "Flip model and compare"
+                  ],
+                  [
+                    "Coefficient changes with speed",
+                    "Reynolds number effect or tare error",
+                    "Record speed, remeasure tare"
+                  ],
+                  ["Sudden lift loss", "Stall", "Expected, note the angle"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plot lift and drag coefficients against angle using [[Functions and Graphs]]. Keep model frontal area under about one tenth of the test section to limit blockage. Weigh air temperature and altitude into density if high precision is wanted."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If results drift during a session, check the supply to the motor, a slipping drive and water evaporating or tilting in the manometer; reread the zero before and after every sweep. Have a second person repeat one sweep without seeing your numbers. Agreement between two operators is stronger evidence than one careful operator repeating their own habits. If drag seems impossibly small or negative, a tare has been subtracted with the wrong sign or the support is touching the duct wall."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_aerodynamics_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f71_aerodynamics_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Measured aerodynamic data guide wings and propellers in [[Aircraft Principles]], blades in [[Wind Turbines]] and sails already used in [[Sails]]. Engineers can also reduce vehicle fuel use through shaping and estimate wind loads on roofs, bridges and the frames of [[Steel Frames]]. The practice of scale testing before full construction saves lives and material."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Build a shared handbook of tested shapes, each with a template, a table of coefficients, the test speed and known limits. Later designers can then choose a wing or fairing from evidence rather than appearance, and can see which questions remain open."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f71_aircraft_principles_understand",
+    "floorId": "floor_71",
+    "subjectId": "f71_aircraft_principles",
+    "shelf": "Understand",
+    "title": "How aircraft work",
+    "description": "Understand how aircraft stay stable, controlled and structurally sound, and test the ideas with unmanned gliders.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f71_aircraft_principles_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f71_aircraft_principles_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In steady level flight, lift balances weight and thrust balances drag. A glider has no engine and trades height for distance: with a lift to drag ratio of 10 it travels about 10 m forward for each metre it sinks in still air."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stability means the aircraft tends to return to its flying attitude after a disturbance. For pitch, the centre of mass must lie ahead of the neutral point, commonly near one quarter to one third of the wing chord from the leading edge on a conventional layout with a tailplane. A tail fin gives directional stability, and wings angled upward toward the tips (dihedral) help roll stability."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Control surfaces change local lift. Elevators control pitch, ailerons control roll and the rudder controls yaw. Turns are made mainly by banking, so that part of the lift pulls toward the centre of the turn. In a level turn at 60 degrees of bank the wings must carry twice the weight, and stall speed rises by about 40 percent."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The tail does its stabilising work through distance as much as size. A small surface on a long boom can give the same restoring moment as a large one close behind the wing, which links back to the lever principle."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_aircraft_principles_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f71_aircraft_principles_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Aircraft structures must be light and strong at once. Straight grained, knot free, well seasoned softwood with closely spaced rings is a traditional choice for spars. Reject pieces with grain running off the edge more steeply than about 1 in 15, compression creases or any decay. Tightly woven cloth tensioned and sealed makes a covering. Thin plywood carries shear. Aluminium alloys require electrolytic metal production and careful alloy control, treated further in [[Alloy Design]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Glue quality is critical. A good glued joint tested to destruction breaks mostly in the wood rather than along the glue line. Water resistant adhesive is essential, since weak animal glues from [[Glues and Finishes]] soften when damp and are unsuitable for any structure carrying a person."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_aircraft_principles_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f71_aircraft_principles_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A tail heavy aircraft is the classic fatal error: it may pitch up, stall and be impossible to recover. A nose heavy one is sluggish but usually less dangerous. Always weigh and balance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Other failures include flutter, a violent vibration of wings or control surfaces at speed; stalling in a low turn; flying in unsuitable weather, judged using [[Weather Observation]]; and fatigue cracks after many load cycles, explored in [[Strength and Failure]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Passenger carrying flight depends on an entire system: proven designs, material testing, engine reliability, trained and examined pilots, independent inspection and accident investigation. A small rebuilding community should treat unmanned models and gliders as its proper field for a long time."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Self taught flight in home designed aircraft has killed many capable builders. Do not carry any person until experienced designers, tested materials, independent checks and qualified instruction exist."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Weather deserves special respect. Gusts, downdraughts near hills, icing and poor visibility have destroyed sound aircraft flown by skilled people."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f71_aircraft_principles_build",
+    "floorId": "floor_71",
+    "subjectId": "f71_aircraft_principles",
+    "shelf": "Build",
+    "title": "Building aircraft knowledge with model gliders",
+    "description": "Understand how aircraft stay stable, controlled and structurally sound, and test the ideas with unmanned gliders.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f71_aircraft_principles_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f71_aircraft_principles_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Build an unmanned glider of about 1 to 1.5 m span. It teaches balance, structure and trim at low risk."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Light straight timber and thin sheet (floor 8), paper or fine cloth (floors 26 and 21).",
+                  "Wind tunnel data from [[Aerodynamics]] (this floor).",
+                  "A sensitive balance (floor 28), ruler and drawings (floor 57).",
+                  "Glue that sets firmly and sharp knives (floor 8).",
+                  "An open field with soft grass and no people downwind, and a notebook."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Launch only well away from roads, power lines, animals and crowds. Never fly from cliffs or roofs, and never climb after a snagged model near a power line."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan to build two identical models. A second airframe lets you test changes against an unchanged reference, and replaces parts after a hard landing. Keep a design sheet listing span, chord, areas, tail arm, total mass and balance position. Wing loading, which is total mass divided by wing area, should be low for a first model, roughly 1.5 to 3 kg per square metre, giving gentle flying speed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_aircraft_principles_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f71_aircraft_principles_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose proportions",
+                    "detail": "For 1.2 m span use a wing chord near 15 cm, tail arm about 45 to 55 cm from wing to tailplane, tailplane area near one fifth of wing area and fin near one tenth."
+                  },
+                  {
+                    "title": "Draw full size",
+                    "detail": "Draw plan and side views. Mark the target balance point at about 30 percent of chord from the leading edge."
+                  },
+                  {
+                    "title": "Make the wing",
+                    "detail": "Shape ribs from one template with a flat or slightly curved underside and thickness about 8 to 10 percent of chord. Space ribs about 5 to 8 cm apart on a main spar. Raise each tip about 8 to 10 cm for dihedral."
+                  },
+                  {
+                    "title": "Cover and check twist",
+                    "detail": "Cover smoothly. Sight along the wing from the end; both halves should match. Remove warps with gentle heat or reframing, or set both tips very slightly nose down (1 to 2 degrees)."
+                  },
+                  {
+                    "title": "Build fuselage and tail",
+                    "detail": "Make a stiff light boom. Mount tailplane level and fin upright, with small adjustable tabs on each."
+                  },
+                  {
+                    "title": "Balance",
+                    "detail": "Support the model on two fingertips at the marked point. Add small weights in the nose until it hangs level or slightly nose down. Record the added mass."
+                  },
+                  {
+                    "title": "Test glide",
+                    "detail": "In calm air, launch level from shoulder height, nose pointed at a spot about 10 m ahead, at a gentle running pace. Do not throw upward."
+                  },
+                  {
+                    "title": "Trim one change at a time",
+                    "detail": "If it climbs, stalls and drops, add a little nose weight or lower the tail trailing edge slightly. If it dives, do the opposite. Correct turning with the fin tab in steps of 1 to 2 mm."
+                  },
+                  {
+                    "title": "Measure performance",
+                    "detail": "Launch from a safe low rise, time and pace out ten flights, and compute glide ratio and sinking speed."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_aircraft_principles_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f71_aircraft_principles_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A well trimmed model flies a smooth, nearly straight, shallow path and recovers on its own from a slight nose up launch within one or two gentle oscillations."
+              },
+              {
+                "kind": "table",
+                "columns": ["Behaviour", "Cause", "Correction"],
+                "rows": [
+                  [
+                    "Rising and falling waves",
+                    "Too tail heavy or too much tail angle",
+                    "Move balance forward"
+                  ],
+                  ["Steep dive", "Nose heavy", "Remove a little weight"],
+                  ["Spiral into one side", "Warped wing or fin offset", "Straighten, adjust tab"],
+                  ["Wing folds or vibrates", "Weak or floppy structure", "Stiffen spar and joints"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Load test a spare wing by supporting it at the centre, inverted, and spreading sand bags along it. Record deflection and the load and place of failure, then compare with your design estimate. Surprises here are the most valuable results."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After every landing, inspect glue joints, spar and tail mounts by gently flexing them and listening for clicks. Check that the balance point and tail angle have not moved. If results vary widely between flights, wind or launch speed is probably changing; test in the early morning calm and let one practised person do all launches. Repair, reweigh and rebalance before flying again. A model that suddenly needs new trim without a known cause has usually warped or cracked somewhere."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_aircraft_principles_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f71_aircraft_principles_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Gliders and kites can lift weather instruments and survey cameras where these exist. The discipline of weight control, inspection and recorded testing prepares the community for [[Ceramics and Composites]], [[Wind Turbines]] and eventually [[Orbital Mechanics]]. Preflight checklists and open incident reporting are also worth adopting in medicine and industry, alongside [[Quality Control]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep every flight in a logbook, including crashes and their suspected causes. A group that reports mistakes without shame learns far faster than one that hides them, and that culture is among the most valuable things aviation can give to the rest of the rebuilding effort, including [[Boiler Safety]] practice and hospital care."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Model work also trains inspectors. Ask a second builder to examine each airframe against the drawing before it flies, looking for grain faults, dry joints, warps and a shifted balance point, and give them clear authority to refuse a launch. Separating the person who builds from the person who checks is a habit that every later high risk craft will need."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

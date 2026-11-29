@@ -1,0 +1,1974 @@
+[
+  {
+    "id": "f29_geometry_understand",
+    "floorId": "floor_29",
+    "subjectId": "f29_geometry",
+    "shelf": "Understand",
+    "title": "How geometry works",
+    "description": "Constructing and reasoning about lines, angles and shapes with cord, straightedge and compass.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f29_geometry_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f29_geometry_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Geometry studies shape and size using a few simple objects: points, straight lines, angles and circles. From a small set of agreed facts, each new result is argued step by step, so that it holds for every figure of that kind and not only the one drawn. This habit of proof connects directly to [[Logic and Reasoning]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A stretched cord gives a straight line and, pivoted at one end, a circle in which every point is the same distance from the centre. Nearly every field construction follows from these two actions."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fact", "Statement"],
+                "rows": [
+                  ["Angles on a straight line", "Together make two right angles, 180 degrees"],
+                  ["Triangle angles", "Sum to 180 degrees on a flat surface"],
+                  [
+                    "Right triangle",
+                    "Square on the longest side equals the sum of squares on the other two"
+                  ],
+                  ["Similar triangles", "Equal angles mean sides are in the same ratio"],
+                  ["Circle", "Circumference is about 3.1416 times the diameter"],
+                  ["Circle area", "About 3.1416 times radius times radius"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A triangle is rigid: three side lengths fix its shape. This is why braces stiffen frames and why surveyors break land into triangles."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Area counts unit squares. A rectangle is length times width, a triangle half of base times perpendicular height, and a trapezoid the average of the two parallel sides times the distance between them. Volume of a prism or cylinder is base area times height."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_geometry_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f29_geometry_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A good field cord stretches little. Twisted plant fibre that has been pre-stretched and lightly waxed or oiled works better than elastic or freshly wetted rope. Check its marked length against the standard rod from [[Length and Volume Standards]] before each important job."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A straightedge should show no light gap when held against another proved edge. To test it, draw a line along it, turn it over end for end on the other side of the line and draw again; any bow appears doubled."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A drawing compass can be two jointed sticks with sharp points and a tight pivot. A drawing surface may be smooth sand, a slate, a waxed board or paper from [[Papermaking]]. Pegs, a mallet and charcoal complete the kit."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Right angle: a quarter turn",
+                  "Acute: less than a right angle",
+                  "Obtuse: more than a right angle but less than a straight line",
+                  "Parallel: lines in one plane that never meet",
+                  "Perpendicular: meeting at a right angle"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_geometry_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f29_geometry_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Learners often trust that a figure looks right, measure slant height in place of perpendicular height, mix units, or square the unit wrongly. One square of side two units holds four unit squares, and a cube of side two holds eight unit cubes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every physical construction carries error from cord stretch, thick marks and shifting pegs. Longer baselines reduce angle error, and closing checks such as comparing diagonals reveal mistakes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The flat-surface rules are excellent for villages. Over very large distances the curve of the earth matters and the angle sum of large triangles departs slightly from 180 degrees."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The circle constant cannot be written exactly as a simple fraction. Use 22 divided by 7 for rough work, or 3.1416 where more care is needed, and state which was used."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Compass points and pegs injure eyes and feet. Cap sharp points, carry them downward and remove or flag field pegs so nobody trips on them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f29_geometry_build",
+    "floorId": "floor_29",
+    "subjectId": "f29_geometry",
+    "shelf": "Build",
+    "title": "Building field geometry from scratch",
+    "description": "Constructing and reasoning about lines, angles and shapes with cord, straightedge and compass.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f29_geometry_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f29_geometry_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Number skills from [[Arithmetic]] and [[Fractions and Ratios]] (floor 27)",
+                  "A standard rod and agreed units from [[Measurement]] and [[Length and Volume Standards]] (floor 28)",
+                  "Pre-stretched cord from [[Ropes and Cranes]] (floor 24)",
+                  "Pegs, mallet, plumb line and straight laths from [[Sawing and Joinery]] (floor 8)",
+                  "Charcoal, slate or paper from [[Papermaking]] (floor 26)",
+                  "A level yard at least 10 by 10 metres",
+                  "A partner to hold cord ends and check results"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mark the cord at every unit with tied threads, not bulky knots, measuring each mark from the zero end so errors do not add up. Agree how the cord is to be tensioned, for example by hanging a standard stone over a peg or using the same firm pull each time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practise every construction at small scale on a slate or sand tray before using it in the field. A learner who can explain why equal arcs place a point the same distance from both ends will spot mistakes that a person copying motions would miss. Allow a full session for each of the first few constructions."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_geometry_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f29_geometry_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw a straight line",
+                    "detail": "Set two pegs, stretch the cord tight just above ground and mark below it every metre. For longer lines, sight three upright poles until they hide one another."
+                  },
+                  {
+                    "title": "Bisect a length",
+                    "detail": "From both ends A and B swing arcs of the same radius, longer than half the distance. Join the two crossing points. This line cuts AB exactly in half at a right angle."
+                  },
+                  {
+                    "title": "Raise a perpendicular",
+                    "detail": "At a chosen point, mark equal distances on both sides along the line, then bisect that segment using the previous method."
+                  },
+                  {
+                    "title": "Check with 3, 4, 5",
+                    "detail": "Measure 3 units along one side and 4 along the other from the corner. The distance between marks must be 5. Use larger multiples such as 6, 8, 10 metres for better accuracy."
+                  },
+                  {
+                    "title": "Make a parallel",
+                    "detail": "Raise two perpendiculars of equal length from a baseline and join their ends. Check the separation at a third point."
+                  },
+                  {
+                    "title": "Divide an angle",
+                    "detail": "From the corner swing one arc crossing both sides. From those crossings swing equal arcs that meet, and join the meeting point to the corner."
+                  },
+                  {
+                    "title": "Construct a hexagon",
+                    "detail": "Draw a circle, then step the radius around its edge six times. Joining alternate points gives a triangle with equal sides and 60 degree corners."
+                  },
+                  {
+                    "title": "Make an angle board",
+                    "detail": "On a half circle at least 40 centimetres across, mark 60 degree points with the radius, halve them to 30 and 15, then divide each 15 into three by careful trial with dividers and into single degrees by trial again. Number from 0 to 180."
+                  },
+                  {
+                    "title": "Divide a line evenly",
+                    "detail": "To split a length into five, draw a second line from one end at any angle, step off five equal marks, join the last to the other end and draw parallels through the rest."
+                  },
+                  {
+                    "title": "Find areas",
+                    "detail": "Divide an irregular field into triangles from one corner. Measure each base and its perpendicular height, calculate half of the product and add them. Repeat with a different division as a check."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Worked example: a triangle with base 24 metres and perpendicular height 15 metres has area 180 square metres. A circular tank of radius 1.5 metres has floor area about 7.07 square metres, and at 1.2 metres water depth holds about 8.5 cubic metres, which is about 8500 litres."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For field work, one person holds the centre peg firmly upright, a second keeps the cord at steady tension and scratches the arc, and a third records the radius used. Drive a peg at every important crossing and label it at once, because unlabelled pegs are easily confused after a break."
+              },
+              {
+                "kind": "paragraph",
+                "text": "To estimate an irregular curved area such as a pond edge, lay a grid of equal squares over the drawing or ground. Count whole squares inside, then count each edge square as one half. Smaller squares give a closer answer at the cost of more counting."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_geometry_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f29_geometry_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "After setting out any rectangle, compare both diagonals; they should match within the error you can measure. After drawing a triangle, add the three angles on the board: a result within a degree or two of 180 suits careful hand work. Repeat a bisection from larger arcs and confirm the same midpoint."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Fix"],
+                "rows": [
+                  [
+                    "Diagonals differ",
+                    "Corners not square or sides unequal",
+                    "Recheck opposite sides then adjust"
+                  ],
+                  [
+                    "Arcs cross vaguely",
+                    "Crossing angle too shallow",
+                    "Choose a radius giving a clearer cross"
+                  ],
+                  [
+                    "Areas disagree",
+                    "Wrong height or a copied figure",
+                    "Measure perpendicular again"
+                  ],
+                  ["Cord results drift", "Stretch or moisture", "Recalibrate against the rod"],
+                  ["Hexagon fails to close", "Compass slipped", "Tighten pivot and repeat"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Have a second person repeat important measurements without seeing the first answer. Record both values and their difference as encouraged in [[Error and Repeatability]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Re-prove tools at intervals. Compare the cord with the standard rod, test the straightedge by reversal and redraw a half circle on the angle board to see that its marks still agree."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_geometry_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f29_geometry_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Accurate shapes underpin [[Surveying]], [[Levelling]] and [[Scale Drawing]] on this floor, along with ratios of triangles in [[Trigonometry Basics]]. Builders use them for square foundations and arch curves in [[Arches and Vaults]], farmers for seed estimates by area, and makers for wheels and gears. Teach pupils on sand first, asking each to explain why a construction works, and keep a master set of drawn proofs in the library."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a notebook of standard constructions with a small drawing and the reason each works, so apprentices can revise without waiting for a teacher."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f29_geometry_foundations",
+    "floorId": "floor_29",
+    "subjectId": "f29_geometry",
+    "shelf": "Foundations",
+    "title": "Geometry: Foundations",
+    "description": "The basic vocabulary of points, lines and angles, and the reasoning that connects them to triangles and proof.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f29_geometry_foundations_c1",
+        "title": "Points, Lines and Angles",
+        "pages": [
+          {
+            "id": "f29_geometry_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A point marks a position with no size, and a line extends without end in two directions. A line segment is the part of a line between two points.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "A right angle measures 90 degrees.",
+                  "An acute angle measures less than 90 degrees.",
+                  "An obtuse angle measures more than 90 degrees and less than 180 degrees.",
+                  "A straight angle measures exactly 180 degrees."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Euclid's Elements, written around 300 BCE, organised these ideas into definitions, postulates and proofs. The book shaped mathematical teaching for more than two thousand years.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Ancient builders laid out right angles with knotted cords, using a triangle with sides in the ratio three, four and five. This was a practical rule of thumb rather than a formal proof."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_geometry_foundations_c2",
+        "title": "Shapes, Area and Proof",
+        "pages": [
+          {
+            "id": "f29_geometry_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The three interior angles of any triangle in a flat plane add up to 180 degrees. This fact can be proved from the properties of parallel lines.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "In a right triangle, the square of the longest side equals the sum of the squares of the other two sides. This is the Pythagorean relation, written as a squared plus b squared equals c squared.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw a line segment",
+                    "detail": "Mark two points A and B on paper."
+                  },
+                  {
+                    "title": "Set the compass",
+                    "detail": "Use a radius a little more than half of AB."
+                  },
+                  {
+                    "title": "Draw two arcs",
+                    "detail": "Draw an arc from A and from B so they cross above and below the segment."
+                  },
+                  {
+                    "title": "Join the crossings",
+                    "detail": "The line through the two crossings bisects AB at a right angle."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Compass points and craft blades are sharp. Keep them capped when not in use and always cut away from your body."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f29_geometry_practice",
+    "floorId": "floor_29",
+    "subjectId": "f29_geometry",
+    "shelf": "Practice",
+    "title": "Geometry: Practice",
+    "description": "Hands-on constructions and coordinate methods that turn geometric rules into reliable calculations.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f29_geometry_practice_c1",
+        "title": "Measuring and Constructing",
+        "pages": [
+          {
+            "id": "f29_geometry_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Accurate constructions depend on a sharp pencil, a firm straightedge and a compass that does not slip. Small errors at the start grow larger with each later step.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Mark the points you need before drawing any arcs.",
+                  "Keep the compass radius fixed while drawing a set of arcs.",
+                  "Check each construction by measuring with a ruler and protractor."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Constructing the bisector of an angle uses the same idea as bisecting a segment. Equal distances from two lines locate the bisector.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Pencil points, scalpels and metal rulers can cut skin. Put tools down flat when you are not using them, and never hold a blade toward another person."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_geometry_practice_c2",
+        "title": "Coordinates and Problem Solving",
+        "pages": [
+          {
+            "id": "f29_geometry_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Placing points on a grid lets you calculate lengths and slopes with arithmetic. The distance between two points is the square root of the sum of the squared differences in their x and y values.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "René Descartes published coordinate geometry in 1637, linking algebra and geometry in a way that still underlies graphing today."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The slope of a line is the change in y divided by the change in x between two points. Parallel lines share a slope, while perpendicular lines have slopes whose product is negative one.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "When a result looks surprising, test it with a simple example such as a unit square. Checking a claim against a case you can compute by hand is one of the strongest habits in geometry.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f29_surveying_understand",
+    "floorId": "floor_29",
+    "subjectId": "f29_surveying",
+    "shelf": "Understand",
+    "title": "How surveying works",
+    "description": "Measuring distances, directions and areas on the ground to produce reliable maps.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f29_surveying_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f29_surveying_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Surveying fixes the positions of points relative to one another. A few carefully measured control points form a framework, and details such as walls, streams and trees are then measured from that framework. Working from the whole to the part stops small errors piling up across the map."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A point on a plane can be fixed in several ways: by two distances from known points, by a distance and a direction from one point, by directions from two known points, or by distance along a baseline and a perpendicular offset."
+              },
+              {
+                "kind": "table",
+                "columns": ["Method", "Measures", "Good for"],
+                "rows": [
+                  ["Offsets", "Along line and sideways", "Streams and irregular edges"],
+                  [
+                    "Triangulation with distances",
+                    "Three sides",
+                    "Open ground without angle tools"
+                  ],
+                  ["Traverse", "Chain of distances and angles", "Roads and woods"],
+                  ["Intersection", "Angles from two ends of a baseline", "Unreachable points"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A traverse that returns to its starting point should close. The gap between the plotted end and true start shows accumulated error. A closing check is the surveyor's most valuable habit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Land measurements are normally horizontal. A slope distance is longer than the flat distance on the map, so hold the cord level in short steps or correct it by geometry."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_surveying_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f29_surveying_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ranging poles should be straight, about 2 metres long, pointed and painted or banded in contrasting light and dark. A measuring line of cord with metal or wooden tags, or a chain of equal rigid links, must be compared regularly with the standard."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A cross staff is a board with two narrow sighting slots exactly at right angles on top of a pole. A plane table is a flat drawing board on a tripod with a sighting rule called an alidade. A compass made from a salvaged unit or a freely hung magnetised needle gives directions, though nearby iron disturbs it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Permanent marks should resist frost, ploughing and tampering: a deep set stone with a cut cross is best. Record each mark by measurements to at least three nearby fixed features so it can be found again."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_surveying_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f29_surveying_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Usual errors include losing count of cord lengths, measuring up and down slopes without correction, leaning poles, reading magnetic direction beside iron tools, copying numbers wrongly and drawing from memory later."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Magnetic north differs from true north by an amount that depends on place and changes over time. State which north the map uses. Noon shadow or star observations can give true direction, with care."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never sight at the sun directly or through any tube or lens; permanent blindness can result. Use shadows. Do not survey on river ice, cliff edges, floodwater or unstable quarry faces to obtain a measurement; use indirect methods."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Boundary measurements can start serious quarrels. Invite affected neighbours, agree marks openly and record witnesses."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cord surveys may achieve roughly one part in a few hundred with care, though this varies. Do not claim more precision than repeated measurements support."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f29_surveying_build",
+    "floorId": "floor_29",
+    "subjectId": "f29_surveying",
+    "shelf": "Build",
+    "title": "Building a village survey from scratch",
+    "description": "Measuring distances, directions and areas on the ground to produce reliable maps.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f29_surveying_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f29_surveying_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Constructions from [[Geometry]] (this floor)",
+                  "The earlier sketch map from [[Mapping the Area]] (floor 9)",
+                  "A calibrated measuring cord based on [[Length and Volume Standards]] (floor 28)",
+                  "Ten counting pins, poles and pegs from [[Woodworking Basics]] (floor 6)",
+                  "A cross staff and plane table made with [[Sawing and Joinery]] (floor 8)",
+                  "A field book from [[Bookbinding]] (floor 26)",
+                  "Agreement of landholders under [[Rules and Dispute Settlement]] (floor 11)"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Walk the whole area first and sketch it. Choose control stations on firm ground that can see one another and form well shaped triangles, preferably with no angle smaller than about 30 degrees. Prepare a page layout with station names, distances, offsets, date and workers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Allow more time than expected. A team of three, with a leader, a follower and a recorder, can work steadily without anyone trying to read, hold and write at once. Rotate roles so that more than one villager understands the whole process and the field book remains readable to others."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_surveying_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f29_surveying_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prove the cross staff",
+                    "detail": "Sight a pole through one slot and place another through the right angle slot. Turn the staff a quarter turn so the slots swap, and sight again. If the second pole no longer aligns, correct by half the difference."
+                  },
+                  {
+                    "title": "Set the baseline",
+                    "detail": "Choose flat open ground, 50 metres or longer. Range intermediate poles in a straight line from one end."
+                  },
+                  {
+                    "title": "Measure it twice",
+                    "detail": "The leader pulls the cord out and plants a pin at its end; the follower collects each pin. Count pins to check lengths. Measure forward and back. Accept agreement of about 1 in 500 or repeat."
+                  },
+                  {
+                    "title": "Correct slopes",
+                    "detail": "On inclines, hold the cord level, checking with a hung weight or level, and plumb down from its raised end in short steps."
+                  },
+                  {
+                    "title": "Build triangles",
+                    "detail": "Measure all three sides from the baseline to each new station. Include one extra diagonal or tie line as an independent check."
+                  },
+                  {
+                    "title": "Take offsets",
+                    "detail": "Lay the cord along a control line. For each feature, use the cross staff to find where a right angle meets it. Record the distance along and the offset. Keep offsets short, under about 15 to 20 metres."
+                  },
+                  {
+                    "title": "Use the plane table",
+                    "detail": "Level the board over a station, mark that point on the sheet at scale and draw rays along the alidade toward features. Move to the other end of a measured baseline, orient the board by sighting back, and draw new rays. Crossings fix the features."
+                  },
+                  {
+                    "title": "Run a traverse",
+                    "detail": "Where views are blocked, measure leg lengths and the angle at each station with an angle board or compass, going round to the start."
+                  },
+                  {
+                    "title": "Plot the same day",
+                    "detail": "Draw control points first and then details while memory is fresh. Mark doubtful entries and revisit them."
+                  },
+                  {
+                    "title": "Adjust and mark",
+                    "detail": "If a traverse closing gap is small, spread the correction along the stations in proportion to distance travelled. A large gap means finding the blunder. Set permanent marks and record their ties."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Worked example: for a triangular plot with sides 30, 40 and 50 metres, the right angle lies between the 30 and 40 sides, so the area is half of 30 times 40, or 600 square metres. For other triangles, construct to scale and measure the perpendicular height."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Shout and wait for a reply before pulling a cord across a road or near working animals, and lower it at once when anyone approaches."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_surveying_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f29_surveying_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Compare a distance on the map with a ground line that was not used to draw it. Differences should be small relative to the line. Check diagonals, closures and repeated offsets."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  ["Error equal to one cord length", "Miscounted pins", "Recount and remeasure"],
+                  [
+                    "Traverse fails to close",
+                    "One angle or leg wrong",
+                    "Look for the leg parallel to the gap"
+                  ],
+                  [
+                    "Rays form a large triangle",
+                    "Table moved or misoriented",
+                    "Relevel and reorient"
+                  ],
+                  [
+                    "Compass disagrees at one station",
+                    "Nearby iron",
+                    "Move tools away and compare back direction"
+                  ],
+                  [
+                    "Field area differs",
+                    "Slope or boundary confusion",
+                    "Measure level distances and confirm marks"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Read each number aloud and have the recorder repeat it. Never erase an original field note; strike it through and write the correction beside it with a name."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before leaving the ground, add the sketch of each page to the control diagram and confirm that every station has at least two independent measurements. A forgotten distance found at the table costs a second journey, and boundaries may have been disturbed by then."
+              },
+              {
+                "kind": "paragraph",
+                "text": "State on the finished map the date, the method, the unit, the closing error and the names of those who measured. Later users can then judge how far to rely on it and where a fresh survey would be worthwhile."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_surveying_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f29_surveying_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable maps guide [[Soil and Irrigation]] layouts, road lines in [[Paths and Roads]], fair allocation of fields and planned building. Heights are added through [[Levelling]], and drawings are refined in [[Scale Drawing]]. Land records become important to [[Law and Governance]] and later [[Courts and Fairness]]. Store the original field books and at least one copy of every map in different places."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Revisit permanent marks once a year, clear growth from them and re-measure their ties. If a mark has moved, record the event and do not silently adjust old records."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f29_surveying_foundations",
+    "floorId": "floor_29",
+    "subjectId": "f29_surveying",
+    "shelf": "Foundations",
+    "title": "Surveying: Foundations",
+    "description": "An introduction to measuring land and recording distances, angles and heights. It covers the basic tools and the idea of a reference point.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f29_surveying_foundations_c1",
+        "title": "Measuring Distance and Angle",
+        "pages": [
+          {
+            "id": "f29_surveying_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Surveying is the work of finding the positions of points on or near the ground. Every survey starts from a known reference, such as a benchmark or a marked station. Measurements are then taken from that reference to new points.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Chain or tape: measures straight distances",
+                  "Level: shows whether two points are at the same height",
+                  "Theodolite: measures horizontal and vertical angles",
+                  "Staff: a marked rod read through the level"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Errors creep into every measurement, so surveyors repeat readings and compare them. A closed loop that returns to its start point is one way to check the total error.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early surveyors used simple instruments such as cords with knots, sighting rods and sun shadows to lay out fields and roads."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_surveying_foundations_c2",
+        "title": "Levels and Heights",
+        "pages": [
+          {
+            "id": "f29_surveying_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Height is recorded relative to a datum, which is a chosen reference level. Many countries use a national datum tied to sea level, but a local survey may simply pick a convenient point and call it zero.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A level reading is taken by looking through the instrument at a staff held upright on a point. The difference between readings gives the change in height between two places.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Surveyors also record the direction of north, usually with a compass or a fixed sighting line. Reliable notes state the date, the instrument used and the reference point, so that others can check the work.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Surveying near roads, rail lines and power lines can be dangerous. Wear high-visibility clothing and keep metal staffs and poles well away from overhead electrical wires."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f29_surveying_practice",
+    "floorId": "floor_29",
+    "subjectId": "f29_surveying",
+    "shelf": "Practice",
+    "title": "Surveying: Practice",
+    "description": "Practical method for a simple traverse and for recording survey data. It shows how to check results so that small errors do not grow unnoticed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f29_surveying_practice_c1",
+        "title": "Running a Simple Traverse",
+        "pages": [
+          {
+            "id": "f29_surveying_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Fix the stations",
+                    "detail": "Mark a series of points that you can see from one to the next."
+                  },
+                  {
+                    "title": "Measure each angle",
+                    "detail": "Record the horizontal angle at every station."
+                  },
+                  {
+                    "title": "Measure each length",
+                    "detail": "Record the distance between neighbouring stations, twice if possible."
+                  },
+                  {
+                    "title": "Close the loop",
+                    "detail": "Compare the calculated end point with the start point to find the misclosure."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The misclosure is the gap between where the traverse ends and where it should end. A small misclosure is spread across the stations in proportion to their lengths.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Acceptable misclosure depends on the purpose of the survey. A rough sketch can tolerate more error than a boundary plan.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_surveying_practice_c2",
+        "title": "Recording and Checking Field Notes",
+        "pages": [
+          {
+            "id": "f29_surveying_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Write the date, weather and names of the people present",
+                  "Record each reading on the line where it was taken",
+                  "Sketch the layout beside the numbers",
+                  "Recheck any reading that does not match its neighbours"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Field books should never be rewritten. A mistake is crossed out with a single line and the correct value is written next to it, so the original record stays visible.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Independent checks, such as a second person repeating a sample of measurements, catch errors that a single surveyor may miss.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Work on slopes, in woodland or beside water carries risks of falls, slips and bites. Plan the route, carry a first aid kit and never survey alone in hazardous terrain."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f29_levelling_understand",
+    "floorId": "floor_29",
+    "subjectId": "f29_levelling",
+    "shelf": "Understand",
+    "title": "How levelling works",
+    "description": "Finding differences in height and setting out accurate falls for water and building.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f29_levelling_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f29_levelling_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Still water settles into a level surface, and a hanging weight points along the vertical at right angles to it. All simple levelling tools use one of these two facts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Height is always relative. Choose a fixed mark, called a benchmark, give it a number such as 100 metres so that no values become negative, and express every other point relative to it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "With a level line of sight, a staff held on a point shows how far that point lies below the line. A larger reading means lower ground. The rise or fall between two points is the first reading minus the second: a positive result is a rise."
+              },
+              {
+                "kind": "table",
+                "columns": ["Tool", "How it works", "Typical use"],
+                "rows": [
+                  [
+                    "A-frame level",
+                    "Plumb cord crosses a centre mark when feet are level",
+                    "Contour lines, terraces"
+                  ],
+                  [
+                    "Water tube level",
+                    "Water stands at equal height in both ends",
+                    "Building corners, around obstacles"
+                  ],
+                  [
+                    "Water trough level",
+                    "Sight across two floating or water surfaces",
+                    "Longer sighting"
+                  ],
+                  ["Boning rods", "Three equal rods sighted in line", "Grading trenches"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gradient is the fall divided by the horizontal distance. A fall of 10 centimetres in 20 metres is 1 in 200."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_levelling_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f29_levelling_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A-frames need light straight seasoned poles that do not flex, tightly pegged joints, a fine cord and a small heavy symmetrical weight. A span of about 2 metres between feet is convenient."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A water level uses a clear salvaged hose, or short clear ends joined to an opaque hose. It must be free of kinks, leaks and trapped bubbles. Clean water with a pinch of soot or plant colour improves visibility."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A staff is a straight board 2 to 3 metres long marked from the foot in centimetres, with alternate dark and light blocks that can be read from a distance. Compare its marks with the village standard and protect the foot from wear."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_levelling_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f29_levelling_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Frequent mistakes are leaning the staff, resting it in soft mud, reading from the top instead of the bottom, bubbles in the tube, wind on the plumb cord, a thumb left over the tube end and disturbing an instrument between readings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An A-frame error accumulates step by step along a long line. Check by returning to the benchmark; the difference shows the total error."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Over long sights, curvature of the earth and bending of light cause error. Keeping sights short, below about 30 metres, and setting the instrument midway between the two staff points cancels much of it, and also cancels a small tilt in the line of sight."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A channel set with the wrong fall can flood homes or break a bank. Test with small water flows first. Never dig deep trenches without sloping or shoring the walls and having a second person outside."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Flow behaviour also depends on channel shape and soil, so a fall that works in one place may erode in another. Observe and adjust."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f29_levelling_build",
+    "floorId": "floor_29",
+    "subjectId": "f29_levelling",
+    "shelf": "Build",
+    "title": "Building levels and running a line from scratch",
+    "description": "Finding differences in height and setting out accurate falls for water and building.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f29_levelling_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f29_levelling_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Straight poles and pegs from [[Sawing and Joinery]] (floor 8)",
+                  "Cord from [[Fibre and Cordage]] (floor 7)",
+                  "A salvaged clear hose located through [[Salvage and Reuse]] (floor 2)",
+                  "Standard units from [[Measurement]] (floor 28)",
+                  "Control stations from [[Surveying]] (this floor)",
+                  "A permanent stone benchmark set on firm ground",
+                  "A field book, charcoal and two helpers",
+                  "Drainage aims from [[Drainage]] (floor 13)"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cut a cross on the benchmark stone, give it an assumed height of 100.00 metres, and record its position by ties to nearby features. Choose calm weather, as wind swings plumb lines and heat shimmer blurs long sights."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Name one person to read, one to hold the staff and one to record. The staff holder keeps the staff upright by rocking it gently forward and back while the reader takes the smallest value, which occurs when it is vertical. Set turning points on flat hard stones or driven pegs with rounded tops."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_levelling_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f29_levelling_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Build the A-frame",
+                    "detail": "Peg two equal legs about 2 metres long at the apex, spread feet about 2 metres apart and fix a cross bar around mid-height. Hang a plumb cord from the apex so it crosses the bar."
+                  },
+                  {
+                    "title": "Calibrate by reversal",
+                    "detail": "Stand the frame on two stable pegs and mark where the cord crosses. Swap the feet end for end and mark again. The true level mark is exactly halfway between. Drive one peg until the cord sits there."
+                  },
+                  {
+                    "title": "Trace a contour",
+                    "detail": "Fix one foot on the starting peg and swing the other uphill or downhill until the cord meets the mark. Peg it, pivot about that foot and repeat."
+                  },
+                  {
+                    "title": "Add a gradient",
+                    "detail": "For a fall of 1 in 200 with a 2 metre span, the drop per step is 1 centimetre. Tie a 1 centimetre block under one foot, always the downhill leading foot, so that a level reading means the ground below the block is 1 centimetre lower."
+                  },
+                  {
+                    "title": "Fill the water level",
+                    "detail": "Siphon or pour water in slowly with one end low until no bubbles remain. Hold both ends together and confirm equal heights."
+                  },
+                  {
+                    "title": "Transfer a height",
+                    "detail": "Hold one end beside the benchmark mark and the other at the new post. Open both ends, wait for movement to stop and mark the water line at the new post, reading the bottom of the curved surface each time."
+                  },
+                  {
+                    "title": "Use staff readings",
+                    "detail": "With a sighting level midway between points, read the staff on the known point, the backsight. New line height equals known height plus backsight."
+                  },
+                  {
+                    "title": "Read forward points",
+                    "detail": "Read the staff on each unknown point, the foresight. Point height equals line height minus foresight. Before moving the level, set a firm turning point and read it."
+                  },
+                  {
+                    "title": "Return to start",
+                    "detail": "Level back to the benchmark by a separate set of positions. The sum of backsights minus the sum of foresights should equal the change in height, near zero for a closed loop."
+                  },
+                  {
+                    "title": "Grade a trench",
+                    "detail": "Set a rail at each end at the same chosen height above the intended bed. Cut a traveller rod of that length. As digging proceeds, sight across the rails and lower the bed until the traveller top just meets the sight line."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Worked example: benchmark 100.00, backsight 1.40 gives line height 101.40. A foresight of 2.15 places the next point at 99.25, which is 0.75 metre lower."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A simple sighting level for staff work is a long straight wooden trough with water, carrying two equal floating blocks fitted with thread sights, mounted on a post. Check it by observing the difference between two pegs from midway, then again from near one peg. If the differences disagree, correct the sights and repeat."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For building footings, mark one common height on posts at every corner with the water level, then measure down from those marks to set trench beds and courses. This avoids carrying errors from one corner to the next. Re-check the posts if anyone has bumped them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_levelling_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f29_levelling_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run every important line twice in opposite directions. For simple tools over a few hundred metres, a closing error of a few centimetres may be achievable, but set your own limit according to the fall required. If the error is half the fall, the method is not good enough."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Fix"],
+                "rows": [
+                  ["Water ends disagree when together", "Bubble or blockage", "Flush and refill"],
+                  [
+                    "A-frame readings drift",
+                    "Loose joint or stretched cord",
+                    "Tighten and recalibrate"
+                  ],
+                  [
+                    "Loop will not close",
+                    "Moved turning point or arithmetic slip",
+                    "Check sums and rerun segment"
+                  ],
+                  ["Water ponds in channel", "Local high or low spot", "Regrade with boning rods"],
+                  ["Banks scour", "Fall too steep for soil", "Flatten grade, add stone drops"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pour a modest volume into a finished channel and watch it travel. Mark pools and fast eroding places, then correct them before connecting the full supply."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare the water level and A-frame on the same pair of pegs. Agreement between two different principles is stronger evidence than repeating one tool."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_levelling_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f29_levelling_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Level control guides [[Soil and Irrigation]], terraces for [[Erosion Control]], drains for [[Sanitation]] and sound [[Foundations and Drainage]]. It sets road grades and helps size reservoirs for [[Rain Harvesting]]. Heights added to plans create contour maps through [[Scale Drawing]]. Guard benchmarks as public property, and appoint trained keepers under [[Public Works Administration]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f29_scale_drawing_understand",
+    "floorId": "floor_29",
+    "subjectId": "f29_scale_drawing",
+    "shelf": "Understand",
+    "title": "How scale drawings work",
+    "description": "Representing land, buildings and parts accurately at a reduced or enlarged size.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f29_scale_drawing_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f29_scale_drawing_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A scale drawing keeps all angles and multiplies every length by the same ratio. At 1 to 50, one centimetre on the sheet stands for 50 centimetres in reality. The drawing can then be measured to find lengths nobody wrote down, within the limits of the line and paper."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Areas change by the square of the ratio and volumes by the cube. A model at one tenth size has one hundredth the surface and one thousandth the volume, so it may not behave like the full object."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Solid objects need several views. A plan looks straight down, an elevation looks straight at a side, and a section shows an imagined cut. Features line up between views, which lets errors be found."
+              },
+              {
+                "kind": "table",
+                "columns": ["Subject", "Common scale", "One centimetre means"],
+                "rows": [
+                  ["Part or joint", "1 to 5", "5 centimetres"],
+                  ["Room or house", "1 to 50", "0.5 metre"],
+                  ["House site", "1 to 200", "2 metres"],
+                  ["Fields", "1 to 1000", "10 metres"],
+                  ["District", "1 to 10000", "100 metres"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A drawn scale bar remains correct even if the sheet shrinks or a copy is made at another size, whereas a written ratio does not."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Enlargement works the same way in reverse. A small pattern drawn on a grid can be redrawn on a larger grid, keeping proportions while changing every length by one factor."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_scale_drawing_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f29_scale_drawing_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Choose smooth, strong paper that takes a fine line and an erasure, made as in [[Papermaking]]. Store sheets flat and dry, because damp paper stretches differently along and across its grain. Slate and boards suit drafts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw with a sharpened charcoal stick, a hard salvaged pencil lead or a fine pen from [[Ink and Pens]]. Thin consistent lines carry less error. A T shaped rule sliding on a straight board edge and a set square give parallels and perpendiculars."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dividers transfer lengths without reading numbers. A scale rule is a strip marked in real units at the chosen ratio. Make it once, carefully, and check it against the standard."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_scale_drawing_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f29_scale_drawing_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Frequent faults are mixing two scales on one view without saying so, adding dimensions from the wrong face, omitting units, smudging, measuring from the previous mark so errors build, and altering a drawing without recording the date."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A pencil line half a millimetre wide represents 25 centimetres at 1 to 500. State what accuracy the drawing can support and write critical sizes as figures, which govern over anything scaled from the sheet."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A plan that omits wells, drains, latrines, soft ground or old pits may lead builders into danger or foul water. Show known hazards clearly and mark uncertain positions as uncertain before anyone digs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A drawing does not prove a structure is strong. Load tests, material checks and experienced judgement remain necessary."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plans are also records of intention. When the builder changes something on site, the change should be marked on the drawing, or the next repairer will be misled by a sheet that no longer matches the structure. Agree who is allowed to approve changes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f29_scale_drawing_build",
+    "floorId": "floor_29",
+    "subjectId": "f29_scale_drawing",
+    "shelf": "Build",
+    "title": "Building a scaled plan from scratch",
+    "description": "Representing land, buildings and parts accurately at a reduced or enlarged size.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f29_scale_drawing_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f29_scale_drawing_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Field data from [[Surveying]] and [[Levelling]] (this floor)",
+                  "Constructions from [[Geometry]] (this floor)",
+                  "Ratio skills from [[Fractions and Ratios]] (floor 27)",
+                  "Paper, ink and pens from [[Papermaking]] and [[Ink and Pens]] (floor 26)",
+                  "A flat board with one proved straight edge from [[Sawing and Joinery]] (floor 8)",
+                  "A sliding rule, set square, dividers and angle board",
+                  "Standards from [[Length and Volume Standards]] (floor 28)"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Find the largest extent to be shown and the usable sheet size. To fit 36 metres across 40 centimetres of paper, each centimetre must cover at least 0.9 metre, so choose the convenient 1 to 100. Leave margins for title, key and notes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make a quick rough layout in the corner of a scrap sheet first, sketching where plan, views, key and title will sit. This avoids discovering halfway through that a boundary runs off the edge."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_scale_drawing_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f29_scale_drawing_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose and write the scale",
+                    "detail": "Pick a ratio from 1, 2 or 5 times a power of ten to simplify arithmetic. Write it in words and figures."
+                  },
+                  {
+                    "title": "Make the scale bar",
+                    "detail": "Draw a line divided into real distances, with one end section split finely into tenths. Label units."
+                  },
+                  {
+                    "title": "Prepare the sheet",
+                    "detail": "Fasten the paper flat at all corners. Draw a border, a title area and a north arrow stating true or magnetic."
+                  },
+                  {
+                    "title": "Plot the framework",
+                    "detail": "Draw the baseline first. Fix each station by swinging arcs of the scaled side lengths, using dividers. Check the tie line before going further."
+                  },
+                  {
+                    "title": "Add offsets",
+                    "detail": "Measure all distances along a line from its start without moving the rule between marks, then raise perpendiculars with the set square for offsets."
+                  },
+                  {
+                    "title": "Draw features",
+                    "detail": "Use faint construction lines first, then darken. Keep one key: thick for walls, dashed for hidden or buried items, distinct marks for water, trees and boundaries."
+                  },
+                  {
+                    "title": "Add heights",
+                    "detail": "Write levels beside points. To draw a contour for a chosen height, estimate its position between neighbouring points in proportion to their differences, assuming an even slope between them."
+                  },
+                  {
+                    "title": "Draw building views",
+                    "detail": "For a house, draw the plan, then project lines to make elevations. Cut a section through a door and stove to show floor, walls and roof."
+                  },
+                  {
+                    "title": "Dimension clearly",
+                    "detail": "Give each important length once, outside the shape where possible, with end marks. Add overall lengths and confirm that parts add up to them."
+                  },
+                  {
+                    "title": "Check, sign and copy",
+                    "detail": "Have another person compare drawing with notes. Record author, date and revision. Copy by pricking through key points or by redrawing on a grid, then check lengths again."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Worked example: at 1 to 50, a wall 4.2 metres long is 420 divided by 50, or 8.4 centimetres. A line of 3.1 centimetres on the same sheet stands for 155 centimetres."
+              },
+              {
+                "kind": "paragraph",
+                "text": "To enlarge a pattern, cover the original with squares and draw a grid of larger squares. Copy where each line crosses the grid, then join the points smoothly. For arches or boat frames, draw full size on a floor as the final template."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work from general to detail and from top left toward bottom right if right handed, covering finished areas with a clean cloth or leaf of paper to prevent smudging. Test ink on an offcut of the same paper, since some sheets bleed and widen every line."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a workshop part such as a wheel block or joint, draw three views at 1 to 5 or full size, state the wood grain direction and mark which face is the reference. The maker measures every dimension from that face, matching the way it was drawn."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_scale_drawing_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f29_scale_drawing_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Pick three lengths not used to construct the drawing, scale them and compare with the ground. Check that corresponding widths agree between plan and elevation. Hand the sheet to a builder who was not involved and ask them to set out one room; their questions show what is missing."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Fix"],
+                "rows": [
+                  [
+                    "Last point misses",
+                    "Cumulative marking or wrong arc",
+                    "Remeasure from one origin"
+                  ],
+                  [
+                    "Shape mirrored",
+                    "Offset side recorded wrongly",
+                    "Check field sketch and left or right"
+                  ],
+                  ["Parts exceed total", "Dimension or sum error", "Remeasure and revise"],
+                  ["Sheet distorted", "Damp or tension", "Use scale bar and redraw if serious"],
+                  ["Reader confused", "Crowding or no key", "Make a larger detail view"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "When an error is found, correct the original, note the revision and date in the title area, and collect or mark older copies so that nobody builds from them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_scale_drawing_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f29_scale_drawing_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Plans let teams prefabricate parts for [[Timber Framing]], order stone for [[Walls]], and show a council what is proposed before labour is spent. Maps support [[Water Sources]] protection and [[Trade Networks]], and drawn machines can be rebuilt by distant makers. Keep originals in the care described in [[Libraries and Archives]], with a numbered index so each revision can be found. Students gain a visual route into [[Trigonometry Basics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Begin each new student with a plan of a familiar room, then compare it with the room itself and discuss every mismatch."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f29_trigonometry_basics_understand",
+    "floorId": "floor_29",
+    "subjectId": "f29_trigonometry_basics",
+    "shelf": "Understand",
+    "title": "How trigonometry works",
+    "description": "Using ratios in right triangles to find unreachable heights and distances.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f29_trigonometry_basics_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f29_trigonometry_basics_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "All right triangles with the same acute angle are similar, so the ratios between their sides are the same whatever their size. Measure those ratios once on a careful drawing, list them against the angle, and they can be used on any triangle however large."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Name the sides from the chosen angle. The hypotenuse is the longest side, facing the right angle. The opposite side faces the chosen angle. The adjacent side touches it and is not the hypotenuse."
+              },
+              {
+                "kind": "table",
+                "columns": ["Name", "Ratio", "Use"],
+                "rows": [
+                  ["Sine", "opposite divided by hypotenuse", "Height from a slope length"],
+                  [
+                    "Cosine",
+                    "adjacent divided by hypotenuse",
+                    "Level distance from a slope length"
+                  ],
+                  ["Tangent", "opposite divided by adjacent", "Height from a level distance"]
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Angle in degrees", "Sine", "Cosine", "Tangent"],
+                "rows": [
+                  ["15", "0.259", "0.966", "0.268"],
+                  ["30", "0.500", "0.866", "0.577"],
+                  ["45", "0.707", "0.707", "1.000"],
+                  ["60", "0.866", "0.500", "1.732"],
+                  ["75", "0.966", "0.259", "3.732"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some values follow from geometry: at 45 degrees the two short sides are equal so the tangent is 1, and half of an equal-sided triangle shows that the sine of 30 degrees is one half."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The word ratio matters: a sine or tangent has no unit, because it divides one length by another. It therefore works equally in any standard of length, provided both sides use the same one."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_trigonometry_basics_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f29_trigonometry_basics_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A clinometer measures angles of slope or sight. Make it from the angle board of [[Geometry]]: a half disc with a straight sighting edge, two small aligned sights and a plumb line from the centre. When the sight is level the cord marks the zero position, and tilting it shows the angle of elevation as the cord moves away."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A larger board with a radius of 30 to 50 centimetres has widely spaced marks and reads more finely. The weight should hang freely and be damped by touching it gently before reading."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A table of ratios is the other tool. Write it clearly, check each entry by two methods and note how many figures can be trusted. Salvaged printed tables are valuable and should be copied."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A table should list angles in order with clear columns, so that a reader notices at once if a value breaks the steady trend and may have been copied wrongly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_trigonometry_basics_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f29_trigonometry_basics_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common errors are applying right triangle ratios to triangles without a right angle, swapping opposite and adjacent, forgetting eye height, measuring a sloping baseline as level, and not checking whether the answer is sensible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Small angle errors matter most when sight lines are very steep or very shallow. Observe from a distance giving roughly 30 to 60 degrees elevation. One degree of error near 45 degrees changes a computed height by about 3 to 4 percent."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimating between table entries by proportion is acceptable for small steps, but less accurate where the tangent grows quickly near 90 degrees."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never sight the sun with a clinometer by looking along it. To find solar height, let sunlight pass through the front sight onto a card and watch the bright spot, or use the shadow of a vertical rod."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Observers walking backwards while sighting fall into pits and water. Stop before looking, and have a partner watch the ground."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f29_trigonometry_basics_build",
+    "floorId": "floor_29",
+    "subjectId": "f29_trigonometry_basics",
+    "shelf": "Build",
+    "title": "Building a ratio table and measuring heights from scratch",
+    "description": "Using ratios in right triangles to find unreachable heights and distances.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f29_trigonometry_basics_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f29_trigonometry_basics_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Right angle and angle board methods from [[Geometry]] (this floor)",
+                  "Division and fractions from [[Arithmetic]] and [[Fractions and Ratios]] (floor 27)",
+                  "A calculating frame from [[The Abacus]] (floor 27)",
+                  "A smooth flat floor or large board, straightedge and fine marker",
+                  "Standards from [[Measurement]] (floor 28)",
+                  "Level baselines found with [[Levelling]] (this floor)",
+                  "A cord, plumb weight, sighting pins and a second observer"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A large construction gives better accuracy. Prepare an adjacent side exactly 1000 millimetres long, so that opposite lengths read in millimetres become tangent values after moving the decimal point three places."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan each field measurement with a small labelled sketch showing the right angle, the known side, the measured angle and the unknown side. Choose the ratio from the sketch before taking readings, and estimate the answer roughly by eye so that a gross error stands out."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_trigonometry_basics_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f29_trigonometry_basics_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw the base triangle",
+                    "detail": "Mark a 1000 millimetre line and raise an accurate perpendicular at its far end, proved with large 3, 4, 5 measurements."
+                  },
+                  {
+                    "title": "Mark angle rays",
+                    "detail": "From the start, draw rays every 5 degrees up to 60, using the angle board extended by a long straightedge. Where the board is weak, construct 15, 30, 45 and 60 directly."
+                  },
+                  {
+                    "title": "Read tangents",
+                    "detail": "Measure where each ray crosses the perpendicular and divide by 1000."
+                  },
+                  {
+                    "title": "Read sine and cosine",
+                    "detail": "Draw a quarter circle of radius 1000 millimetres. For each ray, drop a perpendicular from the circle point; its height gives sine and its distance along the base gives cosine."
+                  },
+                  {
+                    "title": "Check relationships",
+                    "detail": "Sine squared plus cosine squared should be close to 1, sine divided by cosine should match tangent, and the sine of an angle should equal the cosine of 90 minus that angle."
+                  },
+                  {
+                    "title": "Make and test the clinometer",
+                    "detail": "Sight two marks set at equal height with a water level; the cord must read level. Reverse positions to find any offset and note the correction."
+                  },
+                  {
+                    "title": "Measure a height",
+                    "detail": "Walk a level distance from the object, for example 20 metres, sight the top, hold still and let the partner read the angle. Take three readings and average."
+                  },
+                  {
+                    "title": "Compute",
+                    "detail": "Height above eye equals distance times tangent. Add eye height, adjusted if the ground differs. At 20 metres and 35 degrees, tangent about 0.700 gives 14.0 metres, plus eye height 1.5 gives 15.5 metres."
+                  },
+                  {
+                    "title": "Handle an unreachable base",
+                    "detail": "Sight the top from two points in line with it, a measured distance d apart. The near angle B is larger than the far angle A. Height above eye is d divided by the difference between 1/tan A and 1/tan B. With d of 20, A of 30 and B of 45 degrees, height is 20 divided by 0.732, about 27.3 metres."
+                  },
+                  {
+                    "title": "Measure a river width",
+                    "detail": "Choose a point opposite a distinct object. Walk 30 metres along the bank at a right angle to the sight, measure the angle between the baseline and the object, and multiply 30 by its tangent. At 50 degrees, about 1.192, the width is about 35.8 metres."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Between listed angles, interpolate: the value at 37 degrees lies two fifths of the way from the 35 to the 40 degree entry. Note that this is an approximation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record every raw reading as well as the computed answer, together with the table used, so another person can redo the arithmetic. When a table entry is later improved, old results can then be recalculated without returning to the field."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Roof example: a house 4 metres wide with a 45 degree roof has a half span of 2 metres. The rise is 2 times 1.000, or 2 metres, and each rafter from wall to ridge is 2 divided by 0.707, about 2.83 metres, before adding any overhang."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_trigonometry_basics_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f29_trigonometry_basics_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test the whole method on a wall whose height you can measure directly. Repeat from two distances. Compare with a shadow method: height divided by shadow length is the same for a vertical stick and the wall at the same moment."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Fix"],
+                "rows": [
+                  [
+                    "Always too high or low",
+                    "Zero offset or eye height",
+                    "Recalibrate and remeasure"
+                  ],
+                  [
+                    "Readings scatter",
+                    "Swinging cord or unsteady sight",
+                    "Rest on a post and damp weight"
+                  ],
+                  ["Answer absurd", "Wrong ratio selected", "Sketch triangle and relabel"],
+                  ["Two station result unstable", "Angles too similar", "Increase separation"],
+                  [
+                    "Table fails identity check",
+                    "Drawing or division error",
+                    "Reconstruct that angle"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Report an answer with a sensible range. If angles may be off by half a degree, calculate with the high and low values and state both results."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If results from two methods disagree by more than their expected ranges, do not simply average them. Find the faulty measurement first."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_trigonometry_basics_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f29_trigonometry_basics_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Indirect measurement lets surveyors cross rivers and ravines on paper, plan roof pitches for [[Thatch and Roofing]], set spans for [[Simple Bridges]] and extend [[Surveying]] over larger districts. Angle tables later support astronomy, navigation and machine design. Preserve the master table in [[Libraries and Archives]], teach it through [[Schooling Children]], and invite students to improve its accuracy with recorded tests as in [[Experiment Records]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practise with posts of known height until each observer knows their typical error."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]
