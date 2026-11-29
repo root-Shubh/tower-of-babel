@@ -3,6 +3,8 @@ import { search, type Hit, type HitKind, type Index } from "./index";
 
 interface Props {
   index: Index;
+  /** The search to show on opening, so coming back keeps the results. */
+  initialQuery?: string;
   onSearched: (query: string, hits: number) => void;
   onOpen: (hit: Hit) => void;
 }
@@ -13,9 +15,9 @@ const KIND_LABEL: Record<HitKind, string> = { floor: "Floors", subject: "Subject
  * Search across floors, subjects and books (SVTOB-79). Results can be narrowed by kind.
  * Each search that is submitted is recorded in the adventure log.
  */
-export function SearchView({ index, onSearched, onOpen }: Props) {
-  const [text, setText] = useState("");
-  const [query, setQuery] = useState("");
+export function SearchView({ index, initialQuery = "", onSearched, onOpen }: Props) {
+  const [text, setText] = useState(initialQuery);
+  const [query, setQuery] = useState(initialQuery);
   const [kind, setKind] = useState<HitKind | "all">("all");
 
   const result = useMemo(() => search(index, query), [index, query]);
@@ -32,7 +34,10 @@ export function SearchView({ index, onSearched, onOpen }: Props) {
         onSubmit={(event) => {
           event.preventDefault();
           setQuery(text.trim());
-          if (text.trim() !== "") onSearched(text.trim(), search(index, text.trim()).hits.length);
+          if (text.trim() !== "") {
+            const { facets } = search(index, text.trim());
+            onSearched(text.trim(), facets.floor + facets.subject + facets.book);
+          }
         }}
       >
         <label className="notes__label" htmlFor="search-input">
@@ -58,7 +63,8 @@ export function SearchView({ index, onSearched, onOpen }: Props) {
         <>
           <div className="search__facets" role="group" aria-label="Narrow by kind">
             {(["all", "floor", "subject", "book"] as const).map((option) => {
-              const count = option === "all" ? result.hits.length : result.facets[option];
+              const { floor, subject, book } = result.facets;
+              const count = option === "all" ? floor + subject + book : result.facets[option];
               return (
                 <button
                   key={option}

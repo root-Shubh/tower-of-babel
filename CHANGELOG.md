@@ -35,6 +35,9 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 - A web of knowledge: names of other subjects and floors are links inside books. Each subject
   lists what it mentions, what links to it and related subjects on other floors, and each floor
   lists its connected floors (SVTOB-80).
+- A redesigned Home Base: an illustrated study with a view of the Tower, progress totals, and
+  an adventure log of your path, searches and latest notes, each one tap from reopening.
+  Search keeps its results when you return to it (SVTOB-85).
 
 ### Fixed
 
