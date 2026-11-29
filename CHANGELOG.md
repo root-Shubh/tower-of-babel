@@ -29,3 +29,6 @@ All notable changes to The Tower of Babel are recorded here. The format follows
   four subjects, and each subject has two shelves with one book each (SVTOB-83).
 - Notes: write, edit and delete your own notes on any floor, subject or book. Notes are
   kept on this device, separate from the library, and never change its content (SVTOB-84).
+- Search: find floors, subjects and books by word, including partial words and words with one
+  typo. Results are ranked, can be narrowed by kind, and show a snippet. Searches are recorded
+  in the adventure log (SVTOB-79).
