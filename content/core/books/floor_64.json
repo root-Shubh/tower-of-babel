@@ -916,6 +916,159 @@
             "type": "text",
             "blocks": [
               {
+                "kind": "diagram",
+                "title": "Series and parallel",
+                "caption": "Two equal lamps: in series about half the current of one; in parallel about twice.",
+                "height": 200,
+                "shapes": [
+                  {
+                    "shape": "label",
+                    "x": 76,
+                    "y": 18,
+                    "text": "Series",
+                    "anchor": "middle"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [30, 60, 30, 40, 130, 40, 130, 150, 30, 150, 30, 90],
+                    "tone": "ink",
+                    "width": 2
+                  },
+                  {
+                    "shape": "line",
+                    "points": [18, 62, 42, 62],
+                    "tone": "ink",
+                    "width": 2.5
+                  },
+                  {
+                    "shape": "line",
+                    "points": [24, 74, 36, 74],
+                    "tone": "ink",
+                    "width": 5
+                  },
+                  {
+                    "shape": "line",
+                    "points": [30, 76, 30, 90],
+                    "tone": "ink",
+                    "width": 2
+                  },
+                  {
+                    "shape": "circle",
+                    "x": 80,
+                    "y": 40,
+                    "r": 13,
+                    "tone": "sand"
+                  },
+                  {
+                    "shape": "circle",
+                    "x": 130,
+                    "y": 96,
+                    "r": 13,
+                    "tone": "sand"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 46,
+                    "y": 104,
+                    "text": "Cell",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 80,
+                    "y": 74,
+                    "text": "Lamp 1",
+                    "anchor": "middle"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 112,
+                    "y": 130,
+                    "text": "Lamp 2",
+                    "anchor": "end"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 244,
+                    "y": 18,
+                    "text": "Parallel",
+                    "anchor": "middle"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [190, 60, 190, 40, 296, 40, 296, 150, 190, 150, 190, 90],
+                    "tone": "ink",
+                    "width": 2
+                  },
+                  {
+                    "shape": "line",
+                    "points": [178, 62, 202, 62],
+                    "tone": "ink",
+                    "width": 2.5
+                  },
+                  {
+                    "shape": "line",
+                    "points": [184, 74, 196, 74],
+                    "tone": "ink",
+                    "width": 5
+                  },
+                  {
+                    "shape": "line",
+                    "points": [190, 76, 190, 90],
+                    "tone": "ink",
+                    "width": 2
+                  },
+                  {
+                    "shape": "line",
+                    "points": [246, 40, 246, 150],
+                    "tone": "ink",
+                    "width": 2
+                  },
+                  {
+                    "shape": "circle",
+                    "x": 246,
+                    "y": 96,
+                    "r": 13,
+                    "tone": "sand"
+                  },
+                  {
+                    "shape": "circle",
+                    "x": 296,
+                    "y": 96,
+                    "r": 13,
+                    "tone": "sand"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 206,
+                    "y": 104,
+                    "text": "Cell",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 246,
+                    "y": 170,
+                    "text": "Lamp 1",
+                    "anchor": "middle"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 300,
+                    "y": 170,
+                    "text": "Lamp 2",
+                    "anchor": "middle"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 160,
+                    "y": 192,
+                    "text": "Use cells only, never the mains",
+                    "anchor": "middle"
+                  }
+                ]
+              },
+              {
                 "kind": "paragraph",
                 "text": "Draw each circuit before wiring it."
               },

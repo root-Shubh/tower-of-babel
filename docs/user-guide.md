@@ -59,6 +59,12 @@ beyond. Every section has two guides on the path: **Understand**, then **Build**
 - At the end of a guide, **Mark as done**, then **Next**. Nothing is locked: read in any order.
 - Where a guide mentions something taught higher up, it says "covered later, on floor N".
 
+## Diagrams
+
+Twelve of the building guides open their steps with a labelled drawing, among them the water
+filter, pit latrine, well, kilns and splint. A drawing shows the arrangement, not exact
+scale: follow the written measurements.
+
 ## The Tower
 
 The Tower has 100 floors. Tap any floor to enter it. Floors you have visited are marked.
