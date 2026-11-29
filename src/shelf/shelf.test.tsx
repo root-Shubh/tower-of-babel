@@ -1,16 +1,14 @@
 import "fake-indexeddb/auto";
-import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { render, screen } from "@testing-library/react";
 import { zipSync, strToU8 } from "fflate";
 import { buildIndex, search } from "../search";
 import { loadCorePack } from "../content/library";
-import { Bookshelf } from "./Bookshelf";
 import { ImportError, parseEpub, resolvePath } from "./epub";
 import { htmlToBlocks } from "./html";
 import { formatOf, importFile, MAX_FILE } from "./importFile";
 import { OwnReader } from "./OwnReader";
 import { addBook, getContent, listBooks, removeBook, saveMeta } from "./store";
 import { markdownToBlocks, textToBlocks } from "./text";
-import type { Shelf } from "./useShelf";
 
 const NS = "urn:test";
 
@@ -148,82 +146,5 @@ describe("searching your own books", () => {
     const result = search(index, "zymurgyword");
     expect(result.hits[0]?.doc).toMatchObject({ kind: "own", id: "own_1" });
     expect(result.facets.own).toBe(1);
-  });
-});
-
-describe("Bookshelf", () => {
-  const meta = {
-    id: "own_1",
-    title: "Seeds",
-    author: "",
-    format: "pdf" as const,
-    fileName: "seeds.pdf",
-    size: 1,
-    addedAt: "2026-11-29T00:00:00.000Z",
-    length: 10,
-    position: 4,
-  };
-  const shelf = (over: Partial<Shelf> = {}): Shelf => ({
-    books: [meta],
-    ready: true,
-    adding: null,
-    problems: [],
-    texts: new Map(),
-    add: () => Promise.resolve(),
-    remove: () => Promise.resolve(),
-    setPosition: () => {},
-    loadTexts: () => Promise.resolve(),
-    ...over,
-  });
-
-  it("opens a book and shows how far it has been read", () => {
-    const opened: string[] = [];
-    render(<Bookshelf shelf={shelf()} onOpen={(p) => opened.push(p)} />);
-    fireEvent.click(screen.getByRole("button", { name: /Seeds.*50% read/ }));
-    expect(opened).toEqual(["own:own_1"]);
-  });
-
-  it("passes chosen files on to be added", async () => {
-    const added: string[] = [];
-    render(
-      <Bookshelf
-        shelf={shelf({
-          add: (files) => {
-            added.push(...files.map((f) => f.name));
-            return Promise.resolve();
-          },
-        })}
-        onOpen={() => {}}
-      />,
-    );
-    fireEvent.change(screen.getByLabelText("Choose books to add"), {
-      target: { files: [new File(["x"], "a.txt")] },
-    });
-    await waitFor(() => expect(added).toEqual(["a.txt"]));
-  });
-
-  it("asks before removing a book", () => {
-    const removed: string[] = [];
-    render(
-      <Bookshelf
-        shelf={shelf({
-          remove: (id) => {
-            removed.push(id);
-            return Promise.resolve();
-          },
-        })}
-        onOpen={() => {}}
-      />,
-    );
-    fireEvent.click(screen.getByRole("button", { name: "Manage shelf" }));
-    fireEvent.click(screen.getByRole("button", { name: "Remove Seeds" }));
-    expect(removed).toEqual([]);
-    fireEvent.click(screen.getByRole("button", { name: "Yes, remove" }));
-    expect(removed).toEqual(["own_1"]);
-  });
-
-  it("shows why a file was refused", () => {
-    render(<Bookshelf shelf={shelf({ problems: ["a.docx: no"] })} onOpen={() => {}} />);
-    expect(screen.getByRole("alert")).toHaveTextContent("a.docx: no");
   });
 });

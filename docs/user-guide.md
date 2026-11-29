@@ -16,13 +16,23 @@ The log keeps the latest 500 entries on this device.
 
 ## Your bookshelf
 
-On the Home Base, tap **Add books or guides** and choose one or more files: EPUB, PDF, text,
-Markdown or HTML, up to 150 MB each. They are copied into the app and never sent anywhere.
+On the Home Base, tap **Open your bookshelf**. Tap **Add books or guides** and choose one or
+more files: EPUB, PDF, text, Markdown or HTML, up to 150 MB each. They are copied into the app
+and never sent anywhere.
 
-- Tap a book to read it. **Previous**, **Next** and the chapter or page list move through it,
+Every book and document stands on the shelf as a spine. Its colour shows the file type, and a
+ribbon marks one you have started.
+
+- Tap a spine to read it. **Previous**, **Next** and the chapter or page list move through it,
   and the app remembers your place. PDF pages can be enlarged.
+- **Add shelf** makes a shelf with your own name. On each shelf, **Add genre** adds as many
+  genres as you like.
+- **+ Add** beside a genre puts new files straight into it. Other new files go to **Unsorted**.
+- **Arrange shelves**, then tap a spine, moves it to another genre or removes it. Removing
+  deletes the app's copy; your original file is untouched.
+- While arranging you can also rename or remove shelves and genres. Their books go back to
+  **Unsorted**.
 - Search finds words inside your books, and each book has its own notes.
-- **Manage shelf**, then **Remove**, deletes the app's copy. Your original file is untouched.
 
 Copy-protected (DRM) ebooks and password-protected PDFs cannot be opened. Scanned PDFs can
 be read but their words cannot be searched. Uninstalling the app or clearing its data removes

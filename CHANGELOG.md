@@ -6,6 +6,12 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- The bookshelf has its own screen, opened from the Home Base. You can make your own shelves,
+  add many genres to each and move books between them, and every uploaded file stands as a
+  book spine (SVTOB-93).
+
 ### Added
 
 - Repository set-up: licence, contributing guide, pull request template (SVTOB-9).
