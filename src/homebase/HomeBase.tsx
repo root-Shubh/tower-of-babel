@@ -7,6 +7,7 @@ import { guidePath, nextGuide } from "../progress/path";
 import { BookshelfCard } from "../shelf/BookshelfCard";
 import type { OwnMeta } from "../shelf/types";
 import { StudyScene } from "./StudyScene";
+import { UrgentHelp } from "./UrgentHelp";
 import { booksOpened, pathByDay, recentSearches } from "./summary";
 
 interface Props {
@@ -22,6 +23,9 @@ interface Props {
   onOpen: (place: string) => void;
   onSearchAgain: (query: string) => void;
   onOpenShelf: () => void;
+  /** Guides saved for later, newest first. */
+  saved?: readonly string[];
+  onUnsave?: (bookId: string) => void;
 }
 
 const SHORT_PATH = 8;
@@ -41,6 +45,10 @@ export function HomeBase(props: Props) {
   const days = pathByDay(log, wholePath ? log.length : SHORT_PATH);
   const visitCount = log.filter((e) => e.type === "visit").length;
   const searches = recentSearches(log, 8);
+  const saved = (props.saved ?? []).flatMap((id) => {
+    const place = resolvePlace(pack, "book:" + id);
+    return place ? [{ id, ...place }] : [];
+  });
   const latestNotes = [...notes].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)).slice(0, 5);
 
   return (
@@ -54,6 +62,7 @@ export function HomeBase(props: Props) {
       <button type="button" className="primary-action home__enter" onClick={onEnterTower}>
         Enter the Tower
       </button>
+      <UrgentHelp onOpen={onOpen} />
 
       {guides.length > 0 ? (
         <section className="card rebuild" aria-labelledby="rebuild-title">
@@ -91,6 +100,36 @@ export function HomeBase(props: Props) {
       <progress className="stats__bar" max={total} value={explored} aria-label="Tower explored" />
 
       <BookshelfCard books={books} onOpen={onOpen} onOpenShelf={props.onOpenShelf} />
+
+      {saved.length > 0 ? (
+        <section className="card" aria-labelledby="saved-title">
+          <h2 id="saved-title" className="card__title">
+            Saved for later
+          </h2>
+          <ul className="saved">
+            {saved.map((item) => (
+              <li key={item.id} className="saved__row">
+                <button
+                  type="button"
+                  className="note-card"
+                  onClick={() => onOpen("book:" + item.id)}
+                >
+                  <span className="note-card__body">{item.label}</span>
+                  <span className="trail__meta">{item.detail}</span>
+                </button>
+                <button
+                  type="button"
+                  className="text-action"
+                  aria-label={`Remove ${item.label} from saved`}
+                  onClick={() => props.onUnsave?.(item.id)}
+                >
+                  Remove
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
 
       <section className="card" aria-labelledby="path-title">
         <h2 id="path-title" className="card__title">

@@ -6,6 +6,11 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Urgent help on the Home Base, saving guides for later, larger or smaller reading text, and
+  jumping to any era of the Tower (SVTOB-94).
+
 ### Changed
 
 - The bookshelf has its own screen, opened from the Home Base. You can make your own shelves,

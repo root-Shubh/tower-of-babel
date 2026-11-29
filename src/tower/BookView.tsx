@@ -1,12 +1,15 @@
 import { useMemo } from "react";
 import type { Block, Book } from "../content/schema";
 import { blockTexts, type LinkGraph, ownPlaces, type Part } from "../links/graph";
+import { TextSize, useTextSize } from "../reader/textSize";
 
 interface Props {
   book: Book;
   graph: LinkGraph;
   onBack: () => void;
   onOpen: (place: string) => void;
+  /** Whether the book is saved for later, and how to change that (SVTOB-94). */
+  saved?: { is: boolean; onToggle: () => void };
   /** Place on the rebuild path (SVTOB-89). */
   progress?: {
     done: boolean;
@@ -23,7 +26,8 @@ type Linked = Map<string, Part[]>;
  * The book reader (SVTOB-82). Shows the book's chapters in order, each page's blocks as
  * readable text, and the licence and authorship on the last section.
  */
-export function BookView({ book, graph, onBack, onOpen, progress }: Props) {
+export function BookView({ book, graph, onBack, onOpen, progress, saved }: Props) {
+  const text = useTextSize();
   // Only the first mention of each place in a book becomes a link, as in a wiki.
   const linked = useMemo(() => {
     const result: Linked = new Map();
@@ -41,7 +45,7 @@ export function BookView({ book, graph, onBack, onOpen, progress }: Props) {
   }, [book, graph]);
 
   return (
-    <article className="book" aria-labelledby="book-title">
+    <article className={"book " + text.className} aria-labelledby="book-title">
       <button type="button" className="text-action" onClick={onBack}>
         ← Back
       </button>
@@ -52,6 +56,19 @@ export function BookView({ book, graph, onBack, onOpen, progress }: Props) {
         {book.title}
       </h1>
       <p className="floor__context">{book.description}</p>
+      <div className="book__tools">
+        <TextSize size={text.size} change={text.change} />
+        {saved ? (
+          <button
+            type="button"
+            className="shelves__mode"
+            aria-pressed={saved.is}
+            onClick={saved.onToggle}
+          >
+            {saved.is ? "★ Saved" : "☆ Save for later"}
+          </button>
+        ) : null}
+      </div>
 
       {book.chapters.map((chapter, index) => (
         <section key={chapter.id} className="book__chapter" aria-labelledby={chapter.id}>

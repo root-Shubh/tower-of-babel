@@ -1388,3 +1388,126 @@ button {
   flex-wrap: wrap;
   gap: var(--space-3);
 }
+
+/* Urgent help, reading size, saved guides and era jumps (SVTOB-94) */
+.urgent {
+  border: 2px solid #b3261e;
+}
+
+.urgent__title {
+  min-height: 32px;
+  cursor: pointer;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.urgent__list,
+.saved {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.urgent__item {
+  width: 100%;
+  min-height: var(--tap);
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  font: inherit;
+  font-weight: 600;
+  color: var(--color-ink);
+  background: var(--color-bg);
+  border: 1px solid var(--color-line);
+  border-left: 5px solid #b3261e;
+  border-radius: var(--radius);
+}
+
+.saved__row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.book__tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-block: var(--space-3);
+}
+
+.text-size {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.text-size__button {
+  min-width: 48px;
+  min-height: 40px;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+}
+
+.text-size__button--large {
+  font-size: 1.15rem;
+}
+
+.text-size__button:disabled {
+  opacity: 0.4;
+}
+
+.reading--size0 :is(.book__chapter, .own__chapter) {
+  font-size: 0.92rem;
+}
+
+.reading--size2 :is(.book__chapter, .own__chapter) {
+  font-size: 1.25rem;
+}
+
+.reading--size3 :is(.book__chapter, .own__chapter) {
+  font-size: 1.5rem;
+}
+
+.reading--size1 :is(.book__chapter, .own__chapter) {
+  font-size: var(--text-body);
+}
+
+.era-jump {
+  position: sticky;
+  top: var(--space-2);
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  max-width: 60%;
+  padding: var(--space-1) var(--space-2);
+  color: var(--color-ink);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+}
+
+.era-jump__label {
+  flex: none;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.era-jump__select {
+  min-width: 0;
+  min-height: 32px;
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--color-ink);
+  background: var(--color-surface);
+  border: 0;
+}
