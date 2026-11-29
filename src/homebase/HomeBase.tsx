@@ -4,8 +4,8 @@ import type { ContentPack } from "../content/schema";
 import type { LogEntry } from "../log/adventureLog";
 import type { Note } from "../notes/notes";
 import { guidePath, nextGuide } from "../progress/path";
-import { Bookshelf } from "../shelf/Bookshelf";
-import type { Shelf } from "../shelf/useShelf";
+import { BookshelfCard } from "../shelf/BookshelfCard";
+import type { OwnMeta } from "../shelf/types";
 import { StudyScene } from "./StudyScene";
 import { booksOpened, pathByDay, recentSearches } from "./summary";
 
@@ -14,12 +14,14 @@ interface Props {
   explored: number;
   log: LogEntry[];
   notes: Note[];
-  shelf: Shelf;
+  /** The explorer's own books, newest first. */
+  books: OwnMeta[];
   /** Guides marked done on the rebuild path. */
   done?: ReadonlySet<string>;
   onEnterTower: () => void;
   onOpen: (place: string) => void;
   onSearchAgain: (query: string) => void;
+  onOpenShelf: () => void;
 }
 
 const SHORT_PATH = 8;
@@ -29,7 +31,7 @@ const SHORT_PATH = 8;
  * of paths walked, searches made and notes written. Every entry opens again with a tap.
  */
 export function HomeBase(props: Props) {
-  const { pack, explored, log, notes, shelf, onEnterTower, onOpen, onSearchAgain } = props;
+  const { pack, explored, log, notes, books, onEnterTower, onOpen, onSearchAgain } = props;
   const [wholePath, setWholePath] = useState(false);
   const total = pack.floors.length;
   const done = props.done ?? new Set<string>();
@@ -88,7 +90,7 @@ export function HomeBase(props: Props) {
       </dl>
       <progress className="stats__bar" max={total} value={explored} aria-label="Tower explored" />
 
-      <Bookshelf shelf={shelf} onOpen={onOpen} />
+      <BookshelfCard books={books} onOpen={onOpen} onOpenShelf={props.onOpenShelf} />
 
       <section className="card" aria-labelledby="path-title">
         <h2 id="path-title" className="card__title">
@@ -102,7 +104,7 @@ export function HomeBase(props: Props) {
               <h3 className="trail__day">{day.day}</h3>
               <ol className="trail">
                 {day.visits.map((visit, i) => {
-                  const place = resolvePlace(pack, visit.place, shelf.books);
+                  const place = resolvePlace(pack, visit.place, books);
                   const kind = visit.place.split(":")[0];
                   return (
                     <li key={visit.at + i} className={`trail__step trail__step--${kind}`}>
@@ -160,7 +162,7 @@ export function HomeBase(props: Props) {
           <ul className="home__notes">
             {latestNotes.map((note) => {
               const id = `${note.targetKind}:${note.targetId}`;
-              const place = resolvePlace(pack, id, shelf.books);
+              const place = resolvePlace(pack, id, books);
               return (
                 <li key={note.id}>
                   <button

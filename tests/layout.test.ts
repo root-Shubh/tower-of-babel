@@ -16,7 +16,15 @@ function declarationsFor(selector: string): string {
 }
 
 describe("screen gutters", () => {
-  for (const selector of [".home", ".floor__body", ".subject", ".book", ".search", ".notes"]) {
+  for (const selector of [
+    ".home",
+    ".floor__body",
+    ".subject",
+    ".book",
+    ".search",
+    ".notes",
+    ".shelves",
+  ]) {
     it(`pads ${selector} away from the screen edges`, () => {
       expect(declarationsFor(selector)).toMatch(/padding(-inline)?:[^;]*var\(--space-/);
     });
