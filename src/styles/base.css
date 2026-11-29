@@ -52,7 +52,7 @@ button {
 }
 
 .home {
-  padding: var(--space-5) var(--space-3);
+  padding: var(--space-4) var(--space-3) var(--space-5);
   max-width: 720px;
   margin: 0 auto;
 }
@@ -571,21 +571,6 @@ button {
 }
 
 /* Search (SVTOB-79) */
-.search-button {
-  position: fixed;
-  top: var(--space-2);
-  right: var(--space-3);
-  z-index: 10;
-  min-height: 40px;
-  padding: 0 var(--space-3);
-  border: 0;
-  border-radius: 999px;
-  background: var(--color-accent);
-  color: var(--color-accent-ink);
-  font: inherit;
-  font-weight: 600;
-}
-
 .search__form {
   display: grid;
   gap: var(--space-2);
@@ -661,13 +646,13 @@ button {
   opacity: 0.85;
 }
 
-/* Screen gutters (SVTOB-86). The top padding keeps titles clear of the Search button. */
+/* Screen gutters (SVTOB-86). The top bar takes its own space. */
 .subject,
 .book,
 .search {
   max-width: 720px;
   margin: 0 auto;
-  padding: calc(var(--space-5) * 2) var(--space-3) var(--space-4);
+  padding: var(--space-3) var(--space-3) var(--space-4);
 }
 
 .notes {
@@ -1058,7 +1043,7 @@ button {
 .shelves {
   max-width: 720px;
   margin: 0 auto;
-  padding: calc(var(--space-5) * 2) var(--space-3) var(--space-4);
+  padding: var(--space-3) var(--space-3) var(--space-4);
 }
 
 .shelves__input {
@@ -1391,7 +1376,7 @@ button {
   gap: var(--space-3);
 }
 
-/* Urgent help, reading size, saved guides and era jumps (SVTOB-94) */
+/* Urgent help, reading size and saved guides (SVTOB-94) */
 .urgent {
   border: 2px solid #b3261e;
 }
@@ -1483,33 +1468,48 @@ button {
   font-size: var(--text-body);
 }
 
-.era-jump {
-  position: sticky;
-  top: var(--space-2);
-  z-index: 5;
-  display: inline-flex;
-  align-items: center;
+/* Top bar: search, and the screen's own control (SVTOB-96) */
+.topbar {
+  display: flex;
   gap: var(--space-2);
-  max-width: 60%;
-  padding: var(--space-1) var(--space-2);
-  color: var(--color-ink);
+  padding: var(--space-2) var(--space-3);
   background: var(--color-surface);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.topbar__control {
+  box-sizing: border-box;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 44px;
+  min-height: 44px;
+  padding: 0 var(--space-3);
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--color-ink);
+  background: var(--color-bg);
   border: 1px solid var(--color-line);
   border-radius: 999px;
 }
 
-.era-jump__label {
-  flex: none;
-  font-size: 0.8rem;
-  font-weight: 700;
+.topbar__search {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-ink-muted);
+  text-align: left;
 }
 
-.era-jump__select {
-  min-width: 0;
-  min-height: 32px;
-  font: inherit;
-  font-size: 0.85rem;
-  color: var(--color-ink);
-  background: var(--color-surface);
-  border: 0;
+.topbar__icon {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: var(--color-accent);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.topbar__era {
+  flex-grow: 1.4;
 }

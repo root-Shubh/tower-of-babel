@@ -20,26 +20,24 @@ export function eraRuns(floors: readonly Floor[]): EraRun[] {
 /** Moves up or down the Tower without scrolling past a hundred storeys (SVTOB-94). */
 export function EraJump({ floors }: { floors: readonly Floor[] }) {
   return (
-    <label className="era-jump">
-      <span className="era-jump__label">Jump to</span>
-      <select
-        className="era-jump__select"
-        value=""
-        onChange={(event) => {
-          document
-            .getElementById("storey-" + event.target.value)
-            ?.scrollIntoView?.({ block: "center" });
-        }}
-      >
-        <option value="" disabled>
-          an era…
+    <select
+      className="topbar__control topbar__era"
+      aria-label="Jump to"
+      value=""
+      onChange={(event) => {
+        document
+          .getElementById("storey-" + event.target.value)
+          ?.scrollIntoView?.({ block: "center" });
+      }}
+    >
+      <option value="" disabled>
+        Jump to era
+      </option>
+      {eraRuns(floors).map((run) => (
+        <option key={run.from.id} value={run.from.id}>
+          {run.from.number === run.to ? run.to : `${run.from.number}–${run.to}`} · {run.era}
         </option>
-        {eraRuns(floors).map((run) => (
-          <option key={run.from.id} value={run.from.id}>
-            {run.from.number === run.to ? run.to : `${run.from.number}–${run.to}`} · {run.era}
-          </option>
-        ))}
-      </select>
-    </label>
+      ))}
+    </select>
   );
 }

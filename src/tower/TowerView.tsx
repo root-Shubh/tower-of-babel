@@ -1,5 +1,4 @@
 import type { Floor } from "../content/schema";
-import { EraJump } from "./EraJump";
 import { Facade } from "./Facade";
 
 interface Props {
@@ -30,8 +29,6 @@ export function TowerView({ floors, visited, onEnterFloor }: Props) {
         </p>
         <div className="tower__spire" aria-hidden="true" />
       </header>
-
-      <EraJump floors={floors} />
 
       <ol className="tower__floors" aria-label="Floors, highest first">
         {descending.map((floor) => {
