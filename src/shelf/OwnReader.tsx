@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { TextSize, useTextSize } from "../reader/textSize";
 import { getContent, getFile } from "./store";
 import type { OwnBlock, OwnContent, OwnMeta } from "./types";
 import { PdfPage } from "./PdfPage";
@@ -15,6 +16,7 @@ export function OwnReader({ book, onBack, onPosition }: Props) {
   const top = useRef<HTMLElement>(null);
   const position = Math.min(book.position, Math.max(0, book.length - 1));
   const pdf = book.format === "pdf";
+  const text = useTextSize();
 
   useEffect(() => {
     let current = true;
@@ -67,7 +69,7 @@ export function OwnReader({ book, onBack, onPosition }: Props) {
   );
 
   return (
-    <article className="book own" aria-labelledby="own-title" ref={top}>
+    <article className={"book own " + text.className} aria-labelledby="own-title" ref={top}>
       <button type="button" className="text-action" onClick={onBack}>
         ← Back
       </button>
@@ -83,6 +85,11 @@ export function OwnReader({ book, onBack, onPosition }: Props) {
       ) : null}
       {loaded && loaded !== "missing" ? (
         <>
+          {pdf ? null : (
+            <div className="book__tools">
+              <TextSize size={text.size} change={text.change} />
+            </div>
+          )}
           {turner}
           {pdf ? (
             loaded.file ? (

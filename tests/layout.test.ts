@@ -30,3 +30,10 @@ describe("screen gutters", () => {
     });
   }
 });
+
+// Links in running text must not take the tap height of a button, which spread the lines apart.
+describe("links in text", () => {
+  it("keep the line spacing of the paragraph", () => {
+    expect(declarationsFor(".wiki-link")).toMatch(/min-height:\s*0/);
+  });
+});

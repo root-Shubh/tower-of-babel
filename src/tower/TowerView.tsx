@@ -1,4 +1,5 @@
 import type { Floor } from "../content/schema";
+import { EraJump } from "./EraJump";
 import { Facade } from "./Facade";
 
 interface Props {
@@ -30,13 +31,20 @@ export function TowerView({ floors, visited, onEnterFloor }: Props) {
         <div className="tower__spire" aria-hidden="true" />
       </header>
 
+      <EraJump floors={floors} />
+
       <ol className="tower__floors" aria-label="Floors, highest first">
         {descending.map((floor) => {
           const isVisited = visited.has(floor.id);
           // Taper from 100% at the base to about 64% at the top.
           const width = 100 - ((floor.number - 1) / Math.max(1, top - 1)) * 36;
           return (
-            <li key={floor.id} className="tower__storey" style={{ width: `${width}%` }}>
+            <li
+              key={floor.id}
+              id={"storey-" + floor.id}
+              className="tower__storey"
+              style={{ width: `${width}%` }}
+            >
               <button
                 type="button"
                 className="storey"
