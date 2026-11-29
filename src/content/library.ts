@@ -1,7 +1,8 @@
 import corePack from "../../content/core/pack.json";
 import coreFloors from "../../content/core/floors.json";
+import coreSubjects from "../../content/core/subjects.json";
 import { migrateContentPack } from "./migrate";
-import type { ContentPack, Floor } from "./schema";
+import type { ContentPack, Floor, Subject } from "./schema";
 
 /**
  * The core library, bundled with the app so it works offline from first launch.
@@ -11,10 +12,15 @@ import type { ContentPack, Floor } from "./schema";
  * them independently; they are assembled and validated here.
  */
 export function loadCorePack(): ContentPack {
-  return migrateContentPack({ ...corePack, floors: coreFloors });
+  return migrateContentPack({ ...corePack, floors: coreFloors, subjects: coreSubjects });
 }
 
 /** Floors in Tower order, lowest first. */
 export function floorsInOrder(pack: ContentPack): Floor[] {
   return [...pack.floors].sort((a, b) => a.number - b.number);
+}
+
+/** The subjects of one floor, in the order they are written in the content. */
+export function subjectsOnFloor(pack: ContentPack, floorId: string): Subject[] {
+  return pack.subjects.filter((s) => s.floorId === floorId);
 }

@@ -8,10 +8,11 @@ import {
   useState,
 } from "react";
 import { App as NativeApp } from "@capacitor/app";
-import { floorsInOrder, loadCorePack } from "../content/library";
+import { floorsInOrder, loadCorePack, subjectsOnFloor } from "../content/library";
 import { HomeBase } from "../homebase/HomeBase";
 import { loadVisitedFloors, saveVisitedFloors } from "../progress/visitedFloors";
 import { FloorView } from "../tower/FloorView";
+import { SubjectView } from "../tower/SubjectView";
 import { TowerView } from "../tower/TowerView";
 import { EnvironmentSwitch } from "./EnvironmentSwitch";
 import {
@@ -23,7 +24,8 @@ import {
 
 /** Application shell. Home Base is the landing environment (spec section 10). */
 export function App() {
-  const floors = useMemo(() => floorsInOrder(loadCorePack()), []);
+  const pack = useMemo(() => loadCorePack(), []);
+  const floors = useMemo(() => floorsInOrder(pack), [pack]);
   const [state, dispatch] = useReducer(navigationReducer, undefined, initialNavigation);
   const [visited, setVisited] = useState(loadVisitedFloors);
   const mainRef = useRef<HTMLElement>(null);
@@ -46,6 +48,18 @@ export function App() {
       });
     },
     [navigate],
+  );
+
+  const openSubject = useCallback(
+    (subjectId: string) => {
+      const current = currentEntry(state).location;
+      if (current.screen !== "floor") return;
+      navigate({
+        type: "push",
+        location: { screen: "subject", floorId: current.floorId, subjectId },
+      });
+    },
+    [navigate, state],
   );
 
   useLayoutEffect(() => {
@@ -72,17 +86,35 @@ export function App() {
   let screen: React.ReactNode;
   if (location.screen === "home") {
     screen = <HomeBase onEnterTower={() => navigate({ type: "switch", environment: "tower" })} />;
-  } else if (location.screen === "floor") {
+  } else if (location.screen === "floor" || location.screen === "subject") {
     const floor = floors.find((f) => f.id === location.floorId);
-    screen = floor ? (
-      <FloorView
-        floor={floor}
-        totalFloors={floors.length}
-        onBack={() => navigate({ type: "back" })}
-      />
-    ) : (
-      <TowerView floors={floors} visited={visited} onEnterFloor={enterFloor} />
-    );
+    const subjects = floor ? subjectsOnFloor(pack, floor.id) : [];
+    if (!floor) {
+      screen = <TowerView floors={floors} visited={visited} onEnterFloor={enterFloor} />;
+    } else if (location.screen === "subject") {
+      const subject = subjects.find((s) => s.id === location.subjectId);
+      screen = subject ? (
+        <SubjectView floor={floor} subject={subject} onBack={() => navigate({ type: "back" })} />
+      ) : (
+        <FloorView
+          floor={floor}
+          totalFloors={floors.length}
+          subjects={subjects}
+          onBack={() => navigate({ type: "back" })}
+          onOpenSubject={openSubject}
+        />
+      );
+    } else {
+      screen = (
+        <FloorView
+          floor={floor}
+          totalFloors={floors.length}
+          subjects={subjects}
+          onBack={() => navigate({ type: "back" })}
+          onOpenSubject={openSubject}
+        />
+      );
+    }
   } else {
     screen = <TowerView floors={floors} visited={visited} onEnterFloor={enterFloor} />;
   }

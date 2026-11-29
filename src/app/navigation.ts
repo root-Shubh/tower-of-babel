@@ -12,7 +12,10 @@
 export type Environment = "home" | "tower";
 
 export type Location =
-  { screen: "home" } | { screen: "tower" } | { screen: "floor"; floorId: string };
+  | { screen: "home" }
+  | { screen: "tower" }
+  | { screen: "floor"; floorId: string }
+  | { screen: "subject"; floorId: string; subjectId: string };
 
 export interface Entry {
   location: Location;

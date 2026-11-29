@@ -94,4 +94,14 @@ describe("navigation", () => {
     state = navigationReducer(state, { type: "back" });
     expect(currentEntry(state).location).toEqual({ screen: "tower" });
   });
+
+  it("a subject is a Tower location, so pushing one keeps the Tower active", () => {
+    const subject = { screen: "subject", floorId: "floor_01", subjectId: "f01_water" } as const;
+    const state = run({ type: "push", location: floor1 }, { type: "push", location: subject });
+    expect(state.active).toBe("tower");
+    expect(currentEntry(state).location).toEqual(subject);
+    expect(navigationReducer(state, { type: "back" }).stacks.tower.at(-1)?.location).toEqual(
+      floor1,
+    );
+  });
 });

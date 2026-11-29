@@ -19,3 +19,6 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 - The Tower: an 18-storey illustrated building that opens at the ground floor and tapers as
   you climb, with materials changing from rough stone to glass and research panels. Tap any
   floor to enter it; visited floors are marked and remembered (SVTOB-18).
+- Floors as pie charts: entering a floor shows its subjects as slices of a pie. Tap a slice
+  (or its list entry) to open that subject. The text description moved under "About this
+  floor" (SVTOB-81).
