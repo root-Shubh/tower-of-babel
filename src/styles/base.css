@@ -52,7 +52,7 @@ button {
 }
 
 .home {
-  padding: var(--space-5) var(--space-3);
+  padding: var(--space-4) var(--space-3) var(--space-5);
   max-width: 720px;
   margin: 0 auto;
 }
@@ -571,21 +571,6 @@ button {
 }
 
 /* Search (SVTOB-79) */
-.search-button {
-  position: fixed;
-  top: var(--space-2);
-  right: var(--space-3);
-  z-index: 10;
-  min-height: 40px;
-  padding: 0 var(--space-3);
-  border: 0;
-  border-radius: 999px;
-  background: var(--color-accent);
-  color: var(--color-accent-ink);
-  font: inherit;
-  font-weight: 600;
-}
-
 .search__form {
   display: grid;
   gap: var(--space-2);
@@ -661,13 +646,13 @@ button {
   opacity: 0.85;
 }
 
-/* Screen gutters (SVTOB-86). The top padding keeps titles clear of the Search button. */
+/* Screen gutters (SVTOB-86). The top bar takes its own space. */
 .subject,
 .book,
 .search {
   max-width: 720px;
   margin: 0 auto;
-  padding: calc(var(--space-5) * 2) var(--space-3) var(--space-4);
+  padding: var(--space-3) var(--space-3) var(--space-4);
 }
 
 .notes {
@@ -853,6 +838,8 @@ button {
 /* Wiki links and connections (SVTOB-80, added by SVTOB-87) */
 .wiki-link {
   display: inline;
+  min-height: 0;
+  line-height: inherit;
   padding: 0;
   border: 0;
   background: none;
@@ -1056,7 +1043,7 @@ button {
 .shelves {
   max-width: 720px;
   margin: 0 auto;
-  padding: calc(var(--space-5) * 2) var(--space-3) var(--space-4);
+  padding: var(--space-3) var(--space-3) var(--space-4);
 }
 
 .shelves__input {
@@ -1387,4 +1374,142 @@ button {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-3);
+}
+
+/* Urgent help, reading size and saved guides (SVTOB-94) */
+.urgent {
+  border: 2px solid #b3261e;
+}
+
+.urgent__title {
+  min-height: 32px;
+  cursor: pointer;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.urgent__list,
+.saved {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.urgent__item {
+  width: 100%;
+  min-height: var(--tap);
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  font: inherit;
+  font-weight: 600;
+  color: var(--color-ink);
+  background: var(--color-bg);
+  border: 1px solid var(--color-line);
+  border-left: 5px solid #b3261e;
+  border-radius: var(--radius);
+}
+
+.saved__row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.book__tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-block: var(--space-3);
+}
+
+.text-size {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.text-size__button {
+  min-width: 48px;
+  min-height: 40px;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+}
+
+.text-size__button--large {
+  font-size: 1.15rem;
+}
+
+.text-size__button:disabled {
+  opacity: 0.4;
+}
+
+.reading--size0 :is(.book__chapter, .own__chapter) {
+  font-size: 0.92rem;
+}
+
+.reading--size2 :is(.book__chapter, .own__chapter) {
+  font-size: 1.25rem;
+}
+
+.reading--size3 :is(.book__chapter, .own__chapter) {
+  font-size: 1.5rem;
+}
+
+.reading--size1 :is(.book__chapter, .own__chapter) {
+  font-size: var(--text-body);
+}
+
+/* Top bar: search, and the screen's own control (SVTOB-96) */
+.topbar {
+  display: flex;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.topbar__control {
+  box-sizing: border-box;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 44px;
+  min-height: 44px;
+  padding: 0 var(--space-3);
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--color-ink);
+  background: var(--color-bg);
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+}
+
+.topbar__search {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-ink-muted);
+  text-align: left;
+}
+
+.topbar__icon {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: var(--color-accent);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.topbar__era {
+  flex-grow: 1.4;
 }

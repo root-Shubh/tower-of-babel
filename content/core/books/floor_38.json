@@ -11,7 +11,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f38_wire_drawing_understand_c1",
@@ -99,6 +99,52 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f38_wire_drawing_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f38_wire_drawing_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Length example. One metre of 6 millimetre rod drawn to 3 millimetres becomes about 4 metres long. Drawn to 2 millimetres it becomes about 9 metres, because length grows with the square of the diameter ratio. Trimmed points and breakages reduce what you keep."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reduction example. Going from 6.0 to 5.6 millimetres, compare the squares: 31.4 divided by 36 is about 0.87, so about 13 percent of the area is removed. Reaching 3 millimetres from 6 in steps of about 7 percent in diameter takes roughly ten passes, with annealing between groups of passes."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and answers",
+                "columns": ["Question", "Short answer"],
+                "rows": [
+                  [
+                    "Why is the thin end the weak place?",
+                    "It carries the whole pulling force on the smallest section"
+                  ],
+                  [
+                    "What does work hardening feel like?",
+                    "The wire grows stiff and springy and the pull rises"
+                  ],
+                  [
+                    "Why lubricate?",
+                    "To lower force and heat and protect the die and wire surface"
+                  ],
+                  ["Why does a scratch matter?", "It can open into a crack or break point"],
+                  ["Can cast iron be drawn?", "No, it is too brittle"],
+                  ["Why sort wire by metal?", "Annealing, strength and uses differ"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Drawing is going well when the pull is steady, the surface is bright and smooth, diameter matches the last die hole and a sample bends without cracking. A sudden rise in force means stop and look: dry die, grit, hard wire or too big a step."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -120,7 +166,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f38_wire_drawing_build_c1",
@@ -187,7 +233,7 @@
                   },
                   {
                     "title": "Anneal in coils",
-                    "detail": "After about three to five passes in copper, or two to three in iron, tie the coil loosely and heat it evenly. Enclose iron wire in a lidded pot with a little charcoal to limit scale. Watch that thin loops do not melt."
+                    "detail": "After about three to five passes in copper, or two to three in iron, tie the coil loosely and heat it evenly. Enclose iron wire in a pot with a little charcoal and a loose-fitting lid to limit scale. Never seal the lid, because trapped gas can burst the pot. Watch that thin loops do not melt."
                   },
                   {
                     "title": "Finish and label",
@@ -203,6 +249,11 @@
                 "kind": "warning",
                 "level": "danger",
                 "text": "Windlass handles under load spin backward violently if released. Always engage the pawl, never remove it while the wire is tight, and keep loose clothing away from the drum."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Charcoal fires used for forging, annealing and hardening give off carbon monoxide, which has no smell and kills. Work outdoors or in a very open shed, never in a closed room. Wear eye protection when quenching and keep your face back from the steam and splashes."
               }
             ]
           }
@@ -228,6 +279,73 @@
                   "Scratched surface: grit or a chipped hole; clean and polish.",
                   "Wire not round: crooked pull or uneven worn hole; draw once more, rotated a quarter turn."
                 ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f38_wire_drawing_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f38_wire_drawing_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Planning example. To make wire of 4.2 millimetres from 6.0 millimetre rod using the series 6.0, 5.6, 5.2, 4.8, 4.5 and 4.2, first dress the rod through the 6.0 hole and then make five reducing passes. For copper, anneal after three to five of them. Ten metres of finished 4.2 wire needs a little under 5 metres of 6.0 rod, since length roughly doubles; add extra for points and waste."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Judging pull. As a very rough guide, soft copper wire 4 millimetres across may break only at a pull equal to the weight of roughly 250 to 500 kilograms, more as it hardens. A bench, tongs and anchors must hold more than the strongest wire you draw. If the windlass needs great effort, reduce the step instead of adding another worker."
+              },
+              {
+                "kind": "table",
+                "caption": "Bench troubleshooting",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Tongs slip",
+                    "Worn jaws or weak ring",
+                    "Recut teeth, harden the jaws and fit a tighter ring"
+                  ],
+                  [
+                    "Plate rocks or bends",
+                    "Uprights loose or plate thin",
+                    "Brace the uprights and back the plate"
+                  ],
+                  ["Wire squeals and heats", "Dry entry", "Add lubricant and slow down"],
+                  [
+                    "Holes wear oversize",
+                    "Soft plate or scale on wire",
+                    "Descale; reharden or move to a new hole"
+                  ],
+                  [
+                    "Die hole chips or cracks",
+                    "Too hard or uneven heating",
+                    "Temper correctly and discard cracked plates"
+                  ],
+                  ["Coil tangles in annealing", "Loose coil", "Tie in several places"],
+                  [
+                    "Wire melts in the fire",
+                    "Thin loops overheated",
+                    "Heat more gently inside a pot"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without ideal materials. With no suitable die steel, draw only soft metals through holes in hard salvaged steel and expect rapid wear. With no windlass, draw short lengths using a lever that pulls a hand span at a time, regripping the tongs. With no chain or strong rope, shorten the job rather than trust weak tackle."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Testing a batch. Cut a sample from each end. Measure it, bend it and pull it to breaking above sand while standing aside behind a guard. Record the load. If the two ends differ a lot, check for uneven annealing. Never use an untested batch where a break could drop a load on someone."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Keep hands away from the die while winding. A broken tail or a kink can trap fingers against the plate. One person calls start and stop, and everyone else stands clear of the line of pull."
               }
             ]
           }
@@ -269,7 +387,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f38_nails_and_rivets_understand_c1",
@@ -351,6 +469,50 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f38_nails_and_rivets_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f38_nails_and_rivets_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Spacing example. Two plates each 2 millimetres thick suit rivets about 4 millimetres across. Place centres 12 to 20 millimetres apart and at least 8 millimetres from the edge. A 200 millimetre seam at 16 millimetre spacing needs about 13 rivets, with the spacing adjusted slightly so the end distances come out right."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Nail example. A common starting rule is that the part of the nail in the second piece of timber should be at least as long as the thickness of the first, and preferably about twice it. For a 20 millimetre board on a post, try a nail of 50 to 60 millimetres. Loads that protect people need joints that do not rely on nails pulling straight out."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and answers",
+                "columns": ["Question", "Short answer"],
+                "rows": [
+                  ["Which resists a pull better, a nail in side grain or end grain?", "Side grain"],
+                  ["What does clenching do?", "Locks the nail so it cannot easily withdraw"],
+                  ["Why anneal a cold rivet?", "So the tail swells without splitting"],
+                  ["Why do hot rivets clamp tightly?", "They shrink as they cool"],
+                  [
+                    "Why avoid copper nails in iron straps in wet places?",
+                    "The iron corrodes around the contact"
+                  ],
+                  ["Are more rivets always stronger?", "No, crowded holes weaken the plate"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A sound joint does not shift or creak when worked by hand, heads sit flat and unsplit and the surrounding wood or plate is uncracked. Inspect loaded joints regularly, because wood shrinks and rust swells and breaks heads."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record which joints fail and how they failed."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -372,7 +534,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f38_nails_and_rivets_build_c1",
@@ -487,6 +649,85 @@
         ]
       },
       {
+        "id": "f38_nails_and_rivets_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f38_nails_and_rivets_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Tail length example. Two plates of 2 millimetres give a grip of 4 millimetres. For a 4 millimetre rivet with a round formed head, allow about 1.5 diameters, or 6 millimetres, beyond the plates, so the length under the first head is about 10 millimetres. For a countersunk finish try about 4 millimetres projection. Make three trial joints, cut one through and adjust."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Counting stock. Weigh 20 finished nails. If they weigh 100 grams, each is about 5 grams and a kilogram holds about 200. A job needing 600 nails therefore needs about 3 kilograms, plus spares for bent ones."
+              },
+              {
+                "kind": "table",
+                "caption": "Forging and driving troubleshooting",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Nail sticks in header",
+                    "Hole rough or taper wrong",
+                    "Dress the hole so it widens downward; cool the header"
+                  ],
+                  [
+                    "Head off centre",
+                    "Blank tilted or uneven blows",
+                    "Seat upright and turn while striking"
+                  ],
+                  [
+                    "Point splits",
+                    "Metal burnt or poor stock",
+                    "Control the heat and change stock"
+                  ],
+                  [
+                    "Board splits",
+                    "Near end or dry hard wood",
+                    "Blunt the point or bore a pilot hole"
+                  ],
+                  [
+                    "Rivet head cracks",
+                    "Hard metal or too much working",
+                    "Anneal and use fewer firm blows"
+                  ],
+                  [
+                    "Plates gape",
+                    "Burrs or poor clamping",
+                    "Remove burrs, clamp and pin before riveting"
+                  ],
+                  [
+                    "Seam leaks",
+                    "Wide spacing",
+                    "Add packing or closer rivets for water vessels only"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Removing a bad rivet. File or chisel off one head while the work is firmly held, then punch the shank through with a smaller drift. Do not enlarge the hole more than needed. If the hole is stretched, move up one rivet size and check edge distance again."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without ideal materials. With no header, bend the top of a short pointed rod to make an L headed nail for rough work. With no rivet set, round heads with light angled blows from a small hammer. With no drill, punch holes hot in iron or cold in thin soft sheet over end grain wood, then flatten the dent."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reusing nails. Draw them over a block to protect the wood. Straighten on an anvil with light blows while holding the nail in pliers, not fingers. Discard cracked, deeply rusted or twice kinked nails, especially for roofs, ladders and platforms."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Remove or bend over protruding nails in salvaged timber at once. Puncture wounds can cause tetanus; clean them well and seek vaccination and care where possible."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f38_nails_and_rivets_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -522,7 +763,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f38_sheet_metal_understand_c1",
@@ -610,6 +851,50 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f38_sheet_metal_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f38_sheet_metal_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cylinder example. A pail body is 200 millimetres inside diameter and 250 millimetres high in 1 millimetre sheet. The diameter at mid thickness is 201 millimetres, so the length around is about 631 millimetres. With 5 millimetre seam folds, add three fold widths, 15 millimetres, for a blank about 646 millimetres long. Add height for the rim and base joint."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Bend example. A right angle bend with 2 millimetre inside radius in 1 millimetre sheet has a middle radius of 2.5. The arc is a quarter of a circle, about 1.57 times 2.5, or 3.9 millimetres. Add this to the two straight lengths and test on a scrap first."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and answers",
+                "columns": ["Question", "Short answer"],
+                "rows": [
+                  [
+                    "Does hammering add metal?",
+                    "No, it only spreads it, so area grows as thickness falls"
+                  ],
+                  ["What does a folded edge do?", "Stiffens the sheet and hides the sharp edge"],
+                  ["Why anneal during shaping?", "To restore softness before cracks form"],
+                  ["May a zinc coated pail hold sour food?", "No, acids dissolve zinc"],
+                  ["Why avoid unknown drums?", "Residue may be toxic or explosive"],
+                  ["Why test a pattern in paper?", "Mistakes cost no metal"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good work has even thickness, fits the pattern, shows no edge cracks and stands without rocking. Thinning shows as a bright stretched patch or a duller note when tapped, and calls for moving metal from elsewhere rather than striking the thin place again."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep paper patterns labelled with metal, thickness and allowances, so the next maker can repeat a good result."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -631,7 +916,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 2,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f38_sheet_metal_build_c1",
@@ -710,6 +995,11 @@
                 "kind": "warning",
                 "level": "caution",
                 "text": "Sheet edges and offcuts cut deeply. Handle large pieces with leather gloves when not using rotating machines, collect scraps in a box and keep fingers well clear of rollers."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Rolling mill rollers and gears drag in fingers, sleeves and hair and cannot be stopped quickly. Guard the gears, never feed with gloves on, never reach toward the rollers while they turn and have the crank worker stop on command."
               }
             ]
           }
@@ -735,6 +1025,77 @@
                   "Rolls give a tapered sheet: screws unevenly set.",
                   "Leaking corner: add overlap or a fillet of solder."
                 ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f38_sheet_metal_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f38_sheet_metal_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Billet example. A finished sheet 300 by 400 millimetres and 1 millimetre thick has a volume of 120 cubic centimetres. A billet 20 millimetres thick needs only 60 square centimetres of face, about 6 by 10 centimetres, before waste. Start perhaps a quarter larger to allow for trimming cracked edges."
+              },
+              {
+                "kind": "table",
+                "caption": "Further troubleshooting",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Sheet dished in the middle",
+                    "Centre stretched more than edges",
+                    "Work outward rows toward the edges"
+                  ],
+                  [
+                    "Thin spot",
+                    "Repeated blows in one place",
+                    "Move on in overlapping rows; discard if torn"
+                  ],
+                  [
+                    "Edge splits during flange",
+                    "Hard metal or burr",
+                    "Anneal and file the edge smooth"
+                  ],
+                  [
+                    "Cylinder is cone shaped",
+                    "Pattern not square or uneven rolling",
+                    "Check diagonals and roll evenly"
+                  ],
+                  [
+                    "Seam opens",
+                    "Hooks too narrow or uneven",
+                    "Keep fold width constant and lock the full length"
+                  ],
+                  ["Hammer marks show through", "Dirty or rough faces", "Polish hammer and stake"],
+                  ["Vessel rocks", "Base distorted", "Planish gently over a flat stake"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Marking out. Scribe only cut lines on metals that will be bent, and mark fold lines with charcoal or soft pencil, because a deep scratch becomes a crack at the bend. Mark which side is outside before folding."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without ideal materials. With no rolling mill, buy time with salvaged sheet and keep hammering for small items. With no shears, cut soft thin sheet with a sharp chisel on a flat soft iron block, then file. With no stakes, use rounded hardwood or clean heavy pipe offcuts fixed firmly in a stump."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Linings for food. A copper cooking vessel needs an unbroken lining of tin that is known to be free of lead. Salvaged solder or tin of unknown content is not safe for this. If the lining wears through to copper, stop using it for food until relined. Where pure tin cannot be had, cook in sound fired or iron vessels."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Pouring molten metal into a damp or cold mould can throw it out violently. Dry and warm moulds thoroughly, pour away from the body and wear face protection and leather footwear."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practice order. Begin with a flat tray with folded edges, which teaches marking, cutting and folding. Next make a cylinder with a lock seam, then add a base. Raise curved bowls only after you can anneal without scorching or melting the work. Keep the failed pieces and write on each what went wrong."
               }
             ]
           }
@@ -776,7 +1137,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f38_springs_understand_c1",
@@ -861,6 +1222,59 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f38_springs_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f38_springs_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Force example. A spring moves 10 millimetres under a 1 kilogram load. Within its elastic range it moves about 30 millimetres under 3 kilograms. If it stays 4 millimetres longer after unloading, that load went past the limit and the spring is no longer reliable as a scale."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Size example. Changing wire from 2 to 2.5 millimetres at the same coil diameter and turns raises stiffness by 1.25 multiplied by itself four times, about 2.4 times. A small change in wire has a large effect."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Combining springs. Two matching springs side by side need twice the force for the same movement. Joined end to end they give twice the movement for the same force."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and answers",
+                "columns": ["Question", "Short answer"],
+                "rows": [
+                  [
+                    "Does hardening make a spring stiffer?",
+                    "Hardly; it mainly raises the load it survives"
+                  ],
+                  ["Where do fatigue cracks start?", "At scratches, pits, nicks and sharp bends"],
+                  [
+                    "How can you soften a coil without new wire?",
+                    "Use more active coils if there is room"
+                  ],
+                  ["Why guide a long compression spring?", "To stop buckling"],
+                  [
+                    "Why is a spring balance checked often?",
+                    "Springs can take a set and the zero moves"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A good spring returns to its starting length, gives equal movement for equal added loads and keeps doing so after many cycles. Record its free length and check it now and then."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write the greatest safe travel on each spring card, and add a stop in the mechanism so that users cannot stretch or crush the spring beyond it."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -882,7 +1296,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 2,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f38_springs_build_c1",
@@ -965,6 +1379,11 @@
                 "kind": "warning",
                 "level": "caution",
                 "text": "Wire slipping from a winding mandrel lashes round fingers. Never drive the mandrel by water or flywheel while feeding by hand; crank it slowly with a helper ready to stop."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Hot quenching oil and burning off oil can flare up. Use a deep metal pot only part full, outdoors, with a close-fitting metal lid and sand at hand. Never put water on burning oil. Plunge the whole hot part smoothly under the surface and wear eye protection and dry leather gloves."
               }
             ]
           }
@@ -990,6 +1409,77 @@
                   "Too stiff: thinner wire, larger coil or more turns.",
                   "Buckles: shorten, guide on a rod or widen the coil."
                 ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f38_springs_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f38_springs_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Rate example. A coil spring stretches 12 millimetres more for each added 2 kilograms, which is 6 millimetres per kilogram. You need 8 millimetres per kilogram. Since movement per load rises in proportion to active coils, a spring of 12 active coils needs about 16, with the same wire and diameter."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fatigue trial. Mount a sample so a hand crank or treadle moves it through its working travel. Count cycles, stopping at intervals to measure free length and inspect for cracks. A spring wanted for daily use should survive far more cycles in trials than it will see between inspections."
+              },
+              {
+                "kind": "table",
+                "caption": "Further troubleshooting",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Breaks while winding",
+                    "Wire too hard or mandrel too small",
+                    "Anneal or use a larger coil"
+                  ],
+                  [
+                    "Diameter springs open too much",
+                    "Normal spring back underestimated",
+                    "Use a smaller mandrel"
+                  ],
+                  ["Uneven coils", "Guide moved unevenly", "Mark travel per turn"],
+                  [
+                    "Cracks after quenching",
+                    "Overheating or water quench on thin parts",
+                    "Control heat and use warm oil"
+                  ],
+                  [
+                    "Stays soft after quench",
+                    "Low carbon steel or too cool",
+                    "Test an offcut and change stock"
+                  ],
+                  ["Hook breaks", "Sharp bend", "Form a larger smooth curve"],
+                  ["Fails after rust", "Pitting", "Oil, keep dry and inspect"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Testing hardness. After quenching, a file should skate over high carbon steel instead of biting freely. Temper before any bending trial, because untempered steel can shatter. Test behind a guard and wear eye protection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without ideal materials. With no hardenable steel, use hard drawn wire without quenching, keeping loads small. With no wire, a seasoned springy wooden strip or a stack of strips can serve as a return spring. With no weights, calibrate against measured volumes of water in a light vessel."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Installing. Fit the spring so it cannot fly out if it breaks: capture it on a rod, inside a tube or within a frame. Release stored force slowly with a screw or lever before maintenance, keeping your face out of line with the spring."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spring balances. Mount the spring vertically with a pointer and a board. Zero it empty, add known weights one at a time and mark each position. Remove them and check that the pointer returns. Mark the greatest load tested, fit a stop there, and do not use a home-made spring balance to rate lifting gear."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A spring under test can snap or slip from its mounting. Keep onlookers back and keep feet clear of hanging weights."
               }
             ]
           }
@@ -1031,7 +1521,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f38_welding_and_soldering_understand_c1",
@@ -1112,6 +1602,56 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f38_welding_and_soldering_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f38_welding_and_soldering_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Joint choice. A water can seam needs tightness but little strength: fold a lock seam and soft solder it with a lead free solder. A tool handle socket that is knocked about needs a braze or rivets. A chain link or tyre hoop in iron suits forge welding. Anything that holds people overhead needs tested work by an experienced smith."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Overlap example. For a soft soldered lap in thin sheet, an overlap of several times the thickness, often 3 to 6 millimetres in practice, gives the solder area to hold. The folded or riveted metal should still carry the main load."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and answers",
+                "columns": ["Question", "Short answer"],
+                "rows": [
+                  [
+                    "What does flux do?",
+                    "Removes thin oxide and shields the clean surface while hot"
+                  ],
+                  ["Does flux replace cleaning?", "No, scrape or file first"],
+                  [
+                    "Why does brazing need a narrow gap?",
+                    "Capillary action draws filler into narrow spaces"
+                  ],
+                  ["Do the parts melt in brazing?", "No, only the filler"],
+                  ["Why not weld a sealed hollow part?", "Heated gas or vapour can burst it"],
+                  [
+                    "What does a white sparking bar tell you?",
+                    "It is burning and the damaged end must be cut off"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Judge a joint by more than looks. Filler or weld metal should run continuously through the joint, with no gaps, pits or trapped flux. Break test samples made the same way to see inside, then proof load or water test the real item with people clear."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Label each repair with its method and date."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1133,7 +1673,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f38_welding_and_soldering_build_c1",
@@ -1150,6 +1690,11 @@
               {
                 "kind": "paragraph",
                 "text": "Work in strong draught, with water for burns and sand for fire."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Forge welding sprays molten slag, and charcoal fires give off deadly carbon monoxide. Wear eye and face protection, a leather apron and closed leather footwear, keep bystanders well back and work only where fresh air moves freely."
               }
             ]
           }
@@ -1246,6 +1791,73 @@
                   "Braze sits in beads: oxidised surface or too little flux.",
                   "Dull grainy solder: joint moved while freezing or heat too low."
                 ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f38_welding_and_soldering_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f38_welding_and_soldering_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Practice record. Make ten forge welds on offcuts, number them and note fire depth, colour, seconds to first blow and result. Bend and then break each one. If seven fail and the three good ones were struck fastest in a deep clean fire, you have found what to change. Move to real work only when failures are rare, and still test it."
+              },
+              {
+                "kind": "table",
+                "caption": "Further troubleshooting",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Weld joins at centre but gapes at edges",
+                    "Edges cooled first",
+                    "Reflux, reheat and close the edges"
+                  ],
+                  [
+                    "Black line in a broken weld",
+                    "Slag or scale trapped",
+                    "Round the scarf faces and heat in a deeper fire"
+                  ],
+                  ["Joint thin and weak", "Ends not upset enough", "Upset more before scarfing"],
+                  [
+                    "Braze filler runs away from joint",
+                    "Uneven heat",
+                    "Heat the joint evenly; filler follows the hotter metal"
+                  ],
+                  [
+                    "Brazed brass part slumps",
+                    "Part melts near filler heat",
+                    "Choose rivets or soft solder instead"
+                  ],
+                  [
+                    "Solder will not tin the iron",
+                    "Overheated or dirty tip",
+                    "File, flux and retin at lower heat"
+                  ],
+                  ["Pinholes in seam", "Dirt or too little solder", "Clean, flux and flow again"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Soldering checks. The iron is hot enough when solder touched to its face melts promptly and stays bright. If the face turns dark quickly and flux burns black, it is too hot. A large cold object draws heat away, so warm it gently first or use a heavier copper block."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without ideal materials. With no borax, clean fine sand serves for wrought iron welding but not for fine work. With no solder, make a folded seam sealed for dry goods, or rivet and pack it. With no skill in forge welding yet, join iron with rivets, collars or hoops that can be inspected easily."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Care of the fire and floor. Keep a trough of water for tools, but keep puddles away from where hot slag or molten filler may fall, because water under molten metal can throw it. Mark hot work with chalk or set it in one agreed place so nobody picks it up. Check the area again some time after work for smouldering fuel."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Cool burns at once with cool running water for at least 20 minutes. Remove rings and loose clothing nearby, cover loosely with a clean dressing and seek care for large, deep, face or hand burns."
               }
             ]
           }

@@ -11,7 +11,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 4,
     "chapters": [
       {
         "id": "f63_laws_of_thermodynamics_understand_c1",
@@ -87,6 +87,68 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f63_laws_of_thermodynamics_understand_c4",
+        "title": "Worked examples",
+        "pages": [
+          {
+            "id": "f63_laws_of_thermodynamics_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Heating water. To warm 2 kilograms of water from 15 to 100 degrees C takes about 2 times 4.2 times 85, or 714 kilojoules. Boiling away 0.1 kilograms of it takes about 226 kilojoules more. The total is 940 kilojoules. If a stove burns 0.25 kilograms of dry wood at about 15 megajoules per kilogram, it releases 3750 kilojoules, so only about a quarter reaches the water."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The first law. A gas in a cylinder receives 500 joules of heat and pushes a piston, doing 200 joules of work. Its internal energy rises by 500 minus 200, or 300 joules. If instead a pump does 200 joules of work on an insulated gas, heat added is zero and the internal energy rises by 200 joules, so the gas warms."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sign convention. In this book work done by the system is counted as positive. Some texts count work done on the system as positive and write a plus sign. Either is correct if used consistently, so state which you are using."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_laws_of_thermodynamics_understand_c5",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f63_laws_of_thermodynamics_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Does a bucket of warm water hold more or less energy that could flow as heat than a red hot needle? Usually much more, because it has far more mass, although the needle is hotter. Heat still flows from the needle to the water if they touch."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why does the temperature stop rising while ice melts in a heated pan? The incoming heat is breaking up the solid structure. Stir well, or the water may warm in places while ice remains."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An inventor shows a wheel that has turned for a week with no visible supply. What do you look for? A spring, battery, hidden drive, temperature difference, draught or slowly falling weight. Enclose the machine, measure what crosses the boundary and wait long enough for stored energy to run out."
+              },
+              {
+                "kind": "table",
+                "caption": "Boundary choices for a cooking stove",
+                "columns": ["Boundary", "What crosses it", "Easy to miss"],
+                "rows": [
+                  ["Pot contents", "Heat in, steam out", "Loss by evaporation"],
+                  ["Pot and water", "Heat in, losses from sides", "Heat stored in the pot"],
+                  [
+                    "Whole stove",
+                    "Fuel and air in, smoke and heat out",
+                    "Unburned fuel in ash and smoke"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -108,7 +170,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f63_laws_of_thermodynamics_build_c1",
@@ -175,6 +237,16 @@
                 "kind": "warning",
                 "level": "caution",
                 "text": "Warm water at 60 degrees can scald, particularly children. Use stable vessels, tongs and eye protection near hot items."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Boiling water and iron heated in it cause severe burns. Use long tongs and a stable pot, keep children away and move hot items over the bench, never over a person. Never heat a closed vessel. Cool a scald with running water for about 20 minutes."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A falling 10 kg mass can crush feet and fingers, and a failed cord or pulley can drop it without warning. Use a strong support, keep clear underneath and place a padded box where it lands."
               }
             ]
           }
@@ -224,6 +296,88 @@
         ]
       },
       {
+        "id": "f63_laws_of_thermodynamics_build_c5",
+        "title": "Worked results",
+        "pages": [
+          {
+            "id": "f63_laws_of_thermodynamics_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cup correction. Mix 200 grams of water at 20 degrees with 200 grams at 56 degrees. The plain average is 38.0, but you read 36.5. The hot water lost 0.200 times 19.5, or 3.90 units of kilograms times degrees. The cool water gained 0.200 times 16.5, or 3.30. The missing 0.60 warmed the cup by 16.5 degrees, so the cup behaves like 0.60 divided by 16.5, about 0.036 kilograms or 36 grams of water."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Metal. Put 300 grams of iron at 98 degrees into 200 grams of water at 20 degrees in this cup. Iron stores about 0.45 kilojoules per kilogram per degree, so the sample stores 0.135 kilojoules per degree. Water plus cup, 236 grams, stores about 0.99. The expected final temperature is 0.135 times 98 plus 0.99 times 20, divided by 1.125, about 29.4 degrees."
+              },
+              {
+                "kind": "paragraph",
+                "text": "To find an unknown metal, turn this round. Multiply the heat store of water and cup by its temperature rise, then divide by the metal mass and by its temperature fall."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work to heat. Twenty drops of 10 kg through 2 m give about 3900 joules. With paddle vessel and water together equal to 300 grams of water, the ideal rise is about 3.1 degrees. A measured rise of 2.5 degrees means about a fifth of the work went into pulley friction, impact, noise or leaked heat."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_laws_of_thermodynamics_build_c6",
+        "title": "Understanding your errors",
+        "pages": [
+          {
+            "id": "f63_laws_of_thermodynamics_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "caption": "Typical effect of one error",
+                "columns": ["Error", "Size", "Effect on result"],
+                "rows": [
+                  [
+                    "Thermometer read 0.5 degrees wrong in a 3 degree rise",
+                    "About one sixth",
+                    "Dominates the work experiment"
+                  ],
+                  ["Water mass wrong by 2 grams in 200", "About 1 per cent", "Small"],
+                  [
+                    "Hot water carried with iron, 5 grams",
+                    "About 15 per cent extra heat",
+                    "Iron seems to store more heat"
+                  ],
+                  [
+                    "No cooling correction over several minutes",
+                    "Depends on insulation",
+                    "Final temperature low"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repeat each run three times. If the results scatter more than the effect you want to find, improve the apparatus before drawing conclusions. A larger temperature change, a better thermometer, thicker insulation and quicker transfer all help."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Read the thermometer at eye level.",
+                  "Use the same thermometer for the start and end of a run.",
+                  "Weigh vessels before and after to catch spills.",
+                  "Write raw readings first and calculate afterwards.",
+                  "Keep results that look odd and note what happened."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Boiling point and altitude. Water boils roughly 1 degree lower for every 300 metres of height above sea level, and weather pressure shifts it a little too. Use this only as an approximate correction."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f63_laws_of_thermodynamics_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -259,7 +413,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f63_entropy_understand_c1",
@@ -331,6 +485,67 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f63_entropy_understand_c4",
+        "title": "Worked examples",
+        "pages": [
+          {
+            "id": "f63_entropy_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Heat leak. Let 1000 joules pass from a body at 400 kelvin to surroundings at 300 kelvin, with both large enough to keep their temperatures. The hot body changes by minus 1000 divided by 400, or minus 2.5 joules per kelvin. The surroundings gain 1000 divided by 300, or about 3.33. The total rises by about 0.83 joules per kelvin."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lost work. An ideal engine between those temperatures could have turned a quarter of the heat, 250 joules, into work. Letting it leak lost that chance. The same figure comes from multiplying the temperature of the surroundings, 300 kelvin, by the entropy produced, 0.83."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Smaller steps. If the same heat passed from 310 to 300 kelvin, the total would rise by only about 0.11 joules per kelvin. Small temperature differences waste less, but heat then moves slowly or needs a larger surface. This is the usual trade in heat exchangers, drying chambers and stoves."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Counting. Four gas particles can each be in the left or right half of a box, giving 16 equally likely patterns. All four on the left is one pattern, or 1 chance in 16. Two on each side is six patterns. With a hundred particles, all on one side has a chance of about 1 in a million million million million million. Ordinary amounts of gas contain vastly more particles still."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_entropy_understand_c5",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f63_entropy_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Does a refrigerator break the second law by cooling food? No. It uses work and releases more heat to the room than it removes, so total entropy rises."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why does salt dissolve by itself but not separate again? Mixed states are far more numerous. Recovering salt needs energy, usually to evaporate the water."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A calculation shows total entropy falling when hot and cold water mix. What should you check? Kelvin temperatures, signs of heat gained and lost, and that heat lost equals heat gained."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why is Celsius wrong in heat divided by temperature? The relation needs temperature counted from absolute zero. Dividing by a Celsius value could even mean dividing by zero."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Experiments with hot water need care. Use water no hotter than hand washing needs for demonstrations with young learners."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -352,7 +567,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f63_entropy_build_c1",
@@ -476,6 +691,88 @@
         ]
       },
       {
+        "id": "f63_entropy_build_c5",
+        "title": "Worked heat flow calculation",
+        "pages": [
+          {
+            "id": "f63_entropy_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Start with 0.25 kg of water at 50 degrees in a jar standing in 1 kg at 20 degrees. With no losses the final temperature is 26 degrees. Take a first interval in which the warm water falls to 44 degrees. It gives up 0.25 times 4186 times 6, about 6280 joules. The cool water rises by 1.5 degrees to 21.5."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The warm water averaged 47 degrees, or 320 kelvin, so its change is minus 6280 divided by 320, about minus 19.6 joules per kelvin. The cool water averaged 20.75 degrees, or 293.9 kelvin, so its change is plus 21.4. The interval total is plus 1.8 joules per kelvin."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Adding all intervals down to 26 degrees gives a total near plus 4 joules per kelvin. Losses to the room will change your figures. Record room temperature and treat heat that left the two bodies as passing to the room."
+              },
+              {
+                "kind": "table",
+                "caption": "Expected counting results",
+                "columns": ["Experiment", "Expect", "Surprising if"],
+                "rows": [
+                  [
+                    "20 coins, 50 throws",
+                    "Around 10 heads, exactly 10 about 9 times",
+                    "Many throws with fewer than 4 heads"
+                  ],
+                  ["All 20 heads", "About 1 chance in a million", "Seen at all"],
+                  [
+                    "Beans, long shaking",
+                    "Each side near half of each colour",
+                    "Stays almost fully sorted"
+                  ],
+                  [
+                    "Dye, warm and cool",
+                    "Warm spreads sooner",
+                    "Cool is much faster, which suggests currents"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_entropy_build_c6",
+        "title": "Judging a loss audit",
+        "pages": [
+          {
+            "id": "f63_entropy_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "List each loss you marked and give it a rough size, a cost to cure and a risk. A forge door left open, a pot without a lid, a long uninsulated hot pipe and a stiff dry bearing are common finds. Cure cheap and safe items first."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Estimate heat lost by hot water from its mass and temperature fall.",
+                  "Count fuel burned for the same job on three days before changing anything.",
+                  "Change one thing, then count fuel for three more days.",
+                  "Keep the change only if the saving is larger than the day to day variation."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Example: boiling the same pot took 0.60, 0.65 and 0.62 kg of wood without a lid, then 0.45, 0.49 and 0.47 with one. The averages are about 0.62 and 0.47, a saving near a quarter, far larger than the spread between days."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never save heat by closing off the air supply or chimney of a fire, or by bringing a burning stove or smouldering fuel into a closed room. Carbon monoxide kills without warning."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f63_entropy_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -511,7 +808,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 9,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f63_entropy_foundations_c1",
@@ -528,7 +825,7 @@
               },
               {
                 "kind": "paragraph",
-                "text": "In the nineteenth century, researchers introduced entropy to describe this direction. For a closed system, entropy tends to increase in natural processes, and the idea gave a precise way to talk about irreversibility.",
+                "text": "In the nineteenth century, researchers introduced entropy to describe this direction. For an isolated system, which exchanges neither heat, work nor matter, entropy increases in natural processes, and the idea gave a precise way to talk about irreversibility.",
                 "evidence": "established"
               },
               {
@@ -596,7 +893,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 10,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f63_entropy_practice_c1",
@@ -682,7 +979,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f63_heat_engines_understand_c1",
@@ -763,6 +1060,63 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f63_heat_engines_understand_c4",
+        "title": "Worked examples",
+        "pages": [
+          {
+            "id": "f63_heat_engines_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Fuel and power. An engine delivers 1 kilowatt while turning 5 per cent of the heat into work. It needs 20 kilowatts of heat and rejects 19 kilowatts. Over an hour the heat input is 72 megajoules, or about 5 kilograms of dry wood if every joule reached the engine. A real fire and boiler lose much of it, so the fuel need might be double."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Raising the limit. With a sink at 300 kelvin, a source at 400 kelvin allows at most 25 per cent, 450 kelvin about 33 per cent and 600 kelvin 50 per cent. Cooling the sink from 330 to 300 kelvin with a 450 kelvin source raises the limit from about 27 to 33 per cent. A good cold side is often easier and safer than a hotter hot side."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Using rejected heat. Warm water from the cold side can feed washing, drying or space heating. The engine is no more efficient, but more of the fuel does something useful."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_heat_engines_understand_c5",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f63_heat_engines_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Why can an engine not run from the warmth of still air alone? It also needs a colder place to reject heat. With no temperature difference there is no net work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A builder claims 60 per cent efficiency from a source at 450 kelvin and sink at 300 kelvin. What do you conclude? It exceeds the limit of about 33 per cent, so a measurement or boundary is wrong."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why does a small model engine deliver so little? Friction and leaks scale poorly, temperature differences inside it are small and heat flows straight through its walls."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Which losses should you tackle first? Measure them, then start with the largest that can be cured safely."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Burning fuel in engines and boilers gives off carbon monoxide, which has no smell. Exhaust must go outdoors, away from doors and windows."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -784,7 +1138,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f63_heat_engines_build_c1",
@@ -855,6 +1209,11 @@
                 "kind": "warning",
                 "level": "caution",
                 "text": "Use hot water as the first heat source. Open flames can ignite parts, melt solder and cause pressure if a path becomes blocked. Guard spinning parts and secure the frame."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Water near 360 kelvin, about 87 degrees C, scalds deeply in a moment. Pour it before placing the engine, use a wide stable bowl on a firm table, lift with cloth or tongs and keep children away."
               }
             ]
           }
@@ -896,6 +1255,83 @@
         ]
       },
       {
+        "id": "f63_heat_engines_build_c5",
+        "title": "Measuring the tiny output",
+        "pages": [
+          {
+            "id": "f63_heat_engines_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The power of this model is very small, so measure it gently. Wind a fine thread on the shaft and let it lift a light mass such as a paper clip or a small washer. Time the lift over a measured height."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Example: the engine raises 2 grams through 0.5 metres in 20 seconds. The weight is about 0.020 newtons, the work 0.010 joules and the power 0.0005 watts, or half a milliwatt. Try several masses. Power is small with no load, rises to a best value and falls to zero when the engine stalls."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record the temperatures of both plates for every run. Hot water cools quickly, so compare changes only at similar temperature differences. Replace the water between series and let the engine settle."
+              },
+              {
+                "kind": "table",
+                "caption": "Improving one thing at a time",
+                "columns": ["Change", "What to watch", "Possible result"],
+                "rows": [
+                  [
+                    "Shorter membrane travel",
+                    "Starting temperature difference",
+                    "Runs on cooler water"
+                  ],
+                  ["Heavier flywheel", "Smoothness and start", "Steadier but slower to start"],
+                  ["Oil on guide bush", "Coasting turns", "Less friction, but thick oil drags"],
+                  ["Fins on top plate", "Plate temperature", "Larger useful difference"],
+                  ["Reseal the wall joint", "Leak test", "More consistent power"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_heat_engines_build_c6",
+        "title": "If it still will not run",
+        "pages": [
+          {
+            "id": "f63_heat_engines_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test the parts in order. Disconnect the membrane link and check that the flywheel and displacer turn freely. A balanced shaft should come to rest at different places on different spins. If it always stops at one point, add a small counterweight opposite the heavy side."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reconnect and check phase. The displacer should be near the middle of its travel when the power membrane is at the top or bottom. The displacer leads by about a quarter turn in the running direction, moving air to the warm side just before the power stroke outward."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check leaks by pressing the membrane gently and letting go. A very slow return is acceptable and lets the average pressure settle, but a quick collapse means a leak at the wall joint, shaft bush or membrane tie. A shaft bush must be both close and free, so polish the shaft before enlarging the hole."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally increase the temperature difference by cooling the top plate with a damp cloth. Do not reach for a flame to force a stiff engine to run. A model that needs a flame has friction or leaks still to be cured."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Note each change with date and water temperature.",
+                  "Change only one part between trials.",
+                  "Keep the best running arrangement drawn and dimensioned."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f63_heat_engines_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -931,7 +1367,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 9,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f63_heat_engines_foundations_c1",
@@ -1016,7 +1452,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 11,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f63_heat_engines_practice_c1",
@@ -1061,7 +1497,7 @@
               {
                 "kind": "warning",
                 "level": "danger",
-                "text": "Engines produce hot exhaust, high-pressure fluids, moving parts and flammable fuel. Operate them only in a ventilated area, never inside an enclosed room, and keep fire extinguishers nearby. Carbon monoxide from combustion can be lethal and has no warning odor."
+                "text": "Engines produce hot exhaust, high-pressure fluids, moving parts and flammable fuel. Run fuel burning engines outdoors, or with the exhaust piped fully outside and away from doors and windows. Never run one indoors or in a shed, even with doors open. Keep fire extinguishers nearby and never open a hot pressurised cooling system. Carbon monoxide from combustion can be lethal and has no warning odor."
               },
               {
                 "kind": "paragraph",
@@ -1102,7 +1538,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f63_refrigeration_understand_c1",
@@ -1179,6 +1615,73 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f63_refrigeration_understand_c4",
+        "title": "Worked examples",
+        "pages": [
+          {
+            "id": "f63_refrigeration_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Energy balance. A machine removes 300 joules each second from its cold box while using 100 watts. It must release 400 watts into the room. The ratio of heat removed to work used is 3. Leaving its door open in a closed room therefore warms the room."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ice. Melting 1 kilogram of ice absorbs about 334 kilojoules. An insulated box of about 1.5 square metres of wall, with 10 centimetres of dry sawdust and 25 degrees difference, leaks very roughly 20 to 30 watts. At 30 watts, 10 kilograms of ice, holding 3340 kilojoules, would last about 31 hours. Opening the lid, warm food and damp insulation shorten this a great deal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Evaporation. Evaporating 1 kilogram of water takes about 2400 kilojoules, about seven times the heat needed to melt the same mass of ice. Part of that heat comes from the surrounding air, so only part cools the food."
+              },
+              {
+                "kind": "table",
+                "caption": "Humidity and evaporative cooling",
+                "columns": ["Air", "Effect on a porous pot"],
+                "rows": [
+                  ["Hot, dry and breezy", "Strong cooling, heavy water use"],
+                  ["Dry but still", "Moderate cooling"],
+                  ["Humid", "Little cooling"],
+                  ["Saturated, as in fog", "Almost none"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_refrigeration_understand_c5",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f63_refrigeration_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Why does insulation need to stay dry? Water in the pores carries heat far better than trapped air."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why put ice above the food space or let cold air reach it from above? Cooled air is denser and sinks over the food."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Is a pot cooler at 20 degrees safe for milk? No. Germs multiply quickly well above about 5 degrees."
+              },
+              {
+                "kind": "paragraph",
+                "text": "May vaccines be kept on ice? Only in equipment and by methods meant for them. Many are damaged by freezing as well as by warmth, and the usual range is about 2 to 8 degrees."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why keep the outside coils of a compression machine clear? The heat must escape there. If it cannot, the machine works harder and cools less."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1200,7 +1703,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 2,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f63_refrigeration_build_c1",
@@ -1271,6 +1774,11 @@
                 "kind": "warning",
                 "level": "caution",
                 "text": "Standing water breeds mosquitoes and slimes. Keep sand covered, drain trays emptied and surroundings dry."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A pot cooler is only for fruit and vegetables and other food that keeps without cold. Do not rely on it for meat, fish, milk, cooked food, vaccines or other medicines that need cold. Food that looks and smells normal can still cause serious illness."
               }
             ]
           }
@@ -1312,6 +1820,83 @@
         ]
       },
       {
+        "id": "f63_refrigeration_build_c5",
+        "title": "A worked trial",
+        "pages": [
+          {
+            "id": "f63_refrigeration_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run the cooler empty for two days before storing food. Read both thermometers at the same times. An illustration of a dry breezy day is shown below. Your results depend on weather and pots."
+              },
+              {
+                "kind": "table",
+                "caption": "Sample log (illustration only)",
+                "columns": ["Time", "Shade air", "Inside cooler", "Difference"],
+                "rows": [
+                  ["Dawn", "18", "15", "3"],
+                  ["Midday", "34", "24", "10"],
+                  ["Evening", "28", "21", "7"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "To judge what is possible, wrap the bulb of a thermometer in a thin wet cloth and move air past it. Its reading is roughly the lowest temperature that evaporation can approach that day. If it is only a degree or two below the dry reading, a pot cooler will do little."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare matched food. Put six similar tomatoes inside and six outside. Weigh both groups daily and count the spoiled ones. Slower weight loss and fewer spoiled fruit show the value, even when the temperature difference is modest."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Water use. Mark the water jug and record what you add each day. A pot that needs many litres in a dry season must be weighed against other needs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_refrigeration_build_c6",
+        "title": "Sizing and caring for an ice box",
+        "pages": [
+          {
+            "id": "f63_refrigeration_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Estimate ice before relying on it. Fill the empty box with a weighed block, close it, and after a measured time weigh the meltwater. If 2 kilograms melt in 8 hours, the box uses about 6 kilograms a day empty. Food and opening add to this, so plan a margin."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Chill or cool food in clean covered containers before loading, without leaving it warm for long.",
+                  "Keep raw meat covered and below other food so juices cannot drip onto it.",
+                  "Keep a thermometer in the warmest food space and aim for about 5 degrees or below.",
+                  "Open the lid briefly and group the items you need.",
+                  "Wrap a dry blanket over the lid in the hottest hours, without blocking the drain."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ice in contact with food or drink must be made from safe water and handled with clean tools. Melt water from other ice goes to waste, away from wells."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When the temperature inside stays above 5 degrees, check the ice supply, lid seal, wet insulation and crowding. If perishable food has been warm for more than about two hours, or you cannot tell how long, discard it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the box clean. Wash with soap and safe water after any spill, dry it open between uses and replace insulation that smells or stays damp."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f63_refrigeration_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -1347,7 +1932,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f63_kinetic_theory_understand_c1",
@@ -1422,6 +2007,62 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f63_kinetic_theory_understand_c4",
+        "title": "Worked examples",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Heating a sealed gas. A rigid vessel holds air at atmospheric pressure, about 101 kilopascals, at 20 degrees C. At 60 degrees C the kelvin temperature has risen from 293 to 333. The pressure becomes 101 times 333 divided by 293, about 115 kilopascals absolute, or 14 above the outside air. On a lid of 0.1 square metres this extra pressure pushes with about 1.4 kilonewtons, the weight of roughly 140 kilograms."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Squeezing. Air filling 60 millilitres in a syringe at 101 kilopascals is pushed slowly to 40 millilitres. The absolute pressure becomes 101 times 60 divided by 40, about 152 kilopascals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Speeds. Molecules of air at room temperature move at roughly 500 metres per second. Heating from 300 to 600 kelvin doubles their average kinetic energy but raises speed only about 1.4 times, because energy depends on speed squared. At one temperature a hydrogen molecule moves nearly four times as fast as an oxygen molecule."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_kinetic_theory_understand_c5",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Why does a tyre pressure rise after a long hot journey? The air is warmer and its volume changes little, so its molecules strike harder and more often."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why must kelvin be used? Pressure and volume are proportional to temperature counted from absolute zero. Doubling Celsius from 10 to 20 does not double anything."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why does a wet cloth cool? The fastest molecules leave the liquid and take more than the average energy with them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "What happens to pressure if gas leaks from a rigid vessel at fixed temperature? Fewer particles strike the walls, so pressure falls in proportion to the amount left."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why does dye take far longer to spread through still water than molecular speeds suggest? Each molecule collides constantly and zigzags, so its progress away from the start is slow. Any quick streaking is usually caused by flow."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1443,7 +2084,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 2,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f63_kinetic_theory_build_c1",
@@ -1482,7 +2123,7 @@
                   },
                   {
                     "title": "Make an air column",
-                    "detail": "In a uniform tube sealed at one end, trap air behind a short plug of coloured water with the tube horizontal. Support it on the rule."
+                    "detail": "In a uniform tube sealed at one end, trap dry air behind a short plug of thin plant oil with the tube horizontal. Support it on the rule."
                   },
                   {
                     "title": "Vary temperature",
@@ -1510,6 +2151,11 @@
                 "kind": "warning",
                 "level": "caution",
                 "text": "Glass tubing breaks into sharp edges. Fire polish ends, never force tube through a stopper without lubrication and cloth protection, and avoid mercury completely."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Hot water at 60 degrees can scald. Clamp the tube so it cannot roll or snap, wear eye protection and never close the open end while heating."
               }
             ]
           }
@@ -1535,8 +2181,8 @@
                   ["Length drifts", "Leak or temperature not settled", "Check seal, wait"],
                   [
                     "Curve bends near boiling",
-                    "Water vapour adds volume",
-                    "Stay below about 60 degrees or dry the method"
+                    "Water vapour inside the tube adds volume",
+                    "Use a dry tube and oil plug, and stay below about 60 degrees"
                   ],
                   ["No jiggle seen", "Magnification low", "Improve lens and light"],
                   ["Streaming motion", "Evaporating slide", "Seal edges lightly, wait"]
@@ -1545,6 +2191,85 @@
               {
                 "kind": "paragraph",
                 "text": "Repeat each series twice, once heating and once cooling. Agreement suggests that the air did not leak."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_kinetic_theory_build_c5",
+        "title": "Worked temperature result",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Suppose the trapped air column measures 20.0 cm at 0 degrees, 21.5 cm at 20, 22.9 cm at 40 and 24.4 cm at 60. The length rises by 4.4 cm over 60 degrees, about 0.073 cm for each degree. To fall from 20.0 cm to zero needs about 20.0 divided by 0.073, or about 273 degrees below zero."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Real data will not be so tidy. A 1 mm reading error changes the slope by a few per cent, and the long extension multiplies it. Report a range from the steepest and shallowest lines that fit your points."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_kinetic_theory_build_c6",
+        "title": "Worked pressure result",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In a J tube, trapped air measures 200 mm when both water levels match, with outside pressure taken as 101.3 kilopascals. Water is added until the open side stands 50 cm above the closed side, adding about 4.9 kilopascals. The expected length is 200 times 101.3 divided by 106.2, about 190.8 mm."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The change is only 9 mm, so mark the tube finely and read at eye level. The height difference is measured between the two water surfaces, not from the bench. Multiply pressure by length for every row; values that agree within one or two per cent support the rule."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If the product drifts steadily one way, look for a leak, warming from your hand, bubbles caught in the water or a tube whose bore is uneven. Check bore by sliding a water thread along a spare piece and seeing whether its length changes."
+              },
+              {
+                "kind": "table",
+                "caption": "What each experiment shows",
+                "columns": ["Experiment", "Held steady", "Result"],
+                "rows": [
+                  ["Oil plug and water bath", "Pressure", "Volume grows with kelvin temperature"],
+                  ["J tube", "Temperature", "Pressure times volume steady"],
+                  ["Dye in two jars", "Nothing sealed", "Warm spreads faster, helped by currents"],
+                  ["Milk droplets", "Temperature", "Random jiggling"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_kinetic_theory_build_c7",
+        "title": "Reading the particle experiments",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_build_c7_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Brownian motion. Mark the position of one droplet every ten seconds for three minutes, then join the points. A random walk turns sharply and wanders. If every droplet travels the same way, the slide is flowing; wait or seal its edges. Smaller droplets jiggle more than large ones. Do not look at the sun or use focused sunlight to light the microscope, because it can injure the eye."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Diffusion. Use identical jars, equal water volumes and one drop released just above the surface. Measure the height of the coloured region at fixed times. Cover the jars and keep them away from sun, stoves and shaking. Even then, small temperature differences drive slow currents, so treat the result as a comparison and not as a molecular speed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Marble model. Shaking harder stands for a higher temperature and adding marbles stands for more gas. Real molecules lose no energy overall in collisions, while marbles slow down at once unless you keep shaking. Ask learners to name two further differences."
               }
             ]
           }
@@ -1586,7 +2311,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 9,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f63_kinetic_theory_foundations_c1",
@@ -1676,7 +2401,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 10,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f63_kinetic_theory_practice_c1",
