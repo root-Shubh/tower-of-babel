@@ -17,6 +17,16 @@ import { NameForm } from "./NameForm";
 import { progress, Spine } from "./Spine";
 import type { OwnMeta } from "./types";
 import type { Shelf } from "./useShelf";
+import {
+  autoShelves,
+  filterBooks,
+  isFiltered,
+  ORIGINAL,
+  type ShelfView,
+  sortBooks,
+  useShelfView,
+} from "./view";
+import { ViewControls } from "./ViewControls";
 
 interface Props {
   shelf: Shelf;
@@ -25,6 +35,8 @@ interface Props {
   onOpen: (place: string) => void;
   onBack: () => void;
   onFindOnline?: () => void;
+  /** Sorting and filtering, held by the app so it lasts while a book is read. */
+  shelfView?: ShelfView;
   /** Books on their way from an online library. */
   downloads?: Readonly<Record<string, Job>>;
 }
@@ -40,8 +52,18 @@ export function BookshelfScreen(props: Props) {
   const target = useRef<string | null>(null);
   const [arranging, setArranging] = useState(false);
   const [selected, setSelected] = useState<string | null>(null);
-  const picked = arranging ? shelf.books.find((b) => b.id === selected) : undefined;
-  const unsorted = booksIn(layout, shelf.books, null);
+  const ownView = useShelfView();
+  const shelfView = props.shelfView ?? ownView;
+  const { view } = shelfView;
+  const filtered = isFiltered(view);
+  // What is shown. The explorer's shelves themselves are never changed by it.
+  const shown = sortBooks(filterBooks(shelf.books, view), view.sort);
+  const mine = view.group === ORIGINAL.group;
+  // Books can be moved only where they are shown in the explorer's own arrangement.
+  const canArrange = mine && view.sort === ORIGINAL.sort && !filtered;
+  const editing = arranging && canArrange;
+  const picked = editing ? shelf.books.find((b) => b.id === selected) : undefined;
+  const unsorted = booksIn(layout, shown, null);
 
   const choose = (genreId: string | null) => {
     target.current = genreId;
@@ -61,9 +83,9 @@ export function BookshelfScreen(props: Props) {
         <li key={book.id} className="plank__slot">
           <Spine
             book={book}
-            selected={arranging ? book.id === selected : undefined}
+            selected={editing ? book.id === selected : undefined}
             onPress={() =>
-              arranging
+              editing
                 ? setSelected(book.id === selected ? null : book.id)
                 : onOpen("own:" + book.id)
             }
@@ -134,97 +156,120 @@ export function BookshelfScreen(props: Props) {
         <p className="card__empty">Your shelf is empty.</p>
       ) : null}
 
-      <button
-        type="button"
-        className="shelves__mode"
-        aria-pressed={arranging}
-        onClick={() => {
-          setArranging(!arranging);
-          setSelected(null);
-        }}
-      >
-        {arranging ? "Done arranging" : "Arrange shelves"}
-      </button>
-      {arranging ? (
+      {shelf.books.length > 0 ? <ViewControls shelfView={shelfView} /> : null}
+      {filtered && shown.length === 0 ? (
+        <p className="card__empty">No books match these filters.</p>
+      ) : null}
+
+      {canArrange ? (
+        <button
+          type="button"
+          className="shelves__mode"
+          aria-pressed={arranging}
+          onClick={() => {
+            setArranging(!arranging);
+            setSelected(null);
+          }}
+        >
+          {arranging ? "Done arranging" : "Arrange shelves"}
+        </button>
+      ) : null}
+      {editing ? (
         <p className="card__empty">Tap a book to move or remove it. Rename shelves and genres.</p>
       ) : null}
 
-      {layout.shelves.map((userShelf) => (
-        <section key={userShelf.id} className="bookcase" aria-label={`Shelf: ${userShelf.name}`}>
-          <h2 className="bookcase__name">{userShelf.name}</h2>
-          {arranging ? (
-            <div className="bookcase__tools">
-              <NameForm
-                key={userShelf.name}
-                label={`Rename shelf ${userShelf.name}`}
-                action="Rename"
-                initial={userShelf.name}
-                onSubmit={(name) => attempt((l) => renameShelf(l, userShelf.id, name))}
-              />
-              <Confirm
-                label={`Remove shelf ${userShelf.name}`}
-                text="Remove shelf"
-                onConfirm={() => onLayout((l) => removeShelf(l, userShelf.id))}
-              />
-            </div>
-          ) : null}
-
-          {userShelf.genres.map((genre) => (
-            <div key={genre.id} className="genre">
-              <div className="genre__head">
-                <h3 className="genre__name">{genre.name}</h3>
-                <button
-                  type="button"
-                  className="genre__add"
-                  aria-label={`Add books to ${genre.name}`}
-                  disabled={shelf.adding !== null}
-                  onClick={() => choose(genre.id)}
-                >
-                  + Add
-                </button>
-              </div>
-              {row(booksIn(layout, shelf.books, genre.id), genre.name)}
-              {arranging ? (
-                <div className="bookcase__tools">
-                  <NameForm
-                    key={genre.name}
-                    label={`Rename genre ${genre.name}`}
-                    action="Rename"
-                    initial={genre.name}
-                    onSubmit={(name) => attempt((l) => renameGenre(l, genre.id, name))}
-                  />
-                  <Confirm
-                    label={`Remove genre ${genre.name}`}
-                    text="Remove genre"
-                    onConfirm={() => onLayout((l) => removeGenre(l, genre.id))}
-                  />
-                </div>
-              ) : null}
-            </div>
+      {mine
+        ? null
+        : autoShelves(shown, view.group as Exclude<typeof view.group, "mine">).map((auto) => (
+            <section key={auto.name} className="bookcase" aria-label={`Shelf: ${auto.name}`}>
+              <h2 className="bookcase__name">{auto.name}</h2>
+              {row(auto.books, auto.name)}
+            </section>
           ))}
 
-          <NameForm
-            label={`New genre on ${userShelf.name}`}
-            action="Add genre"
-            onSubmit={(name) => attempt((l) => addGenre(l, userShelf.id, name))}
-          />
-        </section>
-      ))}
+      {(mine ? layout.shelves : [])
+        // While filtering, shelves with nothing to show are left out.
+        .filter((s) => !filtered || s.genres.some((g) => booksIn(layout, shown, g.id).length))
+        .map((userShelf) => (
+          <section key={userShelf.id} className="bookcase" aria-label={`Shelf: ${userShelf.name}`}>
+            <h2 className="bookcase__name">{userShelf.name}</h2>
+            {editing ? (
+              <div className="bookcase__tools">
+                <NameForm
+                  key={userShelf.name}
+                  label={`Rename shelf ${userShelf.name}`}
+                  action="Rename"
+                  initial={userShelf.name}
+                  onSubmit={(name) => attempt((l) => renameShelf(l, userShelf.id, name))}
+                />
+                <Confirm
+                  label={`Remove shelf ${userShelf.name}`}
+                  text="Remove shelf"
+                  onConfirm={() => onLayout((l) => removeShelf(l, userShelf.id))}
+                />
+              </div>
+            ) : null}
 
-      {unsorted.length > 0 ? (
+            {userShelf.genres
+              .filter((genre) => !filtered || booksIn(layout, shown, genre.id).length > 0)
+              .map((genre) => (
+                <div key={genre.id} className="genre">
+                  <div className="genre__head">
+                    <h3 className="genre__name">{genre.name}</h3>
+                    <button
+                      type="button"
+                      className="genre__add"
+                      aria-label={`Add books to ${genre.name}`}
+                      disabled={shelf.adding !== null}
+                      onClick={() => choose(genre.id)}
+                    >
+                      + Add
+                    </button>
+                  </div>
+                  {row(booksIn(layout, shown, genre.id), genre.name)}
+                  {editing ? (
+                    <div className="bookcase__tools">
+                      <NameForm
+                        key={genre.name}
+                        label={`Rename genre ${genre.name}`}
+                        action="Rename"
+                        initial={genre.name}
+                        onSubmit={(name) => attempt((l) => renameGenre(l, genre.id, name))}
+                      />
+                      <Confirm
+                        label={`Remove genre ${genre.name}`}
+                        text="Remove genre"
+                        onConfirm={() => onLayout((l) => removeGenre(l, genre.id))}
+                      />
+                    </div>
+                  ) : null}
+                </div>
+              ))}
+
+            <NameForm
+              label={`New genre on ${userShelf.name}`}
+              action="Add genre"
+              onSubmit={(name) => attempt((l) => addGenre(l, userShelf.id, name))}
+            />
+          </section>
+        ))}
+
+      {mine && unsorted.length > 0 ? (
         <section className="bookcase" aria-label="Shelf: Unsorted">
           <h2 className="bookcase__name">Unsorted</h2>
           {row(unsorted, "Unsorted")}
         </section>
       ) : null}
 
-      <section className="shelves__new" aria-label="New shelf">
-        <NameForm
-          label="New shelf name"
-          action="Add shelf"
-          onSubmit={(name) => attempt((l) => addShelf(l, name))}
-        />
-      </section>
+      {mine && !filtered ? (
+        <section className="shelves__new" aria-label="New shelf">
+          <NameForm
+            label="New shelf name"
+            action="Add shelf"
+            onSubmit={(name) => attempt((l) => addShelf(l, name))}
+          />
+        </section>
+      ) : null}
 
       {picked ? (
         <div className="picked" role="group" aria-label={`Selected: ${picked.title}`}>

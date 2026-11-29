@@ -44,6 +44,10 @@ ribbon marks one you have started.
   deletes the app's copy; your original file is untouched.
 - While arranging you can also rename or remove shelves and genres. Their books go back to
   **Unsorted**.
+- **Sort and filter** arranges the shelf automatically by file type, reading progress, author
+  or where a book came from, sorts by title, author, date, progress or size, and filters by
+  type, progress or words. **Undo** steps back, and **Back to my shelves** restores your own
+  arrangement, which sorting never changes.
 - Search finds words inside your books, and each book has its own notes.
 
 Copy-protected (DRM) ebooks and password-protected PDFs cannot be opened. Scanned PDFs can
