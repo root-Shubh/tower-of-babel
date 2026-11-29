@@ -74,6 +74,7 @@ export function OwnReader({ book, onBack, onPosition }: Props) {
         ← Back
       </button>
       <p className="floor__kicker">Your bookshelf · {book.format.toUpperCase()}</p>
+      {book.source ? <p className="online__source">From {book.source}</p> : null}
       <h1 id="own-title" className="floor__title">
         {book.title}
       </h1>

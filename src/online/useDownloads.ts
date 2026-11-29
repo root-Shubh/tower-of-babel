@@ -1,18 +1,21 @@
 import { useCallback, useRef, useState } from "react";
 import { archiveFiles } from "./archive";
 import { deviceNet, type Net, OnlineError } from "./net";
+import { checkFile, inspectPdf, type PdfInspector } from "./safety";
 import { type Download, fileName, type Listing, MAX_DOWNLOAD } from "./types";
 
 export interface Job {
   id: string;
   title: string;
-  phase: "waiting" | "fetching" | "adding" | "done" | "failed";
+  phase: "waiting" | "fetching" | "checking" | "adding" | "done" | "failed";
   received: number;
   total?: number;
   /** Why it failed. */
   message?: string;
   /** The new book on the shelf. */
   bookId?: string;
+  /** Safety checks the file passed. */
+  checks?: string[];
 }
 
 export interface Downloads {
@@ -32,8 +35,9 @@ export function candidates(files: readonly Download[]): Download[] {
  * on when the explorer leaves the screen. One runs at a time, to spare the memory.
  */
 export function useDownloads(
-  onAdd: (files: File[]) => Promise<string[]>,
+  onAdd: (files: File[], from?: string) => Promise<string[]>,
   net: Net = deviceNet,
+  inspect: PdfInspector = inspectPdf,
 ): Downloads {
   const [jobs, setJobs] = useState<Record<string, Job>>({});
   const queue = useRef(Promise.resolve());
@@ -70,10 +74,13 @@ export function useDownloads(
             const data = await net.bytes(file.url, (received, total) =>
               set({ received, total: total ?? file.size }),
             );
+            set({ phase: "checking" });
+            const checks = await checkFile(data, file, inspect);
             set({ phase: "adding" });
             const name = fileName(entry.title, file.format);
-            const [bookId] = await onAdd([new File([data.slice()], name)]);
-            if (bookId) return set({ phase: "done", bookId });
+            const from = `${entry.source.name} (${entry.source.host})`;
+            const [bookId] = await onAdd([new File([data.slice()], name)], from);
+            if (bookId) return set({ phase: "done", bookId, checks });
             failure = new OnlineError("The file arrived but could not be read.");
           } catch (error) {
             failure = error;
@@ -94,7 +101,7 @@ export function useDownloads(
           .finally(() => active.current.delete(entry.id)),
       );
     },
-    [net, onAdd],
+    [net, onAdd, inspect],
   );
 
   return { jobs, start };

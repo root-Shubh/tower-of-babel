@@ -61,6 +61,19 @@ On your bookshelf, tap **Find books online**.
 - **Other catalogues:** paste the address of an OPDS catalogue, from a library or your own
   book server. Only secure (https) addresses and free EPUB and PDF files work.
 
+Every result shows where it comes from: the Internet Archive collection (often the library
+that scanned it), or your catalogue's name and server. Downloaded books keep that label.
+
+Before a book is added the app checks that:
+
+- it came over a secure connection;
+- an Internet Archive file matches the fingerprint the Archive publishes;
+- it really is an EPUB or PDF, and a PDF has no scripts or attached files.
+
+A file that fails is thrown away. Nothing inside a book is run. These checks are **not** a
+virus scan, and nobody checks what a book says. Add only catalogues you trust. Uploads
+that anyone can post to the Archive's open collections are left out of searches.
+
 A downloaded book appears under **Unsorted** and works offline. Files over 60 MB are refused.
 The library you use sees your search words, the books you fetch and your internet address.
 Copyright rules differ between countries: check that you may keep a book where you live.

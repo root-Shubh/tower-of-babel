@@ -9,6 +9,8 @@ export async function openPdf(data: Uint8Array) {
   const task = pdfjs.getDocument({
     // The engine takes ownership of the buffer, so it gets a copy.
     data: data.slice(),
+    // Never builds code out of a file's contents.
+    isEvalSupported: false,
     cMapUrl: assets + "cmaps/",
     cMapPacked: true,
     standardFontDataUrl: assets + "standard_fonts/",

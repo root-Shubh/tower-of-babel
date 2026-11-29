@@ -49,6 +49,16 @@ describe("downloading a file", () => {
     expect(get).toHaveBeenCalledTimes(1);
   });
 
+  it("refuses a redirect that drops encryption or leaves the Archive", async () => {
+    for (const [asked, arrived] of [
+      ["https://a.test/f", "http://a.test/f"],
+      ["https://archive.org/download/x/f", "https://elsewhere.test/f"],
+    ] as const) {
+      get.mockResolvedValue({ status: 200, headers: {}, url: arrived, data: "" });
+      await expect(deviceNet.bytes(asked)).rejects.toThrow(/redirected/);
+    }
+  });
+
   it("tries a failed piece again, then gives up with a reason", async () => {
     get.mockRejectedValue(new Error("reset"));
     await expect(deviceNet.bytes("https://a.test/file")).rejects.toThrow(/could not be reached/);

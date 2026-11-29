@@ -40,6 +40,8 @@ export function parseOpds(xml: string, base: string): Feed {
     throw new OnlineError("That address is not a book catalogue (OPDS).");
   }
 
+  const source = { name: textOf(feed, "title") || "Catalogue", host: new URL(base).host };
+
   const entries = children(feed, "entry").flatMap((entry, index): Listing[] => {
     const downloads: Download[] = [];
     let open: string | undefined;
@@ -63,6 +65,11 @@ export function parseOpds(xml: string, base: string): Feed {
     return [
       {
         id: textOf(entry, "id") || String(index),
+        // Files kept on another server are named, so nothing arrives from an unseen place.
+        source: {
+          name: source.name,
+          host: downloads[0] ? new URL(downloads[0].url).host : source.host,
+        },
         title: textOf(entry, "title") || "Untitled",
         author: author ? textOf(author, "name") : "",
         detail: (textOf(entry, "summary") || textOf(entry, "content")).slice(0, 160),

@@ -6,6 +6,13 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ## [Unreleased]
 
+### Security
+
+- Downloaded books are checked before they are added: secure addresses and redirects, the
+  Internet Archive's file fingerprint, real file type, and no scripts or attachments in PDFs.
+  Searches leave out the Archive's open upload collections, and every result and downloaded
+  book shows its source (SVTOB-100).
+
 ### Fixed
 
 - Larger books from an online library failed without a message, because the phone ran out of

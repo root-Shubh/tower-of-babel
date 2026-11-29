@@ -101,6 +101,21 @@ export function OnlineLibrary({ downloads, onOpen, onBack, net = deviceNet }: Pr
         This screen uses the internet. The library you search sees your search words, the books you
         fetch and your internet address. Nothing else is sent. Downloaded books then work offline.
       </p>
+      <details className="online__safety">
+        <summary>How downloads are checked</summary>
+        <ul>
+          <li>Only secure (https) addresses, and only EPUB and PDF files up to 60 MB.</li>
+          <li>Internet Archive files must match its published fingerprint.</li>
+          <li>
+            A file that is not really a book, or a PDF with scripts or attachments, is thrown away.
+          </li>
+          <li>Nothing in a book is ever run or handed to another app.</li>
+          <li>
+            Nobody checks what a book says, and this is not a virus scanner. Add only catalogues you
+            trust.
+          </li>
+        </ul>
+      </details>
 
       <div className="online__sources" role="group" aria-label="Source">
         <button
@@ -223,6 +238,9 @@ export function OnlineLibrary({ downloads, onOpen, onBack, net = deviceNet }: Pr
               return (
                 <li key={entry.id} className="online__book">
                   <p className="online__title">{entry.title}</p>
+                  <p className="online__source">
+                    {entry.source.name} <span className="online__host">{entry.source.host}</span>
+                  </p>
                   <p className="online__detail">
                     {[entry.author, entry.detail].filter(Boolean).join(" · ")}
                   </p>
@@ -240,6 +258,11 @@ export function OnlineLibrary({ downloads, onOpen, onBack, net = deviceNet }: Pr
                   ) : job?.phase === "done" ? (
                     <div className="online__files">
                       <p className="online__done">✓ On your bookshelf</p>
+                      <ul className="online__checks" aria-label="Safety checks passed">
+                        {job.checks?.map((check) => (
+                          <li key={check}>{check}</li>
+                        ))}
+                      </ul>
                       <button
                         type="button"
                         className="name-form__button"

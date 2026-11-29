@@ -7,8 +7,10 @@ import { candidates, useDownloads } from "./useDownloads";
 import { parseOpds } from "./opds";
 import { fileName, MAX_DOWNLOAD } from "./types";
 
-function Screen(props: { net: Net; onAdd: (files: File[]) => Promise<string[]> }) {
-  const downloads = useDownloads(props.onAdd, props.net);
+const clean = async () => ({ scripts: false, attachments: false });
+
+function Screen(props: { net: Net; onAdd: (files: File[], from?: string) => Promise<string[]> }) {
+  const downloads = useDownloads(props.onAdd, props.net, clean);
   return (
     <OnlineLibrary net={props.net} downloads={downloads} onOpen={() => {}} onBack={() => {}} />
   );
@@ -16,7 +18,15 @@ function Screen(props: { net: Net; onAdd: (files: File[]) => Promise<string[]> }
 
 const results = JSON.stringify({
   response: {
-    docs: [{ identifier: "bees1900", title: "Bees", creator: ["A. Keeper"], date: "1900-01-01" }],
+    docs: [
+      {
+        identifier: "bees1900",
+        title: "Bees",
+        creator: ["A. Keeper"],
+        date: "1900-01-01",
+        collection: ["fav-x", "cornell"],
+      },
+    ],
   },
 });
 const fileList = JSON.stringify({
@@ -47,7 +57,9 @@ function fakeNet(asked: string[] = []): Net {
     },
     bytes: (url) => {
       asked.push(url);
-      return Promise.resolve(new Uint8Array([1, 2, 3]));
+      // The first bytes of a real file of the kind asked for.
+      const head = url.endsWith(".pdf") ? "%PDF-1.7" : "PK\u0003\u0004";
+      return Promise.resolve(new TextEncoder().encode(head));
     },
   };
 }
@@ -60,6 +72,7 @@ describe("Internet Archive", () => {
     expect(query).toContain("title:(bee keeping)");
     expect(query).toContain("1929-12-31");
     expect(query).toContain("NOT collection:inlibrary");
+    expect(query).toContain("NOT collection:opensource");
   });
 
   it("does not let search words rewrite the query", () => {
@@ -83,6 +96,13 @@ describe("Internet Archive", () => {
 
 describe("OPDS catalogues", () => {
   const parsed = parseOpds(feed, "https://books.example.test/opds");
+
+  it("names the catalogue and server of each entry", () => {
+    expect(parsed.entries[0]!.source).toEqual({
+      name: "Shed Library",
+      host: "books.example.test",
+    });
+  });
 
   it("reads free books and sections, resolving their links", () => {
     expect(parsed.title).toBe("Shed Library");
@@ -138,6 +158,27 @@ describe("the online library screen", () => {
     expect(screen.getByRole("button", { name: "Read Bees" })).toBeInTheDocument();
   });
 
+  it("shows each result's source, and keeps it with the book", async () => {
+    const from: (string | undefined)[] = [];
+    render(
+      <Screen
+        net={fakeNet()}
+        onAdd={async (_files, source) => {
+          from.push(source);
+          return ["own_1"];
+        }}
+      />,
+    );
+    search();
+    expect(await screen.findByText("archive.org")).toBeInTheDocument();
+    expect(screen.getByText(/Internet Archive · cornell/)).toBeInTheDocument();
+    await add();
+    expect(await screen.findByRole("list", { name: "Safety checks passed" })).toHaveTextContent(
+      "A real EPUB",
+    );
+    expect(from).toEqual(["Internet Archive · cornell (archive.org)"]);
+  });
+
   it("never fetches a file that is too large", async () => {
     const asked: string[] = [];
     render(<Screen net={fakeNet(asked)} onAdd={async () => ["x"]} />);
@@ -169,7 +210,9 @@ describe("the online library screen", () => {
       target: { value: "https://books.example.test/opds" },
     });
     fireEvent.click(screen.getByRole("button", { name: "Open" }));
-    await waitFor(() => expect(screen.getByText("Shed Library")).toBeInTheDocument());
+    await waitFor(() =>
+      expect(screen.getByRole("heading", { name: "Shed Library" })).toBeInTheDocument(),
+    );
     expect(localStorage.getItem("tob.catalogs.v1")).toContain("books.example.test");
   });
 
