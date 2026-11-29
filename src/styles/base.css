@@ -1633,3 +1633,59 @@ button {
 .diagram__line--dashed {
   stroke-dasharray: 5 4;
 }
+
+/* Find books online (SVTOB-98) */
+.online__sources,
+.online__files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.online__sources {
+  margin-block: var(--space-3);
+}
+
+.online__warning {
+  border-left: 4px solid #b3261e;
+  padding-left: var(--space-3);
+  font-size: 0.9rem;
+}
+
+.online__catalogs,
+.online__results {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.online__catalogs {
+  overflow-wrap: anywhere;
+}
+
+.online__book {
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  overflow-wrap: anywhere;
+}
+
+.online__title {
+  margin: 0;
+  font-weight: 700;
+}
+
+.online__detail {
+  margin: var(--space-1) 0 var(--space-2);
+  font-size: 0.85rem;
+  color: var(--color-ink-muted);
+}
+
+.online__done {
+  margin: 0;
+  color: var(--color-accent);
+  font-weight: 600;
+}

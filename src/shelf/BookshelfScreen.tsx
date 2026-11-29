@@ -22,13 +22,15 @@ interface Props {
   onLayout: (change: (layout: ShelfLayout) => ShelfLayout) => void;
   onOpen: (place: string) => void;
   onBack: () => void;
+  onFindOnline?: () => void;
 }
 
 /**
  * The explorer's bookshelf (SVTOB-93): their own shelves, genres on each shelf, and every
  * uploaded book or document standing spine-out.
  */
-export function BookshelfScreen({ shelf, layout, onLayout, onOpen, onBack }: Props) {
+export function BookshelfScreen(props: Props) {
+  const { shelf, layout, onLayout, onOpen, onBack, onFindOnline } = props;
   const input = useRef<HTMLInputElement>(null);
   /** Genre the next chosen files go to. */
   const target = useRef<string | null>(null);
@@ -102,6 +104,11 @@ export function BookshelfScreen({ shelf, layout, onLayout, onOpen, onBack }: Pro
         Add books or guides
       </button>
       <p className="card__empty">EPUB, PDF, text, Markdown or HTML. Files stay on this device.</p>
+      {onFindOnline ? (
+        <button type="button" className="shelves__mode shelves__open" onClick={onFindOnline}>
+          Find books online
+        </button>
+      ) : null}
 
       {shelf.adding ? <p role="status">Adding {shelf.adding}…</p> : null}
       {shelf.problems.length ? (
