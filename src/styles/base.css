@@ -853,6 +853,8 @@ button {
 /* Wiki links and connections (SVTOB-80, added by SVTOB-87) */
 .wiki-link {
   display: inline;
+  min-height: 0;
+  line-height: inherit;
   padding: 0;
   border: 0;
   background: none;
