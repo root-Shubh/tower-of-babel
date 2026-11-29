@@ -22,6 +22,9 @@ export function searchUrl(words: string, page = 1): string {
     '(format:EPUB OR format:"Text PDF")',
     "NOT collection:inlibrary",
     "NOT collection:printdisabled",
+    // Collections that anyone can upload to.
+    "NOT collection:opensource",
+    "NOT collection:folkscanomy",
     `date:[1400-01-01 TO ${LAST_YEAR}-12-31]`,
   ].join(" AND ");
   const params = new URLSearchParams({
@@ -30,7 +33,8 @@ export function searchUrl(words: string, page = 1): string {
     page: String(page),
     output: "json",
   });
-  for (const field of ["identifier", "title", "creator", "date"]) params.append("fl[]", field);
+  for (const field of ["identifier", "title", "creator", "date", "collection"])
+    params.append("fl[]", field);
   params.append("sort[]", "downloads desc");
   return `${SITE}/advancedsearch.php?${params}`;
 }
@@ -44,6 +48,15 @@ function parse(text: string): Record<string, unknown> {
   } catch {
     throw new OnlineError("The library sent something that could not be read. Try later.");
   }
+}
+
+/** Names the Archive collection a book belongs to, which is often the library that scanned it. */
+function sourceName(collection: unknown): string {
+  const names = (Array.isArray(collection) ? collection : [collection]).filter(
+    // Skips visitors' own favourites lists, which say nothing about origin.
+    (c): c is string => typeof c === "string" && !c.startsWith("fav-"),
+  );
+  return names.length ? `Internet Archive · ${names[0]}` : "Internet Archive";
 }
 
 export function readResults(text: string): Listing[] {
@@ -60,6 +73,7 @@ export function readResults(text: string): Listing[] {
         title: first(doc.title) || id,
         author: first(doc.creator),
         detail: first(doc.date).slice(0, 4),
+        source: { name: sourceName(doc.collection), host: "archive.org" },
         downloads: [],
       },
     ];
@@ -85,6 +99,7 @@ export function readFiles(id: string, text: string): Download[] {
       format,
       url: `${SITE}/download/${encodeURIComponent(id)}/${path}`,
       ...(size > 0 ? { size } : {}),
+      ...(first(file.sha1) ? { sha1: first(file.sha1) } : {}),
     });
   }
   return found;

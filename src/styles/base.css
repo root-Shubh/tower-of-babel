@@ -1701,3 +1701,39 @@ button {
 .online__files {
   align-items: center;
 }
+
+/* Sources and safety checks (SVTOB-100) */
+.online__source {
+  margin: var(--space-1) 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.online__host {
+  padding: 1px 6px;
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+}
+
+.online__checks {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: "✓ " inside;
+  font-size: 0.8rem;
+  color: var(--color-ink-muted);
+}
+
+.online__safety {
+  margin-bottom: var(--space-3);
+  font-size: 0.9rem;
+}
+
+.online__safety summary {
+  cursor: pointer;
+  color: var(--color-accent);
+  font-weight: 600;
+}

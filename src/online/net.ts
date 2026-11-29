@@ -33,6 +33,17 @@ export function secure(url: string): string {
   return parsed.href;
 }
 
+const archive = (host: string) => host === "archive.org" || host.endsWith(".archive.org");
+
+/** A redirect may not drop encryption, nor lead the Internet Archive's files elsewhere. */
+function checkArrival(asked: string, arrived?: string): void {
+  if (!arrived) return;
+  const to = new URL(arrived, asked);
+  if (to.protocol !== "https:" || (archive(new URL(asked).host) && !archive(to.host))) {
+    throw new OnlineError("The library redirected somewhere unexpected, so nothing was kept.");
+  }
+}
+
 async function get(
   url: string,
   responseType: "text" | "arraybuffer",
@@ -58,6 +69,7 @@ async function get(
     throw unreachable;
   });
   const response = await Promise.race([request, silence]).finally(() => clearTimeout(timer));
+  checkArrival(address, response.url);
   if (response.status < 200 || response.status >= 300) {
     throw new OnlineError(`The library answered with an error (${response.status}). Try later.`);
   }

@@ -4,10 +4,19 @@ export interface Download {
   url: string;
   /** Bytes, when the library says. */
   size?: number;
+  /** The library's fingerprint of the file, when it publishes one. */
+  sha1?: string;
+}
+
+/** Where a result comes from, shown with it (SVTOB-100). */
+export interface Source {
+  name: string;
+  host: string;
 }
 
 export interface Listing {
   id: string;
+  source: Source;
   title: string;
   author: string;
   detail: string;

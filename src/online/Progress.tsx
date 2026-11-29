@@ -7,11 +7,13 @@ export function Progress({ job }: { job: Job }) {
   const words =
     job.phase === "waiting"
       ? "Waiting for the download before it…"
-      : job.phase === "adding"
-        ? "Putting it on your shelf…"
-        : job.total
-          ? `Downloading ${megabytes(job.received)} of ${megabytes(job.total)} MB`
-          : `Downloading ${megabytes(job.received)} MB`;
+      : job.phase === "checking"
+        ? "Checking the file…"
+        : job.phase === "adding"
+          ? "Putting it on your shelf…"
+          : job.total
+            ? `Downloading ${megabytes(job.received)} of ${megabytes(job.total)} MB`
+            : `Downloading ${megabytes(job.received)} MB`;
   return (
     <div className="download" role="status">
       <span>{words}</span>
