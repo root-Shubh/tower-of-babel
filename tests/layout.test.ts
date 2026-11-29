@@ -1,0 +1,24 @@
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+
+/**
+ * Regression test for SVTOB-86: screens shipped with no side padding. jsdom does no layout,
+ * so this checks that the stylesheet gives each screen a gutter.
+ */
+const css = readFileSync(resolve(process.cwd(), "src/styles/base.css"), "utf8");
+
+function declarationsFor(selector: string): string {
+  const rules = css.replace(/\/\*[\s\S]*?\*\//g, "").matchAll(/([^{}]+)\{([^{}]*)\}/g);
+  return [...rules]
+    .filter(([, selectors]) => selectors!.split(",").some((s) => s.trim() === selector))
+    .map(([, , body]) => body)
+    .join(";");
+}
+
+describe("screen gutters", () => {
+  for (const selector of [".home", ".floor__body", ".subject", ".book", ".search", ".notes"]) {
+    it(`pads ${selector} away from the screen edges`, () => {
+      expect(declarationsFor(selector)).toMatch(/padding(-inline)?:[^;]*var\(--space-/);
+    });
+  }
+});

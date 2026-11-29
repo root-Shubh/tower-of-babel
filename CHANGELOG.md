@@ -32,3 +32,8 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 - Search: find floors, subjects and books by word, including partial words and words with one
   typo. Results are ranked, can be narrowed by kind, and show a snippet. Searches are recorded
   in the adventure log (SVTOB-79).
+
+### Fixed
+
+- Subject, reader, search and notes screens have side margins, and titles no longer sit under
+  the Search button (SVTOB-86).
