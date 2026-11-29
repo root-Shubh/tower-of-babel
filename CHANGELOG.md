@@ -8,6 +8,10 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ### Added
 
+- A full-screen reader for your books: tap or swipe to turn pages, a slider to jump,
+  contents, search, bookmarks, light, sepia and dark colours, lettering, spacing and PDF
+  pinch zoom (SVTOB-102).
+- The download bar now moves in smaller steps and shows a percentage (SVTOB-102).
 - Sort and filter your bookshelf: automatic shelves by file type, progress, author or source,
   several sort orders and filters, undo, and one tap back to your own arrangement, which is
   never changed (SVTOB-101).

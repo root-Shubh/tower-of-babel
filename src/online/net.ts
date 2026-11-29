@@ -22,7 +22,7 @@ export class OnlineError extends Error {}
  * to the app as text, several times its size in memory: a whole 40 MB book ran the phone
  * out of memory.
  */
-export const CHUNK = 2 * 1024 * 1024;
+export const CHUNK = 512 * 1024;
 const PATIENCE = 120_000;
 const TRIES = 3;
 const TOO_BIG = "That file is larger than 60 MB.";
