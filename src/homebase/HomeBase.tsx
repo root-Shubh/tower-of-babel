@@ -1,21 +1,159 @@
+import { useState } from "react";
+import { resolvePlace } from "../app/places";
+import type { ContentPack } from "../content/schema";
+import type { LogEntry } from "../log/adventureLog";
+import type { Note } from "../notes/notes";
+import { StudyScene } from "./StudyScene";
+import { booksOpened, pathByDay, recentSearches } from "./summary";
+
 interface Props {
+  pack: ContentPack;
+  explored: number;
+  log: LogEntry[];
+  notes: Note[];
   onEnterTower: () => void;
+  onOpen: (place: string) => void;
+  onSearchAgain: (query: string) => void;
 }
 
-/** The explorer's study. Sections are filled in by Phase 4 tickets (SVTOB-30 to SVTOB-40). */
-export function HomeBase({ onEnterTower }: Props) {
+const SHORT_PATH = 8;
+
+/**
+ * The explorer's study (SVTOB-85): the view of the Tower, progress, and the adventure log
+ * of paths walked, searches made and notes written. Every entry opens again with a tap.
+ */
+export function HomeBase(props: Props) {
+  const { pack, explored, log, notes, onEnterTower, onOpen, onSearchAgain } = props;
+  const [wholePath, setWholePath] = useState(false);
+  const total = pack.floors.length;
+  const days = pathByDay(log, wholePath ? log.length : SHORT_PATH);
+  const visitCount = log.filter((e) => e.type === "visit").length;
+  const searches = recentSearches(log, 8);
+  const latestNotes = [...notes].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt)).slice(0, 5);
+
   return (
     <section className="home" aria-labelledby="home-title">
       <h1 id="home-title" className="home__title">
         Home Base
       </h1>
-      <p className="home__lede">
-        Your study. Notes, bookmarks, expeditions and collections from your journey through the
-        Tower will gather here.
-      </p>
-      <button type="button" className="primary-action" onClick={onEnterTower}>
+      <p className="home__lede">Your study. Everything you find in the Tower is traced here.</p>
+
+      <StudyScene explored={explored} total={total} />
+      <button type="button" className="primary-action home__enter" onClick={onEnterTower}>
         Enter the Tower
       </button>
+
+      <dl className="stats">
+        <Stat label="Floors explored" value={`${explored} / ${total}`} />
+        <Stat label="Books opened" value={booksOpened(log)} />
+        <Stat label="Searches" value={log.filter((e) => e.type === "search").length} />
+        <Stat label="Notes" value={notes.length} />
+      </dl>
+      <progress className="stats__bar" max={total} value={explored} aria-label="Tower explored" />
+
+      <section className="card" aria-labelledby="path-title">
+        <h2 id="path-title" className="card__title">
+          Your path
+        </h2>
+        {days.length === 0 ? (
+          <p className="card__empty">No steps yet. Enter the Tower and your path appears here.</p>
+        ) : (
+          days.map((day) => (
+            <div key={day.day}>
+              <h3 className="trail__day">{day.day}</h3>
+              <ol className="trail">
+                {day.visits.map((visit, i) => {
+                  const place = resolvePlace(pack, visit.place);
+                  const kind = visit.place.split(":")[0];
+                  return (
+                    <li key={visit.at + i} className={`trail__step trail__step--${kind}`}>
+                      <button
+                        type="button"
+                        className="trail__button"
+                        disabled={!place}
+                        onClick={() => onOpen(visit.place)}
+                      >
+                        <span className="trail__label">{visit.label}</span>
+                        <span className="trail__meta">
+                          {kind} · {place?.detail ?? "no longer in the library"} · {time(visit.at)}
+                        </span>
+                      </button>
+                    </li>
+                  );
+                })}
+              </ol>
+            </div>
+          ))
+        )}
+        {visitCount > SHORT_PATH ? (
+          <button type="button" className="text-action" onClick={() => setWholePath(!wholePath)}>
+            {wholePath ? "Show recent steps only" : `Show all ${visitCount} steps`}
+          </button>
+        ) : null}
+      </section>
+
+      <section className="card" aria-labelledby="searches-title">
+        <h2 id="searches-title" className="card__title">
+          Your searches
+        </h2>
+        {searches.length === 0 ? (
+          <p className="card__empty">Searches you make are kept here.</p>
+        ) : (
+          <ul className="chips">
+            {searches.map((search) => (
+              <li key={search.at + search.query}>
+                <button type="button" className="chip" onClick={() => onSearchAgain(search.query)}>
+                  {search.query} <span className="chip__count">{search.hits} found</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+
+      <section className="card" aria-labelledby="home-notes-title">
+        <h2 id="home-notes-title" className="card__title">
+          Latest notes
+        </h2>
+        {latestNotes.length === 0 ? (
+          <p className="card__empty">Write a note on any floor, subject or book.</p>
+        ) : (
+          <ul className="home__notes">
+            {latestNotes.map((note) => {
+              const id = `${note.targetKind}:${note.targetId}`;
+              const place = resolvePlace(pack, id);
+              return (
+                <li key={note.id}>
+                  <button
+                    type="button"
+                    className="note-card"
+                    disabled={!place}
+                    onClick={() => onOpen(id)}
+                  >
+                    <span className="note-card__body">{note.body}</span>
+                    <span className="trail__meta">
+                      {place?.label ?? "Removed from the library"}
+                    </span>
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+      </section>
     </section>
   );
+}
+
+function Stat({ label, value }: { label: string; value: string | number }) {
+  return (
+    <div className="stats__item">
+      <dt>{label}</dt>
+      <dd>{value}</dd>
+    </div>
+  );
+}
+
+function time(iso: string): string {
+  return new Date(iso).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
 }

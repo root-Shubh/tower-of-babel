@@ -676,3 +676,176 @@ button {
   padding-inline: var(--space-3);
   padding-bottom: var(--space-5);
 }
+
+/* Home Base study and adventure log (SVTOB-85) */
+.study {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-block: var(--space-3);
+  border-radius: 14px;
+  border: 3px solid var(--color-accent);
+}
+
+.home__enter {
+  width: 100%;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-2);
+  margin: var(--space-4) 0 var(--space-2);
+}
+
+.stats__item {
+  display: flex;
+  flex-direction: column-reverse;
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border-radius: 12px;
+}
+
+.stats__item dt {
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
+.stats__item dd {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.stats__bar {
+  width: 100%;
+  accent-color: var(--color-accent);
+}
+
+.card {
+  margin-top: var(--space-4);
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+}
+
+.card__title {
+  margin: 0 0 var(--space-2);
+  font-size: 1.15rem;
+}
+
+.card__empty {
+  margin: 0;
+  opacity: 0.75;
+}
+
+.trail__day {
+  margin: var(--space-2) 0;
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+.trail {
+  list-style: none;
+  margin: 0 0 var(--space-2);
+  padding: 0;
+}
+
+.trail__step {
+  position: relative;
+  padding-left: 28px;
+}
+
+/* The line joining one step to the next, and the marker for each kind of place. */
+.trail__step::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--color-line);
+}
+
+.trail__step::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 16px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #8a6d3b;
+}
+
+.trail__step--subject::after {
+  background: #4f7a5a;
+}
+
+.trail__step--book::after {
+  border-radius: 3px;
+  background: #3d6b8c;
+}
+
+.trail__button,
+.note-card {
+  display: grid;
+  width: 100%;
+  min-height: 44px;
+  padding: var(--space-2) 0;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+}
+
+.trail__label {
+  font-weight: 600;
+}
+
+.trail__meta {
+  font-size: 0.78rem;
+  opacity: 0.7;
+}
+
+.chips,
+.home__notes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.chip {
+  min-height: 40px;
+  padding: 0 var(--space-3);
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 1px solid var(--color-accent);
+  border-radius: 999px;
+}
+
+.chip__count {
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+
+.note-card {
+  border-bottom: 1px solid var(--color-line);
+}
+
+.note-card__body {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}

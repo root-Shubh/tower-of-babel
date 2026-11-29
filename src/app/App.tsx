@@ -40,7 +40,8 @@ export function App() {
   const [state, dispatch] = useReducer(navigationReducer, undefined, initialNavigation);
   const [visited, setVisited] = useState(loadVisitedFloors);
   const [notes, setNotes] = useState<Note[]>(loadNotes);
-  const [, setLog] = useState<LogEntry[]>(loadLog);
+  const [log, setLog] = useState<LogEntry[]>(loadLog);
+  const [lastQuery, setLastQuery] = useState("");
   // Both are built on first use, so they do not slow the app's launch.
   const index = useMemo(() => once(() => buildIndex(pack)), [pack]);
   const graph = useMemo(() => once(() => buildLinkGraph(pack)), [pack]);
@@ -109,14 +110,29 @@ export function App() {
   const location = entry.location;
   let screen: React.ReactNode;
   if (location.screen === "home") {
-    screen = <HomeBase onEnterTower={() => navigate({ type: "switch", environment: "tower" })} />;
+    screen = (
+      <HomeBase
+        pack={pack}
+        explored={visited.size}
+        log={log}
+        notes={notes}
+        onEnterTower={() => navigate({ type: "switch", environment: "tower" })}
+        onOpen={open}
+        onSearchAgain={(query) => {
+          setLastQuery(query);
+          navigate({ type: "push", location: { screen: "search" } });
+        }}
+      />
+    );
   } else if (location.screen === "search") {
     screen = (
       <SearchView
         index={index()}
-        onSearched={(query, hits) =>
-          record({ type: "search", query, hits, at: new Date().toISOString() })
-        }
+        initialQuery={lastQuery}
+        onSearched={(query, hits) => {
+          setLastQuery(query);
+          record({ type: "search", query, hits, at: new Date().toISOString() });
+        }}
         onOpen={(hit: Hit) => open(hit.doc.kind + ":" + hit.doc.id)}
       />
     );
