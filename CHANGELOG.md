@@ -45,3 +45,5 @@ All notable changes to The Tower of Babel are recorded here. The format follows
   the Search button (SVTOB-86).
 - Connected floors, related subjects and links inside books are styled as cards and underlined
   links instead of plain buttons (SVTOB-87).
+- One-word subject names no longer turn ordinary words into links, and the content check
+  named in the contributing guide now exists and runs in CI (SVTOB-88).

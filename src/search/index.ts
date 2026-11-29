@@ -79,6 +79,9 @@ export function buildIndex(pack: ContentPack): Index {
         for (const block of page.blocks) {
           if ("text" in block && block.text) parts.push(block.text);
           if ("items" in block && block.items) parts.push(block.items.join(" "));
+          if (block.kind === "steps") {
+            parts.push(...block.steps.map((s) => `${s.title} ${s.detail ?? ""}`));
+          }
         }
       }
     }
@@ -117,6 +120,7 @@ function makeDoc(
   text: string,
   extra: { subjectId?: string; bookId?: string } = {},
 ): Doc {
+  text = text.replace(/\[\[|\]\]/g, "");
   const titleTokens = tokenize(title);
   return {
     kind,

@@ -1,4 +1,4 @@
-import type { Book, ContentPack, Subject } from "../content/schema";
+import type { Block, Book, ContentPack, Subject } from "../content/schema";
 import { tokenize } from "../search";
 
 /**
@@ -41,25 +41,48 @@ export function buildLinkGraph(pack: ContentPack): LinkGraph {
   for (const s of ordered) addName(byName, s.title, "subject:" + s.id);
   for (const f of pack.floors) addName(byName, f.title, "floor:" + f.id);
 
-  const names = [...byName.keys()].sort((a, b) => b.length - a.length);
-  const pattern = names.length
-    ? new RegExp(`(?<![A-Za-z0-9])(?:${names.map(escape).join("|")})(?![A-Za-z0-9])`, "gi")
-    : null;
+  const autoNames = indexByFirstWord([...byName.keys()].filter((name) => name.includes(" ")));
 
   function linkText(text: string, used: Set<PlaceId>): Part[] {
-    if (!pattern) return [{ text }];
     const parts: Part[] = [];
-    let end = 0;
-    for (const match of text.matchAll(pattern)) {
-      const target = byName.get(match[0].toLowerCase());
-      if (!target || used.has(target)) continue;
-      used.add(target);
-      if (match.index > end) parts.push({ text: text.slice(end, match.index) });
-      parts.push({ text: match[0], target });
-      end = match.index + match[0].length;
-    }
-    if (end < text.length || parts.length === 0) parts.push({ text: text.slice(end) });
-    return parts;
+    const push = (piece: string, target?: PlaceId) => {
+      const last = parts[parts.length - 1];
+      if (!target && last && !last.target) last.text += piece;
+      else if (piece) parts.push(target ? { text: piece, target } : { text: piece });
+    };
+    const link = (label: string, target: PlaceId | undefined) => {
+      if (target && !used.has(target)) {
+        used.add(target);
+        push(label, target);
+      } else push(label);
+    };
+
+    // Odd pieces are the names an author wrote as [[Name]]; even pieces are plain prose.
+    text.split(/\[\[([^\]]+)\]\]/).forEach((piece, i) => {
+      if (i % 2 === 1) {
+        link(piece, byName.get(piece.trim().toLowerCase()));
+        return;
+      }
+      const lower = piece.toLowerCase();
+      let end = 0;
+      for (const word of lower.matchAll(/[a-z0-9]+/g)) {
+        if (word.index < end) continue;
+        const name = autoNames
+          .get(word[0])
+          ?.find(
+            (n) =>
+              lower.startsWith(n, word.index) &&
+              !/[a-z0-9]/.test(lower[word.index + n.length] ?? ""),
+          );
+        const target = name ? byName.get(name) : undefined;
+        if (!name || !target || used.has(target)) continue;
+        push(piece.slice(end, word.index));
+        end = word.index + name.length;
+        link(piece.slice(word.index, end), target);
+      }
+      push(piece.slice(end));
+    });
+    return parts.length ? parts : [{ text: "" }];
   }
 
   const booksBySubject = new Map<string, Book[]>();
@@ -119,24 +142,47 @@ export function ownPlaces(subject: Pick<Subject, "id" | "floorId">): Set<PlaceId
   return new Set(["subject:" + subject.id, "floor:" + subject.floorId]);
 }
 
+/** Names grouped by their first word, longest first, so matching stays fast. */
+function indexByFirstWord(names: string[]): Map<string, string[]> {
+  const index = new Map<string, string[]>();
+  for (const name of names.sort((a, b) => b.length - a.length)) {
+    const first = /[a-z0-9]+/.exec(name)?.[0];
+    if (!first) continue;
+    const list = index.get(first) ?? [];
+    list.push(name);
+    index.set(first, list);
+  }
+  return index;
+}
+
 /** The strings in a book that can carry links, in reading order. */
 export function linkableTexts(book: Book): string[] {
-  return book.chapters.flatMap((c) =>
-    c.pages.flatMap((p) =>
-      p.blocks.flatMap((b) =>
-        b.kind === "paragraph" ? [b.text] : b.kind === "list" ? b.items : [],
-      ),
-    ),
-  );
+  return book.chapters.flatMap((c) => c.pages.flatMap((p) => p.blocks.flatMap(blockTexts)));
+}
+
+export function blockTexts(block: Block): string[] {
+  switch (block.kind) {
+    case "paragraph":
+    case "warning":
+    case "historical-note":
+      return [block.text];
+    case "list":
+      return block.items;
+    case "steps":
+      return block.steps.map((s) => s.detail ?? "");
+    default:
+      return [];
+  }
+}
+
+/** Text with the [[ ]] around authored link names removed. */
+export function plainText(text: string): string {
+  return text.replace(/\[\[([^\]]+)\]\]/g, "$1");
 }
 
 function addName(map: Map<string, PlaceId>, title: string, place: PlaceId) {
   const name = title.trim().toLowerCase();
   if (name.length >= MIN_TITLE && !map.has(name)) map.set(name, place);
-}
-
-function escape(text: string): string {
-  return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
 /** One normalised tf-idf vector per subject, keeping only its most telling words. */

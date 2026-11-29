@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import type { Block, Book } from "../content/schema";
-import { type LinkGraph, ownPlaces, type Part } from "../links/graph";
+import { blockTexts, type LinkGraph, ownPlaces, type Part } from "../links/graph";
 
 interface Props {
   book: Book;
@@ -24,9 +24,7 @@ export function BookView({ book, graph, onBack, onOpen }: Props) {
     for (const chapter of book.chapters) {
       for (const page of chapter.pages) {
         page.blocks.forEach((block, i) => {
-          const texts =
-            block.kind === "paragraph" ? [block.text] : block.kind === "list" ? block.items : [];
-          texts.forEach((text, j) => {
+          blockTexts(block).forEach((text, j) => {
             result.set(`${page.id}:${i}:${j}`, graph.linkText(text, used));
           });
         });
@@ -116,13 +114,13 @@ function BlockView({ block, text }: { block: Block; text: (item: number) => Reac
       return (
         <p className={`book__warning book__warning--${block.level}`} role="note">
           {block.level === "danger" ? "Danger: " : "Caution: "}
-          {block.text}
+          {text(0)}
         </p>
       );
     case "historical-note":
       return (
         <p className="book__historical" role="note">
-          Historical method, not modern safe practice. {block.text}
+          Historical method, not modern safe practice. {text(0)}
         </p>
       );
     case "steps":
@@ -131,7 +129,8 @@ function BlockView({ block, text }: { block: Block; text: (item: number) => Reac
           {block.steps.map((step, i) => (
             <li key={i}>
               <strong>{step.title}</strong>
-              {step.detail ? ` ${step.detail}` : ""}
+              {step.detail ? " " : ""}
+              {step.detail ? text(i) : null}
             </li>
           ))}
         </ol>
