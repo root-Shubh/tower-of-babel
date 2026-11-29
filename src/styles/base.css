@@ -907,15 +907,6 @@ button {
   margin: var(--space-3) auto;
 }
 
-.turner {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-2);
-  margin-block: var(--space-3);
-}
-
 .turner__button {
   min-height: 44px;
   padding: 0 var(--space-3);
@@ -931,25 +922,6 @@ button {
   opacity: 0.4;
 }
 
-.turner__jump {
-  display: flex;
-  align-items: center;
-  gap: var(--space-1);
-  font-size: 0.85rem;
-}
-
-.turner__jump select {
-  max-width: 38vw;
-  min-height: 36px;
-  font: inherit;
-}
-
-.pdf__zoom {
-  display: flex;
-  gap: var(--space-2);
-  margin-bottom: var(--space-2);
-}
-
 .pdf__sheet {
   overflow-x: auto;
 }
@@ -957,10 +929,6 @@ button {
 .pdf__sheet canvas {
   display: block;
   background: #fff;
-}
-
-.pdf {
-  min-width: 0;
 }
 
 /* Rebuild path and many-section pies (SVTOB-89) */
@@ -1512,4 +1480,571 @@ button {
 
 .topbar__era {
   flex-grow: 1.4;
+}
+
+/* Diagrams in guides (SVTOB-97). The drawing keeps its own paper in both themes. */
+.diagram {
+  margin: var(--space-3) 0;
+  padding: var(--space-3) var(--space-2);
+  background: #f7f1e1;
+  color: #2b2218;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+}
+
+.diagram__title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.diagram__art {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-block: var(--space-2);
+}
+
+.diagram__caption {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.diagram__label {
+  fill: #1d160d;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: #f7f1e1;
+  stroke-width: 2.5px;
+  stroke-linejoin: round;
+}
+
+.diagram__head {
+  fill: #2b2218;
+}
+
+.tone {
+  stroke: #2b2218;
+  stroke-width: 1;
+}
+
+.tone--ink {
+  fill: #2b2218;
+}
+
+.tone--none {
+  fill: none;
+}
+
+.tone--air {
+  fill: #f7f1e1;
+}
+
+.tone--soil {
+  fill: #b98f63;
+}
+
+.tone--sand {
+  fill: #ead29b;
+}
+
+.tone--stone {
+  fill: #b9b6ac;
+}
+
+.tone--wood {
+  fill: #a9713f;
+}
+
+.tone--plant {
+  fill: #8fae6b;
+}
+
+.tone--water {
+  fill: #8fc3e0;
+}
+
+.tone--fire {
+  fill: #ee8a3a;
+}
+
+.tone--charcoal {
+  fill: #6a635b;
+}
+
+.tone--cloth {
+  fill: #d9cdb4;
+}
+
+.diagram__line {
+  fill: none;
+  stroke: #2b2218;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.diagram__line--water {
+  stroke: #2f7fae;
+}
+
+.diagram__line--wood {
+  stroke: #7d4f27;
+}
+
+.diagram__line--fire {
+  stroke: #c8481c;
+}
+
+.diagram__line--dashed {
+  stroke-dasharray: 5 4;
+}
+
+/* Find books online (SVTOB-98) */
+.online__sources,
+.online__files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.online__sources {
+  margin-block: var(--space-3);
+}
+
+.online__warning {
+  border-left: 4px solid #b3261e;
+  padding-left: var(--space-3);
+  font-size: 0.9rem;
+}
+
+.online__catalogs,
+.online__results {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.online__catalogs {
+  overflow-wrap: anywhere;
+}
+
+.online__book {
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  overflow-wrap: anywhere;
+}
+
+.online__title {
+  margin: 0;
+  font-weight: 700;
+}
+
+.online__detail {
+  margin: var(--space-1) 0 var(--space-2);
+  font-size: 0.85rem;
+  color: var(--color-ink-muted);
+}
+
+.online__done {
+  margin: 0;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+/* Downloads on their way to the shelf (SVTOB-99) */
+.download {
+  display: grid;
+  gap: var(--space-1);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.online__files {
+  align-items: center;
+}
+
+/* Sources and safety checks (SVTOB-100) */
+.online__source {
+  margin: var(--space-1) 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.online__host {
+  padding: 1px 6px;
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+}
+
+.online__checks {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: "✓ " inside;
+  font-size: 0.8rem;
+  color: var(--color-ink-muted);
+}
+
+.online__safety {
+  margin-bottom: var(--space-3);
+  font-size: 0.9rem;
+}
+
+.online__safety summary {
+  cursor: pointer;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+/* Sorting and filtering the bookshelf (SVTOB-101) */
+.view {
+  margin-block: var(--space-3);
+}
+
+.view__summary {
+  min-height: 32px;
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.view__fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.view__field {
+  display: grid;
+  gap: var(--space-1);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.view__field select {
+  min-width: 0;
+  min-height: 44px;
+  font: inherit;
+  color: var(--color-ink);
+  background: var(--color-bg);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+}
+
+.view__field--wide {
+  grid-column: 1 / -1;
+}
+
+.view__undo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+/* The full-screen reader (SVTOB-102) */
+.reader {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  color: var(--color-ink);
+  background: var(--color-bg);
+}
+
+.reader--light {
+  --color-bg: #fbf8f1;
+  --color-surface: #efe8d8;
+  --color-ink: #201a12;
+  --color-ink-muted: #5c5144;
+  --color-line: #d3c7ac;
+  --color-accent: #8a5a2b;
+  --color-accent-ink: #fffaf0;
+}
+
+.reader--sepia {
+  --color-bg: #f1e2c0;
+  --color-surface: #e5d2a8;
+  --color-ink: #3a2a14;
+  --color-ink-muted: #66532f;
+  --color-line: #c8b17f;
+  --color-accent: #7a481c;
+  --color-accent-ink: #fff6e2;
+}
+
+.reader--dark {
+  --color-bg: #14110d;
+  --color-surface: #221d16;
+  --color-ink: #d9cfbd;
+  --color-ink-muted: #9e937f;
+  --color-line: #3f372b;
+  --color-accent: #d39a5c;
+  --color-accent-ink: #1c1712;
+}
+
+.reader__top,
+.reader__bottom {
+  flex: none;
+  background: var(--color-surface);
+  border-color: var(--color-line);
+  border-style: solid;
+  border-width: 0 0 1px;
+  padding: var(--space-1) var(--space-3) var(--space-2);
+}
+
+.reader__top[hidden],
+.reader__bottom[hidden] {
+  display: none;
+}
+
+.reader__bottom {
+  border-width: 1px 0 0;
+}
+
+.reader__title {
+  margin: 0;
+  overflow: hidden;
+  font-size: 1.05rem;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.reader__from {
+  margin: 0 0 var(--space-1);
+  overflow: hidden;
+  font-size: 0.75rem;
+  color: var(--color-ink-muted);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.reader__tools {
+  display: flex;
+  gap: var(--space-1);
+  overflow-x: auto;
+}
+
+.reader__tool {
+  flex: none;
+  min-height: 36px;
+  padding: 0 10px;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  background: var(--color-bg);
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+}
+
+.reader__tool[aria-pressed="true"] {
+  color: var(--color-accent-ink);
+  background: var(--color-accent);
+}
+
+.reader__tool--star {
+  margin-left: auto;
+  font-size: 1.1rem;
+}
+
+.reader__page {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+
+.reader__page .own__chapter {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: var(--space-3) var(--space-4) var(--space-5);
+}
+
+.reader--serif .own__chapter {
+  font-family: var(--font-serif);
+}
+
+.reader--sans .own__chapter {
+  font-family: var(--font-sans);
+}
+
+.reader--tight .own__chapter :is(p, li) {
+  line-height: 1.35;
+}
+
+.reader--normal .own__chapter :is(p, li) {
+  line-height: 1.6;
+}
+
+.reader--loose .own__chapter :is(p, li) {
+  line-height: 2;
+}
+
+.reader.reader--size0 .own__chapter {
+  font-size: 0.9rem;
+}
+
+.reader.reader--size1 .own__chapter {
+  font-size: 1rem;
+}
+
+.reader.reader--size2 .own__chapter {
+  font-size: 1.125rem;
+}
+
+.reader.reader--size3 .own__chapter {
+  font-size: 1.3rem;
+}
+
+.reader.reader--size4 .own__chapter {
+  font-size: 1.5rem;
+}
+
+.reader.reader--size5 .own__chapter {
+  font-size: 1.8rem;
+}
+
+.reader--dark .pdf__sheet canvas {
+  filter: invert(0.9) hue-rotate(180deg);
+}
+
+.reader--sepia .pdf__sheet canvas {
+  filter: sepia(0.35);
+}
+
+.pdf {
+  min-width: 0;
+}
+
+.pdf__sheet[data-zoomed="false"] {
+  overflow: hidden;
+}
+
+.reader__slider {
+  width: 100%;
+  min-height: 32px;
+  accent-color: var(--color-accent);
+}
+
+.reader__turner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.reader__where {
+  margin: 0;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.reader__panel {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 1;
+  max-height: 75%;
+  overflow-y: auto;
+  padding: var(--space-2) var(--space-3) var(--space-4);
+  background: var(--color-surface);
+  border-top: 3px solid var(--color-accent);
+  border-radius: 14px 14px 0 0;
+  box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.35);
+}
+
+.reader__panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.reader__panel-title {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.reader__panel .notes {
+  padding-inline: 0;
+}
+
+.reader__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reader__entry {
+  width: 100%;
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  font: inherit;
+  text-align: left;
+  color: var(--color-ink);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.reader__entry[aria-current="true"] {
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.reader__find {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.reader__choice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.reader__choice legend {
+  margin-bottom: var(--space-1);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* Many open libraries (SVTOB-103) */
+.online__choice {
+  margin-bottom: var(--space-2);
+}
+
+.online__reports {
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+  color: var(--color-ink-muted);
+}
+
+.online__reports li[data-state="failed"] {
+  color: #c4524a;
+}
+
+.online__link {
+  display: inline-block;
+  min-height: 32px;
+  font-weight: 700;
+  color: var(--color-accent);
 }

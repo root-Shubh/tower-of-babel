@@ -1130,6 +1130,132 @@
             "type": "text",
             "blocks": [
               {
+                "kind": "diagram",
+                "title": "Ridge shelter from a sheet, side view",
+                "caption": "Sleep on a thick bed: the ground draws heat away faster than the air does.",
+                "height": 180,
+                "shapes": [
+                  {
+                    "shape": "rect",
+                    "x": 0,
+                    "y": 146,
+                    "w": 320,
+                    "h": 34,
+                    "tone": "soil"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 60,
+                    "y": 56,
+                    "w": 8,
+                    "h": 90,
+                    "tone": "wood"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 236,
+                    "y": 56,
+                    "w": 8,
+                    "h": 90,
+                    "tone": "wood"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [60, 58, 244, 58],
+                    "tone": "wood",
+                    "width": 5
+                  },
+                  {
+                    "shape": "area",
+                    "points": [64, 62, 240, 62, 262, 140, 42, 140],
+                    "tone": "cloth"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [42, 140, 22, 150],
+                    "tone": "ink",
+                    "width": 1.5
+                  },
+                  {
+                    "shape": "line",
+                    "points": [262, 140, 284, 150],
+                    "tone": "ink",
+                    "width": 1.5
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 72,
+                    "y": 134,
+                    "w": 160,
+                    "h": 12,
+                    "tone": "plant",
+                    "round": 6
+                  },
+                  {
+                    "shape": "circle",
+                    "x": 38,
+                    "y": 142,
+                    "r": 5,
+                    "tone": "stone"
+                  },
+                  {
+                    "shape": "circle",
+                    "x": 268,
+                    "y": 142,
+                    "r": 5,
+                    "tone": "stone"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 150,
+                    "y": 42,
+                    "text": "Strong ridge pole",
+                    "anchor": "middle"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 150,
+                    "y": 104,
+                    "text": "Sheet, sloped to shed rain",
+                    "anchor": "middle"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 150,
+                    "y": 168,
+                    "text": "Bed of dry leaves or boughs",
+                    "anchor": "middle"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 6,
+                    "y": 128,
+                    "text": "Peg",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 314,
+                    "y": 128,
+                    "text": "Weight",
+                    "anchor": "end"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 20,
+                    "y": 36,
+                    "text": "Post",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [40, 40, 60, 60],
+                    "tone": "ink",
+                    "width": 0.8
+                  }
+                ]
+              },
+              {
                 "kind": "steps",
                 "steps": [
                   {

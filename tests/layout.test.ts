@@ -24,6 +24,7 @@ describe("screen gutters", () => {
     ".search",
     ".notes",
     ".shelves",
+    ".reader__page .own__chapter",
   ]) {
     it(`pads ${selector} away from the screen edges`, () => {
       expect(declarationsFor(selector)).toMatch(/padding(-inline)?:[^;]*var\(--space-/);

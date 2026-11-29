@@ -201,6 +201,140 @@
             "type": "text",
             "blocks": [
               {
+                "kind": "diagram",
+                "title": "Charcoal mound, in section",
+                "caption": "Carbon monoxide gathers near a burning mound. Stay upwind and never sleep beside it.",
+                "height": 200,
+                "shapes": [
+                  {
+                    "shape": "rect",
+                    "x": 0,
+                    "y": 160,
+                    "w": 320,
+                    "h": 40,
+                    "tone": "soil"
+                  },
+                  {
+                    "shape": "area",
+                    "points": [40, 160, 62, 100, 100, 66, 140, 56, 180, 66, 218, 100, 240, 160],
+                    "tone": "soil"
+                  },
+                  {
+                    "shape": "area",
+                    "points": [58, 160, 76, 108, 106, 82, 140, 74, 174, 82, 204, 108, 222, 160],
+                    "tone": "plant"
+                  },
+                  {
+                    "shape": "area",
+                    "points": [72, 160, 88, 116, 112, 96, 140, 90, 168, 96, 192, 116, 208, 160],
+                    "tone": "wood"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 134,
+                    "y": 90,
+                    "w": 12,
+                    "h": 70,
+                    "tone": "air"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [140, 52, 140, 20],
+                    "tone": "ink",
+                    "width": 2,
+                    "arrow": true,
+                    "dashed": true
+                  },
+                  {
+                    "shape": "circle",
+                    "x": 50,
+                    "y": 156,
+                    "r": 4,
+                    "tone": "fire"
+                  },
+                  {
+                    "shape": "circle",
+                    "x": 230,
+                    "y": 156,
+                    "r": 4,
+                    "tone": "fire"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [146, 40, 196, 25],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 200,
+                    "y": 28,
+                    "text": "Flue, capped later",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [190, 76, 210, 63],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 214,
+                    "y": 66,
+                    "text": "Earth, 10 to 20 cm",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [188, 100, 216, 97],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 220,
+                    "y": 100,
+                    "text": "Leaves or turf",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [184, 134, 244, 131],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 248,
+                    "y": 134,
+                    "text": "Stacked wood",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 40,
+                    "y": 180,
+                    "text": "Vent",
+                    "anchor": "middle"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 240,
+                    "y": 180,
+                    "text": "Vent",
+                    "anchor": "middle"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 140,
+                    "y": 180,
+                    "text": "Cleared mineral soil",
+                    "anchor": "middle"
+                  }
+                ]
+              },
+              {
                 "kind": "steps",
                 "steps": [
                   {
@@ -534,6 +668,214 @@
             "id": "f17_lime_burning_build_c2_p1",
             "type": "text",
             "blocks": [
+              {
+                "kind": "diagram",
+                "title": "Small lime kiln, in section",
+                "caption": "Quicklime burns skin and eyes. It gets violently hot when water touches it.",
+                "height": 230,
+                "shapes": [
+                  {
+                    "shape": "rect",
+                    "x": 0,
+                    "y": 200,
+                    "w": 320,
+                    "h": 30,
+                    "tone": "soil"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 74,
+                    "y": 44,
+                    "w": 24,
+                    "h": 156,
+                    "tone": "soil"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 182,
+                    "y": 44,
+                    "w": 24,
+                    "h": 156,
+                    "tone": "soil"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 98,
+                    "y": 56,
+                    "w": 84,
+                    "h": 18,
+                    "tone": "stone"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 98,
+                    "y": 74,
+                    "w": 84,
+                    "h": 22,
+                    "tone": "charcoal"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 98,
+                    "y": 96,
+                    "w": 84,
+                    "h": 18,
+                    "tone": "stone"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 98,
+                    "y": 114,
+                    "w": 84,
+                    "h": 22,
+                    "tone": "charcoal"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 98,
+                    "y": 136,
+                    "w": 84,
+                    "h": 18,
+                    "tone": "stone"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 98,
+                    "y": 154,
+                    "w": 84,
+                    "h": 12,
+                    "tone": "wood"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 98,
+                    "y": 166,
+                    "w": 84,
+                    "h": 6,
+                    "tone": "stone"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 98,
+                    "y": 172,
+                    "w": 84,
+                    "h": 28,
+                    "tone": "air"
+                  },
+                  {
+                    "shape": "area",
+                    "points": [124, 200, 140, 178, 156, 200],
+                    "tone": "fire"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 60,
+                    "y": 176,
+                    "w": 38,
+                    "h": 24,
+                    "tone": "air"
+                  },
+                  {
+                    "shape": "area",
+                    "points": [98, 56, 124, 40, 156, 40, 182, 56],
+                    "tone": "soil"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [140, 38, 140, 12],
+                    "tone": "ink",
+                    "width": 2,
+                    "arrow": true,
+                    "dashed": true
+                  },
+                  {
+                    "shape": "line",
+                    "points": [150, 34, 210, 19],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 214,
+                    "y": 22,
+                    "text": "Smoke hole",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [180, 64, 210, 65],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 214,
+                    "y": 68,
+                    "text": "Limestone, 10 cm",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [180, 124, 210, 107],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 214,
+                    "y": 110,
+                    "text": "Fuel, 10 to 15 cm",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [200, 140, 228, 147],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 232,
+                    "y": 150,
+                    "text": "Thick wall",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [180, 169, 228, 169],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 232,
+                    "y": 172,
+                    "text": "Grate",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 40,
+                    "y": 172,
+                    "text": "Draught",
+                    "anchor": "middle"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [20, 190, 90, 190],
+                    "tone": "ink",
+                    "width": 2,
+                    "arrow": true
+                  },
+                  {
+                    "shape": "label",
+                    "x": 140,
+                    "y": 218,
+                    "text": "Lit from below",
+                    "anchor": "middle"
+                  }
+                ]
+              },
               {
                 "kind": "steps",
                 "steps": [
