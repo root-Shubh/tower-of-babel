@@ -38,7 +38,9 @@ export function PdfPage({ file, page }: { file: Uint8Array; page: number }) {
       target.width = viewport.width;
       target.height = viewport.height;
       target.style.width = `${viewport.width / density}px`;
-      drawing = source.render({ canvas: target, viewport });
+      const context = target.getContext("2d");
+      if (!context) throw new Error("no canvas");
+      drawing = source.render({ canvasContext: context, viewport });
       await drawing.promise;
     })().catch((error: unknown) => {
       const stopped = error instanceof Error && error.name === "RenderingCancelledException";
