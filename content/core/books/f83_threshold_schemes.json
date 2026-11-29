@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f83_threshold_schemes_foundations",
+    "floorId": "floor_83",
+    "subjectId": "f83_threshold_schemes",
+    "shelf": "Foundations",
+    "title": "Threshold Schemes: Foundations",
+    "description": "Threshold Schemes: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f83_threshold_schemes_foundations_c1",
+        "title": "Secret Sharing",
+        "pages": [
+          {
+            "id": "f83_threshold_schemes_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A threshold scheme divides a secret into shares so that any t of n shares reconstruct it, while fewer than t reveal nothing about it. The parameters express how much trust is placed in the group of holders.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Shamir construction hides the secret as the constant term of a random polynomial of degree t minus one. Each share is an evaluation of that polynomial at a distinct point, and interpolation recovers the constant.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Threshold schemes spread risk, since no single custodian can act alone. They also introduce coordination costs, because enough custodians must be reachable when the secret is needed.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A locked box with three keys and a rule that any two can open it is a helpful picture. No single key holder can open the box alone, yet any pair can do so together. Threshold schemes implement this kind of rule mathematically.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Share distribution channels should be secured independently of each other, so that intercepting one channel reveals only one share. Diversity in channels limits the damage from a single compromise.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_threshold_schemes_foundations_c2",
+        "title": "Threshold Signatures",
+        "pages": [
+          {
+            "id": "f83_threshold_schemes_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Verifiable secret sharing lets participants check that shares are consistent without learning the secret. This guards against a dishonest dealer who distributes inconsistent values.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Refreshing shares periodically limits the damage from slow compromise, since old shares become useless once replaced. Refresh protocols must be designed so that the underlying secret does not change.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Operational procedures, such as clear custodian roles and recovery drills, are as important as the cryptography. A scheme that nobody can convene in an emergency provides no real protection.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Polynomial interpolation can be practised with a degree-two example. Choose a secret as the constant term, evaluate the polynomial at three points and rebuild the constant from any two of the values. Seeing this work by hand makes the scheme concrete.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recovery procedures should be tested with each custodian replaced by a substitute. This test reveals whether the procedures depend on a specific person.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f83_threshold_schemes_practice",
+    "floorId": "floor_83",
+    "subjectId": "f83_threshold_schemes",
+    "shelf": "Practice",
+    "title": "Threshold Schemes: Practice",
+    "description": "Threshold Schemes: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f83_threshold_schemes_practice_c1",
+        "title": "Threshold Signing Protocols",
+        "pages": [
+          {
+            "id": "f83_threshold_schemes_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Threshold signing lets a group produce a signature without any member holding the full signing key. Each participant contributes a partial signature that combines into a standard-format result.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Such protocols must resist malicious participants who send invalid partial values. Verifying each contribution and identifying faulty participants are important requirements in the design.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Using standard signature formats allows existing verifiers to accept the result. This practical goal shapes which threshold constructions are chosen for real systems.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Signing ceremonies benefit from a written checklist covering roles, locations, witnesses and recording. Rehearsing the procedure with dummy keys reveals gaps before the real event. A ceremony that works smoothly in practice rarely fails under pressure.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Software for threshold signing should be reviewed by at least two independent teams. Independent review reduces the chance that a shared assumption goes unnoticed.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_threshold_schemes_practice_c2",
+        "title": "Governance and Key Ceremonies",
+        "pages": [
+          {
+            "id": "f83_threshold_schemes_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Key generation ceremonies are carefully scripted events that record who participated and what was produced. Transcripts and independent witnesses reduce the risk of hidden copies of a key.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Governance defines who may approve signing, under what conditions, and how custodians are replaced. Written policies make these decisions reviewable after the fact.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Testing should include failure cases such as a lost share or an unavailable custodian. A threshold system is only meaningful when it keeps working under the conditions that motivated it.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Governance policies should be reviewed after each signing event. Check whether the right people were involved, whether the approval rules were followed and whether any custodian contact details changed. Updating the records promptly keeps the scheme trustworthy.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Custodian training should cover both the technical steps and the reasons behind each rule. Understanding the purpose of the rules helps people follow them under pressure.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

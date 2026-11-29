@@ -1,0 +1,188 @@
+[
+  {
+    "id": "f66_grids_foundations",
+    "floorId": "floor_66",
+    "subjectId": "f66_grids",
+    "shelf": "Foundations",
+    "title": "Electricity Grids: Foundations",
+    "description": "How electrical grids are structured, why supply and demand must be balanced every moment, and how grids are protected against disruption.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f66_grids_foundations_c1",
+        "title": "Structure of a Grid",
+        "pages": [
+          {
+            "id": "f66_grids_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An electricity grid links power stations, transmission lines, substations and distribution networks so that electricity generated in one place can serve consumers elsewhere. High-voltage transmission reduces losses over long distances, and transformers step the voltage down for local use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electricity cannot be stored cheaply in large quantities, so supply and demand must be matched continuously. Operators forecast demand, schedule generation and adjust output to keep the frequency of the network within a narrow range."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Generation supplies electricity to the network",
+                  "Transmission carries power over long distances",
+                  "Distribution delivers it to homes and businesses"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_grids_foundations_c2",
+        "title": "Balancing and Protection",
+        "pages": [
+          {
+            "id": "f66_grids_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Balancing combines long-term planning with real-time control. Reserve generation, interconnections with neighbouring grids and flexible demand all help absorb unexpected changes. Storage is increasingly used for the same purpose as it becomes more affordable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protection systems isolate faults quickly so that a local problem does not spread across the network. Poorly coordinated protection can turn a small fault into a large outage, which is why settings are tested and reviewed carefully."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Large-scale blackouts in the twentieth and twenty-first centuries have repeatedly shown how a single failure can cascade through interconnected networks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Grids also connect people across regions. A failure in one country can affect neighbours through interconnections, which is why operators coordinate closely and share data. Cooperation across borders improves reliability, but it also requires agreed rules for emergencies, cost sharing and the protection of critical information."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Interconnections spread both benefits and failures",
+                  "Cross-border rules cover emergencies and cost sharing",
+                  "Coordinated planning reduces the spread of local faults"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f66_grids_practice",
+    "floorId": "floor_66",
+    "subjectId": "f66_grids",
+    "shelf": "Practice",
+    "title": "Electricity Grids: Practice",
+    "description": "Grid resilience in practice: planning for variable generation, cascading failure and recovery after outages.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f66_grids_practice_c1",
+        "title": "Variable Generation",
+        "pages": [
+          {
+            "id": "f66_grids_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Wind and solar generation vary with weather and time of day, which changes how grids must be balanced. Forecasting, flexible plants, storage and demand response all help manage this variability while keeping supply secure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Planners must test scenarios with low wind, cloudy weather and high demand at the same time, since a plan that works on average may fail in these conditions."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Simulate sequences that could spread across the network",
+                  "Design automatic separation to contain faults",
+                  "Practise restoration with operators"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_grids_practice_c2",
+        "title": "Cascading Failure and Recovery",
+        "pages": [
+          {
+            "id": "f66_grids_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cascading failure occurs when the loss of one line or plant overloads others, which then trip in turn. Planners study such sequences with simulations and design limits that stop them spreading, such as automatic separation of parts of the network."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Simulate cascading sequences under stress",
+                  "Design automatic separation to contain failures",
+                  "Keep black-start capability for restoration",
+                  "Practise restoration procedures with operators"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Electrical work on energised equipment can cause severe injury or death. Only qualified staff should work on the grid, following lockout procedures and safety rules without exception."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Operators rely on training simulators to prepare for rare events. Practising responses to storms, equipment failures and unusual demand patterns builds skills and confidence that cannot easily be gained on live systems. Regular exercises keep teams ready and reveal gaps in procedures before a real emergency tests them."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Practise responses to storms and equipment failures",
+                  "Run simulator exercises regularly",
+                  "Review each exercise for gaps in procedures",
+                  "Rotate staff through training to share experience",
+                  "Include storms and cyberattacks in exercise scenarios",
+                  "Record lessons from every drill in a shared file"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

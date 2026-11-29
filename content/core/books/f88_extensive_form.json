@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f88_extensive_form_foundations",
+    "floorId": "floor_88",
+    "subjectId": "f88_extensive_form",
+    "shelf": "Foundations",
+    "title": "Extensive-Form Games: Foundations",
+    "description": "Extensive-Form Games: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f88_extensive_form_foundations_c1",
+        "title": "Game Trees and Information",
+        "pages": [
+          {
+            "id": "f88_extensive_form_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An extensive-form game is represented by a tree whose nodes are decisions or chance events and whose edges are actions. Terminal nodes carry payoffs for each player.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Information sets group nodes that a player cannot distinguish. Games with perfect information have singleton information sets, while games with imperfect information have larger sets that reflect hidden moves.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Strategies in extensive-form games specify actions at every information set. This gives a complete plan that fits the sequence of play.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A simple two-stage game, such as an entry decision followed by a price choice, shows how a tree captures sequencing. Each branch records one possible history, and the leaves record payoffs. Drawing this tree makes the order of moves clear.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Game trees should be labelled with player names and payoff vectors at every leaf. Complete labels make it easier to check the solution.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f88_extensive_form_foundations_c2",
+        "title": "Backward Induction",
+        "pages": [
+          {
+            "id": "f88_extensive_form_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Backward induction solves finite perfect-information games by working from the end of the tree toward the root. At each decision node, the player chooses the action that yields the highest payoff given later rational play.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The resulting strategy profile is a subgame perfect equilibrium. It requires optimal behaviour in every subgame, not just on the path of play.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Backward induction can produce counterintuitive predictions when the game is long or the payoffs are close. Experimental evidence shows that people do not always follow it exactly.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Information sets are easiest to understand with a card game. When a player cannot see the opponent card, the decision node sits in a set with several possibilities. Drawing the set as a dashed line in the tree communicates this idea.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Information sets should be drawn consistently so that readers can see what each player knows. Inconsistent drawings lead to wrong strategies.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f88_extensive_form_practice",
+    "floorId": "floor_88",
+    "subjectId": "f88_extensive_form",
+    "shelf": "Practice",
+    "title": "Extensive-Form Games: Practice",
+    "description": "Extensive-Form Games: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f88_extensive_form_practice_c1",
+        "title": "Credible Threats and Commitment",
+        "pages": [
+          {
+            "id": "f88_extensive_form_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A threat is credible only if carrying it out is in the threatener interest when the time comes. Subgame perfection rules out threats that would be irrational to execute.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Commitment devices, such as contracts or public statements, can make a threat credible by binding a player to a future action. Such devices change the game by removing options.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Analysing commitment requires attention to the timing of moves and what is observed by others. Small differences in information can change which strategy is best.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Backward induction can be practised on a short tree with three levels. Solve the last decisions first, record the choices, then move up to the previous level. The final path of play should match the solution found by the method.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Backward induction results should be compared with a brute-force check on small trees. Agreement confirms that the logic was applied correctly.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f88_extensive_form_practice_c2",
+        "title": "Bargaining Sequences",
+        "pages": [
+          {
+            "id": "f88_extensive_form_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Alternating-offer bargaining models split a surplus through a sequence of proposals and responses. Patience and the cost of delay determine the division in the equilibrium.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "With discounting, the equilibrium gives the proposer an advantage that shrinks as the players become more patient. The limit of this analysis is a useful benchmark for real negotiations.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Real bargaining involves outside options, incomplete information and norms of fairness. Models are simplifications that help reveal which forces matter most.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Experiments on ultimatum-style bargaining show behaviour that differs from simple predictions. Discussing these results helps learners see the difference between a model and a description of people. Both perspectives are useful in applied work.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Experimental designs should specify the roles, payments and instructions given to participants. Clear design makes the results interpretable and repeatable.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

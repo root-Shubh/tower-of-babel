@@ -1,0 +1,183 @@
+[
+  {
+    "id": "f24_signals_foundations",
+    "floorId": "floor_24",
+    "subjectId": "f24_signals",
+    "shelf": "Foundations",
+    "title": "Signals: Foundations",
+    "description": "An introduction to representing messages as physical quantities that vary over time.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f24_signals_foundations_c1",
+        "title": "Messages as Variations",
+        "pages": [
+          {
+            "id": "f24_signals_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A signal is a physical quantity that varies over time in a way that carries information. Voltage, current, light intensity and sound pressure are all common carriers, and the receiver must recover the message from the pattern of variation.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Long before electrical systems, people sent messages with flags, drums and beacons. These methods encoded information in visible or audible patterns, and their limits on speed and distance shaped the later design of electrical signaling.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Analog signals vary continuously",
+                  "Digital signals use a small set of levels",
+                  "Noise is unwanted variation added to a signal",
+                  "A receiver must decide what each level means"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f24_signals_foundations_c2",
+        "title": "Sampling and Levels",
+        "pages": [
+          {
+            "id": "f24_signals_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A continuous signal can be represented by taking measurements at regular intervals. If the sampling rate is high enough relative to the fastest changes in the signal, the samples capture the message faithfully.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quantizing a sample rounds it to the nearest level in a fixed set. More levels give finer detail but require more distinguishable states, which makes the signal more sensitive to noise.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early electrical signaling often used only two states, on and off, because two states were easier to distinguish reliably over long wires."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Many natural signals, such as sound and temperature, are analog, meaning they vary smoothly. Converting them to digital form allows them to be stored, copied and transmitted without gradual loss. The trade-off is that the conversion must be designed carefully to avoid distortion.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sampling and quantizing are the two steps that turn analog signals into digital data. Each step introduces a particular kind of error, and good system design keeps those errors small enough that the recovered signal is useful for its purpose.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f24_signals_practice",
+    "floorId": "floor_24",
+    "subjectId": "f24_signals",
+    "shelf": "Practice",
+    "title": "Signals: Practice",
+    "description": "Practical habits for recording, cleaning and checking signals in simple electronic setups.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f24_signals_practice_c1",
+        "title": "Choosing a Sample Rate",
+        "pages": [
+          {
+            "id": "f24_signals_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The sample rate must exceed twice the highest frequency present in the signal to avoid aliasing, a distortion in which high frequencies appear as false lower ones. Filters are often placed before sampling to remove content above the chosen limit.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Oversampling can make measurements easier to handle and reduce noise, but it produces more data to store and process. The best choice balances the needs of the measurement against the resources available.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Estimate the highest frequency of interest",
+                  "Apply an anti-aliasing filter",
+                  "Set the sample rate above twice that frequency",
+                  "Check the recorded data for distortion"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f24_signals_practice_c2",
+        "title": "Working With Live Circuits",
+        "pages": [
+          {
+            "id": "f24_signals_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Signal generators, amplifiers and power supplies can deliver enough voltage or current to cause shock or fire when wired wrongly. Power down before changing connections, and confirm the rated limits of every instrument before use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Probes and grounding leads should be connected carefully, since a poorly chosen ground can create noise or short parts of a circuit. Many measurement errors come from ground loops rather than from the signal itself.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keeping a written record of the setup, including probe positions and instrument settings, makes results repeatable and helps others check the work.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Signal recordings should be checked for clipping, where the amplitude exceeds the range of the instrument and the peaks are flattened. Adjusting the input gain before recording prevents this problem. A short test recording helps confirm the settings before a long run.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Logging signal data with time stamps lets an analyst line up events across different instruments. Using a common clock, or recording a reference pulse on every device, avoids confusion when comparing traces from separate sources.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

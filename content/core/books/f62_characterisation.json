@@ -1,0 +1,195 @@
+[
+  {
+    "id": "f62_characterisation_foundations",
+    "floorId": "floor_62",
+    "subjectId": "f62_characterisation",
+    "shelf": "Foundations",
+    "title": "Characterising Materials: Foundations",
+    "description": "The principles of materials characterization, the information different techniques provide, and why combining methods gives reliable conclusions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f62_characterisation_foundations_c1",
+        "title": "Seeing Structure",
+        "pages": [
+          {
+            "id": "f62_characterisation_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Characterization reveals how a material is built, from its chemical composition to its crystal structure and microscopic features. Techniques that use beams of light, electrons or X-rays can map structure at scales from millimetres down to atoms, and each reveals different information."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Microscopy shows shapes and surfaces, while diffraction reveals the arrangement of atoms in crystals. Spectroscopy identifies chemical bonds and elements. A complete picture usually needs several techniques used together."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Microscopy reveals shapes and surfaces",
+                  "Diffraction reveals how atoms are arranged in crystals",
+                  "Spectroscopy identifies bonds and elements"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_characterisation_foundations_c2",
+        "title": "Properties and Reliability",
+        "pages": [
+          {
+            "id": "f62_characterisation_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Measuring properties such as hardness, conductivity, strength and optical response shows how a material will perform. These tests must be carried out under defined conditions, because temperature, humidity and sample preparation can change the results."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Calibrate instruments against known standards",
+                  "Record sample preparation in full",
+                  "Repeat measurements to estimate uncertainty",
+                  "Combine methods that check one another"
+                ]
+              },
+              {
+                "kind": "historical-note",
+                "text": "Diffraction of X-rays by crystals was discovered in the early twentieth century and transformed understanding of atomic arrangement in solids."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Characterisation also helps to solve practical problems. When a product fails in service, examining its structure and composition can reveal whether the cause was a defect in manufacture, an unexpected reaction with the environment or a flaw in the design. Such investigations are a valuable link between laboratory science and everyday engineering."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Examine failed parts to find the true cause",
+                  "Compare structure with service conditions",
+                  "Link laboratory results to the everyday product",
+                  "Report the evidence clearly to the people who need it",
+                  "Check whether results are repeatable across samples"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f62_characterisation_practice",
+    "floorId": "floor_62",
+    "subjectId": "f62_characterisation",
+    "shelf": "Practice",
+    "title": "Characterising Materials: Practice",
+    "description": "Designing characterization studies: sampling, uncertainty and interpreting results without overreach.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f62_characterisation_practice_c1",
+        "title": "Planning a Study",
+        "pages": [
+          {
+            "id": "f62_characterisation_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A characterization study begins with a question: which property matters, how it will be measured and what level of precision is needed. Sampling must represent the material being studied, since a single unusual sample can lead to misleading conclusions about an entire batch."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Planning should also consider contamination, sample damage and the time needed for measurements. Some techniques can alter the material they examine, and this effect must be understood before results are interpreted."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Choose sampling that represents the whole batch",
+                  "Check that the measurement does not alter the sample",
+                  "Record conditions and preparation in full"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_characterisation_practice_c2",
+        "title": "Interpreting Results",
+        "pages": [
+          {
+            "id": "f62_characterisation_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Interpretation requires care. A correlation between structure and property does not prove cause, and an apparent improvement may fall within measurement uncertainty. Careful comparison with controls and with other studies helps separate real effects from artefacts."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "State the uncertainty for every reported value",
+                  "Compare with controls and reference materials",
+                  "Check whether the sample was representative",
+                  "Avoid claiming causes from correlation alone"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clear, cautious reporting allows others to reuse the data. Good characterization is valuable precisely because it can be checked and extended by future work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reference materials are essential for trustworthy measurement. Standard samples with known properties allow instruments to be checked and results to be compared between laboratories. Using them regularly guards against drift and makes it possible to say with confidence that two measurements of the same property truly agree."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Use reference materials to check each instrument",
+                  "Compare results with other laboratories where possible",
+                  "Repeat measurements after maintenance or calibration",
+                  "Note any sample damage caused by the measurement",
+                  "Keep raw data available for later reanalysis",
+                  "Report instrument settings and calibration dates"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

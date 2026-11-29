@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f87_register_allocation_foundations",
+    "floorId": "floor_87",
+    "subjectId": "f87_register_allocation",
+    "shelf": "Foundations",
+    "title": "Register Allocation: Foundations",
+    "description": "Register Allocation: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f87_register_allocation_foundations_c1",
+        "title": "Liveness and Interference",
+        "pages": [
+          {
+            "id": "f87_register_allocation_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Machine registers are fast but few, so the compiler must decide which values stay in them. Liveness analysis determines the points where each value is needed and therefore occupies a register.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Two values interfere when they are live at the same point and cannot share a register. An interference graph records these conflicts with a node for each value and an edge for each clash.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Register pressure is the number of simultaneously live values. When pressure exceeds the available registers, some values must be spilled to memory, which costs time.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A small function with five variables and only three registers shows the allocation problem clearly. Some values must share registers because their lifetimes do not overlap. Working through the lifetimes by hand reveals which values must be spilled.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Allocator decisions should be visible in a debug dump that shows each value and its register. Such dumps make spills and copies easier to understand.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_register_allocation_foundations_c2",
+        "title": "Graph Colouring",
+        "pages": [
+          {
+            "id": "f87_register_allocation_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Graph colouring assigns colours representing registers so that interfering nodes receive different colours. Finding an optimal colouring is hard in general, so practical allocators use heuristics.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Chaitin-style allocation simplifies the graph by removing low-degree nodes and colours them in reverse order. Nodes that cannot be simplified are candidates for spilling.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spill decisions weigh the cost of memory accesses against the benefit of keeping a value in a register. Frequently used values in loops are usually the most valuable to keep.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "An interference graph for a short program can be drawn on paper. Add a node for each variable and an edge whenever two are live at the same time. Colouring the graph with three colours is then a concrete puzzle.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Register counts for each target should be configured in one place. Scattered constants are a frequent cause of incorrect code on new targets.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f87_register_allocation_practice",
+    "floorId": "floor_87",
+    "subjectId": "f87_register_allocation",
+    "shelf": "Practice",
+    "title": "Register Allocation: Practice",
+    "description": "Register Allocation: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f87_register_allocation_practice_c1",
+        "title": "Coalescing and Splitting",
+        "pages": [
+          {
+            "id": "f87_register_allocation_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Copy instructions can be removed by coalescing source and destination values into a single register. Aggressive coalescing may increase pressure, so conservative rules are often preferred.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Live range splitting divides a value into pieces that can be assigned separately. It helps when a value is used heavily in one region and rarely in another.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choices made during coalescing and splitting affect the quality of generated code. Benchmark programs are the best way to judge whether a heuristic helps in practice.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spill code is easiest to read after a simple example. Insert store and load instructions around a spilled variable and check that the program still computes the same result. Seeing this transformation clarifies its cost.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Benchmark results should be compared across several compiler versions to detect slowdowns. Regular comparisons catch regressions before they reach users.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f87_register_allocation_practice_c2",
+        "title": "Calling Conventions and Constraints",
+        "pages": [
+          {
+            "id": "f87_register_allocation_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Calling conventions specify which registers are preserved across calls and how arguments are passed. Allocators must respect these rules to produce correct code.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some instructions require specific registers for operands or results, which creates precoloured nodes in the graph. Handling these constraints is a common source of complexity.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good documentation of the target conventions and constraints makes allocator code much easier to maintain. Tests that exercise unusual calls help catch subtle errors.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Allocator performance should be measured on realistic benchmarks. Count the number of spills and copies in the generated code and track the run time. Improvements in these counts often correlate with faster programs.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Calling convention tests should include functions with many arguments and mixed types. These cases stress the constraints that the allocator must respect.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

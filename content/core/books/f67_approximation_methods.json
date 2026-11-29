@@ -1,0 +1,166 @@
+[
+  {
+    "id": "f67_approximation_methods_foundations",
+    "floorId": "floor_67",
+    "subjectId": "f67_approximation_methods",
+    "shelf": "Foundations",
+    "title": "Approximation Methods: Foundations",
+    "description": "Strategies for finding good but not perfect answers when exact solutions are too costly to compute.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f67_approximation_methods_foundations_c1",
+        "title": "Why Approximate",
+        "pages": [
+          {
+            "id": "f67_approximation_methods_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "When a problem is hard to solve exactly, a practical alternative is a solution that is provably close to the best possible. An approximation algorithm guarantees that its result lies within a stated factor of the optimum, and this guarantee is the central property to check before using the method.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Approximation is common in logistics, network design and scheduling, where a near optimal plan is worth far more than a delayed perfect one. The quality of an approximation is judged by its ratio, its running time and whether that ratio can be improved with more effort."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Accept a bounded gap from the optimum",
+                  "Run in polynomial time",
+                  "State the guarantee clearly",
+                  "Compare against a known lower bound"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_approximation_methods_foundations_c2",
+        "title": "Heuristics and Guarantees",
+        "pages": [
+          {
+            "id": "f67_approximation_methods_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A heuristic is a method that often performs well in practice but carries no proven bound on its error. Heuristics are valuable for real problems, yet they must be tested carefully because their behavior can be unpredictable on unusual inputs.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some problems admit approximation schemes that let the user trade running time for accuracy. Others resist any constant factor guarantee unless a stronger unproven assumption holds. Knowing which situation applies prevents wasted effort and false confidence."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Approximation is easiest to understand through a concrete planning task, such as placing service stations so that every town is reasonably close to one of them. An exact plan may be hopeless to compute for many towns, while a simple rule can produce a plan within a known factor of the best possible. Explaining the guarantee to a non specialist, in plain terms, is an important skill for anyone who uses such methods in practice."
+              },
+              {
+                "kind": "historical-note",
+                "text": "A proven guarantee and a good experimental result are different kinds of evidence, and a sound report keeps them clearly separated."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f67_approximation_methods_practice",
+    "floorId": "floor_67",
+    "subjectId": "f67_approximation_methods",
+    "shelf": "Practice",
+    "title": "Approximation Methods: Practice",
+    "description": "Practical techniques such as greedy covering, rounding of relaxations and local search.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f67_approximation_methods_practice_c1",
+        "title": "Greedy Covering",
+        "pages": [
+          {
+            "id": "f67_approximation_methods_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Covering problems ask for a small collection of items that touches everything required. A simple greedy rule picks the item that covers the most still uncovered elements at each step. This rule achieves a logarithmic ratio, which is the best achievable for the general case under widely held assumptions.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The analysis divides the work into phases and charges each chosen item to the elements it covers for the first time. Students who follow this accounting learn a reusable pattern for bounding how far a simple choice can fall from the optimum."
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Track which elements remain uncovered",
+                  "Pick the item covering the most of them",
+                  "Repeat until everything is covered",
+                  "Charge each cost to newly covered elements"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_approximation_methods_practice_c2",
+        "title": "Local Search",
+        "pages": [
+          {
+            "id": "f67_approximation_methods_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Local search begins with any feasible solution and makes small changes that improve the objective until no nearby change helps. The result is a local optimum, which may be far from the global best, so the method is usually paired with restarts or randomness.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Local search is easy to implement and often effective, but its guarantees depend on the neighborhood chosen. A neighborhood that is too small traps the search, while one that is too large makes each step expensive. Designers tune this balance by experiment and by reasoning about the structure of the problem."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When an approximation is deployed, its output should be compared with the best known solutions on benchmark instances. Such comparisons reveal typical behavior that a worst case bound may hide. Sensitivity checks show how results change when inputs are perturbed slightly. Together, a stated guarantee, empirical testing and clear limits give users a balanced picture of what the method can and cannot deliver."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Many practical scheduling and routing systems rely on local improvement, even when their designers cannot state a formal bound on the result."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

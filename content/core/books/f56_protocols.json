@@ -1,0 +1,184 @@
+[
+  {
+    "id": "f56_protocols_foundations",
+    "floorId": "floor_56",
+    "subjectId": "f56_protocols",
+    "shelf": "Foundations",
+    "title": "Secure Communication Protocols: Foundations",
+    "description": "Why protocols matter, the goals they pursue, and how authentication, integrity and confidentiality fit together in a conversation.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f56_protocols_foundations_c1",
+        "title": "Goals of a Secure Channel",
+        "pages": [
+          {
+            "id": "f56_protocols_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A secure communication protocol aims to give a channel three properties: confidentiality, so outsiders cannot read the data; integrity, so changes are detected; and authentication, so each party knows who it is talking to. Missing any one of these can allow attacks that look harmless at first."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protocols must also resist replay, in which an attacker records a valid message and resends it later. Sequence numbers, timestamps and fresh session values are common ways to make recorded messages useless to an attacker."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Confidentiality hides data from outsiders",
+                  "Integrity reveals any change to the data",
+                  "Authentication confirms who is on the other end"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f56_protocols_foundations_c2",
+        "title": "Handshakes and Negotiation",
+        "pages": [
+          {
+            "id": "f56_protocols_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Most protocols begin with a handshake, in which parties agree on the algorithms to use, verify identities and establish session keys. The handshake is a delicate sequence, and small design errors in it have caused serious weaknesses in deployed systems."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Negotiation must not allow downgrade attacks, in which an attacker forces the parties to use an older and weaker option. Current designs remove obsolete options and check the full negotiation history, so that no party can be tricked into a weaker configuration."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Protocol design is notoriously difficult, and many widely used standards were revised after researchers found flaws in earlier versions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protocols also depend on the human behaviour around them. Users who accept any certificate, or administrators who leave test settings in production, can undo the protection that a strong protocol provides. Clear interfaces, sensible defaults and education all help people make secure choices without needing to understand every technical detail behind them."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Prefer protocol settings that remove known weak options by default",
+                  "Treat every downgrade attempt as a serious warning sign",
+                  "Verify that legacy options are truly disabled in every deployment"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f56_protocols_practice",
+    "floorId": "floor_56",
+    "subjectId": "f56_protocols",
+    "shelf": "Practice",
+    "title": "Secure Communication Protocols: Practice",
+    "description": "Analysing and using protocols in practice: configuration, version choices, and recognizing signs of weak security.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f56_protocols_practice_c1",
+        "title": "Configuring Protocols Safely",
+        "pages": [
+          {
+            "id": "f56_protocols_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Administrators should enable current protocol versions, disable obsolete options and keep software updated. Default settings in older software may still allow weak choices, so a configuration review is a sensible step whenever a system is set up or changed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Security depends on how an application uses a protocol as well as on the protocol itself. Ignoring certificate errors, storing credentials in insecure places or skipping verification steps can make a sound protocol ineffective."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Check that configurations match approved settings",
+                  "Review which versions each service accepts",
+                  "Record exceptions and the reasons for them"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f56_protocols_practice_c2",
+        "title": "Warning Signs and Good Habits",
+        "pages": [
+          {
+            "id": "f56_protocols_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Warnings from browsers and applications about certificates or connections deserve attention, because they often signal real problems such as an impersonation attempt or a misconfigured server. Treating warnings as routine clicks removes one of the most useful defences available to ordinary users."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Check that connections use current protocol versions",
+                  "Investigate certificate warnings instead of dismissing them",
+                  "Keep software and libraries updated",
+                  "Limit the data sent over channels that are not verified"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Logging and auditing support protocol security. Records of failed handshakes, unexpected versions and certificate errors help administrators spot misconfigurations and attacks early. Logs should themselves be protected and reviewed regularly, since a log that nobody reads offers little more protection than no log at all. Privacy rules should guide what is recorded and for how long."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Review certificate and version settings after every upgrade",
+                  "Limit which services are allowed to accept older protocol versions",
+                  "Document which configurations were tested and approved",
+                  "Retire legacy systems on a published timetable",
+                  "Test failover paths so they do not weaken the connection",
+                  "Check that monitoring alerts reach a person who can act",
+                  "Confirm that backups of configurations are protected"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

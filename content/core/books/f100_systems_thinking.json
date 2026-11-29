@@ -1,0 +1,170 @@
+[
+  {
+    "id": "f100_systems_thinking_foundations",
+    "floorId": "floor_100",
+    "subjectId": "f100_systems_thinking",
+    "shelf": "Foundations",
+    "title": "Systems Thinking: Foundations",
+    "description": "How feedback, delays and boundaries shape the behavior of wholes.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f100_systems_thinking_foundations_c1",
+        "title": "Parts and Wholes",
+        "pages": [
+          {
+            "id": "f100_systems_thinking_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Systems thinking studies how the parts of a system interact to produce behavior that no single part explains alone. The boundary drawn around a system determines what is treated as inside and outside. Choosing a boundary is an important modeling decision."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Feedback loops are central. Reinforcing loops amplify change, while balancing loops push a system back toward a goal. Delays between cause and effect can make these loops hard to read."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Systems often have unintended consequences, because interventions propagate through feedback loops in ways that were not anticipated. Thinking in systems helps teams look beyond the immediate effect of a change and consider what else it might influence."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Behavior emerges from interactions.",
+                  "Boundaries define what is included.",
+                  "Reinforcing loops amplify change.",
+                  "Delays can hide cause and effect."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_systems_thinking_foundations_c2",
+        "title": "Mapping a System",
+        "pages": [
+          {
+            "id": "f100_systems_thinking_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A causal loop diagram maps the variables of a system and the links between them. Drawing the map helps teams discuss assumptions and see how changes propagate. Maps are simplifications and should be revised as understanding improves. Recognizing that every model is incomplete encourages teams to keep their maps open to revision as new evidence and new perspectives arrive."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stock and flow diagrams add the accumulation of quantities over time, which helps explain why systems respond slowly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mental models shape how people see systems. Making these models explicit allows a group to compare views, discover disagreements and build a shared understanding that is more complete than any one view."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Systems thinking drew on cybernetics and engineering in the twentieth century, and it has been applied to many fields since."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f100_systems_thinking_practice",
+    "floorId": "floor_100",
+    "subjectId": "f100_systems_thinking",
+    "shelf": "Practice",
+    "title": "Systems Thinking: Practice",
+    "description": "Applying systems thinking to a real problem.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f100_systems_thinking_practice_c1",
+        "title": "Working a Problem",
+        "pages": [
+          {
+            "id": "f100_systems_thinking_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Start by describing the problem in terms of symptoms, goals and the stakeholders involved. Then identify key variables and the feedback loops that connect them. Test the map by asking whether it explains patterns seen in past data. Groups often find it helpful to assign one member to play the role of a skeptic who asks what the map leaves out, which keeps the model honest."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Look for leverage points, which are places where small changes can produce large effects. Leverage points are often found in rules and information flows rather than in physical quantities."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask each stakeholder to describe the problem in their own words before drawing a map. Different descriptions often reveal different boundaries, and noticing them early makes the eventual model more inclusive."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Describe symptoms, goals and stakeholders.",
+                  "Identify key variables and loops.",
+                  "Test the map against past patterns.",
+                  "Look for leverage points."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_systems_thinking_practice_c2",
+        "title": "Testing Interventions",
+        "pages": [
+          {
+            "id": "f100_systems_thinking_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test interventions in a model before applying them in the real system, when possible. Models show how delays and side effects might play out, which reduces the risk of surprises. Teams that revisit their maps after each cycle of action build a shared memory of what worked, which makes later decisions faster and better informed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan to monitor the system after a change, because feedback may reveal effects that the model did not anticipate."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the map by predicting how the system would respond to a small change, and then checking that prediction when the change occurs. Each test improves the map and the team understanding of it."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Simulation of policy options before implementation became common as computing made complex models accessible."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

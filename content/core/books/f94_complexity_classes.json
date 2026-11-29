@@ -1,0 +1,178 @@
+[
+  {
+    "id": "f94_complexity_classes_foundations",
+    "floorId": "floor_94",
+    "subjectId": "f94_complexity_classes",
+    "shelf": "Foundations",
+    "title": "Complexity Classes: Foundations",
+    "description": "How problems are grouped by the resources needed to solve them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f94_complexity_classes_foundations_c1",
+        "title": "Measuring Effort",
+        "pages": [
+          {
+            "id": "f94_complexity_classes_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Complexity theory measures how the resources needed to solve a problem grow with the size of its input. The two most common resources are time and memory. A class of problems groups together those that share a common growth pattern."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Problems solvable in polynomial time are often considered efficient, while problems requiring exponential time quickly become impractical. This distinction is a useful but simplified guide to what can be computed in practice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reductions between problems also help organize the landscape. If one problem can be transformed efficiently into another, then a fast method for the second gives a fast method for the first. Chains of such transformations reveal families of problems that rise or fall together."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Time and memory are the main resources.",
+                  "Polynomial growth is usually efficient.",
+                  "Exponential growth grows too fast for large inputs.",
+                  "Classes group problems by resource use."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f94_complexity_classes_foundations_c2",
+        "title": "The Big Open Question",
+        "pages": [
+          {
+            "id": "f94_complexity_classes_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Researchers ask whether every problem whose solutions can be checked quickly can also be solved quickly. This question underlies one of the most famous open problems in computer science. Most experts expect the answer to be no, but no proof has been found."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Progress has come from identifying problems that are hard in the same way, so that a fast method for one would give a fast method for all. These connections organize the landscape of computation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Complexity results depend on the model of computation chosen. Results proven for one model may change in another, so careful authors state the model explicitly when making claims about time or memory."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The formal framework of computational complexity was developed in the 1960s and 1970s, when researchers began to classify problems systematically."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f94_complexity_classes_practice",
+    "floorId": "floor_94",
+    "subjectId": "f94_complexity_classes",
+    "shelf": "Practice",
+    "title": "Complexity Classes: Practice",
+    "description": "Analyzing the growth of algorithms.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f94_complexity_classes_practice_c1",
+        "title": "Reading Growth Rates",
+        "pages": [
+          {
+            "id": "f94_complexity_classes_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "To analyze an algorithm, start by identifying the basic operation and counting how often it runs as the input grows. Express the count using the largest term and ignore constant factors. This gives a growth rate that can be compared across methods."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practice means checking the analysis with experiments on real inputs. Measured times reveal effects that simple counts may miss, such as memory access patterns and caching."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose test inputs that stress the worst case as well as the typical case. An algorithm that looks efficient on random data may behave very differently on adversarial data, and both behaviors matter for practical use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare theoretical growth with measured growth on inputs of several sizes. Gaps between the two often reveal hidden costs, such as memory movement, that a simple count of operations leaves out."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Identify the basic operation.",
+                  "Count how often it runs.",
+                  "Keep the dominant term.",
+                  "Confirm with timing experiments."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f94_complexity_classes_practice_c2",
+        "title": "Reductions",
+        "pages": [
+          {
+            "id": "f94_complexity_classes_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A reduction transforms one problem into another so that a solution to the second yields a solution to the first. Reductions show that problems are at least as hard as one another. They are central tools for classifying difficulty."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Writing a clean reduction requires care with inputs, outputs and the cost of the transformation itself. An error in the transformation can invalidate the whole argument."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When presenting a growth rate, state the constants that were ignored and the input sizes at which they stop being negligible. This note prevents readers from expecting unrealistically large speed gains."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep notes on the hardware and software used for each timing run. Because absolute times vary between machines, only results gathered under the same conditions can be compared fairly."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Reductions have been used since the early days of computing to link problems that looked unrelated, revealing hidden structure."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

@@ -1,0 +1,175 @@
+[
+  {
+    "id": "f48_planet_formation_foundations",
+    "floorId": "floor_48",
+    "subjectId": "f48_planet_formation",
+    "shelf": "Foundations",
+    "title": "Planet Formation: Foundations",
+    "description": "Covers protoplanetary disks, accretion and the gas giant and rocky planet pathways.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f48_planet_formation_foundations_c1",
+        "title": "Disks Around Young Stars",
+        "pages": [
+          {
+            "id": "f48_planet_formation_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Planets are thought to form from disks of gas and dust that surround young stars. Dust grains stick together through collisions and electrostatic forces, slowly building larger bodies. Over time these bodies can grow into planetesimals kilometres across."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Astronomers have observed disks around many young stars, some showing gaps that may be carved by forming planets. These observations support the general picture but do not yet reveal every detail of how planets assemble.",
+                "evidence": "disputed"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Meteorites provide direct evidence about the early solar system. Some contain small inclusions that formed early and have survived for billions of years. Their dating and composition help calibrate models of planet formation."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Dust grains collide and stick together",
+                  "Planetesimals form from aggregates",
+                  "Gravity pulls planetesimals into larger bodies",
+                  "Gas accretion can create giant planets"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_planet_formation_foundations_c2",
+        "title": "Two Pathways",
+        "pages": [
+          {
+            "id": "f48_planet_formation_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Rocky planets such as Earth are thought to grow mainly from solid material close to the star. Giant planets may form when a core grows large enough to attract a thick envelope of gas before the disk disperses."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Models of planet formation are still being refined, and the relative roles of collisions, gas drag and migration remain active research topics. Scientists compare models with exoplanet populations to test them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Planetary migration describes how forming planets can move inward or outward through the disk. Interactions with gas can change their orbits substantially. Migration helps explain why some observed planets are close to their stars."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Scholarly note: the exact mechanism that forms giant planets quickly enough remains debated, so this description should be read as a current model."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f48_planet_formation_practice",
+    "floorId": "floor_48",
+    "subjectId": "f48_planet_formation",
+    "shelf": "Practice",
+    "title": "Planet Formation: Practice",
+    "description": "Building simple planetary growth models and testing them against evidence.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f48_planet_formation_practice_c1",
+        "title": "Building a Simple Model",
+        "pages": [
+          {
+            "id": "f48_planet_formation_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A simple model of planet growth tracks how the mass of a body increases as it sweeps up material. The growth rate depends on the size of the body, its speed, and the density of nearby solids. Such models are a starting point, not a complete description."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Model results depend strongly on assumptions about initial conditions. Scientists test different assumptions and see which outcomes are robust."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Planet formation models use numerical simulations that must be checked for convergence. A result that depends strongly on resolution is not reliable. Researchers test sensitivity to numerical choices before drawing conclusions."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Define the initial disk mass and profile",
+                  "Specify how material is captured",
+                  "Include gravitational interactions between bodies",
+                  "Compare outcomes with observations"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_planet_formation_practice_c2",
+        "title": "Checking Against Evidence",
+        "pages": [
+          {
+            "id": "f48_planet_formation_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Models are checked against the properties of known planets, such as orbit sizes, masses and compositions. A good model should reproduce common patterns without tuning every parameter to fit each case."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Discrepancies are valuable because they point to missing physics. Revising a model in response to new data is a normal part of planetary science."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparisons between models and observations require a clear statement of what is being compared. Synthetic observations can make models easier to test against telescope data. Such tools improve the honesty of the comparison."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Students can explore simple planet growth models using spreadsheets or short scripts. Changing one assumption at a time shows which features of the outcome are sensitive. This exercise builds intuition before more sophisticated codes are used."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Practical note: keep a log of assumptions and parameter values so that others can reproduce the results."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

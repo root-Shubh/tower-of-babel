@@ -1,0 +1,182 @@
+[
+  {
+    "id": "f33_search_planning_foundations",
+    "floorId": "floor_33",
+    "subjectId": "f33_search_planning",
+    "shelf": "Foundations",
+    "title": "Search and Planning: Foundations",
+    "description": "How a program can explore many possible sequences of actions to reach a goal.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f33_search_planning_foundations_c1",
+        "title": "States and actions",
+        "pages": [
+          {
+            "id": "f33_search_planning_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A search problem is described by a starting state, a set of actions, and a goal test. The program explores the states that the actions can produce until it finds one that passes the test.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Early artificial intelligence programs used search to solve puzzles such as the sliding block puzzle and simple games, which showed the value of systematic exploration.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Breadth first search explores states in layers.",
+                  "Depth first search follows one path deeply before backtracking.",
+                  "Heuristic search uses an estimate to explore the most promising states first."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Search methods can be used in everyday planning as well as in computing. Choosing a route between places, scheduling tasks in a sensible order and arranging a set of deliveries all involve exploring possible sequences. Thinking of these tasks as searches helps identify the costs and goals involved."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f33_search_planning_foundations_c2",
+        "title": "Cost and guidance",
+        "pages": [
+          {
+            "id": "f33_search_planning_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "When actions have costs, algorithms such as Dijkstra's method find the cheapest route. A good heuristic guides the search toward the goal and reduces the number of states examined.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The A star method, developed in the late 1960s, combined path cost with an estimate of remaining distance and became a standard tool in navigation. Planning research has produced many methods for handling uncertainty, partial information and changing goals. These extensions allow planners to cope with messy real situations, although they make the analysis more demanding. The core ideas of exploring states and judging their promise still underpin the field."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Search works well when the set of states is manageable. For very large problems, approximation and learning become necessary.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The number of states can grow very quickly, which is why search becomes difficult for large problems. A problem with only twenty binary choices already has over a million combinations. Good heuristics and clever pruning reduce the work, but some problems still need approximate answers."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f33_search_planning_practice",
+    "floorId": "floor_33",
+    "subjectId": "f33_search_planning",
+    "shelf": "Practice",
+    "title": "Search and Planning: Practice",
+    "description": "Thinking through how planners are built and tested on small problems.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f33_search_planning_practice_c1",
+        "title": "Defining a problem",
+        "pages": [
+          {
+            "id": "f33_search_planning_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Clear problem definitions are the foundation of good planning. Write down the states, the allowed actions and the goal before choosing a method.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "List the information a state must hold.",
+                  "List each action and when it can be used.",
+                  "State the goal test precisely.",
+                  "Decide what counts as a good solution."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Small test problems help you check a planner before you use it on large cases.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Testing a planner on small cases where the best answer is known builds confidence in its behaviour. Compare its result with an exhaustive search on the same small problem. Differences show where the planner or its heuristic needs improvement."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f33_search_planning_practice_c2",
+        "title": "Judging a planner",
+        "pages": [
+          {
+            "id": "f33_search_planning_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Compare planners by whether they find a solution, how much of the search space they examine and how good the solution is. A fast method that gives poor plans may not be useful.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heuristics must not overestimate the true remaining cost if the planner is to guarantee the best route, a condition called admissibility.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Careful analysis of heuristics has been central to planning research since the 1980s. Some planning systems are used in logistics to organise deliveries and staff schedules, where a good plan can save significant time and cost. Careful monitoring during use helps detect when conditions change and a new plan is needed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Explain plans to people in plain terms, so that they can check whether the steps make sense.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clear problem descriptions also make it easier to explain a plan to others. Listing the assumptions, the actions and the criteria for success allows a person to check the reasoning. Transparency is valuable when a plan affects several people."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

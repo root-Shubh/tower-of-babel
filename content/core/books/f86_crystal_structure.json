@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f86_crystal_structure_foundations",
+    "floorId": "floor_86",
+    "subjectId": "f86_crystal_structure",
+    "shelf": "Foundations",
+    "title": "Crystal Structure: Foundations",
+    "description": "Crystal Structure: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f86_crystal_structure_foundations_c1",
+        "title": "Lattices and Unit Cells",
+        "pages": [
+          {
+            "id": "f86_crystal_structure_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A crystal is a solid whose atoms repeat in a regular three-dimensional pattern. The lattice is the abstract set of repeat points, and the basis is the group of atoms attached to each point.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The unit cell is the smallest repeating block that, when translated, fills space. Cubic, hexagonal and tetragonal cells are common, and each is defined by edge lengths and angles.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "There are fourteen Bravais lattices in three dimensions, which describe all possible translational symmetries. Real materials use these lattices with a range of atomic arrangements on top.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stacking spheres in a box shows how atoms can pack in a regular arrangement. Close packing gives a dense structure, and the way layers are stacked distinguishes cubic from hexagonal patterns. This physical model helps visualise lattices before using mathematical notation.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lattice constants should be reported with their temperature, since thermal expansion changes them. Stating the condition keeps comparisons accurate.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_crystal_structure_foundations_c2",
+        "title": "Miller Indices and Defects",
+        "pages": [
+          {
+            "id": "f86_crystal_structure_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Miller indices label crystal planes and directions using integers derived from their intercepts. They allow planes to be compared, and they are used in diffraction interpretation and in describing slip systems.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Real crystals contain defects such as vacancies, interstitials and dislocations. These defects break perfect periodicity and strongly influence strength, diffusion and electrical behaviour.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Grain boundaries separate regions with different orientations in polycrystalline materials. Their density and character control many properties, including how cracks spread.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Drawing Miller planes on a cube is a useful exercise. Mark the intercepts, take reciprocals and clear fractions to find the indices. Repeating the process for several planes builds a feel for how the indices relate to orientation.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Orientation conventions must be stated when describing planes, because different traditions use different axis choices. A short note prevents confusion.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f86_crystal_structure_practice",
+    "floorId": "floor_86",
+    "subjectId": "f86_crystal_structure",
+    "shelf": "Practice",
+    "title": "Crystal Structure: Practice",
+    "description": "Crystal Structure: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f86_crystal_structure_practice_c1",
+        "title": "X-ray and Electron Diffraction",
+        "pages": [
+          {
+            "id": "f86_crystal_structure_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Diffraction uses waves whose wavelength is comparable to atomic spacing. Constructive interference occurs at angles satisfying Bragg law, and the pattern of peaks identifies the crystal structure.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electron diffraction gives information about small regions and surface layers. Transmission electron microscopy can image the arrangement of atoms directly in thin specimens.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Analysis of diffraction data requires care about instrument geometry and sample preparation. Preferred orientation and strain can shift peaks and mislead untrained interpretation.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Identifying a crystal structure from a diffraction pattern begins with the peak positions. Convert the angles to spacings, compare them with known values and check the intensities. A consistent match across several peaks is needed for confidence.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Diffraction patterns should be indexed with software and then checked by hand for a few peaks. Manual checks catch errors that automated fitting can hide.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_crystal_structure_practice_c2",
+        "title": "Dislocations and Plasticity",
+        "pages": [
+          {
+            "id": "f86_crystal_structure_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Dislocations are line defects whose movement allows plastic deformation at stresses far below the theoretical strength of a perfect crystal. Their motion along slip planes is central to ductile behaviour.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interactions between dislocations cause work hardening, as tangles make further movement harder. Alloying elements and fine grain sizes also raise strength by impeding dislocation motion.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Understanding this mechanism guides the design of alloys and heat treatments. The same principles explain why some metals bend while others crack under similar loads.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Observing dislocations needs thin samples and careful imaging. Electron microscopy can reveal lines and tangles that explain how a metal deforms. Connecting such images with mechanical tests links structure directly to performance.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electron micrographs should include scale bars and the orientation of the specimen. These details make the images useful for other researchers.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

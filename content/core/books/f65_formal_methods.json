@@ -1,0 +1,195 @@
+[
+  {
+    "id": "f65_formal_methods_foundations",
+    "floorId": "floor_65",
+    "subjectId": "f65_formal_methods",
+    "shelf": "Foundations",
+    "title": "Formal Methods in Software: Foundations",
+    "description": "Why formal specification matters for critical software, how models and proofs are used, and where formal methods fit alongside testing.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f65_formal_methods_foundations_c1",
+        "title": "Specifying Behaviour",
+        "pages": [
+          {
+            "id": "f65_formal_methods_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Formal methods describe the intended behaviour of a system in precise mathematical terms. A specification states what must always be true, what must eventually happen and which inputs are allowed, so that the system can be checked against it rather than against informal expectations."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Writing a specification forces designers to resolve ambiguity. Many errors are found simply because the act of formalizing reveals contradictions or missing cases, before any code is written."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Formal specifications state what must always hold",
+                  "Writing a specification exposes ambiguity",
+                  "Model checking explores reachable states"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_formal_methods_foundations_c2",
+        "title": "Checking Systems",
+        "pages": [
+          {
+            "id": "f65_formal_methods_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Model checking explores all reachable states of a model to see whether the specification holds, while theorem proving builds a formal argument for correctness. Both approaches can find subtle errors that testing might miss, especially in concurrent or safety-critical systems."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Model checking explores reachable states",
+                  "Theorem proving constructs a machine-checked argument",
+                  "Testing samples behaviour and cannot prove absence of errors",
+                  "Formal and informal methods complement each other"
+                ]
+              },
+              {
+                "kind": "historical-note",
+                "text": "Formal methods have been used in aerospace, railway signalling and hardware design, where failures can be very costly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Formal methods also support teams through clear communication. A precise specification gives designers, testers and customers a shared reference point, so disagreements about intended behaviour surface early. Where formal reasoning is too costly, even a partial specification can make requirements clearer and reduce misunderstandings."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "A precise specification exposes contradictions early",
+                  "Shared specifications reduce misunderstandings between teams",
+                  "Partial specifications still clarify requirements",
+                  "Formal reasoning complements review and testing",
+                  "Specifications help newcomers understand intended behaviour",
+                  "Clear requirements reduce costly rework later"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f65_formal_methods_practice",
+    "floorId": "floor_65",
+    "subjectId": "f65_formal_methods",
+    "shelf": "Practice",
+    "title": "Formal Methods in Software: Practice",
+    "description": "Applying formal methods: scope, cost and integration with engineering practice.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f65_formal_methods_practice_c1",
+        "title": "Scope and Cost",
+        "pages": [
+          {
+            "id": "f65_formal_methods_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Formal verification is expensive, so teams should apply it where the consequences of failure are severe or where testing is weak. A focused specification of a critical component often gives more value than an attempt to verify an entire large system."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The scope of a verification should be stated clearly. A proof about one module may assume properties of its environment, and those assumptions must be checked by other means."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Use verification where failure would be severe",
+                  "State assumptions about the environment",
+                  "Keep specifications with the code"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_formal_methods_practice_c2",
+        "title": "Integration with Engineering",
+        "pages": [
+          {
+            "id": "f65_formal_methods_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Formal methods work best when integrated into normal development. Specifications can be kept alongside code, checked automatically in build pipelines and updated as the system changes, so that verification keeps pace with the software."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Target verification at critical components",
+                  "State assumptions about the environment",
+                  "Keep specifications with the code",
+                  "Run checks automatically in the build"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Used thoughtfully, formal methods raise confidence without promising perfection. They are most valuable when their results are understood honestly, including what they do not cover."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tool support determines how often formal methods are used. Verification tools that integrate with editors, version control and testing frameworks lower the cost of applying them, while tools that demand expert effort for every change tend to be abandoned. Choosing tools that match the team's workflow is an important decision."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Choose tools that fit existing editors and build pipelines",
+                  "Run checks automatically on every change",
+                  "Keep specifications and code in the same repository",
+                  "Retire checks that no longer match the design",
+                  "Review proof and specification changes like code changes"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

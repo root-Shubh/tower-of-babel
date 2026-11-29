@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f85_population_dynamics_foundations",
+    "floorId": "floor_85",
+    "subjectId": "f85_population_dynamics",
+    "shelf": "Foundations",
+    "title": "Population Dynamics: Foundations",
+    "description": "Population Dynamics: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f85_population_dynamics_foundations_c1",
+        "title": "Growth Models",
+        "pages": [
+          {
+            "id": "f85_population_dynamics_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Exponential growth describes a population that increases at a constant per-capita rate. It applies to short periods when resources are abundant, but real populations rarely grow without limit for long.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Logistic growth adds a carrying capacity that reduces growth as the population approaches the limit set by resources. It is a simple model that captures the basic shape of many observed trajectories.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Age structure, sex ratio and environmental variation alter these basic patterns. Structured models track these details and often make more accurate predictions than simple formulas.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Bacteria in a dish offer a clear example of exponential growth at first. The population doubles at regular intervals until nutrients run short. Plotting the counts on a logarithmic scale makes the early phase look like a straight line.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Models should be fitted to data with uncertainty estimates, not just point values. Uncertainty shows how confidently a trend can be claimed.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_population_dynamics_foundations_c2",
+        "title": "Interactions Between Species",
+        "pages": [
+          {
+            "id": "f85_population_dynamics_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Predator and prey populations can oscillate in cycles because each controls the other growth. The classic Lotka-Volterra equations provide a starting point for understanding these interactions.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Competition occurs when species share limited resources and reduce each other growth. The outcome can be coexistence or exclusion depending on how strongly each limits the other.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mutualism, where both species benefit, can increase population sizes and stabilise dynamics. Real interactions often combine several types at once, which complicates prediction.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Predator and prey cycles can be explored with a simple simulation. Start with a few predators and many prey, then watch the numbers rise and fall in turn. Changing the rates of predation and reproduction alters the period and amplitude of the cycles.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simulation outputs should be checked for extinction or explosion under extreme parameter values. Such checks reveal limits of the model.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f85_population_dynamics_practice",
+    "floorId": "floor_85",
+    "subjectId": "f85_population_dynamics",
+    "shelf": "Practice",
+    "title": "Population Dynamics: Practice",
+    "description": "Population Dynamics: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f85_population_dynamics_practice_c1",
+        "title": "Estimating Population Size",
+        "pages": [
+          {
+            "id": "f85_population_dynamics_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Capture-recapture methods estimate abundance by marking individuals and observing how often marks recur. The estimate depends on assumptions about mixing, mortality and marking effects.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Survey counts are cheaper but often biased by detectability. Models that account for imperfect detection give more reliable estimates when they are fitted with suitable data.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reporting population estimates should include confidence intervals and the methods used. Without these, changes over time may be impossible to interpret correctly.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Capture-recapture estimates are easy to simulate. Create a virtual population, mark a sample, release it and repeat the capture. Comparing the estimate with the true size shows how sampling effort affects accuracy.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sampling designs should note how many marks were used and how many were recaptured. These counts determine how precise the estimate can be.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_population_dynamics_practice_c2",
+        "title": "Viability and Conservation",
+        "pages": [
+          {
+            "id": "f85_population_dynamics_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Population viability analysis projects the chance that a population persists over a given period. The results guide decisions about habitat protection, reintroduction and harvest limits.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Small populations face demographic and genetic risks that can accelerate decline. Connecting fragmented habitats can reduce these risks by allowing movement between groups.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Viability predictions depend strongly on the quality of input data and assumptions about future conditions. Scenario analysis and transparent reporting help managers weigh the uncertainty.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Viability projections should be tested with scenarios. Vary survival rates and habitat area, then observe which parameter changes the outcome most. Presenting these sensitivities helps managers focus on the most important actions.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Scenario results should be presented with the assumptions that produced each one. Managers can then see which choices lead to which outcomes.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

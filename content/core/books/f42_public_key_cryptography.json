@@ -1,0 +1,182 @@
+[
+  {
+    "id": "f42_public_key_cryptography_foundations",
+    "floorId": "floor_42",
+    "subjectId": "f42_public_key_cryptography",
+    "shelf": "Foundations",
+    "title": "Public Key Cryptography: Foundations",
+    "description": "The idea of a public key and the mathematics behind it.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f42_public_key_cryptography_foundations_c1",
+        "title": "Public and private keys",
+        "pages": [
+          {
+            "id": "f42_public_key_cryptography_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In public key cryptography, each user has a pair of keys: a public key shared widely and a private key kept secret. Messages encrypted with the public key can only be decrypted with the matching private key.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Whitfield Diffie and Martin Hellman published the idea of public key exchange in 1976, and Rivest, Shamir and Adleman developed a practical scheme soon after.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Key exchange lets two parties agree a secret over an open channel.",
+                  "Encryption protects the content of messages.",
+                  "Digital signatures show who created a message."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Public key cryptography allows strangers to communicate securely without meeting in advance. It underpins secure websites, software updates and digital signatures on documents. Its success depends on careful design and on trust in the systems that manage keys."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_public_key_cryptography_foundations_c2",
+        "title": "Hard problems",
+        "pages": [
+          {
+            "id": "f42_public_key_cryptography_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common schemes rely on problems such as factoring large numbers or computing discrete logarithms, which are believed to be hard for classical computers when the numbers are large enough.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Belief in the hardness of these problems has been tested for decades, and it underpins much of today's secure communication. Public key systems have been deployed in protocols that protect everything from online payments to private messages. Their adoption required agreement on standards, careful software engineering and education for developers. The wide use of these systems is a remarkable achievement of shared engineering."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The security of a scheme depends on the key size, the quality of the implementation and the care taken in managing keys.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Digital certificates link a public key to an identity, such as a website or organisation. Certificate authorities check identities and sign the certificates. Users should understand that trust in a certificate depends on trust in the authority that issued it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f42_public_key_cryptography_practice",
+    "floorId": "floor_42",
+    "subjectId": "f42_public_key_cryptography",
+    "shelf": "Practice",
+    "title": "Public Key Cryptography: Practice",
+    "description": "Understanding how public key systems are used safely in everyday communication.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f42_public_key_cryptography_practice_c1",
+        "title": "Using keys safely",
+        "pages": [
+          {
+            "id": "f42_public_key_cryptography_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Keep private keys secret, use strong and up to date algorithms and check the identity of the other party before trusting a key. Many security failures come from poor key handling rather than from broken mathematics.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Protect private keys with strong access controls.",
+                  "Check certificates and fingerprints before trusting them.",
+                  "Rotate keys when they may have been exposed.",
+                  "Keep software and libraries updated."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good key management is a discipline that needs training and regular review.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A simple idea to explore is the difference between encrypting a message and signing it. Encryption hides content from others, while a signature proves who created the content. Mixing up these purposes is a common source of confusion."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_public_key_cryptography_practice_c2",
+        "title": "Weak practice",
+        "pages": [
+          {
+            "id": "f42_public_key_cryptography_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Weak random number generation, reused keys and outdated algorithms have led to serious breaches in the past. Most failures are caused by implementation mistakes.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not try to break or test encryption on systems you do not own or have explicit permission to test. Unauthorised access to computer systems is illegal in most places."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Several widely used libraries have been found with flaws in their random number handling, reminding developers to rely on well reviewed implementations. Organisations that rely on certificates should monitor expiry dates and revocation lists, since a lapsed or compromised certificate can break services unexpectedly. Simple monitoring tools can provide early warnings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Security reviews by independent experts help find weaknesses before attackers do.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good security practice treats keys as sensitive material. Backups, access limits and clear procedures for revoking compromised keys all matter. Planning for key loss or theft is as important as planning the mathematics."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

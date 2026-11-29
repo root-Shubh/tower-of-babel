@@ -1,0 +1,183 @@
+[
+  {
+    "id": "f22_kinetic_theory_foundations",
+    "floorId": "floor_22",
+    "subjectId": "f22_kinetic_theory",
+    "shelf": "Foundations",
+    "title": "Kinetic Theory: Foundations",
+    "description": "An introduction to describing gases as large numbers of moving particles and linking their motion to temperature and pressure.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f22_kinetic_theory_foundations_c1",
+        "title": "Particles in Motion",
+        "pages": [
+          {
+            "id": "f22_kinetic_theory_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Kinetic theory models a gas as a very large number of tiny particles moving in straight lines and colliding with each other and with container walls. The average kinetic energy of these particles rises with temperature.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pressure arises from the steady stream of particle collisions with a surface. More frequent or more energetic collisions produce higher pressure, which is why heating a sealed gas raises its pressure.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Particles move constantly and randomly",
+                  "Collisions are treated as elastic in the simplest model",
+                  "Temperature reflects average kinetic energy",
+                  "Pressure reflects the rate of wall collisions"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_kinetic_theory_foundations_c2",
+        "title": "Why the Model Works",
+        "pages": [
+          {
+            "id": "f22_kinetic_theory_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The model explains several observed gas laws. Doubling the number of particles in a fixed volume roughly doubles the pressure at constant temperature, and keeping the particles fixed while heating the gas increases the pressure as well.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Scientists in the nineteenth century debated whether particles were real physical objects or convenient mathematical fictions. Experiments on diffusion and on the motion of tiny suspended particles eventually strengthened the case for real particles.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The random jiggling of small particles suspended in liquid, first described in detail in the early nineteenth century, was later used as evidence that molecules are in constant motion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gas molecules at room temperature move at hundreds of meters per second, yet a gas diffuses slowly because each molecule collides many times and changes direction. This picture explains why a scent spreads through a room gradually rather than instantly, and it links the microscopic motion to everyday observations.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Graham's observations on how gases of different masses diffuse at different rates were explained by the kinetic picture. Lighter molecules move faster at a given temperature, so they spread more quickly through a small opening or porous barrier.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f22_kinetic_theory_practice",
+    "floorId": "floor_22",
+    "subjectId": "f22_kinetic_theory",
+    "shelf": "Practice",
+    "title": "Kinetic Theory: Practice",
+    "description": "Practical calculations relating gas pressure, volume and temperature, with attention to units and sensible assumptions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f22_kinetic_theory_practice_c1",
+        "title": "Using the Gas Law",
+        "pages": [
+          {
+            "id": "f22_kinetic_theory_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The ideal gas law relates pressure, volume, amount of gas and absolute temperature through a constant. Temperature must be in kelvin for the relation to hold, so converting from degrees Celsius is the first step in most problems.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Real gases deviate from the ideal law at high pressure and low temperature, when particle sizes and attractions become important. Students should state when the ideal assumption is reasonable and when it is not.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Convert temperature to kelvin",
+                  "Identify which quantities stay constant",
+                  "Apply the relation to find the unknown",
+                  "Check the answer for reasonable size"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_kinetic_theory_practice_c2",
+        "title": "Handling Pressurized Gas",
+        "pages": [
+          {
+            "id": "f22_kinetic_theory_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Pressurized gas cylinders can rupture or release gas violently, and some gases are toxic or flammable. Secure cylinders upright, keep them away from heat, and use only regulators and fittings rated for the gas and pressure involved."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sealed containers can build pressure when heated, so they must have a vent, a relief valve or enough strength for the expected temperature. A closed container left in the sun or near a heater can fail even when it appeared sound before.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Training and written procedures are the main protection for anyone working with compressed gases. Reading the supplier's safety data before a task reduces surprises during handling.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mixtures of gases behave according to partial pressures, with each gas contributing a share of the total pressure in proportion to its amount. Adding the partial pressures gives the total, a rule that is useful for many laboratory and industrial calculations involving gas mixtures.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Units deserve special care in gas problems. Pressure may be given in kilopascals, atmospheres or millimeters of mercury, and volume in liters or cubic meters. Converting everything to a consistent set before calculating avoids most mistakes.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

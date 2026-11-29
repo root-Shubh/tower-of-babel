@@ -1,0 +1,176 @@
+[
+  {
+    "id": "f49_generalization_foundations",
+    "floorId": "floor_49",
+    "subjectId": "f49_generalization",
+    "shelf": "Foundations",
+    "title": "Generalization and Overfitting: Foundations",
+    "description": "Explains the gap between training performance and performance on unseen data.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f49_generalization_foundations_c1",
+        "title": "Fitting Versus Learning",
+        "pages": [
+          {
+            "id": "f49_generalization_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A model that memorizes its training examples may perform perfectly on them and poorly on anything new. This failure is called overfitting. The goal of learning is generalization, which means capturing patterns that hold beyond the specific examples seen during training."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Model complexity influences this balance. A very flexible model can fit almost any data, which makes it prone to fitting noise. A very simple model may miss real structure, a failure called underfitting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Regularization methods include penalties on parameter size, randomly dropping units during training, and adding noise to inputs. Each discourages the model from relying on fragile details. The right amount of regularization depends on the data and the model."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Overfitting: low training error, high test error",
+                  "Underfitting: high error on both sets",
+                  "Regularization discourages extreme parameter values",
+                  "More diverse data usually improves generalization"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f49_generalization_foundations_c2",
+        "title": "Measuring the Gap",
+        "pages": [
+          {
+            "id": "f49_generalization_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Generalization is measured by evaluating the model on data not used for training. The difference between training and test performance gives a rough indication of overfitting. Several splits or cross-validation can give more stable estimates when data is limited."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Statistical learning theory provides bounds that relate sample size, model complexity and error. These bounds are often loose in practice, but they explain why more data and simpler models tend to generalize better."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Learning curves plot performance against training set size. A curve that is still rising suggests that more data would help, while a flat curve suggests other changes are needed. Such plots guide decisions about data collection."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Scholarly note: large modern models sometimes generalize well even when they can fit random labels, and the reasons for this are an active area of research."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f49_generalization_practice",
+    "floorId": "floor_49",
+    "subjectId": "f49_generalization",
+    "shelf": "Practice",
+    "title": "Generalization and Overfitting: Practice",
+    "description": "Designing evaluation sets that tell the truth about a model.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f49_generalization_practice_c1",
+        "title": "Designing a Test Set",
+        "pages": [
+          {
+            "id": "f49_generalization_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A test set should be sealed away until the final evaluation, so that choices are not made by looking at it repeatedly. Repeated peeking turns the test set into a second validation set and inflates reported results."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Data leakage occurs when information from the test set influences training, for example through duplicate records or preprocessing fitted on all data. Leakage makes results look better than they will be in practice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Shifts in the data after deployment can reduce performance even when the model itself has not changed. Monitoring input distributions and outcomes helps teams detect this drift early. Retraining plans should be part of the deployment design."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Split data before any preprocessing",
+                  "Remove near duplicates across splits",
+                  "Use time-based splits for time series",
+                  "Report results only once on the sealed test set"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f49_generalization_practice_c2",
+        "title": "Honest Reporting",
+        "pages": [
+          {
+            "id": "f49_generalization_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reports should describe the data, the evaluation procedure and the uncertainty of the results. A single number without context can mislead readers about how a model will behave.",
+                "evidence": "disputed"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teams benefit from sharing failure cases and limitations. Documenting where a model performs poorly helps users decide when it should not be trusted."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ablation studies remove parts of a model to see how much each contributes. They help distinguish essential components from decorative ones. Reporting such studies makes results easier to trust."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teams should set expectations for performance before testing begins, using a simple baseline as a reference point. A model that does not clearly exceed the baseline on sealed data should not be deployed without further justification. This habit protects against overstated claims."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Caution: a model evaluated only on a narrow population may fail badly for groups missing from that population, so check coverage before deployment."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

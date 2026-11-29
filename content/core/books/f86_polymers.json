@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f86_polymers_foundations",
+    "floorId": "floor_86",
+    "subjectId": "f86_polymers",
+    "shelf": "Foundations",
+    "title": "Polymers: Foundations",
+    "description": "Polymers: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f86_polymers_foundations_c1",
+        "title": "Chain Structure and Molecular Weight",
+        "pages": [
+          {
+            "id": "f86_polymers_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Polymers are formed by linking many small repeat units into long chains. Molecular weight is an average over these chains, and its distribution affects how the material flows and deforms.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Chain architecture can be linear, branched or cross-linked. Cross-linking connects chains into a network that prevents them from flowing, which is how elastomers and thermosets behave.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Polymerisation pathways include addition and condensation reactions. The chemistry sets the structure and molecular weight, which in turn control final properties.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cooked pasta and a rubber band show two different polymer behaviours. Pasta is stiff when cold and softer when heated, reflecting a glass transition. A rubber band stretches and returns because its chains are cross-linked into a network.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test specimens should be conditioned to a standard humidity and temperature before measurement. Moisture can change polymer properties significantly.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_polymers_foundations_c2",
+        "title": "Thermal Behaviour",
+        "pages": [
+          {
+            "id": "f86_polymers_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Amorphous polymers soften over a glass transition temperature, where chain segments gain mobility. Below this temperature they are hard and brittle, while above it they become more flexible.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Semicrystalline polymers contain ordered regions that melt at a higher temperature. The fraction of crystallinity influences stiffness, opacity and chemical resistance.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Processing methods such as injection moulding and extrusion rely on these thermal transitions. Controlling temperature and cooling rates shapes the final structure and performance.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Molecular weight can be explored with simple beads on a string. Longer strings are harder to move and tangle more easily, which parallels the effect of chain length on flow. Comparing short and long chains gives a useful intuition.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Molecular weight measurements should state the method used, since different methods give different averages. Comparing values requires the same method.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f86_polymers_practice",
+    "floorId": "floor_86",
+    "subjectId": "f86_polymers",
+    "shelf": "Practice",
+    "title": "Polymers: Practice",
+    "description": "Polymers: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f86_polymers_practice_c1",
+        "title": "Viscoelasticity",
+        "pages": [
+          {
+            "id": "f86_polymers_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Polymers show viscoelastic behaviour, combining solid-like elasticity and liquid-like flow. Their response to stress depends on time and temperature, which is why creep and stress relaxation matter in design.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Time-temperature superposition lets engineers predict long-term behaviour from shorter tests at different temperatures. The method relies on a shift factor that depends on the material.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ignoring viscoelasticity can lead to underestimates of deformation or failures that appear after years of service. Testing should match the expected loading history.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Creep tests can be run with a weight on a plastic strip for several days. Recording the sag over time shows the viscoelastic response in a way that is easy to observe. Such demonstrations explain why long-term loads need special attention.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Creep data should be extended with models only within the range of times that were measured. Extrapolating far beyond the data can be unreliable.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_polymers_practice_c2",
+        "title": "Design and Recycling",
+        "pages": [
+          {
+            "id": "f86_polymers_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Polymer parts are chosen for lightness, corrosion resistance and ease of forming. Additives such as stabilisers and fillers adjust properties for particular applications.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recycling is complicated by mixed materials, contamination and degradation during reprocessing. Design for disassembly and clear material labelling improve recovery rates.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Life cycle assessment compares the environmental impact of polymer products against alternatives. Results depend on system boundaries and assumptions about disposal, so they should be read carefully.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recycling studies benefit from sorting and testing samples from real waste streams. Measure the properties of recovered material and compare them with virgin grades. The results show whether recycled polymer is suitable for the intended use.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recycling reports should list the sources of material and any contaminants found. This information guides decisions about reuse.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

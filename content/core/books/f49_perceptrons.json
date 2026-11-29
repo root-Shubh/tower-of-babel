@@ -1,0 +1,171 @@
+[
+  {
+    "id": "f49_perceptrons_foundations",
+    "floorId": "floor_49",
+    "subjectId": "f49_perceptrons",
+    "shelf": "Foundations",
+    "title": "Perceptrons and Linear Classifiers: Foundations",
+    "description": "Introduces the perceptron and the geometry of linear decision boundaries.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f49_perceptrons_foundations_c1",
+        "title": "A Line Between Classes",
+        "pages": [
+          {
+            "id": "f49_perceptrons_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A linear classifier assigns an input to one of two classes by computing a weighted sum of its features and comparing the result with a threshold. Geometrically, the boundary between the classes is a line in two dimensions, a plane in three, and a hyperplane in higher dimensions. The weights define the orientation of that boundary."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The perceptron, proposed by Frank Rosenblatt in the late 1950s, learns these weights from labelled examples. Whenever it makes a mistake, it nudges the weights toward the correct answer. If the classes can be separated by a line, this procedure is guaranteed to find one after finitely many corrections."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Linear classifiers are often used as baselines because they are simple and fast. If a complex model cannot beat a linear baseline on held-out data, its added complexity may not be justified. Baselines help teams stay honest about progress."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Inputs are numeric features",
+                  "Weights express how much each feature matters",
+                  "A bias term shifts the threshold",
+                  "Errors trigger weight updates"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f49_perceptrons_foundations_c2",
+        "title": "Limits of a Single Layer",
+        "pages": [
+          {
+            "id": "f49_perceptrons_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A single perceptron cannot separate classes that are arranged so that no line divides them, such as the exclusive-or pattern. Marvin Minsky and Seymour Papert analysed these limits in 1969, and their criticism slowed interest in neural approaches for a time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Adding hidden layers and nonlinear activation functions overcomes these limits, because the network can combine simple boundaries into complex ones. Training such layered networks requires a different method than the perceptron rule."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Support vector machines extend the linear idea by seeking the boundary with the largest margin between classes. They can also use kernel functions to create nonlinear boundaries implicitly. Their theory connects geometry, optimization and generalization."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Historical note: the perceptron was implemented in hardware at the time, and its early promise shaped expectations that later proved too optimistic."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f49_perceptrons_practice",
+    "floorId": "floor_49",
+    "subjectId": "f49_perceptrons",
+    "shelf": "Practice",
+    "title": "Perceptrons and Linear Classifiers: Practice",
+    "description": "Practical linear classifiers and the decisions behind their features.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f49_perceptrons_practice_c1",
+        "title": "Preparing Features",
+        "pages": [
+          {
+            "id": "f49_perceptrons_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A linear classifier is only as good as the features it receives. Raw measurements may need scaling so that no single feature dominates because of its units. Categorical values often need to be encoded as numbers in a careful way."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Feature choices encode assumptions about the problem. A feature that correlates with a sensitive attribute can introduce unfair outcomes even when the attribute is never used directly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Linear models can be interpreted by examining their weights, although this interpretation is only reliable when features are scaled and not strongly correlated. Teams should report these caveats when they describe what a model has learned. Overconfident interpretations can mislead decisions."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Scale numeric features to comparable ranges",
+                  "Encode categories without implying false order",
+                  "Check features for leakage from the outcome",
+                  "Document what each feature represents"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f49_perceptrons_practice_c2",
+        "title": "Evaluating Decisions",
+        "pages": [
+          {
+            "id": "f49_perceptrons_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A useful evaluation reports how often the classifier is right and also how errors are distributed between the classes. Precision and recall capture different kinds of error, and the right balance depends on the cost of each mistake."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Evaluating on data the model has not seen during training gives a more honest picture than measuring accuracy on the training set. Held-out data should be chosen to resemble the situations where the model will be used."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When a linear model is deployed, its input features must be computed in exactly the same way as during training. Mismatches between training and serving pipelines are a common source of silent errors. Shared feature code reduces this risk."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Caution: a classifier used in health, employment or justice decisions can cause serious harm, so its errors must be reviewed by people accountable for the outcome."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

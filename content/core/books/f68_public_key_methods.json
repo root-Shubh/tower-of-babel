@@ -1,0 +1,166 @@
+[
+  {
+    "id": "f68_public_key_methods_foundations",
+    "floorId": "floor_68",
+    "subjectId": "f68_public_key_methods",
+    "shelf": "Foundations",
+    "title": "Public Key Methods: Foundations",
+    "description": "How a public key and a private key differ, and how they solve the problem of sharing a secret in advance.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f68_public_key_methods_foundations_c1",
+        "title": "Two Keys",
+        "pages": [
+          {
+            "id": "f68_public_key_methods_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Public key cryptography uses a pair of related keys. The public key can be shared openly, while the private key stays with its owner. Anyone can encrypt a message for the owner with the public key, but only the private key holder can read it.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The pairing is built on mathematical problems that are believed to be hard to reverse. Multiplying two large primes is easy, while recovering the primes from their product is believed to be hard for well chosen sizes. The security of the method rests on that belief and on careful implementation."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Publish only the public key",
+                  "Guard the private key carefully",
+                  "Use the pair for encryption or signing",
+                  "Check that keys belong to the intended owner"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_public_key_methods_foundations_c2",
+        "title": "Exchanging Secrets",
+        "pages": [
+          {
+            "id": "f68_public_key_methods_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Key exchange methods let two parties create a shared secret over a channel that an observer can read. The Diffie Hellman method, published in 1976, is a well known example. Each side sends a public value and combines it with its private value to reach the same result.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The shared secret is then used with a symmetric cipher for the rest of the conversation. This combination uses public key methods for setup and fast symmetric encryption for bulk data, which is how most secure connections are built."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A common misunderstanding is that a public key must be secret or that a private key can be shared to make work easier. In fact the two roles must stay separate. Publishing a key is safe only if the binding between that key and its owner can be checked. Individuals who manage their own keys should back them up securely, because losing a private key can make past and future messages unreadable while leaving attackers with no benefit."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The exchange protects against eavesdropping, but it does not by itself prove who the other party is. That proof requires an additional mechanism."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f68_public_key_methods_practice",
+    "floorId": "floor_68",
+    "subjectId": "f68_public_key_methods",
+    "shelf": "Practice",
+    "title": "Public Key Methods: Practice",
+    "description": "Digital signatures, key exchange choices and the common mistakes that break them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f68_public_key_methods_practice_c1",
+        "title": "Digital Signatures",
+        "pages": [
+          {
+            "id": "f68_public_key_methods_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A digital signature is created with a private key and checked with the matching public key. It shows that the holder of the private key approved the exact message content. Changing even one bit of the message makes the signature fail to verify.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Signing is usually applied to a short digest of the message rather than the whole message. The digest is produced by a hash function, which must resist finding two messages with the same digest. A weak hash therefore undermines the signature even when the key is secure."
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Hash the message with a strong function",
+                  "Sign the digest with the private key",
+                  "Verify with the matching public key",
+                  "Reject any signature that does not verify"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_public_key_methods_practice_c2",
+        "title": "Common Mistakes",
+        "pages": [
+          {
+            "id": "f68_public_key_methods_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Many failures in public key systems come from implementation details rather than from the underlying mathematics. Examples include reusing random values, accepting malformed inputs without checks and comparing secrets in ways that leak timing information.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good practice is to use well reviewed libraries and to avoid designing new schemes. Developers who must work close to the mathematics should test against published test vectors and seek expert review before deployment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choosing between key exchange and signatures depends on the question being asked. Exchange establishes a shared secret for a session, while signatures provide evidence that a message was approved by a particular key. Many protocols use both. Engineers should prefer standard, widely reviewed algorithms and keep track of their security margins, which can change as analysis advances and as computing hardware improves."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Reviewers often find that a system's weakest part is a convenience feature rather than the core algorithm."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

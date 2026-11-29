@@ -1,11 +1,18 @@
 import corePack from "../../content/core/pack.json";
-import coreFloors from "../../content/core/floors.json";
-import coreSubjects from "../../content/core/subjects.json";
 import { migrateContentPack } from "./migrate";
 import type { Book, ContentPack, Floor, Subject } from "./schema";
 
 /** Each subject's books live in one file, so authors can work on subjects separately. */
 const bookFiles = import.meta.glob<Book[]>("../../content/core/books/*.json", {
+  eager: true,
+  import: "default",
+});
+/** Floors and subjects are written in ranges, one file per range (SVTOB-83). */
+const floorFiles = import.meta.glob<Floor[]>("../../content/core/floors/*.json", {
+  eager: true,
+  import: "default",
+});
+const subjectFiles = import.meta.glob<Subject[]>("../../content/core/subjects/*.json", {
   eager: true,
   import: "default",
 });
@@ -20,8 +27,8 @@ const bookFiles = import.meta.glob<Book[]>("../../content/core/books/*.json", {
 export function loadCorePack(): ContentPack {
   return migrateContentPack({
     ...corePack,
-    floors: coreFloors,
-    subjects: coreSubjects,
+    floors: Object.values(floorFiles).flat(),
+    subjects: Object.values(subjectFiles).flat(),
     books: Object.values(bookFiles).flat(),
   });
 }

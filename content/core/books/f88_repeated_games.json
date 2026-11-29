@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f88_repeated_games_foundations",
+    "floorId": "floor_88",
+    "subjectId": "f88_repeated_games",
+    "shelf": "Foundations",
+    "title": "Repeated Games: Foundations",
+    "description": "Repeated Games: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f88_repeated_games_foundations_c1",
+        "title": "Finite and Infinite Repetition",
+        "pages": [
+          {
+            "id": "f88_repeated_games_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A repeated game consists of a stage game played several times, with players observing outcomes after each round. In a finite repetition, backward induction often unravels cooperation if the last round is known.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "In an infinitely repeated game, future payoffs are discounted to reflect impatience. The discount factor measures how much players value future rounds relative to the present.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repetition makes it possible for players to punish deviations in later rounds. This threat is the mechanism through which cooperation can be sustained.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Two neighbours who trade favours each week illustrate repeated play. Each knows that refusing today may end future help, which encourages cooperation. The shadow of the future is the key idea behind this behaviour.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Discount factors should be estimated from context rather than chosen for convenience. Realistic values make the predictions far more relevant.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f88_repeated_games_foundations_c2",
+        "title": "Folk Theorems",
+        "pages": [
+          {
+            "id": "f88_repeated_games_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The folk theorems describe which payoff profiles can be sustained as equilibria in repeated games when players are sufficiently patient. They show that many outcomes beyond the stage equilibrium are possible.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The feasibility and individual rationality conditions limit the set of sustainable payoffs. Payoffs below each player minimax level cannot be enforced by punishment.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "These theorems are existence results. They do not say which equilibrium will be chosen, so additional reasoning is needed for specific predictions.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Discounting can be explored with a simple calculation. Compare the value of a stream of payoffs with a discount factor close to one and another close to zero. The change in behaviour shows why patience matters for cooperation.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simulations of repeated play should run for many rounds to reveal long-run behaviour. Short runs can hide cycles that appear only later.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f88_repeated_games_practice",
+    "floorId": "floor_88",
+    "subjectId": "f88_repeated_games",
+    "shelf": "Practice",
+    "title": "Repeated Games: Practice",
+    "description": "Repeated Games: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f88_repeated_games_practice_c1",
+        "title": "Trigger Strategies and Tit for Tat",
+        "pages": [
+          {
+            "id": "f88_repeated_games_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A trigger strategy cooperates until the other player defects and then plays a punishing action forever. It is simple to state and can sustain cooperation when patience is high enough.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tit-for-tat cooperates on the first move and then copies the opponent previous action. Its success in computer tournaments has made it a familiar example in discussions of cooperation.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "These strategies depend on the length of the relationship and on the stakes of the interaction. Their effectiveness fades when the future is heavily discounted.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Trigger strategies can be tested in a simulation with two players. Program a cooperative rule, add an occasional mistake and watch how the cooperation collapses and recovers. These experiments highlight the fragility of punishment.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Punishment phases should be checked for length and severity, since disproportionate punishment can destroy cooperation. Balanced rules are more stable.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f88_repeated_games_practice_c2",
+        "title": "Reputation and Incomplete Information",
+        "pages": [
+          {
+            "id": "f88_repeated_games_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reputation can arise when players are uncertain about each other types. A player may imitate a committed type to build a reputation that deters opponents from exploiting them.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Models of reputation show how early actions can signal intentions and shape later behaviour. The results help explain persistence of cooperation in markets and communities.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Empirical studies test whether real people respond to these incentives in predicted ways. Evidence suggests that reputation matters, though the mechanisms vary across contexts.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reputation models can be explored with a numerical example that assigns probabilities to player types. Update these probabilities after each observed action and see how beliefs change. The updating process explains how reputations form and fade.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Belief updates should be recorded alongside actions to show how reputations change. These records clarify the link between history and behaviour.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

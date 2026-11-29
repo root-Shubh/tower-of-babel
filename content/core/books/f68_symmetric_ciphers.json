@@ -1,0 +1,166 @@
+[
+  {
+    "id": "f68_symmetric_ciphers_foundations",
+    "floorId": "floor_68",
+    "subjectId": "f68_symmetric_ciphers",
+    "shelf": "Foundations",
+    "title": "Symmetric Ciphers: Foundations",
+    "description": "The basic idea of shared-key encryption, the role of keys, and why a cipher must resist known attacks.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f68_symmetric_ciphers_foundations_c1",
+        "title": "Keys and Secrecy",
+        "pages": [
+          {
+            "id": "f68_symmetric_ciphers_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A symmetric cipher uses one secret key both to encrypt and to decrypt a message. The sender and receiver must already share that key, which makes key distribution the hard part of the system. The cipher itself is designed so that the message cannot be recovered without the key.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A modern cipher is judged by whether any known attack does better than guessing the key. Designers assume that an attacker knows the algorithm and may see many ciphertexts, which is why security must come from the key rather than from keeping the method hidden."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Keep the key secret and the method public",
+                  "Use keys long enough to resist guessing",
+                  "Never reuse a key and nonce pair",
+                  "Judge a cipher by published analysis"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_symmetric_ciphers_foundations_c2",
+        "title": "Block Ciphers and Modes",
+        "pages": [
+          {
+            "id": "f68_symmetric_ciphers_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A block cipher transforms a fixed size block of data under a key. Long messages are handled by a mode of operation that chains or combines many blocks. The mode matters as much as the block cipher, because a poor mode can leak patterns even when the block cipher is strong.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Authenticated modes add a tag that proves the ciphertext was not altered. Without this check, an attacker may change parts of a message in ways the receiver cannot detect. Good practice treats encryption and integrity as one task rather than two separate steps."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A helpful way to think about a cipher is to imagine its design as a public blueprint that an attacker can study in full. The only secret is the key, so every other part of the system must be built on standard, reviewed components. This principle, sometimes called Kerckhoffs' principle after the nineteenth century cryptographer who stated it, guides modern practice. Systems that depend on hidden algorithms tend to fail once those algorithms are reverse engineered or leaked."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The Advanced Encryption Standard was chosen through an open public competition that began in 1997, which is one reason its design is widely trusted."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f68_symmetric_ciphers_practice",
+    "floorId": "floor_68",
+    "subjectId": "f68_symmetric_ciphers",
+    "shelf": "Practice",
+    "title": "Symmetric Ciphers: Practice",
+    "description": "Choosing modes, nonces and key sizes so that a cipher works safely in a real system.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f68_symmetric_ciphers_practice_c1",
+        "title": "Nonces and Randomness",
+        "pages": [
+          {
+            "id": "f68_symmetric_ciphers_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A nonce is a value used once with a key so that identical messages do not produce identical ciphertexts. Reusing a nonce with the same key can reveal relationships between messages and may break the security of the whole scheme. Systems therefore generate nonces carefully and track them.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Randomness is equally important when keys are created. A key drawn from a predictable source may be guessed even if the cipher is perfect. Developers should use the operating system's cryptographic random generator rather than an ordinary pseudorandom function."
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Generate keys from a cryptographic source",
+                  "Track which nonces have been used",
+                  "Avoid counters that can wrap or repeat",
+                  "Test the generator under realistic load"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_symmetric_ciphers_practice_c2",
+        "title": "Choosing Parameters",
+        "pages": [
+          {
+            "id": "f68_symmetric_ciphers_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Key length, block size and mode are chosen together. Longer keys resist brute force search, but they do not protect against implementation mistakes, weak randomness or leaked keys. A balanced choice follows current published guidance from standards bodies and is reviewed as computing power changes.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practical systems also limit how much data is encrypted under one key. Such limits protect against slow erosion of security over very large volumes. Documenting these limits helps future maintainers avoid silent failures."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Operational habits matter as much as cipher choice. Keys should be rotated on a schedule, stored in dedicated key management services and removed from memory when no longer needed. Logs should record key usage without recording key material. Teams that write down these practices, and test them during audits, avoid the common pattern in which a strong cipher is undermined by a key stored beside the data it protects."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Standards for parameters change over time, so a configuration that was acceptable years ago may need an update."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

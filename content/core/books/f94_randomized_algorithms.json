@@ -1,0 +1,186 @@
+[
+  {
+    "id": "f94_randomized_algorithms_foundations",
+    "floorId": "floor_94",
+    "subjectId": "f94_randomized_algorithms",
+    "shelf": "Foundations",
+    "title": "Randomized Algorithms: Foundations",
+    "description": "How random choices can make algorithms simpler or faster.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f94_randomized_algorithms_foundations_c1",
+        "title": "Using Chance",
+        "pages": [
+          {
+            "id": "f94_randomized_algorithms_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A randomized algorithm uses random choices during its work. Randomness can break symmetry, avoid worst case inputs and simplify design. The result may vary from run to run, so analysts study the expected behavior rather than a single outcome."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Random sampling is a common technique. Selecting a small random subset of data can give a useful estimate of a large quantity. The accuracy of the estimate improves as the sample grows."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Probability bounds describe how unlikely a bad outcome is. A bound that states failure happens with probability below a small threshold is a precise promise, and it can be combined with repetition to make the promise as strong as needed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Expected running time is not the same as guaranteed running time. A randomized method may occasionally take much longer than average, so analysts state both the typical behavior and the tail of the distribution."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Randomness avoids worst case inputs.",
+                  "Sampling estimates large quantities.",
+                  "Expected behavior is the main measure.",
+                  "Repeated runs can reduce error."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f94_randomized_algorithms_foundations_c2",
+        "title": "Reliability and Error",
+        "pages": [
+          {
+            "id": "f94_randomized_algorithms_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Some randomized algorithms can give wrong answers with small probability. Analysts control this risk by repeating the algorithm or by designing it so the error is one-sided. Clear statements of the error bound are essential."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Trust in these methods comes from careful probability analysis and from testing that checks whether outputs match theory on known inputs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Randomness can also be used to avoid adversaries. When an algorithm picks choices at random, an opponent who does not know the choices cannot easily force the worst case, which is valuable in security and in scheduling."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Independence between random choices is a common assumption. When choices are correlated, the probability analysis must be adjusted, and ignoring this can make a bound look stronger than it is."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The use of random choices in algorithms became widely recognized in the late twentieth century, although the idea of sampling is much older."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f94_randomized_algorithms_practice",
+    "floorId": "floor_94",
+    "subjectId": "f94_randomized_algorithms",
+    "shelf": "Practice",
+    "title": "Randomized Algorithms: Practice",
+    "description": "Building and testing randomized methods.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f94_randomized_algorithms_practice_c1",
+        "title": "Implementation Steps",
+        "pages": [
+          {
+            "id": "f94_randomized_algorithms_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Implementing a randomized method begins with a clear statement of the probability guarantee. Choose a source of randomness that is well tested and seeded in a reproducible way. Writing the probability requirement down helps prevent errors later."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Testing should include both fixed seeds, for repeatability, and many random seeds, to observe the spread of results. Unexpected patterns across seeds often point to bugs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a record of seeds and software versions for every reported experiment. Randomized results are only reproducible when the random stream is known, so these records are part of the scientific output."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check that the random number generator is adequate for the task before relying on it. Poor generators can introduce subtle biases that only appear on large or structured inputs."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "State the probability guarantee.",
+                  "Use a tested source of randomness.",
+                  "Seed runs for repeatability.",
+                  "Test across many seeds."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f94_randomized_algorithms_practice_c2",
+        "title": "Derandomization",
+        "pages": [
+          {
+            "id": "f94_randomized_algorithms_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Derandomization is the process of removing randomness while keeping good performance. It is valuable when deterministic behavior is required, such as in verification. The techniques often involve systematic search through structured sets of choices."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Not every randomized method can be derandomized easily, and the open question of how much randomness is truly needed remains active in research."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check that results do not depend on the particular seed used. Reporting averages over many seeds, along with their spread, gives a fair picture of the method behavior."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Report the number of trials used to estimate any probability. A stated count lets readers judge how precise the estimate is and whether it supports the claim."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The relationship between randomness and computation has been studied for decades, with results that shape how algorithms are taught."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

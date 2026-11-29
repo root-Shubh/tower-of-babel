@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f84_mantle_convection_foundations",
+    "floorId": "floor_84",
+    "subjectId": "f84_mantle_convection",
+    "shelf": "Foundations",
+    "title": "Mantle Convection: Foundations",
+    "description": "Mantle Convection: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f84_mantle_convection_foundations_c1",
+        "title": "Heat Transport in the Mantle",
+        "pages": [
+          {
+            "id": "f84_mantle_convection_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The mantle is mostly solid but deforms over long timescales because rock creeps under sustained stress. Heat from the core and radioactive decay in the mantle drives buoyancy-driven flow.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hot material rises, cools near the surface and sinks again at subduction zones. This circulation transports heat and mass, and it shapes the thermal history of the planet.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Convection is described by equations of conservation of mass, momentum and energy with a temperature-dependent viscosity. Solving them in three dimensions is computationally demanding.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A pot of heated syrup or thick soup is a useful analogy for mantle flow. Warm material rises from the bottom, spreads near the top and sinks back where it cools. The pattern is slow, but the same basic physics drives the mantle.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Model resolution should be stated alongside results, because fine features may be lost at coarse resolution. Stating this limit prevents overinterpretation of the output.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_mantle_convection_foundations_c2",
+        "title": "Rheology and Flow",
+        "pages": [
+          {
+            "id": "f84_mantle_convection_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Rock viscosity depends strongly on temperature, pressure, water content and grain size. Small changes in these properties can switch the style of flow from one regime to another.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some models treat the mantle as a fluid with very high viscosity, while others include elastic and brittle behaviour near the surface. Choosing the right rheology is central to matching observations.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Laboratory experiments on rock analogues and high-pressure minerals inform these laws. Extrapolating them to mantle conditions requires caution because of the scale and time differences.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Viscosity contrasts are easier to appreciate with a simple experiment in the kitchen. Compare how quickly honey and water drain from a spoon at different temperatures. The strong temperature dependence explains why rock behaves differently at depth.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Viscosity parameters should be reported with their temperature dependence, since a single value can mislead. The functional form matters as much as the numbers.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f84_mantle_convection_practice",
+    "floorId": "floor_84",
+    "subjectId": "f84_mantle_convection",
+    "shelf": "Practice",
+    "title": "Mantle Convection: Practice",
+    "description": "Mantle Convection: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f84_mantle_convection_practice_c1",
+        "title": "Plumes and Hotspots",
+        "pages": [
+          {
+            "id": "f84_mantle_convection_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mantle plumes are proposed as narrow upwellings of hot material rising from deep boundary layers. Hotspot volcanoes such as chains of islands are often linked to them in the literature.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The plume hypothesis is debated, and some hotspot features may arise from shallow processes. Testing requires seismic imaging and geochemical sampling of the melts.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interpretations should separate observed features from inferred mechanisms. Where the evidence is mixed, the honest description is an open question rather than a settled model.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simple convection models can be explored on a coarse grid. Vary the temperature difference and watch whether the flow forms cells or plumes. Such exercises show how small parameter changes alter the pattern.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Convection patterns can change when boundary conditions change, so these choices should be varied in tests. Sensitivity studies make the conclusions more robust.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_mantle_convection_practice_c2",
+        "title": "Connections to Surface Processes",
+        "pages": [
+          {
+            "id": "f84_mantle_convection_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mantle flow influences the uplift and subsidence of continents over long periods. Dynamic topography reflects stresses transmitted from convection to the surface.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Convection also affects the patterns of plate motion and the stresses that build within the lithosphere. These links connect deep processes with surface geography.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Disentangling these effects requires combining gravity, seismic and geological records. No single dataset is enough to isolate the influence of the deep mantle.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparing model predictions with seismic images requires care about resolution. Smoothing the model to match the data resolution before comparison avoids false conclusions. This step is easy to skip and often explains apparent disagreements.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparisons with seismic images should use the same smoothing and depth ranges. Matching these choices is the only fair way to judge agreement.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

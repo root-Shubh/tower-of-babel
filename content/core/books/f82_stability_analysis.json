@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f82_stability_analysis_foundations",
+    "floorId": "floor_82",
+    "subjectId": "f82_stability_analysis",
+    "shelf": "Foundations",
+    "title": "Stability Analysis: Foundations",
+    "description": "Stability Analysis: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f82_stability_analysis_foundations_c1",
+        "title": "Equilibria and Lyapunov Ideas",
+        "pages": [
+          {
+            "id": "f82_stability_analysis_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An equilibrium is a state where the system stays put if left undisturbed. Stability asks whether nearby states remain close to the equilibrium, or whether they drift away over time.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A Lyapunov function is a scalar, energy-like quantity that decreases along trajectories. If such a function exists near an equilibrium, the equilibrium is stable, and a strictly decreasing version proves asymptotic stability.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finding a Lyapunov function is often the hard part, and no general recipe guarantees success. Engineers combine physical insight with systematic search methods to build candidate functions.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A ball resting at the bottom of a bowl is a useful picture of a stable equilibrium. Pushing it slightly leads to oscillation that dies away because of friction. A ball balanced on top of a hill is unstable, since small pushes grow over time.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stability margins should be reported with the method used to compute them. A margin from one method may not match a margin from another.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_stability_analysis_foundations_c2",
+        "title": "Frequency-Domain Criteria",
+        "pages": [
+          {
+            "id": "f82_stability_analysis_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "For linear systems, stability depends on the eigenvalues of the state matrix. All eigenvalues must have negative real parts for the origin to be asymptotically stable.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The Nyquist criterion counts encirclements of the critical point by the loop frequency response. It determines closed-loop stability from open-loop data, which is convenient when a physical model is unavailable.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Bode plots display gain and phase margins, which measure how much variation the loop can tolerate. Adequate margins are a practical requirement for robust designs.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Eigenvalues of a small two-by-two matrix can be found by hand to check stability. Compute the trace and determinant, and confirm that both eigenvalues have negative real parts when the trace is negative and the determinant is positive. This calculation is quick and reveals the main ideas.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Linearisation near an operating point gives local information only, so conclusions must be limited to that region. Testing far from the point requires separate analysis.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_stability_analysis_practice",
+    "floorId": "floor_82",
+    "subjectId": "f82_stability_analysis",
+    "shelf": "Practice",
+    "title": "Stability Analysis: Practice",
+    "description": "Stability Analysis: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f82_stability_analysis_practice_c1",
+        "title": "Routh-Hurwitz Testing",
+        "pages": [
+          {
+            "id": "f82_stability_analysis_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The Routh-Hurwitz test checks stability using coefficients of the characteristic polynomial. It avoids computing roots directly and gives a finite set of inequalities to verify.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The Routh array is built row by row from the coefficients. A sign change in the first column indicates a root in the right half plane, meaning the system is unstable.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The test is most useful for low-order systems and for exploring how a parameter shifts stability boundaries. It can guide design choices before detailed simulation.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Routh-Hurwitz tests are best practised on cubic polynomials. Form the array, check the signs of the first column and confirm the result by factoring the polynomial numerically. Repeating this with a parameter that changes the sign reveals the stability boundary.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Routh arrays with a zero in the first column need special handling, and standard tables give the rules. Knowing these rules avoids incorrect conclusions.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_stability_analysis_practice_c2",
+        "title": "Stability of Nonlinear Systems",
+        "pages": [
+          {
+            "id": "f82_stability_analysis_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Nonlinear systems can have several equilibria and behaviour that linear analysis does not predict. Local stability near one equilibrium may not imply global stability across the entire state space.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Describing functions approximate a nonlinear element by its response to sinusoids. They can predict limit cycles, which are sustained oscillations that appear in many real controlled systems.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Conclusions from approximate methods should be checked by simulation and experiment. Ignoring nonlinearities such as saturation or backlash has caused real instability in deployed equipment.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Nonlinear behaviour is easiest to see with a simulation. Plot phase portraits for several starting points and note where trajectories converge, diverge or circle around a point. These pictures often reveal limit cycles and multiple equilibria that linear analysis cannot show.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Phase portraits should include several initial conditions to reveal the range of behaviours. A single trajectory can hide the presence of other attractors.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

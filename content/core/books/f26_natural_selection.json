@@ -1,0 +1,183 @@
+[
+  {
+    "id": "f26_natural_selection_foundations",
+    "floorId": "floor_26",
+    "subjectId": "f26_natural_selection",
+    "shelf": "Foundations",
+    "title": "Natural Selection: Foundations",
+    "description": "An introduction to how differences in survival and reproduction change which traits are common in a population.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f26_natural_selection_foundations_c1",
+        "title": "The Basic Logic",
+        "pages": [
+          {
+            "id": "f26_natural_selection_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Natural selection occurs when individuals differ in a heritable trait, and those differences affect how many offspring they leave. Over generations, traits that improve survival or reproduction in a given environment tend to become more common.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The idea was developed in the mid-nineteenth century by naturalists who combined observations of breeding, geography and fossils. Their explanation of how populations change became one of the foundations of modern biology.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Variation exists within populations",
+                  "Some variation is heritable",
+                  "More offspring are produced than can survive",
+                  "Individuals with advantageous traits leave more descendants"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f26_natural_selection_foundations_c2",
+        "title": "Selection Is Not Design",
+        "pages": [
+          {
+            "id": "f26_natural_selection_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Natural selection does not aim at a goal. It favors whatever traits happen to work in the present environment, and environments change. A trait that is advantageous today may be neutral or harmful later.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Selection acts on whole individuals, and it cannot produce new variation by itself. New variation arises from processes such as mutation and recombination, and selection then changes the frequencies of what already exists.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Many nineteenth-century readers struggled to accept that complex structures could arise without a designer, and the debate shaped how the theory was taught and argued."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stabilizing selection favors intermediate forms and removes extremes, while directional selection shifts the average toward one end of the range. Disruptive selection favors both extremes. Each pattern produces a different distribution over generations, and each can be recognized in carefully measured populations.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sexual selection is a related process in which traits that increase mating success become common, even when they carry costs to survival. Peacock tails and bright plumage are often used as examples, and the debates about their evolution remain active.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f26_natural_selection_practice",
+    "floorId": "floor_26",
+    "subjectId": "f26_natural_selection",
+    "shelf": "Practice",
+    "title": "Natural Selection: Practice",
+    "description": "Practical ways to model selection with simple counts and to interpret the results with appropriate caution.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f26_natural_selection_practice_c1",
+        "title": "Tracking Allele Frequencies",
+        "pages": [
+          {
+            "id": "f26_natural_selection_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An allele frequency is the proportion of a given gene variant in a population. If one variant has higher survival or reproduction, its frequency tends to change over generations in a predictable direction under simple assumptions.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Models with fewer assumptions are more realistic but harder to solve. Students often start with a simple model and then ask which assumption, such as random mating or constant environment, is most likely to be violated.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "State the starting frequency",
+                  "Assign a fitness value to each variant",
+                  "Compute the frequency in the next generation",
+                  "Repeat and observe the trend"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f26_natural_selection_practice_c2",
+        "title": "Interpreting Evidence",
+        "pages": [
+          {
+            "id": "f26_natural_selection_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Evidence for selection is strongest when several lines agree, such as a trait that changes in step with an environmental pressure and that shows a measurable effect on survival or reproduction. A single correlation rarely settles the question.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some popular claims attribute complex human behaviors or social traits directly to selection without supporting data. Such claims are often disputed, and they should be judged against the same standard of evidence as any other claim.",
+                "evidence": "disputed"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good scientific reports state the sample size, the time frame and the alternative explanations that were considered. Clear reporting lets readers judge how far the conclusions reach.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Field studies of selection often follow populations over many years, recording survival and reproduction for marked individuals. Such long records are valuable but expensive to maintain. Researchers must also consider that environments fluctuate, so a trend over a short period may not reflect a stable pattern.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simulations are useful for exploring how selection behaves under different assumptions. A good simulation states its rules clearly and is checked against simple analytic results first, so that surprising outputs can be traced to their causes.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

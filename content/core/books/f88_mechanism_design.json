@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f88_mechanism_design_foundations",
+    "floorId": "floor_88",
+    "subjectId": "f88_mechanism_design",
+    "shelf": "Foundations",
+    "title": "Mechanism Design: Foundations",
+    "description": "Mechanism Design: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f88_mechanism_design_foundations_c1",
+        "title": "Incentive Compatibility",
+        "pages": [
+          {
+            "id": "f88_mechanism_design_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A mechanism is a set of rules that maps participants messages to outcomes. Mechanism design asks how to choose these rules when the designer does not know participants private preferences.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A mechanism is incentive compatible when truthful reporting is each participant best response. Truthfulness simplifies predictions and makes the designer task more tractable.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The revelation principle says that any outcome achievable by some mechanism can be achieved by a direct mechanism that asks for truthful reports. This reduces the search for good mechanisms.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A sealed-bid auction for a painting shows how private values matter. Each bidder knows what the painting is worth to them and nothing more about others. Designing rules that bring out honest bids is the central challenge.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Auction rules should specify tie-breaking, reserve prices and payment timing clearly. Ambiguous rules invite disputes and strategic behaviour.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f88_mechanism_design_foundations_c2",
+        "title": "Auctions and Allocation",
+        "pages": [
+          {
+            "id": "f88_mechanism_design_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Auctions are a central application, where bidders hold private valuations and the seller wishes to maximise revenue or efficiency. Different formats such as first-price and second-price auctions give different incentives.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "In a second-price sealed-bid auction, bidding one true value is a dominant strategy. This property is a clear example of incentive compatibility at work.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Allocation problems, such as assigning goods or positions, use similar methods. Each design must balance efficiency, fairness and practicality for participants.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Checking truthfulness can be done by comparing a bid with a deviation. Assume a bidder values the item at a fixed amount and test whether a different bid ever gives a higher expected payoff. Repeating the test for several values builds confidence.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simulations of bidding strategies can reveal whether truthful bidding is robust to learning. Learning dynamics often change the conclusions of simple models.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f88_mechanism_design_practice",
+    "floorId": "floor_88",
+    "subjectId": "f88_mechanism_design",
+    "shelf": "Practice",
+    "title": "Mechanism Design: Practice",
+    "description": "Mechanism Design: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f88_mechanism_design_practice_c1",
+        "title": "Impossibility Results",
+        "pages": [
+          {
+            "id": "f88_mechanism_design_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Some desirable properties cannot be achieved together. The Gibbard-Satterthwaite theorem shows that any non-dictatorial voting rule with at least three outcomes is open to strategic manipulation.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Trade-offs among efficiency, budget balance and individual rationality appear in many settings. Designers must choose which goals to prioritise in each case.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Impossibility results guide the search for workable compromises. They also explain why real systems often accept limited manipulability in exchange for simplicity.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Designing a simple allocation rule starts with a list of goals. Decide whether efficiency, fairness or revenue matters most, then write down the constraints. Each constraint narrows the space of acceptable mechanisms.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Allocation rules should be checked for fairness across different groups of participants. Hidden bias can undermine trust even when efficiency is high.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f88_mechanism_design_practice_c2",
+        "title": "Designing for Real Participants",
+        "pages": [
+          {
+            "id": "f88_mechanism_design_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Real participants may not be perfectly rational, and their understanding of the rules varies. Simple mechanisms that are easy to explain tend to perform better in practice.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Testing a mechanism in laboratory settings or small pilots can reveal behaviour that theory did not anticipate. Adjustments based on evidence improve the design over time.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Transparency and accountability matter for trust, even when the formal properties are sound. A mechanism that people do not believe is fair may fail regardless of its mathematics.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pilot studies help reveal how real participants respond to a rule. Run a small trial with clear instructions, record the bids and compare them with predictions. Adjusting the rules after the trial often improves the design.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pilot results should be published with the rules used so that others can test the design. Open reporting improves the quality of later mechanisms.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

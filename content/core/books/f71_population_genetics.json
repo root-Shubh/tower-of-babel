@@ -1,0 +1,171 @@
+[
+  {
+    "id": "f71_population_genetics_foundations",
+    "floorId": "floor_71",
+    "subjectId": "f71_population_genetics",
+    "shelf": "Foundations",
+    "title": "Population Genetics: Foundations",
+    "description": "The basic forces that change allele frequencies in populations.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f71_population_genetics_foundations_c1",
+        "title": "Allele Frequencies",
+        "pages": [
+          {
+            "id": "f71_population_genetics_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Population genetics studies how the frequencies of alleles change over generations. An allele is one of several forms of a gene. A population in which frequencies stay constant is said to be in equilibrium, and this baseline helps reveal forces that push frequencies away from it.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Under simplified assumptions, allele frequencies and genotype frequencies remain stable from generation to generation. The Hardy Weinberg principle, first described in 1908, gives this baseline. Departures from the expected pattern point to processes such as selection, mutation, migration or drift.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Alleles are alternative forms of a gene",
+                  "Equilibrium is a useful baseline",
+                  "Selection, mutation and migration change frequencies",
+                  "Drift changes frequencies by chance"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_population_genetics_foundations_c2",
+        "title": "Drift and Selection",
+        "pages": [
+          {
+            "id": "f71_population_genetics_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Genetic drift is the random change in allele frequencies that occurs because each generation is a finite sample. Drift is strongest in small populations, where a rare allele can be lost or become common by chance alone.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Natural selection changes frequencies in a directed way when some variants improve survival or reproduction. The strength of selection and the size of the population together determine how efficiently it acts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Consider a jar of colored beads that is repeatedly sampled to fill a new jar. Even if the mix starts evenly, random sampling will make the proportions drift from one generation to the next, and small jars drift faster than large ones. This simple picture captures genetic drift, and it helps students see why small populations lose variation more quickly than large ones."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Drift and selection often act together, and separating their effects in real data is one of the central challenges of the field."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f71_population_genetics_practice",
+    "floorId": "floor_71",
+    "subjectId": "f71_population_genetics",
+    "shelf": "Practice",
+    "title": "Population Genetics: Practice",
+    "description": "Measuring diversity, mapping traits to genomic regions and reading historical signals in genomes.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f71_population_genetics_practice_c1",
+        "title": "Measuring Diversity",
+        "pages": [
+          {
+            "id": "f71_population_genetics_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Diversity can be measured by counting segregating sites, by averaging differences between pairs of sequences or by summarizing the frequency spectrum of variants. Each measure responds differently to population size, selection and population history.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparisons between populations use measures such as differentiation, which describe how much frequencies differ between groups. High differentiation can result from isolation, from local selection or from sampling differences, and careful analysis is needed to tell these apart."
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Count variable sites in a sample",
+                  "Average pairwise differences",
+                  "Summarize the frequency spectrum",
+                  "Compare groups with differentiation measures"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_population_genetics_practice_c2",
+        "title": "Reading History",
+        "pages": [
+          {
+            "id": "f71_population_genetics_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Patterns in genomes carry traces of past events, such as population bottlenecks, expansions and mixing between groups. These traces can be read with statistical models that compare observed diversity with expectations under different histories.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Historical inferences are models built on assumptions. Different assumptions can produce different stories from the same data, so good studies test their conclusions against independent evidence such as archaeology or fossil records."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Population genetic analyses must consider sampling design, because the individuals chosen determine what can be inferred. Samples that mix distinct groups can create false signals of structure or selection. Researchers therefore check how samples were collected, correct for relatedness where needed and report uncertainty. Clear reporting allows other scientists to repeat the analysis and to weigh its conclusions appropriately."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simulations are often used to test whether a method can recover known histories before it is applied to real data. Passing such tests does not guarantee correct conclusions, but failing them is a strong reason for caution."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Population genetics has been used to study human history, but findings about groups must be communicated carefully to avoid misuse."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

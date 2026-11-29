@@ -1,0 +1,178 @@
+[
+  {
+    "id": "f93_genetic_circuits_foundations",
+    "floorId": "floor_93",
+    "subjectId": "f93_genetic_circuits",
+    "shelf": "Foundations",
+    "title": "Genetic Circuits: Foundations",
+    "description": "How engineered gene networks process signals inside cells.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f93_genetic_circuits_foundations_c1",
+        "title": "Parts and Wiring",
+        "pages": [
+          {
+            "id": "f93_genetic_circuits_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Genetic circuits are networks of genes and regulatory elements that work together to sense inputs and produce outputs. Designers borrow the language of electronics, describing promoters as inputs, genes as outputs and regulators as logic. This framing helps predict how a circuit will behave."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some circuits act like switches that stay on or off, while others count pulses or respond with delays. Real cells are noisy, so designs must tolerate variation between individual cells and between growth conditions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Genetic parts are often characterized by how strongly they respond to an input under particular conditions. Designers therefore record the context of each measurement, such as growth medium and temperature, so that parts can be reused intelligently in new designs."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Promoters act as inputs.",
+                  "Genes produce outputs.",
+                  "Regulators implement logic.",
+                  "Cell noise must be tolerated."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_genetic_circuits_foundations_c2",
+        "title": "From Model to Cell",
+        "pages": [
+          {
+            "id": "f93_genetic_circuits_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Circuit models describe how molecules are produced and degraded over time. Engineers test these models by measuring fluorescent reporters in cells and comparing the results with predictions. Discrepancies often reveal hidden interactions with the host cell."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Careful work also tracks the burden that a circuit places on the cell, because extra gene expression uses resources the cell needs for growth. A design that ignores this burden may work on paper but fail in practice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Standard part libraries help teams share designs. A shared vocabulary for parts and their characteristics reduces misunderstandings and makes it easier to check whether a published design can be reproduced."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The idea of genetic switches was demonstrated in the late twentieth century, and it opened the way to programming cells for specific tasks."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f93_genetic_circuits_practice",
+    "floorId": "floor_93",
+    "subjectId": "f93_genetic_circuits",
+    "shelf": "Practice",
+    "title": "Genetic Circuits: Practice",
+    "description": "Practical design habits for gene circuits.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f93_genetic_circuits_practice_c1",
+        "title": "Designing a Switch",
+        "pages": [
+          {
+            "id": "f93_genetic_circuits_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A simple switch can be built from two mutually repressing genes. Designers choose promoters and repressors that are strong enough to hold the state but weak enough to be flipped by an input. Testing in a simulated model comes before any laboratory work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Once a design passes simulation, teams build versions with different parts and compare their behavior. Choosing parts with known properties saves time and makes failures easier to diagnose."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test every circuit with appropriate control strains that lack the key parts. Controls show whether observed behavior depends on the design or on background effects in the host, which is essential for interpreting results correctly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure circuits over several days, because growth phases and nutrient changes can alter performance. A design that works only in one phase of growth may fail in a production setting."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Define the desired on and off states.",
+                  "Simulate the design before building it.",
+                  "Test variants with known parts.",
+                  "Record behavior under different conditions."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_genetic_circuits_practice_c2",
+        "title": "Reviewing Designs",
+        "pages": [
+          {
+            "id": "f93_genetic_circuits_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Review is an essential step, because a design can look correct while depending on assumptions that do not hold in real cells. Peer reviewers examine the model, the parts and the test plan for weaknesses."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A good review also asks what would happen if a part failed or if the cell grew more slowly than expected. Designs should degrade gracefully rather than producing unexpected outputs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record measured outputs with their variability across cells and experiments. Reporting spread rather than single values gives a more honest account of how reliably a circuit behaves."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Describe the host strain and its genotype in full. Strain differences are a frequent and often overlooked reason why designs behave differently between labs."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Peer review in synthetic biology often draws on earlier practices from electronics, where designs were checked before fabrication."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

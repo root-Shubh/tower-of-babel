@@ -1,0 +1,166 @@
+[
+  {
+    "id": "f67_complexity_classes_foundations",
+    "floorId": "floor_67",
+    "subjectId": "f67_complexity_classes",
+    "shelf": "Foundations",
+    "title": "Complexity Classes: Foundations",
+    "description": "An introduction to how problems are sorted into classes such as P and NP, and why that sorting matters.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f67_complexity_classes_foundations_c1",
+        "title": "Measuring Effort",
+        "pages": [
+          {
+            "id": "f67_complexity_classes_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Computer scientists judge a procedure by how its work grows as the input grows. Rather than timing one run on one machine, they count basic steps and study the overall trend. This keeps the comparison independent of hardware and lets two methods be judged on equal terms, which is why the idea is central to the whole field.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A problem is placed into a class according to the growth rate of the best known method for it. Problems solvable with work that grows as a polynomial in the input size form one broad family, while problems that seem to require faster than polynomial growth form another. The boundary between these families is where most of the difficult questions live."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Count basic operations rather than seconds",
+                  "Focus on growth as the input size increases",
+                  "Ignore constant factors for the big picture",
+                  "Compare methods on worst or typical cases"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_complexity_classes_foundations_c2",
+        "title": "Deterministic and Nondeterministic Machines",
+        "pages": [
+          {
+            "id": "f67_complexity_classes_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A deterministic machine follows one definite path at each step, while a nondeterministic machine may branch and try many paths at once. The second model is an idealization rather than a physical device, but it gives a clean way to describe problems whose answers are easy to check even when they are hard to find.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The class P collects decision problems that a deterministic machine can solve in polynomial time. The class NP collects problems whose yes answers can be verified in polynomial time when a short certificate is supplied. Every problem in P also belongs to NP, and whether the two classes are equal is one of the best known open questions in mathematics."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Working through examples helps make these ideas concrete. Sorting a list uses work that grows roughly with the square of its length in simple methods, but with the number of comparisons times a logarithm in better ones. Comparing such growth rates shows why a method that looks slightly more complicated can be far more practical on large inputs. Students should practice estimating growth from code before relying on exact timing measurements."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The P versus NP question was stated in its modern form in the early 1970s, and the Clay Mathematics Institute lists it among its Millennium Prize Problems."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f67_complexity_classes_practice",
+    "floorId": "floor_67",
+    "subjectId": "f67_complexity_classes",
+    "shelf": "Practice",
+    "title": "Complexity Classes: Practice",
+    "description": "Works through reductions and completeness, the tools used to compare problems across classes.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f67_complexity_classes_practice_c1",
+        "title": "Reductions as Comparisons",
+        "pages": [
+          {
+            "id": "f67_complexity_classes_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A reduction transforms instances of one problem into instances of another so that any solution to the second yields a solution to the first. If problem A reduces efficiently to problem B, then B is at least as hard as A, up to the cost of the transformation. Reductions are the main language for saying that one problem is harder than another.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "To use reductions well, a student must pay attention to the cost of the transformation itself. A reduction that takes exponential time cannot prove that a problem is efficiently solvable, even though it can still show that two problems are equally hard in a logical sense. Careful bookkeeping of both time and output size keeps the argument honest."
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Choose the source problem with care",
+                  "Check that the transformation runs in polynomial time",
+                  "Verify that yes instances map to yes instances",
+                  "Verify that no instances map to no instances"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_complexity_classes_practice_c2",
+        "title": "Completeness",
+        "pages": [
+          {
+            "id": "f67_complexity_classes_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A problem is NP-complete when it belongs to NP and every problem in NP reduces to it in polynomial time. Stephen Cook and Leonid Levin independently established that such problems exist in the early 1970s, and many natural problems were later shown to be complete through chains of reductions.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Completeness is valuable because it groups many apparently different problems together. If one complete problem could be solved in polynomial time, every problem in NP could be, so the whole group stands or falls together. This is why researchers treat a complete problem as a strong signal that efficient methods are unlikely to exist."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A useful habit is to ask, for every new problem, which class it most likely belongs to and what evidence supports that guess. Searching the literature for known reductions can save much effort, because a new problem may already be linked to a well studied family. Writing down the assumptions behind each claim keeps the reasoning transparent and makes it easier to revise the conclusion when better evidence appears."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Completeness results do not prove that efficient methods are impossible. They show that a problem is at least as hard as every problem in its class, which is strong evidence but not a proof."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f79_message_passing_foundations",
+    "floorId": "floor_79",
+    "subjectId": "f79_message_passing",
+    "shelf": "Foundations",
+    "title": "Message Passing: Foundations",
+    "description": "Message Passing: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f79_message_passing_foundations_c1",
+        "title": "Channels and Delivery Guarantees",
+        "pages": [
+          {
+            "id": "f79_message_passing_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A message channel connects two or more processes. Designers describe channels by what they promise: reliable or lossy, ordered or unordered, and whether a message can be delivered more than once. These promises shape everything built on top of them.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "At-most-once delivery never duplicates a message but may lose it. At-least-once delivery retries until an acknowledgement arrives, so a message may arrive several times. Exactly-once effects are usually built by pairing at-least-once delivery with idempotent handling at the receiver.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Synchronous calls block until a reply arrives, while asynchronous sends return immediately. Each style makes different failure modes visible to the programmer, and choosing between them is a design decision rather than a matter of taste.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A useful way to picture delivery guarantees is to list what can go wrong at each step: the sender may crash before transmitting, the network may drop the packet, or the receiver may process it and then fail before acknowledging. Each failure point suggests a different remedy, and no single mechanism covers them all.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each guarantee should be stated with the failure it protects against, so that readers know what is and is not promised. Clear statements also make it easier to spot when an implementation quietly weakens a promise.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_message_passing_foundations_c2",
+        "title": "Ordering of Messages",
+        "pages": [
+          {
+            "id": "f79_message_passing_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ordering is the property that messages are received in the same sequence they were sent. A single FIFO channel between two processes gives this for free, but messages from different senders have no natural global order.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Causal ordering is weaker and often more useful. If one message could have influenced another, every receiver sees the first before the second. Vector clocks are a common way to track this relationship without a central clock.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Total ordering requires all processes to see the same sequence, which costs coordination. Protocols that provide it are central to replicated logs and are discussed later in this library.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ordering rules are easiest to check with a small timeline drawn on paper. Mark each send and receive event, then draw arrows only where a causal link exists. Any pair of events without a path between them is concurrent, and their relative order is not meaningful.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Causal ordering is often enough for updates that depend on earlier ones, and it avoids the cost of global coordination. Choosing the weakest ordering that meets the need is a sound engineering habit.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f79_message_passing_practice",
+    "floorId": "floor_79",
+    "subjectId": "f79_message_passing",
+    "shelf": "Practice",
+    "title": "Message Passing: Practice",
+    "description": "Message Passing: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f79_message_passing_practice_c1",
+        "title": "Designing a Request and Reply Protocol",
+        "pages": [
+          {
+            "id": "f79_message_passing_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A request and reply protocol needs a clear message format, a correlation identifier that links each reply to its request, and a timeout policy. Without the identifier, a late reply can be mistaken for the answer to a newer request.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Timeouts should reflect the expected latency of the operation plus a margin for variation. Setting them too short causes needless retries, while setting them too long makes failures slow to detect.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good designs also decide what a reply means when it is missing. The caller may know nothing about whether the work was done, so the protocol should define a way to check status later.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start a new messaging design by writing its promises in plain sentences before choosing any library. Each promise should name a failure it tolerates and a failure it does not. This habit exposes hidden assumptions early, when they are cheap to change.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A reply that arrives after its timeout should be logged and discarded rather than applied silently. Recording these late arrivals reveals whether timeouts are set too aggressively for the real network.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_message_passing_practice_c2",
+        "title": "Handling Retries and Duplicates",
+        "pages": [
+          {
+            "id": "f79_message_passing_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Retries are safe only when the receiver can recognise repeated requests. Assigning each logical operation a unique key lets the receiver store the result and return it again instead of repeating the side effect.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Deduplication tables grow over time, so they need an expiry rule. The expiry window must be longer than the longest plausible retry period, or a late duplicate may slip through.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Testing these designs means simulating drops, delays and duplicates in a controlled way. A test that only covers the happy path tells you very little about how the system behaves under real network conditions.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "When testing a retry policy, record the number of attempts, the backoff interval and the final outcome for each request. Patterns such as retry storms become visible only when many requests are examined together. Adding random jitter to backoff spreads load and reduces synchronised spikes.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Duplicate detection depends on keys that stay unique across restarts and failovers. Including a node identifier and a persistent counter in each key helps prevent collisions after recovery.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

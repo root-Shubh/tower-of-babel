@@ -1,0 +1,175 @@
+[
+  {
+    "id": "f47_composites_foundations",
+    "floorId": "floor_47",
+    "subjectId": "f47_composites",
+    "shelf": "Foundations",
+    "title": "Composite Materials: Foundations",
+    "description": "Explains fibre reinforcement, matrix materials and the design logic of composites.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f47_composites_foundations_c1",
+        "title": "Fibres and Matrices",
+        "pages": [
+          {
+            "id": "f47_composites_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A composite material combines a reinforcing phase, often fibres, with a matrix that holds the fibres in place and transfers loads. Carbon fibre reinforced polymers and fibreglass are familiar examples. The properties of a composite depend on the fibre, matrix and their arrangement."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fibres carry most of the load along their length, while the matrix protects them and distributes stress between them. Stiff, strong fibres aligned with the load give the greatest benefit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Carbon fibre composites are valued for their stiffness-to-weight ratio, which makes them useful in aircraft and racing equipment. Their cost and manufacturing time are higher than those of metals, so the choice depends on the application. Designers weigh these factors carefully."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Continuous fibres carry the main load",
+                  "Chopped fibres give lower but more uniform properties",
+                  "The matrix transfers stress between fibres",
+                  "Interfaces bond fibre and matrix"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f47_composites_foundations_c2",
+        "title": "Designing Layups",
+        "pages": [
+          {
+            "id": "f47_composites_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A laminate is built from layers with fibre directions chosen to match expected loads. Engineers calculate how each layer contributes to stiffness and strength, using simplified models validated by testing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Composites can fail by delamination, where layers separate, as well as by fibre breakage. Inspection methods such as ultrasound help detect these hidden flaws."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The interface between fibre and matrix controls how loads transfer. A weak interface allows fibres to pull out, while a strong one may cause brittle failure. Surface treatments of fibres are used to tune this interface."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Historical note: fibreglass boats and components became widespread in the mid twentieth century, and composites now appear in aircraft, wind turbines and sporting goods."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f47_composites_practice",
+    "floorId": "floor_47",
+    "subjectId": "f47_composites",
+    "shelf": "Practice",
+    "title": "Composite Materials: Practice",
+    "description": "Handling composite work and checking the quality of finished parts.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f47_composites_practice_c1",
+        "title": "Dust and Resin Hazards",
+        "pages": [
+          {
+            "id": "f47_composites_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Working with uncured resins and cutting composite materials can expose workers to irritants and fine fibre dust. Skin contact with some resins can cause sensitisation, which may develop over time. Preventing exposure is far easier than treating an allergy."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Safety data sheets identify the hazards of each product and the protection required. They should be read and kept accessible at the work area."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Composite repairs require matching the original layup, resin system and cure conditions. Improper repairs can create weak spots that are hard to see. Repairs should be carried out by trained technicians following approved procedures."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Wear gloves rated for the resin used",
+                  "Use extraction when cutting or sanding",
+                  "Wear respiratory protection for fine dust",
+                  "Clean spills promptly with recommended materials"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f47_composites_practice_c2",
+        "title": "Quality Checks",
+        "pages": [
+          {
+            "id": "f47_composites_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Quality control for composite parts includes checking fibre orientation, void content and cure level. Simple visual inspection is not enough, because internal flaws may be invisible from the surface."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Records of materials, cure cycles and inspection results help trace problems back to their source. Good records are essential for safety-critical parts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Impact damage in composites may be barely visible on the surface while causing internal delamination. Inspection after any impact is therefore important. Components with suspected damage should be assessed before further use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Design documents for composite parts should specify fibre orientation, layer count and cure cycle in full. Manufacturing teams rely on these details to reproduce parts consistently. Any deviation must be recorded and assessed before the part is accepted."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Caution: composite components that have been damaged may have hidden weaknesses, so they should be assessed by a qualified inspector before use."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

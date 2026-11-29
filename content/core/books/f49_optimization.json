@@ -1,0 +1,174 @@
+[
+  {
+    "id": "f49_optimization_foundations",
+    "floorId": "floor_49",
+    "subjectId": "f49_optimization",
+    "shelf": "Foundations",
+    "title": "Gradient Optimization: Foundations",
+    "description": "Explains loss functions, gradients and the iterative step toward lower error.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f49_optimization_foundations_c1",
+        "title": "Measuring Error",
+        "pages": [
+          {
+            "id": "f49_optimization_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Training a model means choosing parameters that make its predictions match the data. A loss function assigns a number to each set of parameters, with lower numbers meaning better fit. Optimization is the search for parameters that make this number small."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The gradient of the loss points in the direction of steepest increase. Moving the parameters a small step in the opposite direction reduces the loss, at least locally. Repeating this step many times is the basic idea of gradient descent."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gradients can be computed automatically by software that records operations and applies the chain rule. This automatic differentiation makes it practical to train very large models. Understanding what the software does helps users debug unexpected behaviour."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Choose a loss that matches the task",
+                  "Compute the gradient with respect to each parameter",
+                  "Move parameters by a small step size",
+                  "Repeat until improvement stops"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f49_optimization_foundations_c2",
+        "title": "Step Sizes and Noise",
+        "pages": [
+          {
+            "id": "f49_optimization_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "If the step size is too large the process can overshoot and diverge, while a very small step size makes learning slow. Stochastic gradient descent uses small random batches of data, which adds noise but makes each step cheap. This noise can even help escape poor regions of the loss landscape."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Modern training combines these ideas with momentum and adaptive step sizes. The choice of method is partly empirical, and practitioners watch the loss curve on both training and validation data."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Local minima and saddle points are common features of high-dimensional loss surfaces. Many of them have similar loss values, which may explain why training often finds useful solutions. The theory is still developing and should be described cautiously."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Scholarly note: the geometry of high-dimensional loss surfaces is still not fully understood, so claims about why particular methods work should be stated with care."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f49_optimization_practice",
+    "floorId": "floor_49",
+    "subjectId": "f49_optimization",
+    "shelf": "Practice",
+    "title": "Gradient Optimization: Practice",
+    "description": "Practical training habits that keep optimization stable and reproducible.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f49_optimization_practice_c1",
+        "title": "Monitoring Training",
+        "pages": [
+          {
+            "id": "f49_optimization_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good training practice begins with a clear record of the loss over time. A curve that rises or oscillates wildly suggests the step size is too large or the data has errors. A curve that flattens early may indicate that the model is too simple."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reproducibility matters because random initialization and data order change results. Fixing random seeds and recording configuration makes experiments comparable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Batch size affects both speed and the behaviour of training. Larger batches make each step more accurate but may generalize differently. Teams often tune batch size together with the learning rate."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Log loss for training and validation sets",
+                  "Record the learning rate schedule",
+                  "Fix random seeds for comparison runs",
+                  "Save the configuration with each result"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f49_optimization_practice_c2",
+        "title": "Early Stopping",
+        "pages": [
+          {
+            "id": "f49_optimization_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Early stopping halts training when validation performance stops improving. It is a simple way to avoid fitting noise in the training data, and it requires a validation set that is kept separate from both training and final testing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Checkpoints allow a team to return to the best model found during training rather than the last one. Choosing a checkpoint by validation results is a standard practice that protects against overfitting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Checkpoint files should record the optimizer state as well as the model parameters. Resuming training without this state can change the learning dynamics. Careful checkpointing makes long runs more reliable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hyperparameter choices can be recorded in a simple table that lists each setting, its range and the result it produced. Such records prevent repeated experiments and help teams see which parameters matter most. Sharing the table within a group supports better decisions."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Practical note: a model that performs well only under one random seed may be fragile, so repeat important experiments with several seeds."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

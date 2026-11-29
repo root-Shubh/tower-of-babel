@@ -1,0 +1,192 @@
+[
+  {
+    "id": "f61_human_interaction_foundations",
+    "floorId": "floor_61",
+    "subjectId": "f61_human_interaction",
+    "shelf": "Foundations",
+    "title": "Robots and People: Foundations",
+    "description": "Why human-robot interaction requires care, the principles of safe collaboration, and the social questions that arise when robots work near people.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f61_human_interaction_foundations_c1",
+        "title": "Sharing Space",
+        "pages": [
+          {
+            "id": "f61_human_interaction_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Robots and people increasingly share workspaces, from factory lines to hospitals and homes. A robot that moves predictably and signals its intentions is easier to work with, while one that surprises people can cause injury or lose trust quickly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Safety depends on the speed and force of the robot, the sharp edges of its tools and the way people approach it. Collaborative designs limit force and speed, and separate zones reduce the chance of contact in high-risk tasks."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Robots should signal their intended motion clearly",
+                  "Speed and force limits protect people nearby",
+                  "Failures should be explained in plain terms"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f61_human_interaction_foundations_c2",
+        "title": "Trust and Responsibility",
+        "pages": [
+          {
+            "id": "f61_human_interaction_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "People trust robots when their behaviour is understandable and reliable. Clear feedback, such as lights or sounds, helps people know what a robot is doing and when it will act. Overly complex behaviour can make even a safe robot seem unpredictable."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Signal intended motion before it happens",
+                  "Limit speed and force near people",
+                  "Explain failures in plain terms",
+                  "Keep a clear human responsible for supervision"
+                ]
+              },
+              {
+                "kind": "historical-note",
+                "text": "Industrial robots were historically separated from workers by fences, and collaborative robots were developed to allow closer working relationships in the late twentieth and early twenty-first centuries."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Robots may also change how people think about their own skills. Some workers feel more confident when a robot takes on heavy or repetitive tasks, while others feel uncertain about their future roles. Involving people in decisions about automation, and offering retraining where needed, makes the change more humane and more likely to succeed."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Involve workers in decisions about automation",
+                  "Offer retraining when task roles change",
+                  "Explain changes to workers before they happen"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f61_human_interaction_practice",
+    "floorId": "floor_61",
+    "subjectId": "f61_human_interaction",
+    "shelf": "Practice",
+    "title": "Robots and People: Practice",
+    "description": "Designing collaborative work: risk assessment, interface design and the social effects of automation.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f61_human_interaction_practice_c1",
+        "title": "Risk Assessment for Collaboration",
+        "pages": [
+          {
+            "id": "f61_human_interaction_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A risk assessment for collaborative robots identifies every task, body region and possible contact, and it estimates the severity of each. The results determine speed limits, protective devices and the training needed before a worker begins."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Risks change when a task changes or a new tool is added, so the assessment must be repeated whenever the setup changes. Workers should be consulted, since they often notice hazards that designers have not considered."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Assess every task and body region for contact risk",
+                  "Repeat the assessment whenever the setup changes",
+                  "Consult workers, who often spot hazards first"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f61_human_interaction_practice_c2",
+        "title": "Interfaces and Social Effects",
+        "pages": [
+          {
+            "id": "f61_human_interaction_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Interfaces should match the knowledge of their users. Operators need clear status information and simple ways to pause or stop the robot, while maintenance staff need detailed diagnostics. Confusing displays are a source of error."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Show status clearly at a glance",
+                  "Make stop controls easy to reach",
+                  "Provide diagnostics for maintenance staff",
+                  "Involve workers in redesigning tasks"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Automation changes jobs, and its benefits are not shared equally by default. Thoughtful design includes training, fair redeployment of workers and attention to how tasks feel from the human side, not only to efficiency measures."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Testing with real users reveals problems that laboratory tests miss. People may approach a robot in unexpected ways, misread its signals or rely on it more than intended. Observing these behaviours during trials helps designers improve the interface and the safety measures before the system reaches everyday use."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Observe how real users approach and interpret the robot",
+                  "Test emergency stops with people who will use them",
+                  "Revise signals that users consistently misread",
+                  "Record near misses to improve the design over time",
+                  "Test signals in noisy and busy settings"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

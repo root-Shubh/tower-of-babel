@@ -1,0 +1,178 @@
+[
+  {
+    "id": "f99_ocean_circulation_foundations",
+    "floorId": "floor_99",
+    "subjectId": "f99_ocean_circulation",
+    "shelf": "Foundations",
+    "title": "Ocean Circulation: Foundations",
+    "description": "How currents move heat, salt and carbon around the globe.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f99_ocean_circulation_foundations_c1",
+        "title": "Oceans in Motion",
+        "pages": [
+          {
+            "id": "f99_ocean_circulation_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ocean water moves in surface currents driven mostly by winds and in deep currents driven by differences in temperature and salinity. Together these motions transport heat from the tropics toward higher latitudes and help redistribute nutrients and dissolved gases."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Deep water sinks in certain regions and spreads slowly along the seafloor before returning to the surface far away. Such a cycle takes centuries, so the ocean stores and releases heat over long periods."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The ocean stores far more heat than the atmosphere, so its circulation strongly influences how quickly the climate responds to change. Warm surface water and cold deep water exchange slowly, which spreads the effects of warming over long periods."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Winds drive surface currents.",
+                  "Density differences drive deep currents.",
+                  "Heat moves from tropics toward poles.",
+                  "Deep cycles take centuries."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_ocean_circulation_foundations_c2",
+        "title": "Ocean Heat Storage",
+        "pages": [
+          {
+            "id": "f99_ocean_circulation_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The ocean absorbs much of the extra heat added to the climate system. This slows surface warming but also means that the climate responds gradually. Measuring ocean temperature at depth is therefore important for tracking energy change. Because the ocean responds slowly, its state today reflects conditions set many years ago, which makes long records especially valuable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Observing networks combine ships, floats and satellites to build a picture of heat content, although coverage is uneven in some regions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ocean currents also shape regional climates. Coastal regions can be warmer or cooler than inland areas at the same latitude because of nearby currents, which is an important factor in planning."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Systematic ocean observation expanded greatly in the late twentieth century, transforming understanding of ocean heat storage."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_ocean_circulation_practice",
+    "floorId": "floor_99",
+    "subjectId": "f99_ocean_circulation",
+    "shelf": "Practice",
+    "title": "Ocean Circulation: Practice",
+    "description": "Reading ocean data for patterns of circulation.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f99_ocean_circulation_practice_c1",
+        "title": "Temperature and Salinity",
+        "pages": [
+          {
+            "id": "f99_ocean_circulation_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ocean data often include temperature and salinity profiles from depth. Plotting these profiles reveals layers and mixing. Density can be computed from both variables, showing where water is likely to sink or rise."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Careful analysts check instrument calibration and remove obvious spikes before drawing conclusions about circulation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check each profile for instrument errors before interpreting it, especially near the surface where waves and sunlight can cause spikes. Quality control protects later conclusions from artifacts in the raw data."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Average measurements over suitable time periods before comparing them with models. Seasonal and daily cycles can hide longer trends if the comparison uses mismatched periods."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Plot temperature and salinity profiles.",
+                  "Compute density from both.",
+                  "Identify layers and mixing zones.",
+                  "Check data quality first."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_ocean_circulation_practice_c2",
+        "title": "Tracking Water Masses",
+        "pages": [
+          {
+            "id": "f99_ocean_circulation_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Water masses can be traced by their characteristic temperature and salinity. Following these signatures across a basin helps reveal the paths of currents over time. Clear labeling of figures, including units and depth ranges, helps readers interpret the patterns correctly and avoids misreading the scale of change."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Results should be presented with uncertainty, since sparse sampling can make a path appear more continuous than it is."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare observed patterns with those predicted by a model of circulation. Agreement builds confidence, and disagreement can reveal missing processes or errors in the observations."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Note the location and depth of each profile on a map. Spatial context helps distinguish a local feature from a broad pattern in the ocean."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Water mass analysis is a classical tool in oceanography and remains useful for interpreting modern observations."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

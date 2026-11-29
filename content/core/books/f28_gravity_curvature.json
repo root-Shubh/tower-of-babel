@@ -1,0 +1,183 @@
+[
+  {
+    "id": "f28_gravity_curvature_foundations",
+    "floorId": "floor_28",
+    "subjectId": "f28_gravity_curvature",
+    "shelf": "Foundations",
+    "title": "Gravity as Curvature: Foundations",
+    "description": "An introduction to the general relativity idea that mass and energy bend the geometry that free paths follow.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f28_gravity_curvature_foundations_c1",
+        "title": "A New Account of Gravity",
+        "pages": [
+          {
+            "id": "f28_gravity_curvature_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In general relativity, gravity is described not as a force pulling objects together but as the curvature of spacetime produced by mass and energy. Objects that move freely follow the straightest possible paths through this curved geometry.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Newton's theory had described gravity as a force acting at a distance, and it predicted planetary motion with great accuracy. Einstein's theory reproduces that success in ordinary conditions while predicting differences in strong gravity and at very high precision.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Mass and energy curve spacetime",
+                  "Free objects follow geodesics",
+                  "Curvature changes the paths of light too",
+                  "Predictions match Newton in weak fields"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f28_gravity_curvature_foundations_c2",
+        "title": "Tests of the Theory",
+        "pages": [
+          {
+            "id": "f28_gravity_curvature_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Early tests included a small anomaly in the orbit of the planet closest to the Sun, which the theory explained, and the bending of starlight passing near the Sun, which was observed during a solar eclipse in 1919.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Later experiments have confirmed many predictions, including gravitational redshift and the delay of radar signals passing near massive bodies. Some alternative theories remain under study, and each must match these tests to be taken seriously.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The 1919 eclipse observations were widely reported and helped bring general relativity to public attention, though some historians have since questioned the precision of the measurements."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gravitational lensing is an everyday consequence of curvature. A massive galaxy can bend the light from a more distant object, producing multiple or distorted images. Astronomers use such lensing to study both the lensing mass and the distant source.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mercury's orbit precesses slightly more than Newtonian gravity predicts, and general relativity accounts for the extra shift. This success was one of the early confirmations of the theory and remains a standard example in textbooks.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f28_gravity_curvature_practice",
+    "floorId": "floor_28",
+    "subjectId": "f28_gravity_curvature",
+    "shelf": "Practice",
+    "title": "Gravity as Curvature: Practice",
+    "description": "Practical estimates of gravitational effects, such as the deflection of light and the size of a gravitational time shift.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f28_gravity_curvature_practice_c1",
+        "title": "Estimating Light Deflection",
+        "pages": [
+          {
+            "id": "f28_gravity_curvature_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In the weak-field limit, the deflection angle of light passing a massive body is proportional to the body's mass and inversely proportional to the impact distance. For a ray grazing the Sun, the predicted deflection is small but measurable.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Such estimates assume weak gravity and a clearly defined impact parameter. Near black holes or neutron stars, the full theory is needed, and simple formulas can be badly wrong.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Identify the mass and impact distance",
+                  "Apply the weak-field deflection formula",
+                  "Convert the angle to arcseconds if needed",
+                  "Check that the assumptions hold"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f28_gravity_curvature_practice_c2",
+        "title": "Limits and Cautions",
+        "pages": [
+          {
+            "id": "f28_gravity_curvature_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Astronomy and gravity studies sometimes involve telescopes and eclipse viewing. Never look directly at the Sun, even briefly or through dark glasses, and use only certified solar filters designed for direct viewing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Claims that gravity can be cancelled or shielded by everyday devices are not supported by the theory or by experiment, and such claims should be treated with suspicion.",
+                "evidence": "disputed"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good estimates state their assumptions and their likely size of error. A student who reports only a number, without the regime it applies to, has not finished the calculation.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gravitational time dilation for a clock near Earth is small, but it accumulates over long periods. Comparing the rates of clocks at different altitudes requires careful control of other variables. Students should state the approximation used and estimate the size of the effect.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gravitational wave detectors measure tiny changes in distance between mirrors separated by kilometers. Their sensitivity is a striking demonstration of how the geometry of spacetime responds to moving masses, though the signals are far too weak to see directly.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

@@ -1,0 +1,175 @@
+[
+  {
+    "id": "f44_protocols_foundations",
+    "floorId": "floor_44",
+    "subjectId": "f44_protocols",
+    "shelf": "Foundations",
+    "title": "Secure Protocols: Foundations",
+    "description": "Describes the handshake, key exchange and goals of secure channel protocols.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f44_protocols_foundations_c1",
+        "title": "Establishing a Channel",
+        "pages": [
+          {
+            "id": "f44_protocols_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A secure protocol sets up an encrypted channel between two parties who may not yet share a secret. The parties negotiate algorithms, authenticate each other, and agree on session keys. The session keys are then used for fast symmetric encryption of the data.",
+                "evidence": "disputed"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Key exchange methods such as Diffie-Hellman allow two parties to compute a shared secret over an open network. An observer who sees the exchanged public values still cannot easily compute the secret, under the assumption that the underlying problem is hard."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Handshake messages reveal some information, such as the names of servers being contacted. Designers therefore consider which parts of the handshake should be encrypted and how much metadata is acceptable to expose. Modern protocols have reduced such leakage over time."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Negotiate supported algorithms",
+                  "Authenticate the server and sometimes the client",
+                  "Exchange or derive session keys",
+                  "Switch to encrypted, authenticated records"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f44_protocols_foundations_c2",
+        "title": "Forward Secrecy",
+        "pages": [
+          {
+            "id": "f44_protocols_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Forward secrecy means that a compromise of long-term keys does not reveal past session traffic. Ephemeral key exchange achieves this by generating new temporary keys for each session and discarding them afterward. Recorded traffic therefore stays protected even if the server key later leaks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Designers must also guard against downgrade attacks, in which an attacker forces the parties to use weaker algorithms. Modern protocols remove weak options entirely rather than merely discouraging them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Session resumption allows a client to reconnect quickly using previously established secrets. It improves performance but must be designed carefully so that resumed sessions keep the same security properties. Mistakes here have historically caused real vulnerabilities."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Historical note: the Diffie-Hellman key exchange was published in 1976 and became a cornerstone of later secure communication designs."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f44_protocols_practice",
+    "floorId": "floor_44",
+    "subjectId": "f44_protocols",
+    "shelf": "Practice",
+    "title": "Secure Protocols: Practice",
+    "description": "Designing safe connections by identifying trust boundaries and testing them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f44_protocols_practice_c1",
+        "title": "Trust Boundaries",
+        "pages": [
+          {
+            "id": "f44_protocols_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Every connection crosses a boundary between parties who may not trust each other. Developers should identify what each side must verify and what data may be exposed. Writing this down early prevents gaps that appear later in production."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Logging security events, such as failed authentication or unexpected certificate changes, helps teams detect attacks. Logs must avoid storing secrets themselves."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Configuration files for secure servers should be reviewed as carefully as code. Removing outdated protocol versions and weak cipher options is a practical step that many teams delay. Automated scanners can check the live configuration against a baseline."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Identify each party and what it may access",
+                  "Decide which data must be encrypted in transit",
+                  "Plan how keys will be rotated",
+                  "Record security events without recording secrets"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f44_protocols_practice_c2",
+        "title": "Testing and Review",
+        "pages": [
+          {
+            "id": "f44_protocols_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Protocol implementations should be tested against malformed input, timing attacks and misconfiguration. Automated test suites and fuzzing tools reveal many faults that human reviewers miss."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Independent review by security specialists adds value, especially for custom protocols. Reviewers look for mismatches between the intended design and what the code actually does."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Logging around secure connections should record outcomes without recording secrets or full payloads. Useful entries include connection failures, certificate errors and unusual version negotiations. These records help operators spot misconfiguration and attacks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teams should also test how their protocol behaves when clocks disagree or when a certificate is nearly expired. These edge cases are easy to overlook in development but common in production. Writing them into the test plan turns a vague concern into a checkable requirement."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Practical note: a protocol is only as strong as its weakest configuration, so default settings should be checked before deployment."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

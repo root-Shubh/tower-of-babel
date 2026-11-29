@@ -1,0 +1,171 @@
+[
+  {
+    "id": "f44_hash_functions_foundations",
+    "floorId": "floor_44",
+    "subjectId": "f44_hash_functions",
+    "shelf": "Foundations",
+    "title": "Hash Functions: Foundations",
+    "description": "Covers the properties of cryptographic hashes and their use in integrity checks.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f44_hash_functions_foundations_c1",
+        "title": "Fingerprints of Data",
+        "pages": [
+          {
+            "id": "f44_hash_functions_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A cryptographic hash function maps input of any length to a fixed-length output called a digest. A good hash is easy to compute, hard to invert, and hard to find two inputs that produce the same digest. These properties make hashes useful as compact fingerprints of files and messages."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hashing is a one-way step. It does not encrypt data, because there is no key and the original input cannot be recovered from the digest alone, although guessing candidates is possible for short or predictable inputs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hash functions are used to build message authentication codes, which combine a secret key with the message to detect tampering. They are also used in digital signatures, where a hash of the document is signed rather than the document itself. These uses rely on the same core properties."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Output has a fixed length",
+                  "Small input changes produce very different digests",
+                  "Preimage resistance makes inversion impractical",
+                  "Collision resistance makes matching inputs hard to find"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f44_hash_functions_foundations_c2",
+        "title": "Integrity Checks",
+        "pages": [
+          {
+            "id": "f44_hash_functions_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Download pages often publish a digest so users can confirm that a file was not modified. If the computed digest matches the published one, the file is very likely the original. Software updates and package managers use the same idea."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Older hash functions such as MD5 and SHA-1 have known collision weaknesses and should not be used where collision resistance matters. Newer functions in the SHA-2 and SHA-3 families are widely recommended."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hash trees allow a large set of files to be summarized by a single digest. Changing any file changes the top-level value, so the root hash can verify the whole set. Version control systems and distributed ledgers use this idea extensively."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Historical note: the discovery of practical collisions in MD5 and SHA-1 changed industry practice and encouraged the move to stronger hash families."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f44_hash_functions_practice",
+    "floorId": "floor_44",
+    "subjectId": "f44_hash_functions",
+    "shelf": "Practice",
+    "title": "Hash Functions: Practice",
+    "description": "Storing passwords safely using slow hashes and unique salts.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f44_hash_functions_practice_c1",
+        "title": "Storing Passwords Safely",
+        "pages": [
+          {
+            "id": "f44_hash_functions_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Systems should never store passwords in plain text. Instead they store a hash computed with a slow, password-specific function. Slow functions make large-scale guessing expensive, even if the database is stolen."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each password should be combined with a unique random value called a salt before hashing. Salts prevent attackers from using precomputed tables and stop identical passwords from producing identical stored values."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teams that store password hashes should plan for upgrades as recommended parameters change. A common approach is to rehash each password at the next successful login using the newer settings. This avoids forcing every user to reset their password at once."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Use a password-specific function such as Argon2, scrypt or bcrypt",
+                  "Generate a unique random salt for each user",
+                  "Tune the cost factor to the hardware available",
+                  "Allow users to change passwords and recover securely"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f44_hash_functions_practice_c2",
+        "title": "Common Mistakes",
+        "pages": [
+          {
+            "id": "f44_hash_functions_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A common mistake is using a fast general hash such as a single round of SHA-256 for passwords. Speed is an advantage for file checks but a disadvantage for passwords, because it lets attackers test many guesses quickly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Another mistake is designing custom schemes that combine hashes in unusual ways. Standard, documented functions reduce risk because they have been analyzed by many reviewers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Monitoring should include checks that password storage parameters match current guidance. Old settings can remain in use for years if nobody reviews them. A simple scheduled review prevents this drift."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Caution: password storage errors can expose users to harm beyond the service itself, since people often reuse passwords across sites."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

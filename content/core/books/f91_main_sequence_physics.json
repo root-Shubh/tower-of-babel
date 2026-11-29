@@ -1,0 +1,170 @@
+[
+  {
+    "id": "f91_main_sequence_physics_foundations",
+    "floorId": "floor_91",
+    "subjectId": "f91_main_sequence_physics",
+    "shelf": "Foundations",
+    "title": "Main Sequence Physics: Foundations",
+    "description": "How fusion and gravity balance during the longest phase of a star life.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f91_main_sequence_physics_foundations_c1",
+        "title": "Fusion and Balance",
+        "pages": [
+          {
+            "id": "f91_main_sequence_physics_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "On the main sequence, a star fuses hydrogen into helium in its core. The energy released produces pressure that pushes outward, while gravity pulls inward. These two effects settle into a stable balance that can last for billions of years in stars like the Sun."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The rate of fusion depends very strongly on temperature and density. A small change in core conditions can therefore shift the rate of energy release, which then adjusts the core back toward equilibrium. This self-regulation keeps the star steady."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stars of different masses occupy different positions along the main sequence, with the most massive stars at the bright, hot end and the least massive at the faint, cool end. This ordering follows from the way mass controls both the core temperature and the rate of fusion. It explains why a cluster of stars of the same age shows a clear upper edge."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Fusion converts hydrogen into helium.",
+                  "Radiation pressure opposes gravity.",
+                  "Temperature sets the fusion rate.",
+                  "Equilibrium keeps the star stable."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_main_sequence_physics_foundations_c2",
+        "title": "Energy Transport",
+        "pages": [
+          {
+            "id": "f91_main_sequence_physics_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Energy made in the core must travel outward to the surface before it escapes as light. In some stars this happens mainly by radiation, where photons are absorbed and re-emitted many times. In others, hot gas rises and carries energy in convection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Which transport mode dominates depends on mass and internal structure. Massive stars often have convective cores, while lower mass stars often have convective outer layers. These patterns help explain surface properties we can observe."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Careful reasoning about the main sequence also means noting the limits of simple models. Stellar interiors are not uniform, and chemical composition and rotation can shift a star position. Recognizing these limits prepares learners for more advanced treatments of stellar structure."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The simplified picture of main sequence stars is an idealization. Real stars can rotate, have magnetic fields and change composition slowly, and these effects are areas of active study."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f91_main_sequence_physics_practice",
+    "floorId": "floor_91",
+    "subjectId": "f91_main_sequence_physics",
+    "shelf": "Practice",
+    "title": "Main Sequence Physics: Practice",
+    "description": "Practical habits for estimating main sequence properties.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f91_main_sequence_physics_practice_c1",
+        "title": "Estimating Lifetimes",
+        "pages": [
+          {
+            "id": "f91_main_sequence_physics_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A useful rough estimate of a star lifetime comes from its fuel supply and its rate of burning. A star with more fuel and lower luminosity will last longer. Comparing two stars of different masses shows that heavier stars have shorter lives."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Students can practice by choosing a mass, looking up a typical luminosity range and computing a rough lifetime. The result should be checked against published tables and the assumptions should be stated clearly. Comparing answers across several masses builds intuition."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When comparing two stars on the main sequence, check that both were observed at the same distance or that their distances have been corrected. Dust along the line of sight also reddens light, so color indices must be adjusted before the positions are interpreted."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Start with the mass of the star.",
+                  "Estimate the fraction of mass available for fusion.",
+                  "Divide by the luminosity to get a time.",
+                  "State the assumptions and compare with tables."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_main_sequence_physics_practice_c2",
+        "title": "Reading Hertzsprung-Russell Diagrams",
+        "pages": [
+          {
+            "id": "f91_main_sequence_physics_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A Hertzsprung-Russell diagram plots stellar luminosity against temperature. Stars on the main sequence form a clear band across it, and their positions show how mass relates to brightness. Stars that have left the band appear in other regions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reading the diagram well means noticing what each axis measures and how distance and dust can distort a star's apparent brightness. Once these corrections are applied, the diagram becomes a map of stellar evolution rather than a collection of points."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practitioners often plot their results against a standard relation and inspect the residuals. Stars that sit far from the trend may be binaries, evolved objects or measurement errors, and each case deserves its own check before it is reported."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The diagram was developed in the early twentieth century through work by several astronomers, and its modern versions include corrections that earlier versions lacked."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

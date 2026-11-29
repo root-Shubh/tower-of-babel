@@ -30,12 +30,13 @@ describe("core floor taxonomy", () => {
     expect(pack.id).toBe("core");
   });
 
-  it("has the 18 floors from the specification, in order", () => {
-    expect(floors.map((f) => f.title)).toEqual(SPEC_FLOORS);
+  it("has at least 100 floors, and the first 18 are the specification's, in order", () => {
+    expect(floors.length).toBeGreaterThanOrEqual(100);
+    expect(floors.slice(0, SPEC_FLOORS.length).map((f) => f.title)).toEqual(SPEC_FLOORS);
   });
 
   it("numbers floors 1..n without gaps or duplicates", () => {
-    expect(floors.map((f) => f.number)).toEqual(SPEC_FLOORS.map((_, i) => i + 1));
+    expect(floors.map((f) => f.number)).toEqual(floors.map((_, i) => i + 1));
   });
 
   it("gives every floor a unique stable id", () => {

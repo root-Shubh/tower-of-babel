@@ -1,0 +1,174 @@
+[
+  {
+    "id": "f71_genome_assembly_foundations",
+    "floorId": "floor_71",
+    "subjectId": "f71_genome_assembly",
+    "shelf": "Foundations",
+    "title": "Genome Assembly: Foundations",
+    "description": "The basic problem of assembly and the idea of overlapping reads.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f71_genome_assembly_foundations_c1",
+        "title": "The Puzzle of Reads",
+        "pages": [
+          {
+            "id": "f71_genome_assembly_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Sequencing produces reads that are scattered copies of a genome. Assembly is the task of arranging those reads into longer contigs and then into chromosome scale sequences. It resembles solving a jigsaw puzzle in which many pieces are identical.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reads that overlap by enough bases can be joined with confidence. Overlaps are found by comparing sequences, and the resulting graph of connections guides the construction of longer pieces."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Reads are overlapping copies",
+                  "Overlaps link reads into contigs",
+                  "Repeats make joining ambiguous",
+                  "Long reads help span repeats"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_genome_assembly_foundations_c2",
+        "title": "Repeats and Gaps",
+        "pages": [
+          {
+            "id": "f71_genome_assembly_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Repeated sequences are the main difficulty in assembly. When the same stretch appears in several places, reads from that stretch cannot be placed without extra information. Mate pair and long read data provide links that help decide where each copy belongs.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gaps remain where no reads could be placed. Finished genomes are the result of further experiments that fill those gaps, and draft genomes are clearly labeled as incomplete. Users should check which kind of result they have."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Assembly is easier to grasp by considering how a reader would reconstruct a torn document from many small scraps. Scraps that share a few words can be placed next to each other, while identical phrases appearing in several places create confusion. Longer scraps that contain distinctive context resolve these confusions. This analogy captures why read length and the handling of repeats are central to assembly quality."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Assemblers also rely on assumptions about ploidy and heterozygosity, because a diploid individual carries two slightly different copies of many regions. When these copies are merged, the assembly may look smaller or more fragmented than the organism's true genome."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Some regions of human chromosomes were difficult to assemble for decades because they contain long, highly repetitive blocks."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f71_genome_assembly_practice",
+    "floorId": "floor_71",
+    "subjectId": "f71_genome_assembly",
+    "shelf": "Practice",
+    "title": "Genome Assembly: Practice",
+    "description": "Scaffolding, annotation and the checks that show whether an assembled genome is trustworthy.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f71_genome_assembly_practice_c1",
+        "title": "Scaffolding",
+        "pages": [
+          {
+            "id": "f71_genome_assembly_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Scaffolding orders and orients contigs using additional evidence, such as physical maps, chromatin contact data or long reads that span gaps. The result is a scaffold in which the contigs are placed in likely order, with gaps of estimated length between them.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A scaffold can be wrong if the linking evidence is misleading. Analysts check scaffolds against independent data and avoid claiming more precision than the evidence supports."
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Order contigs with linking evidence",
+                  "Estimate the length of each gap",
+                  "Check the scaffold with independent data",
+                  "Report confidence honestly"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f71_genome_assembly_practice_c2",
+        "title": "Quality Checks",
+        "pages": [
+          {
+            "id": "f71_genome_assembly_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Assembly quality is measured by contiguity, completeness and accuracy. Contiguity describes how long the pieces are, completeness asks how much of the expected content is present, and accuracy checks that the bases match trusted reads.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Completeness is often tested by searching for genes that are expected in all members of a group. Missing genes may indicate a gap or an error, although some true losses also occur in nature."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Assembly projects usually produce several versions of a genome during development, and each version should be documented with the tools and parameters used. Comparing versions reveals which changes are supported by evidence and which are artifacts of the method. Publishing assembly statistics along with the sequence helps others judge its reliability and decide whether it is suitable for their own analysis."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Community standards for reporting assemblies encourage researchers to share raw reads, parameters and versions of the software used. Such transparency allows others to reproduce results and to improve them when better tools appear."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Comparing a new assembly with a closely related genome can reveal both shared structure and local errors."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

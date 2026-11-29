@@ -1,0 +1,175 @@
+[
+  {
+    "id": "f48_exoplanet_detection_foundations",
+    "floorId": "floor_48",
+    "subjectId": "f48_exoplanet_detection",
+    "shelf": "Foundations",
+    "title": "Exoplanet Detection: Foundations",
+    "description": "Describes transit and radial velocity methods and the statistics of planet surveys.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f48_exoplanet_detection_foundations_c1",
+        "title": "Transits",
+        "pages": [
+          {
+            "id": "f48_exoplanet_detection_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "When a planet passes in front of its star as seen from Earth, the star's brightness dims slightly. The transit method measures this dip repeatedly to find planets and estimate their size relative to the star. Many planets have been found this way."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Transits occur only when a planet's orbit is aligned with the observer's line of sight, so most planets are missed. The method works best for close, large planets that orbit frequently."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Microlensing uses the gravitational field of a foreground star to magnify the light of a background star. A planet orbiting the foreground star can cause a brief extra brightening. This method can detect planets far from their stars, which other techniques often miss."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Repeated dips with a regular period suggest a planet",
+                  "Depth of dip gives the planet to star radius ratio",
+                  "Duration relates to orbit size and star density",
+                  "Follow-up observations confirm the planet"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_exoplanet_detection_foundations_c2",
+        "title": "Radial Velocity",
+        "pages": [
+          {
+            "id": "f48_exoplanet_detection_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A planet orbiting a star causes the star to wobble slightly. The radial velocity method detects this wobble as periodic shifts in the star's spectral lines. It gives a minimum mass for the planet, since the orbital inclination is usually unknown."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Combining transit and radial velocity data allows astronomers to estimate both size and mass, and therefore density. Density helps indicate whether a planet is rocky, icy or gas rich."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Direct imaging captures light from a planet itself, but planets are usually much fainter than their stars. Specialized instruments block the starlight to reveal companions. Such images are rare and are typically of young, massive planets far from their stars."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Scholarly note: false positives caused by stellar activity can mimic planetary signals, so careful analysis is essential."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f48_exoplanet_detection_practice",
+    "floorId": "floor_48",
+    "subjectId": "f48_exoplanet_detection",
+    "shelf": "Practice",
+    "title": "Exoplanet Detection: Practice",
+    "description": "Designing planet surveys and reporting occurrence rates with uncertainty.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f48_exoplanet_detection_practice_c1",
+        "title": "Designing a Survey",
+        "pages": [
+          {
+            "id": "f48_exoplanet_detection_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A planet survey observes many stars over long periods so that it can estimate how common planets of different types are. The design must consider which stars are observed, how long they are watched, and how sensitive the instrument is."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sensitivity limits mean that small planets far from their stars are hard to detect. Correcting for these biases is a major task in survey analysis."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Exoplanet catalogues list candidate planets with confidence levels and references to the data used. Users should check whether a candidate has been confirmed and how its parameters were derived. Catalogue entries can change as new data arrives."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Define the sample of target stars",
+                  "Estimate detection sensitivity for each star",
+                  "Correct for geometric transit probability",
+                  "Publish the selection criteria"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_exoplanet_detection_practice_c2",
+        "title": "Reporting Results",
+        "pages": [
+          {
+            "id": "f48_exoplanet_detection_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Survey results are usually reported as occurrence rates, meaning the fraction of stars with planets of a given size and period. These rates must include uncertainty ranges.",
+                "evidence": "disputed"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Open data and reproducible code help the community verify results and combine surveys. Clear documentation of corrections is as important as the final numbers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Automated pipelines process large volumes of light curves and spectra. Their results must be checked by human analysts, especially for unusual signals. Documenting each pipeline step helps others reproduce the results."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Researchers often publish their software alongside their results so that others can test the same steps. Clear version numbers and documented parameters allow comparisons across studies. Reproducible analysis is a key safeguard against errors in a fast-moving field."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Practical note: when comparing catalogues, check whether each uses the same definitions of planet size and period."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

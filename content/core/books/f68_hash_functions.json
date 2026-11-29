@@ -1,0 +1,166 @@
+[
+  {
+    "id": "f68_hash_functions_foundations",
+    "floorId": "floor_68",
+    "subjectId": "f68_hash_functions",
+    "shelf": "Foundations",
+    "title": "Hash Functions: Foundations",
+    "description": "What a cryptographic hash function promises and how such functions support checking data without storing it.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f68_hash_functions_foundations_c1",
+        "title": "Fingerprints of Data",
+        "pages": [
+          {
+            "id": "f68_hash_functions_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A cryptographic hash function maps an input of any length to a fixed length output called a digest. A small change in the input should change the digest in an unpredictable way. Because the digest is short, it works as a fingerprint for large files and messages.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hash functions are used to check integrity, to store passwords in a form that does not reveal them directly and to build signatures and other protocols. Each use relies on different properties, so it is important to know which property a task actually needs."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Fixed length output for any input",
+                  "Small input changes produce large output changes",
+                  "Difficult to reverse the output",
+                  "Difficult to find two inputs with the same output"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_hash_functions_foundations_c2",
+        "title": "Properties",
+        "pages": [
+          {
+            "id": "f68_hash_functions_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Preimage resistance means that given a digest it is hard to find any input that produces it. Second preimage resistance means that given one input it is hard to find a different input with the same digest. Collision resistance means it is hard to find any two inputs with the same digest.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A function may satisfy one property and fail another. Older functions that were once widely used have had practical collisions demonstrated, which is why their use is now discouraged for security purposes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hash functions appear in everyday tools, such as checking that a downloaded file matches a published digest or detecting duplicate records in a database. In these uses the goal is integrity or identification rather than secrecy. Choosing a function still requires attention to its security status, because a function that is fine for detecting accidental changes may be unsuitable against a determined attacker who can deliberately craft inputs."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Collision resistance is usually the hardest property to guarantee, because the birthday effect makes collisions easier to find than a naive count suggests."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f68_hash_functions_practice",
+    "floorId": "floor_68",
+    "subjectId": "f68_hash_functions",
+    "shelf": "Practice",
+    "title": "Hash Functions: Practice",
+    "description": "Password storage, key derivation and message authentication built from hash functions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f68_hash_functions_practice_c1",
+        "title": "Storing Passwords",
+        "pages": [
+          {
+            "id": "f68_hash_functions_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A service should not store user passwords in readable form. Instead it stores a value derived from each password with a deliberately slow function and a unique random salt. Verification repeats the derivation and compares the results, so a stolen database does not reveal the passwords directly.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The slowness is intentional. A fast hash allows an attacker to test enormous numbers of guesses, while a function that costs more time and memory limits that rate. The right cost depends on the hardware the system expects attackers to have."
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Generate a unique random salt for each user",
+                  "Use a deliberately slow derivation function",
+                  "Compare derived values in constant time",
+                  "Review the cost setting as hardware improves"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_hash_functions_practice_c2",
+        "title": "Keyed Hashing",
+        "pages": [
+          {
+            "id": "f68_hash_functions_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A keyed hash combines a secret key with a message to produce a tag. Only parties with the key can produce or check the tag, so the tag proves the message came from a holder of the key and was not changed on the way.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keyed hashing is simpler than a signature, but it requires that both sides share the secret. Systems that need third parties to verify messages must use signatures instead, because a shared key cannot prove who created a message."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When designing with hash functions, developers should specify inputs precisely, including encoding and ordering, because a small ambiguity can make two different records produce the same byte sequence. Domain separation labels help ensure that a digest computed for one purpose cannot be reused for another. Reviewing these details during design prevents subtle forgery and collision problems that are difficult to fix after deployment."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Treating a plain hash as a message authentication code is a common design error that can allow forgery."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

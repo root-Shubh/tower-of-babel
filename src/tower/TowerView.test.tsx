@@ -11,17 +11,18 @@ describe("TowerView", () => {
     render(<TowerView floors={floors} visited={new Set()} onEnterFloor={() => {}} />);
     const list = screen.getByRole("list", { name: "Floors, highest first" });
     const buttons = within(list).getAllByRole("button");
-    expect(buttons).toHaveLength(18);
-    expect(buttons[0]).toHaveAccessibleName("Floor 18: Modern Science and Space Exploration");
-    expect(buttons[17]).toHaveAccessibleName("Floor 1: Primitive Survival");
+    const top = floors.length;
+    expect(buttons).toHaveLength(top);
+    expect(buttons[0]).toHaveAccessibleName(`Floor ${top}: ${floors[top - 1]!.title}`);
+    expect(buttons[top - 1]).toHaveAccessibleName("Floor 1: Primitive Survival");
   });
 
   it("tapers: higher floors are narrower", () => {
     render(<TowerView floors={floors} visited={new Set()} onEnterFloor={() => {}} />);
     const items = screen.getAllByRole("listitem");
     const widths = items.map((li) => parseFloat(li.style.width));
-    expect(widths[0]).toBeLessThan(widths[17]!);
-    expect(widths[17]).toBe(100);
+    expect(widths[0]).toBeLessThan(widths[widths.length - 1]!);
+    expect(widths[widths.length - 1]).toBe(100);
   });
 
   it("marks visited floors and leaves the rest unvisited", () => {
@@ -38,16 +39,16 @@ describe("TowerView", () => {
     render(
       <TowerView floors={floors} visited={new Set()} onEnterFloor={(id) => entered.push(id)} />,
     );
-    fireEvent.click(screen.getByRole("button", { name: /^Floor 18:/ }));
+    fireEvent.click(screen.getByRole("button", { name: new RegExp(`^Floor ${floors.length}:`) }));
     fireEvent.click(screen.getByRole("button", { name: /^Floor 1:/ }));
-    expect(entered).toEqual(["floor_18", "floor_01"]);
+    expect(entered).toEqual([`floor_${String(floors.length).padStart(2, "0")}`, "floor_01"]);
   });
 
   it("draws each storey locally as SVG", () => {
     const { container } = render(
       <TowerView floors={floors} visited={new Set()} onEnterFloor={() => {}} />,
     );
-    expect(container.querySelectorAll("svg.facade")).toHaveLength(18);
+    expect(container.querySelectorAll("svg.facade")).toHaveLength(floors.length);
     expect(container.querySelectorAll("img")).toHaveLength(0);
   });
 });
@@ -58,14 +59,14 @@ describe("FloorView", () => {
     render(
       <FloorView
         floor={floor}
-        totalFloors={18}
+        totalFloors={floors.length}
         subjects={subjectsOnFloor(pack, floor.id)}
         onBack={() => {}}
         onOpenSubject={() => {}}
       />,
     );
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(floor.title);
-    expect(screen.getByText(`Floor 05 of 18 · ${floor.era}`)).toBeInTheDocument();
+    expect(screen.getByText(`Floor 05 of ${floors.length} · ${floor.era}`)).toBeInTheDocument();
     expect(screen.getByText(floor.context)).toBeInTheDocument();
   });
 
@@ -73,7 +74,7 @@ describe("FloorView", () => {
     render(
       <FloorView
         floor={floors[0]!}
-        totalFloors={18}
+        totalFloors={floors.length}
         subjects={subjectsOnFloor(pack, "floor_01")}
         onBack={() => {}}
         onOpenSubject={() => {}}
@@ -88,7 +89,7 @@ describe("FloorView", () => {
     render(
       <FloorView
         floor={floors[0]!}
-        totalFloors={18}
+        totalFloors={floors.length}
         subjects={subjectsOnFloor(pack, "floor_01")}
         onBack={() => backs++}
         onOpenSubject={() => {}}

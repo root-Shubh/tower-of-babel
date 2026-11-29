@@ -1,0 +1,171 @@
+[
+  {
+    "id": "f73_population_dynamics_foundations",
+    "floorId": "floor_73",
+    "subjectId": "f73_population_dynamics",
+    "shelf": "Foundations",
+    "title": "Population Dynamics: Foundations",
+    "description": "The basic growth models used to describe populations with and without limits.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f73_population_dynamics_foundations_c1",
+        "title": "Growth Without Limits",
+        "pages": [
+          {
+            "id": "f73_population_dynamics_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "When resources are abundant, a population may grow at a rate that is roughly proportional to its size. This exponential pattern produces rapid increases over a few generations. Real populations rarely sustain it for long, because resources eventually run short.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The exponential model is useful as a starting point. It shows how quickly a population can respond to favorable conditions and why small differences in growth rate matter over time."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Growth rate is often proportional to size",
+                  "Abundant resources allow fast increase",
+                  "Real populations rarely keep this pace",
+                  "The model is a useful starting point"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_population_dynamics_foundations_c2",
+        "title": "Limits to Growth",
+        "pages": [
+          {
+            "id": "f73_population_dynamics_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The logistic model adds a carrying capacity, the population size that the environment can support over the long term. Growth slows as the population approaches this level and stops near it. The shape of the curve is often S like.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Carrying capacity is not a fixed number. It changes with weather, food availability, disease and the presence of predators. Ecologists treat it as a variable that may shift over time.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The logic of population growth can be tested with a simple experiment on bacteria or yeast in a flask. Early growth often looks exponential, but as nutrients are used and waste accumulates, growth slows and stabilizes. Students who track such a culture and fit both models to their data can see directly how resource limits change the shape of the curve."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Logistic growth was developed in the nineteenth century as a way to describe human population patterns, and it is now applied to many species."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f73_population_dynamics_practice",
+    "floorId": "floor_73",
+    "subjectId": "f73_population_dynamics",
+    "shelf": "Practice",
+    "title": "Population Dynamics: Practice",
+    "description": "Predator prey interactions, time lags and the practical use of population models in management.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f73_population_dynamics_practice_c1",
+        "title": "Predator and Prey",
+        "pages": [
+          {
+            "id": "f73_population_dynamics_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Predators and prey influence each other's numbers. When prey are plentiful, predators tend to increase, and then prey decline as predation rises. Simple models of this interaction produce cycles that can persist or fade depending on the details.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Real systems include many more factors, such as refuges, alternative food and disease. These features often stabilize dynamics that would otherwise swing widely, which is why models are tested against field data."
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Prey abundance drives predator increase",
+                  "Predation reduces prey numbers",
+                  "Refuges can stabilize the system",
+                  "Models are tested against field data"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_population_dynamics_practice_c2",
+        "title": "Using Models",
+        "pages": [
+          {
+            "id": "f73_population_dynamics_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Managers use population models to set harvest limits, plan reintroductions and assess threats to endangered species. Models make assumptions explicit and allow different management options to be compared before they are applied.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Models are only as good as their data and structure. Limited monitoring, unrecognized time lags and sudden environmental changes can lead to poor predictions, so adaptive management revises plans as new information arrives."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Population models used in management must be checked against independent data, such as surveys, tagging studies or harvest records. Uncertainty in survival and reproduction rates can be propagated through models to show the range of plausible futures. Presenting this range to decision makers helps them choose options that remain acceptable even if the assumptions prove wrong."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Managers also consider the value of uncertainty itself. A plan that keeps options open, and that can be revised as monitoring improves, often serves a population better than a fixed plan chosen on the basis of uncertain estimates."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Time lags, where the effect of an action appears only after several generations, are a common reason population forecasts disappoint."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

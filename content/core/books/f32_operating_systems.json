@@ -1,0 +1,183 @@
+[
+  {
+    "id": "f32_operating_systems_foundations",
+    "floorId": "floor_32",
+    "subjectId": "f32_operating_systems",
+    "shelf": "Foundations",
+    "title": "Operating Systems: Foundations",
+    "description": "The jobs an operating system does and the ideas it uses to share one machine among many programs.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f32_operating_systems_foundations_c1",
+        "title": "The role of the kernel",
+        "pages": [
+          {
+            "id": "f32_operating_systems_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An operating system sits between programs and hardware. Its core, the kernel, controls access to the processor, memory and devices so that programs do not interfere with one another.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Scheduling decides which program runs next.",
+                  "Memory management gives each program its own address space.",
+                  "File systems organise data on storage.",
+                  "Device drivers translate general requests into device specific actions."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Early computers ran one job at a time. Multitasking systems were developed later so that the processor could switch between tasks and keep idle time low.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The operating system is also responsible for starting the machine and loading the programs that users need. The boot process moves through several stages, each checking and preparing the next. Understanding this sequence helps explain why some faults appear only at startup."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f32_operating_systems_foundations_c2",
+        "title": "Processes and isolation",
+        "pages": [
+          {
+            "id": "f32_operating_systems_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A process is a running program with its own memory and resources. Isolation keeps one process from reading or changing the memory of another, which protects both data and stability.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Time sharing systems of the 1960s introduced many ideas that still shape modern operating systems, including separate user accounts and protected memory. Operating systems evolved over several decades, adding features such as virtual memory, networking and graphical interfaces as hardware became more capable. Each addition brought new responsibilities, including managing security and protecting users from one another. The result is a complex layer that most people never see but depend on every day."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Modern systems add layers of protection, but the basic goal is unchanged: a fault in one program should not bring down the whole machine.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sharing a processor is a balancing act. Giving each task a short turn keeps the system responsive, but switching between tasks has a cost. Designers try to keep switches useful and infrequent, so that most of the processor time goes to real work."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f32_operating_systems_practice",
+    "floorId": "floor_32",
+    "subjectId": "f32_operating_systems",
+    "shelf": "Practice",
+    "title": "Operating Systems: Practice",
+    "description": "Reading the signs that a system is working well or struggling, and what to do about it.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f32_operating_systems_practice_c1",
+        "title": "Watching resources",
+        "pages": [
+          {
+            "id": "f32_operating_systems_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Tools that show processor load, memory use and disk activity help you see where a system spends its effort. A program that uses more memory over time may be leaking it.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Note the normal level of each resource when the system is idle.",
+                  "Watch how the level changes under typical work.",
+                  "Look for steady growth that never falls back.",
+                  "Compare results after each change you make."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measurements should be repeated, because a single reading can be misleading when other tasks run in the background.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A calm approach to system care starts with knowing what is normal. Note the typical memory use and disk activity over a week, then compare later readings. Gradual changes often reveal problems, such as a program that keeps growing or a disk that is filling up."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f32_operating_systems_practice_c2",
+        "title": "Keeping systems stable",
+        "pages": [
+          {
+            "id": "f32_operating_systems_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Regular updates fix known faults and security issues. Backups let you recover data if a change goes wrong, and they should be tested by restoring them now and then.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Changing system settings or deleting system files without a backup can make a computer unbootable. Make a full backup before any change to core settings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A well run system has a written record of what was changed and why, which helps when something stops working later.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Any change to a shared system should be planned and recorded. Write down the change, the reason for it, the time it was made and how to undo it. Clear records make it much easier to respond calmly if something unexpected occurs."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Good system care also means knowing when to ask for help. Manufacturers, administrators and community forums often hold detailed guidance for specific equipment, and checking those sources before major changes can prevent avoidable problems. Some problems only appear under load, which is why tests of the system while it is busy are often more revealing than tests when idle. Recording what was running at the time of a slowdown helps identify the cause. Careful observation turns a frustrating fault into a solvable question."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]
