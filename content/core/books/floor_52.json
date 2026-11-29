@@ -1,0 +1,1405 @@
+[
+  {
+    "id": "f52_epidemics_understand",
+    "floorId": "floor_52",
+    "subjectId": "f52_epidemics",
+    "shelf": "Understand",
+    "title": "How epidemics work",
+    "description": "How outbreaks grow and fade, and how a community detects and answers them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f52_epidemics_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f52_epidemics_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An outbreak is more cases of an illness than expected in a place and period; an epidemic is a large one; a pandemic spreads across many regions. A disease that is always present at a steady level is called endemic. Knowing the usual level is what lets you recognise the unusual."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spread depends on how many new people each case infects on average. This number is often called the reproduction number. Above 1, cases tend to grow; below 1, they tend to shrink. It is not fixed by the microbe alone. It depends on how often people meet, how long a person stays infectious, the chance of passing it per contact, and the share of people still susceptible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Growth is multiplicative. If each case infects two others, successive rounds are 1, 2, 4, 8, 16, 32, and the tenth round alone exceeds five hundred. Early action therefore achieves far more than the same effort later. Illness also appears after a delay, so what you count today reflects infections made days or weeks ago. This applies the route thinking of [[Germ Theory]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Susceptible people are used up as an outbreak runs, through recovery with immunity, death or protection. This is one reason curves turn downward. Immunity may be partial or short lived for some illnesses, so do not assume that someone who has recovered can never fall ill again."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_epidemics_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f52_epidemics_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The signals of an outbreak are clusters: several similar illnesses in one house, school, work party or water district; unusual deaths; many animals dying; or a rumour from a trader about sickness elsewhere."
+              },
+              {
+                "kind": "table",
+                "columns": ["Pattern of illness", "Possible route", "First measures"],
+                "rows": [
+                  [
+                    "Sudden watery diarrhoea in many",
+                    "Water or food",
+                    "Rehydration, boil water, check sources"
+                  ],
+                  [
+                    "Fever with cough spreading in homes",
+                    "Shared air",
+                    "Ventilation, spacing, masks, separation"
+                  ],
+                  [
+                    "Rash with fever in children",
+                    "Contact or air",
+                    "Separate, protect pregnant women, check vaccine records"
+                  ],
+                  [
+                    "Itching and skin sores among close contacts",
+                    "Touch and bedding",
+                    "Treat contacts, wash and dry linen"
+                  ],
+                  ["Seasonal fevers near water", "Insects", "Nets, drainage, covered water"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "These patterns are only clues. Different diseases look alike, and an unfamiliar illness should be treated cautiously until its route is better understood."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Essential material for response includes clean water, salt and sugar for rehydration, soap, cloth, fuel, food for isolated households and enough rested carers."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_epidemics_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f52_epidemics_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Leaders may deny an outbreak to protect trade, or announce certainty they do not have. Both destroy trust. Counting only those who come for care misses the isolated and the poor. A falling count may reflect fewer reports and not fewer cases, especially when carers are exhausted."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measures also carry costs. Closing a market can cause hunger, and closing a school can leave children unsupervised. Choose actions that match the route, and review them. A second wave can follow relaxation while many remain susceptible."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Some past communities fled outbreaks in crowds, carrying infection to new towns, or sealed sick households without food. Neither is safe practice."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Mass gatherings for prayer, mourning or protest can multiply spread. Offer safe alternatives and explain why, and do not simply forbid grief."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plans also go stale. Staff move, stocks decay and paths flood. A written plan that nobody has rehearsed gives false comfort, so treat it as a living document with a named keeper."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f52_epidemics_build",
+    "floorId": "floor_52",
+    "subjectId": "f52_epidemics",
+    "shelf": "Build",
+    "title": "Building an outbreak response plan from scratch",
+    "description": "How outbreaks grow and fade, and how a community detects and answers them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f52_epidemics_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f52_epidemics_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need health sheets from [[Recording Observations]] (floor 9) and paper from floor 26, the investigation method of [[Germ Theory]] (floor 51), rehydration from [[Oral Rehydration]] (floor 10), clean water from [[Drinking Water Protection]] (floor 23), hygiene routines from [[Antisepsis and Hygiene]] (floor 51), shared food from [[Shared Stores]] (floor 11), a governing body from [[Councils and Voting]] (floor 31), and messengers or signals from [[Signalling and Navigation]] (floor 1). Hold a planning meeting while people are well, because decisions made in fear are poorer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make a stock list for the response chest and seal it: rehydration salt and sugar in dry jars with a measuring spoon or cup of known size, soap, spare cloths, aprons, masks, lidded buckets, lamp fuel, blank record sheets and a copy of the village map. As a planning guess, hold enough to care for one person in every twenty residents for one week, then adjust after drills and real events. Check the chest every month and replace anything damp, eaten or used."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_epidemics_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f52_epidemics_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Name a response team",
+                    "detail": "Choose a health lead, a recorder, a water and sanitation keeper, a supply keeper and a spokesperson, each with a deputy. Write down who may close a source or restrict a gathering and how that decision is reviewed."
+                  },
+                  {
+                    "title": "Set the usual level",
+                    "detail": "From at least several months of records, note typical weekly counts of diarrhoea, fever with cough, rash and deaths. Review a year or more when possible, because seasons differ."
+                  },
+                  {
+                    "title": "Set alert triggers",
+                    "detail": "Agree simple local rules, for example twice the usual weekly count, three related cases of a severe illness within a week, or one unexplained cluster of deaths. Adjust triggers after experience."
+                  },
+                  {
+                    "title": "Collect early reports",
+                    "detail": "Ask teachers, water carriers, midwives and household heads to report on the same day each week and immediately for danger signs."
+                  },
+                  {
+                    "title": "Verify",
+                    "detail": "Visit with protective habits, confirm the symptoms, and write a case definition. Rule out a simple counting error or one frightened rumour."
+                  },
+                  {
+                    "title": "Protect and care",
+                    "detail": "Open a care area with clean water, separate latrine, handwashing and good airflow. Sort arrivals so that anyone unable to drink, struggling to breathe, confused or very drowsy is seen first."
+                  },
+                  {
+                    "title": "Cut routes",
+                    "detail": "Apply measures matched to the likely route from the table above. Support people to follow them with water, fuel and food."
+                  },
+                  {
+                    "title": "Communicate daily",
+                    "detail": "Post the count, the actions, what is unknown and where to get help. Use pictures for those who cannot read."
+                  },
+                  {
+                    "title": "Warn neighbours",
+                    "detail": "Send honest notice to trading partners without bringing exposed messengers into close contact."
+                  },
+                  {
+                    "title": "Close and learn",
+                    "detail": "After an agreed quiet period, ideally twice the longest known incubation period, stand down, restock and write what went well and badly."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Carers are at high risk and may become sources themselves. Limit shifts, provide barriers and rest, check their health daily and never ask pregnant or frail volunteers to nurse a dangerous infection."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Bodies can remain infectious. Assign trained handlers with covering and washing, and bury well away from water sources while allowing respectful mourning."
+              },
+              {
+                "kind": "paragraph",
+                "text": "During a large outbreak, divide the village into small districts and give each a trusted visitor who calls on households daily from outside the door where possible. Visitors ask who is ill, whether there is water and food, and whether anyone has worsened. This finds people who cannot come forward and spreads accurate news without gathering crowds. Rotate visitors, give them rest days and check their own health before each round."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_epidemics_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f52_epidemics_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run a practice drill each season. Give the team a made-up report and measure how long it takes to verify it, open the care area and inform households. Test whether stores listed on paper really exist and are usable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw the count of new cases by week of onset. Sustained decline over more than one incubation period suggests control. A new rise calls for checking whether the route was wrong, measures lapsed or a new group became exposed."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "If reports stop, visit in person.",
+                  "If supplies fail, ask neighbours early and share fairly.",
+                  "If rumours spread, answer questions openly and correct your own errors.",
+                  "If people hide sickness, find the cost that isolation imposes and reduce it."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare deaths with cases as a rough guide to severity, remembering that mild cases are easily missed, which makes illness look more deadly than it is."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After standing down, hold a review within two weeks while memories are fresh. Compare the dates of the first illness, first report, verification and first control action, and name the longest gap. Ask residents, including those who disagreed with the measures, what was hardest and what they would accept next time. Choose no more than three improvements, give each an owner and a date, and check them at the next seasonal drill. File the counts, map, decisions and review together in the archive."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_epidemics_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f52_epidemics_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A tested plan makes [[Quarantine and Isolation]] workable, directs the use of vaccines in [[Vaccination Principles]], and feeds [[Disaster Preparedness]]. The counting skills lead on to [[Statistics]] and later modelling with [[Calculus]], while the honesty it requires strengthens [[Institutions and Accountability]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It also tells planners where water, sanitation and housing should be improved before the next season, which is usually the most lasting protection a settlement can buy."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f52_quarantine_and_isolation_understand",
+    "floorId": "floor_52",
+    "subjectId": "f52_quarantine_and_isolation",
+    "shelf": "Understand",
+    "title": "How quarantine and isolation work",
+    "description": "Separating the sick and the exposed so that spread stops while people are cared for with dignity.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f52_quarantine_and_isolation_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f52_quarantine_and_isolation_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Isolation separates people who are ill from those who are well. Quarantine separates people who have been exposed but are not yet ill, in case they are carrying the infection. Both work by removing opportunities for spread during the infectious period."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The length depends on the disease. Quarantine should cover the longest usual incubation period after the last exposure, and isolation should last until the person is no longer likely to be infectious. When the disease is unknown, communities often choose a cautious period such as 14 days or longer and revise it from observations. This is a judgement, not a guarantee."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Separation only works if people can live through it. Food, water, fuel, latrine access, care, contact with family at a distance and protection of property decide whether people comply or escape. The idea builds on [[Animal Disease and Quarantine]] and [[Disease Transmission]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The measure should be proportionate: as strict and as long as the risk requires, and no more. Mild illness that spreads little needs far less than a dangerous one."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_quarantine_and_isolation_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f52_quarantine_and_isolation_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Need", "Simple arrangement"],
+                "rows": [
+                  ["Shelter", "Separate house or hut, dry, with openings on opposite sides"],
+                  ["Space", "At least about 1 metre, preferably 2, between beds"],
+                  ["Water", "Own covered supply and own cups"],
+                  ["Waste", "Own latrine or lidded container emptied by a protected person"],
+                  ["Contact", "Marked drop point for food and messages"],
+                  ["Hygiene", "Washing station at the entrance"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recognise who belongs where. A suspected case has symptoms fitting the description but is not certain; a probable or clear case should not be mixed with merely exposed people. Housing many suspects together may infect those who did not have the disease, so keep them apart from one another when possible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Different routes need different barriers. Airborne illness calls for airflow and masks; diarrhoeal illness calls for hand and toilet discipline; insect-borne illness calls for nets, because separating people alone does little."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_quarantine_and_isolation_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f52_quarantine_and_isolation_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Quarantine fails when exposed people leave to find food or work, when a single carer moves between groups without washing and changing, and when some carriers never show symptoms. It cannot stop spread through shared water or insects."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stigma is a serious harm. Marked houses, public naming and punishment push illness into hiding. Compulsory confinement is a grave use of power and needs a lawful decision, a stated end date and a way to appeal, as in [[Rights and Duties]]."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never lock people into a building. Fire, sudden worsening and childbirth require that they can get out and get help."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Heating a closed isolation room with an open charcoal fire can cause fatal carbon monoxide poisoning. Use a vented stove with a chimney and keep air moving."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Separation is only one barrier. It must sit beside clean water, waste disposal and hygiene, and it should be reviewed when evidence shows the illness spreads differently than first assumed. Travellers need special thought: offer them a decent waiting place with supplies, since a harsh one encourages them to slip round by another path."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f52_quarantine_and_isolation_build",
+    "floorId": "floor_52",
+    "subjectId": "f52_quarantine_and_isolation",
+    "shelf": "Build",
+    "title": "Building a quarantine and isolation system from scratch",
+    "description": "Separating the sick and the exposed so that spread stops while people are cared for with dignity.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f52_quarantine_and_isolation_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f52_quarantine_and_isolation_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need dry shelters from [[Shelter]] (floor 1) or [[Timber Framing]] (floor 19), vented heating from [[Stoves and Chimneys]] (floor 19), latrines from [[Latrines and Waste]] (floor 4), disinfection from [[Laundry and Disinfection]] (floor 23), care routines from [[Antisepsis and Hygiene]] (floor 51), provisions from [[Food Storage]] (floor 16), netting made with [[Looms and Weaving]] (floor 21), record sheets, and rules agreed under [[Law and Governance]] (floor 31)."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimate the load before choosing buildings. For each separated person allow several litres of drinking water a day and a good deal more for washing and cleaning, a full set of bedding with a spare, fuel for boiling, and a named carer or visitor. Prepare simple picture cards showing the zones, handwashing and danger signs. Store removable partitions, cords and signs together so a site can be opened within a day."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_quarantine_and_isolation_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f52_quarantine_and_isolation_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Agree rules in advance",
+                    "detail": "Write who may order separation, for what signs, for how long, who reviews it and what support is owed. Read the rules aloud at a public meeting and record objections and changes."
+                  },
+                  {
+                    "title": "Choose sites",
+                    "detail": "Pick one isolation site and one quarantine site, downwind of dense housing where practical, away from the water intake, dry, shaded and reachable by cart. Individual homes may serve for mild illness if a room can be set aside."
+                  },
+                  {
+                    "title": "Prepare zones",
+                    "detail": "Mark a clean zone for supplies and dressing, a changing point with washing, and a care zone. Use cords, painted posts or fences that are visible at night."
+                  },
+                  {
+                    "title": "Equip each place",
+                    "detail": "Provide bedding, covered water, cup and bowl for each person, lidded waste vessel, washing station, lamp, a way to call for help such as a bell, and nets where insects matter."
+                  },
+                  {
+                    "title": "Admit gently",
+                    "detail": "Explain the reason, expected length and review date in the person's language. Record entry time, symptoms, contacts, medical needs, dependants and animals needing care."
+                  },
+                  {
+                    "title": "Arrange outside life",
+                    "detail": "Assign neighbours to children, livestock and crops. Deliver food and fuel to the drop point at fixed hours."
+                  },
+                  {
+                    "title": "Monitor twice daily",
+                    "detail": "Ask about drinking, breathing, urine, alertness and new symptoms, and note temperature if a thermometer is trusted. Move anyone who becomes ill from quarantine to isolation and reassess those who shared space."
+                  },
+                  {
+                    "title": "Control traffic",
+                    "detail": "One-way movement from clean to care zone, with as few carers as possible. Put barriers on at the changing point and remove them there, washing between steps."
+                  },
+                  {
+                    "title": "Release and clean",
+                    "detail": "Release on the stated date if criteria are met. Wash bedding in hot water, sun dry it, air the room for a day and scrub surfaces."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Danger signs include difficulty breathing, blue or grey lips, inability to drink, fits, severe bleeding and unusual drowsiness. Get the most skilled help at once, even if this means a protected transfer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan the emotional day as carefully as the physical one. Offer a talking window or marked meeting line with enough distance, pass letters or spoken messages, provide handwork or reading, and let religious or cultural observance continue in safe forms. Ask privately about fear of losing work, land or children, and have the council guarantee in writing what will be protected. Children should not be separated from all familiar adults; if a parent stays with a sick child, treat that parent as exposed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_quarantine_and_isolation_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f52_quarantine_and_isolation_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Walk the site as if you were a carer and note where hands or clothing could carry material from care to clean zones. A helper can dust a harmless coloured powder such as fine chalk on a door handle and see where it travels during a practice round."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check every day that each separated person had water, food, a visit and a chance to speak. Count how many new cases arise among people who were already in quarantine and how many appear outside; the first shows the measure caught them, the second shows missed chains."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Escapes usually point to unmet needs or frightening conditions.",
+                  "Spread among the quarantined suggests crowding or shared utensils.",
+                  "Illness appearing after release suggests the period was too short.",
+                  "Carer illness calls for review of changing and washing steps."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review each confinement decision at least weekly and release people as soon as the stated conditions are satisfied."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a log for each person with entry date, review dates, daily checks, supplies delivered and release date. A second person should read it weekly and confirm that nobody is held past the stated criteria. Interview a sample of released people about what failed. If many say they would hide symptoms next time, repair the support offered before the next outbreak. Inspect bedding and utensils after cleaning, repair nets, restock the site, and record how long it took to make it ready again. During drills, time how quickly water, food and a carer reach a newly opened site, and rehearse getting one patient out safely by stretcher at night."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_quarantine_and_isolation_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f52_quarantine_and_isolation_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Humane separation supports control of [[Epidemics]], protects patients during [[Nursing Care]] and shields travellers, ports and caravans linked through [[Trade Networks]]. Experience gathered here informs [[Biosafety]] much later and strengthens trust needed for community [[Vaccination Principles]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f52_vaccination_principles_understand",
+    "floorId": "floor_52",
+    "subjectId": "f52_vaccination_principles",
+    "shelf": "Understand",
+    "title": "How vaccination works",
+    "description": "How vaccines prepare the body's defences, how to organise their safe use, and what cannot be made at this level.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f52_vaccination_principles_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f52_vaccination_principles_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "After many infections, the body remembers the invader and responds faster the next time, often preventing illness. A vaccine presents a harmless or much weakened form or part of a germ, or instructions for the body to make such a part, so that memory forms without the full disease."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protection is rarely perfect. It varies with the vaccine, the person's age and health, the number of doses, spacing and handling. Some protection lasts for life and some fades, requiring further doses."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When a large share of a population is immune, chains of spread break and even unprotected people meet the germ less often. This is called community or herd protection. The share needed is higher for diseases that spread more easily. It does not apply to illnesses such as tetanus, which comes from spores in soil and not from other people. The full mechanism is studied later in [[Immunology]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Timing matters because the response takes days to weeks to build, and some vaccines need a series before protection is useful. Very young infants may respond differently from older children, which is why trusted schedules state ages and minimum gaps. Those schedules come from large studies and should not be improvised."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_vaccination_principles_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f52_vaccination_principles_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Broad type", "General idea", "Handling point"],
+                "rows": [
+                  [
+                    "Live weakened",
+                    "Germ that multiplies a little",
+                    "Very heat sensitive; unsafe for some people"
+                  ],
+                  [
+                    "Killed or inactivated",
+                    "Germ that cannot multiply",
+                    "Often needs several doses"
+                  ],
+                  [
+                    "Part or toxoid",
+                    "Selected piece or disarmed toxin",
+                    "Many are damaged by freezing"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Genuine stock, if any survives or arrives by trade, should have an intact sealed container, a readable name, batch number, expiry date, storage instructions and sometimes a heat exposure indicator. Cloudiness, clumps, cracks or an unreadable label are reasons not to use it unless the official instructions say that appearance is normal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Most vaccines must be kept cool, commonly between about 2 and 8 degrees Celsius, without freezing; some need other conditions. The unbroken chain of cool storage from maker to patient is called the cold chain. Dependable refrigeration comes much later, with [[Refrigeration]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_vaccination_principles_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f52_vaccination_principles_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Making a vaccine requires pure cultures, controlled processing and extensive safety testing that this floor cannot provide. A homemade preparation could cause the very disease or a fatal contamination. Manufacturing principles are treated only in [[Vaccine Manufacturing Principles]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Illness after vaccination may be caused by it or may merely follow it by chance. Record every event and compare with how often it happens anyway. Sore arms and mild fever are common; severe allergic reactions are rare but can kill within minutes and need trained people with emergency supplies."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Deliberately infecting people with material from smallpox sores, called variolation, and related practices were once used. They could kill the recipient and start outbreaks. Do not attempt any form of it."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never grow, collect or transfer infectious material to create immunity, and never hold gatherings to spread an illness on purpose."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Reusing needles can pass deadly blood infections. Injections are for trained workers with a sterile single-use item or equipment designed and processed for the purpose."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A vaccine against one disease does not protect against others, and vaccinated communities still need clean water, isolation of cases and good care."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f52_vaccination_principles_build",
+    "floorId": "floor_52",
+    "subjectId": "f52_vaccination_principles",
+    "shelf": "Build",
+    "title": "Building a vaccination readiness programme from scratch",
+    "description": "How vaccines prepare the body's defences, how to organise their safe use, and what cannot be made at this level.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f52_vaccination_principles_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f52_vaccination_principles_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You cannot manufacture vaccines here. What you can build is the organisation that uses any recovered or traded supply well, and that benefits from good records even when none exists. You need [[Health Records]] from this floor, paper and binding from [[Bookbinding]] (floor 26), the sterile habits of [[Sterilisation]] and [[Antisepsis and Hygiene]] (floor 51), cool storage knowledge from [[Heat and Temperature]] (floor 44), public meetings from [[Councils and Voting]] (floor 31), teachers from [[Schooling Children]] (floor 32), and a qualified or carefully trained health worker for any administration."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide honestly whether the programme currently has any usable product. If it has none, say so publicly and keep the register, cold storage trials and training ready without raising false hope. Collect surviving cards and clinic books before they decay, and copy them with the source noted. Appoint a keeper for any supply with a written rule that nothing leaves the shelf without a health worker's signature."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_vaccination_principles_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f52_vaccination_principles_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Count who needs protection",
+                    "detail": "List residents by birth month and year, pregnancy status as shared in confidence, and any remembered or written vaccine history. Mark unknown history as unknown and do not guess."
+                  },
+                  {
+                    "title": "Search salvage and archives",
+                    "detail": "Look for intact health references, immunisation schedules, cold boxes, thermometers and registers. A printed schedule from a recognised health authority is far safer than memory."
+                  },
+                  {
+                    "title": "Explain and listen",
+                    "detail": "Hold small meetings. State what the vaccine protects against, common effects, rare serious risks and uncertainty about old stock. Let people ask questions without pressure."
+                  },
+                  {
+                    "title": "Check each supply",
+                    "detail": "A trained person reads the label, expiry, storage history and indicators. Quarantine doubtful items on a separate labelled shelf. Heat or freeze damage often cannot be seen."
+                  },
+                  {
+                    "title": "Keep it cool",
+                    "detail": "Use an insulated box with cool packs or a naturally cool store only if a thermometer shows the required range throughout. Read it at least twice daily. Do not let containers touch ice."
+                  },
+                  {
+                    "title": "Screen each person",
+                    "detail": "The health worker asks about current serious illness, past severe reactions, pregnancy and conditions weakening defences, following the product instructions. Obtain consent from the person or guardian."
+                  },
+                  {
+                    "title": "Give and observe",
+                    "detail": "The trained worker administers it as the product directs, using sterile equipment. Keep the person nearby for at least 15 minutes, longer if the instructions say so."
+                  },
+                  {
+                    "title": "Record twice",
+                    "detail": "Write name, date, product, batch, dose number and next due date in the register and on a card the family keeps."
+                  },
+                  {
+                    "title": "Follow up and report",
+                    "detail": "Visit those with reactions, note events, and recall people for later doses."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan session days so that people can attend without losing a day's food gathering or field work. Set out a one-way path: welcome and record search, screening, administration by the trained worker, then a shaded waiting area watched by a second person with a clock. Keep the cold box closed between withdrawals and open it as briefly as possible. At the end, count items used, discarded and returned so that the numbers match the register exactly, and put used sharps unopened into a rigid closed container for secure disposal away from homes and water."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_vaccination_principles_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f52_vaccination_principles_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Audit the register against the household list and calculate what fraction of each age group is up to date, using whole counts such as 34 of 50 so that small groups are not hidden behind percentages. Look for neighbourhoods with low coverage and ask why."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the cold box before it carries anything: fill it as planned, close it, and record the inside temperature through a hot day. It passes only if the whole period stays in range with margin."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A missed dose is usually continued, not restarted, but follow a trusted schedule.",
+                  "A severe reaction means stopping further use until a skilled review.",
+                  "Disease in vaccinated people should be recorded; it may reflect imperfect protection, damaged stock or a different illness."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "After every session, have one person compare cards with register entries and find any missing batch numbers or due dates. Review temperature readings for gaps and treat a gap as unknown exposure, to be judged by the health lead using whatever official guidance survives. Ask attendees whether they understood what they received and why. If understanding is poor, change the explanation, perhaps using pictures, local language and speakers whom people trust. Respectfully record refusals and reasons, keep the door open, and never attach food or rights to acceptance."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_vaccination_principles_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f52_vaccination_principles_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A ready register and informed community make later production under [[Vaccine Manufacturing Principles]] and testing under [[Clinical Trials]] far more useful. The work supports [[Maternal and Child Health]], guides outbreak action in [[Epidemics]], and gives early practical experience of consent central to [[Genetic Ethics]] and other medical decisions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reliable cooling trials and careful stock control also serve other perishable medicines, as discussed in [[Storage of Medicines]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f52_health_records_understand",
+    "floorId": "floor_52",
+    "subjectId": "f52_health_records",
+    "shelf": "Understand",
+    "title": "How health records work",
+    "description": "Writing down health events consistently and privately so that individuals and the community can learn from them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f52_health_records_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f52_health_records_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Memory fades and favours the dramatic. A written record preserves what happened, when and to whom, so that a carer can see change in one person and the community can see patterns across many. A record is useful only if it can be found, read and trusted."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Two kinds serve different purposes. A personal record follows one person over life. A register lists events of one kind, such as births, deaths, illness visits or vaccines, in date order. Each person is given a unique number that links the two without relying on names, which repeat."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Records separate observation from interpretation. Write that a child had three loose stools since morning and drank little, then separately write what you think it means. Never rub out an entry. Draw one line through an error, write the correction, and add initials and date. This continues the habits of [[Experiment Records]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Consistency is worth more than precision that varies. If everyone records age in completed years, weight on a zeroed balance and illness with the same definitions, small changes become visible. Note the method whenever it changes, so later readers do not mistake a new habit of measurement for a change in health."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_health_records_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f52_health_records_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Use strong paper with low acidity if available, permanent ink tested against water, and bound books so that pages are not lost. Loose cards are handy for family-held copies. Poor ink fades or runs; test a scrap by leaving half in sun and wetting a corner."
+              },
+              {
+                "kind": "table",
+                "columns": ["Record", "Minimum items"],
+                "rows": [
+                  [
+                    "Personal sheet",
+                    "Number, name, birth date, known allergies, long-term conditions, visits"
+                  ],
+                  ["Birth register", "Date, parent numbers, outcome, weight if measured, helper"],
+                  ["Death register", "Date, age, person number, apparent cause, how certain"],
+                  ["Visit register", "Date, number, age group, complaint, action, outcome"],
+                  ["Stock book", "Item, received, used, balance, expiry"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measurements need units, and dates need one agreed form such as day, month name and year. Standard words for common complaints make counting possible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep one visible date index at the front of each book and number pages in ink before use, so a missing page is noticed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_health_records_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f52_health_records_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Collecting too much is the usual failure: long forms are abandoned. Each item should answer a question someone will actually ask. Blank spaces are ambiguous, so write none or unknown. A cause of death judged without examination or testing is a guess and must be marked uncertain."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Health information can harm if exposed, causing shame, exclusion or loss of work. Share only what is needed, with consent where possible, and state clearly the narrow public safety situations in which disclosure may occur. Paper burns, rots and is eaten by insects, so important registers need copies."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not use health records to punish, to deny food or to decide a person's worth. People will stop reporting, and the whole community loses its warning system."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f52_health_records_build",
+    "floorId": "floor_52",
+    "subjectId": "f52_health_records",
+    "shelf": "Build",
+    "title": "Building a health record system from scratch",
+    "description": "Writing down health events consistently and privately so that individuals and the community can learn from them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f52_health_records_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f52_health_records_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need paper from [[Papermaking]], ink from [[Ink and Pens]] and binding from [[Bookbinding]] (all floor 26), archive methods from [[Libraries and Archives]] (floor 26), counting and tables from [[Arithmetic]] (floor 27), agreed units from [[Measurement]] (floor 28), balances from [[Weights and Balances]] (floor 28), a calendar from [[Seasons and Calendar]] (floor 9), and a lockable dry chest built using [[Sawing and Joinery]] (floor 8). Choose two literate record keepers and a person who represents patients' concerns."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count households and estimate how many visits happen each week before binding books, and prepare a year's paper with a margin for loss. Choose a dry, raised, ventilated room for storage, away from kitchens and forges. Hang a small bag of dry charcoal or lime outside the paper compartments to reduce damp, keeping lime from touching pages. Inspect monthly for insects and mice."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_health_records_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f52_health_records_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "List the questions",
+                    "detail": "Write the decisions records must support, such as who is due for a check, whether diarrhoea is rising, and what supplies run short. Keep only fields that serve these."
+                  },
+                  {
+                    "title": "Design one page per form",
+                    "detail": "Rule columns, add units in headings and leave wide space for notes. Try it on ten invented cases before copying many sheets."
+                  },
+                  {
+                    "title": "Write a word list",
+                    "detail": "Define each common complaint in plain terms, for example fever, cough and diarrhoea, so different carers record alike."
+                  },
+                  {
+                    "title": "Assign numbers",
+                    "detail": "Issue each resident a number never reused. Keep the list linking numbers and names in a separate locked place, with a second sealed copy elsewhere."
+                  },
+                  {
+                    "title": "Record at the time",
+                    "detail": "Enter facts during or immediately after the visit. Sign each entry. Add late notes with both the event date and the writing date."
+                  },
+                  {
+                    "title": "Protect access",
+                    "detail": "Allow only the patient, carers involved and named keepers to read personal sheets. Store them closed, off the floor and away from fire."
+                  },
+                  {
+                    "title": "Summarise weekly",
+                    "detail": "Tally complaints by age group and district on a sheet without names. Mark totals against past weeks and tell the health lead of any trigger."
+                  },
+                  {
+                    "title": "Review monthly",
+                    "detail": "Count births, deaths, visits and stock use. Discuss one improvement."
+                  },
+                  {
+                    "title": "Copy and archive",
+                    "detail": "Once a season, have a second keeper copy key registers and check them line against line."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Train every recorder with the same short exercise: three acted visits, each written independently, then compared aloud. Agree how to show uncertainty, for instance a question mark with a reason, and how to record events reported by someone else, naming the reporter. When a person moves away, mark the date on the sheet and send a brief summary with them in a sealed cover if they agree. When a person dies, close the sheet and keep it with the closed files so that the number is never given out again."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_health_records_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f52_health_records_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Pick ten random visits and see whether a personal sheet, register line and stock use agree. Ask two keepers to record the same acted visit separately and compare; differences show unclear words or poor form design. Time how long it takes to find one person's history, which should be minutes."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Many blanks mean the form is too long or training is thin.",
+                  "Duplicate people mean the numbering search was skipped.",
+                  "Sudden changes in counts may reflect a new recorder and not new illness.",
+                  "Damp pages should be dried flat in shade and copied if fading."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "When reporting rates, give the number of people at risk as well as the count. Five illnesses among 20 residents mean far more than five among 500. Mark small counts as unreliable for firm conclusions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Once a season, trace a sample in both directions: from the register to the personal sheet and from the sheet back to the register. Count mismatches and record the proportion, then fix the habit that caused them. Verify that the second copy is stored in a separate building and can be read. Practise recovering from loss by pretending one book has burned and rebuilding its key facts from family cards and summaries. Ask a patient representative to test the privacy rules by checking who has had access to the locked chest and why. Finally, confirm that at least one weekly summary led to a real decision; if none ever does, shorten the forms or change the questions."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_health_records_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f52_health_records_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable records drive detection in [[Epidemics]], follow-up in [[Maternal and Child Health]], continuity in [[Nursing Care]] and safe tracking in [[Dosage and Safety]]. Over years they become evidence for [[Statistics]], [[Clinical Trials]] and fair planning of [[Public Works Administration]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good registers also help the settlement plan schools, stores and water works around the real number and age of its people."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The habit of dating, signing and correcting entries openly will serve every later workshop, school, court and laboratory that needs to trust what was written by someone who is no longer present to explain it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f52_maternal_and_child_health_understand",
+    "floorId": "floor_52",
+    "subjectId": "f52_maternal_and_child_health",
+    "shelf": "Understand",
+    "title": "How maternal and child health works",
+    "description": "Supporting pregnancy, birth, infancy and childhood, and knowing when skilled help is urgent.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f52_maternal_and_child_health_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f52_maternal_and_child_health_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Many serious harms of pregnancy and early childhood can be reduced by nutrition, clean water, hygiene, rest, planned birth help, breastfeeding, protection from infection and quick action on danger signs. Some emergencies, however, can only be treated with surgery, blood and medicines, and may arise without warning in an apparently healthy pregnancy."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pregnancy commonly lasts about 40 weeks counted from the first day of the last monthly bleeding, with birth often between 37 and 42 weeks. Regular contacts let a carer notice change. Spacing pregnancies, ideally by about two years or more after a birth, gives the body time to recover; families need honest information and free choice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Newborns lose heat quickly and have weak defences. Warmth through skin contact, early breastfeeding within the first hour when possible, and clean cord care are central. These extend [[Childbirth and Infant Care]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The health of the child begins before birth and depends on the whole household. A mother who has enough food, rest, safety and company is better able to carry a pregnancy and to care for an infant. Partners and relatives should know the danger signs too, because they are often the ones who must act."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_maternal_and_child_health_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f52_maternal_and_child_health_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Useful equipment includes a clean birth pack, soap, dry cloths, a sterile cord cutter and ties, a balance for weighing, a soft marked cord for measuring, a timer and records."
+              },
+              {
+                "kind": "table",
+                "columns": ["Who", "Urgent danger signs"],
+                "rows": [
+                  [
+                    "Pregnant person",
+                    "Vaginal bleeding, severe headache or blurred vision, fits, swelling of face and hands, fever, severe belly pain, waters breaking early, baby moving much less"
+                  ],
+                  [
+                    "During and after birth",
+                    "Heavy or continuing bleeding, labour longer than about 12 hours, baby presenting other than head first, afterbirth not delivered, foul discharge, fever"
+                  ],
+                  [
+                    "Newborn",
+                    "Not breathing well, very cold or hot, unable to feed, fits, limp, spreading redness at cord, yellow soles"
+                  ],
+                  [
+                    "Child",
+                    "Unable to drink, repeated vomiting, fits, very drowsy, fast or laboured breathing, signs of severe dryness"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Growth is judged over time. Weight that stalls or falls across two monthly checks deserves attention even if the child looks active."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Weighing equipment must be checked against known masses, and the same clothing allowance used each time, or growth records will mislead."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_maternal_and_child_health_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f52_maternal_and_child_health_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Waiting to see if heavy bleeding stops, pushing on the abdomen to hurry birth, and pulling hard on the cord are dangerous. Putting ash, dung or oil on the cord invites tetanus and other infection. Giving young babies water or thin foods before about six months can displace milk and carry germs; continue breastfeeding while adding suitable foods after that. Where breastfeeding is not possible, skilled advice on a safe alternative is needed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Honey should not be given to infants under one year because it can carry spores causing botulism. Low mood or frightening thoughts after birth are common enough to ask about directly and need support; any risk of harm requires constant company and urgent help."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Heavy bleeding, fits and obstructed labour can kill within hours. Plan transport and skilled contacts before labour, because first aid alone may not be enough."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f52_maternal_and_child_health_build",
+    "floorId": "floor_52",
+    "subjectId": "f52_maternal_and_child_health",
+    "shelf": "Build",
+    "title": "Building a mother and child health service from scratch",
+    "description": "Supporting pregnancy, birth, infancy and childhood, and knowing when skilled help is urgent.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f52_maternal_and_child_health_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f52_maternal_and_child_health_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need trained birth attendants building on [[Childbirth and Infant Care]] (floor 10), sterile packs from [[Sterilisation]] (floor 51), balances from [[Weights and Balances]] (floor 28), varied food planned with [[Balanced Diets]] (floor 22), rehydration from [[Oral Rehydration]] (floor 10), cloth and nets from floor 21, a warm clean room using [[Stoves and Chimneys]] (floor 19), a cart or stretcher from [[Carts]] (floor 24), and confidential [[Health Records]] from this floor."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree on consent and privacy. The pregnant person decides who is present and who is told, and carers should speak with her alone at least once to ask about violence or pressure. Prepare picture cards of danger signs for homes. Arrange a duty list so an attendant can be summoned at night, with a lamp, covered transport and two bearers or an animal cart ready."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set aside a small emergency reserve of food, fuel and cloth for birthing families, kept with the shared stores and replaced after each use. Write down which neighbouring settlements have more skilled helpers, how long the journey takes in dry and wet seasons, and what must be carried."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_maternal_and_child_health_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f52_maternal_and_child_health_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Appoint and train carers",
+                    "detail": "Choose at least two attendants so one is always available. They should learn from the most experienced person, practise with dolls and cloth models, and know the limits of their skill."
+                  },
+                  {
+                    "title": "Hold early contact",
+                    "detail": "Record last bleeding date, past pregnancies and illnesses. Estimate the due date by adding about 40 weeks and state that it is approximate."
+                  },
+                  {
+                    "title": "Schedule checks",
+                    "detail": "Aim for contacts about monthly in early and middle pregnancy and every one to two weeks near the end, with extra visits for concerns. Ask about danger signs, diet, mood and safety at home."
+                  },
+                  {
+                    "title": "Support daily health",
+                    "detail": "Arrange extra food, iron-rich foods, lighter work late in pregnancy, nets and clean water. Advise against alcohol and smoke, and refer questions about medicines to skilled people."
+                  },
+                  {
+                    "title": "Write a birth plan",
+                    "detail": "Name the attendant, place, helper, transport, route, who minds children and where skilled care may be found. Review it near week 32."
+                  },
+                  {
+                    "title": "Prepare the room and pack",
+                    "detail": "Gather two sets of clean dry cloths, sterile cord items, soap, covered water and a lamp. Wash hands before every examination and avoid unnecessary internal examinations."
+                  },
+                  {
+                    "title": "Watch after birth",
+                    "detail": "Check bleeding, firmness of the womb, temperature and the newborn's breathing, warmth and feeding every 15 minutes for the first two hours, then often through the first day."
+                  },
+                  {
+                    "title": "Visit in the first weeks",
+                    "detail": "See mother and baby on about days 1, 3, 7 and 42, more often for small or early babies."
+                  },
+                  {
+                    "title": "Follow growth",
+                    "detail": "Weigh monthly in the first year and every few months afterwards on the same balance, zeroed each time, and plot the points. Discuss feeding, play and vaccines."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "When any danger sign appears, send for skilled help and begin the transfer at once; do not wait for morning or for a gathering of relatives. Keep the person warm, lying on her side if drowsy or fitting, and send her record sheet and a companion with her. For a newborn, keep skin contact and warmth during travel. If no higher care exists, the most experienced carer stays continuously, records observations with times, and explains honestly to the family what can and cannot be done."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_maternal_and_child_health_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f52_maternal_and_child_health_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Review every death or near miss privately without blame: when the warning appeared, when help was sought, how long travel took and what was missing. Practise the emergency transfer with a volunteer on a stretcher and time it."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Missed visits may reflect distance or fear; visit homes and offer privacy.",
+                  "Poor weight gain calls for a check on feeding frequency, illness, clean water and household food.",
+                  "Cord infections point to dirty tools, hands or applications.",
+                  "Empty birth packs mean restocking must be tied to a named person."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count how many births had a trained attendant and a written plan, and how many mothers received follow-up visits. These show whether the service reaches people before outcomes can."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect the birth packs weekly and rehearse the first two hours after birth with a timer so that the checks are not forgotten amid celebration or fatigue. Compare weight charts with illness records to find children who need extra visits. Ask mothers whether they felt listened to and whether any advice was impossible to follow, then change the advice or arrange help. Review yearly the numbers of pregnancies, births, deaths of mothers and infants, and early referrals. In a small village these numbers swing widely by chance, so study each case closely and do not draw conclusions from one year's rate alone."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_maternal_and_child_health_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f52_maternal_and_child_health_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Healthy mothers and children raise survival and learning for the whole community. This work connects to [[Nursing Care]], [[Community Nutrition]] and [[Child Development]], supplies records for [[Vaccination Principles]], and prepares the ground for safer [[Surgery]] when emergencies demand it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It also builds the trust that families need before they will bring early worries to a carer."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

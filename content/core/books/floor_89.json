@@ -1,0 +1,1521 @@
+[
+  {
+    "id": "f89_fermentation_technology_understand",
+    "floorId": "floor_89",
+    "subjectId": "f89_fermentation_technology",
+    "shelf": "Understand",
+    "title": "How fermentation technology works",
+    "description": "Scaling up safe microbial transformations under controlled and recorded conditions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f89_fermentation_technology_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f89_fermentation_technology_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Fermentation technology uses selected microbes to turn a cheap feed into something useful, such as bread rise, vinegar, cultured milk or fuel alcohol. The microbes need food, water, suitable temperature, suitable acidity and either oxygen or its absence. By setting these conditions you favour the organism you want and discourage others. This extends the household methods in [[Salting and Fermenting]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Growth in a closed batch follows a pattern. There is a quiet adjustment period, then rapid multiplication, then a plateau as food runs short or products accumulate, and finally decline. Many useful products form mainly in particular phases, so timing the harvest matters."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A batch process fills a vessel once and empties it at the end. A fed process adds food gradually to avoid overload. A continuous process adds and removes liquid steadily, but contamination then has a long time to take hold, so beginners should stay with batches."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Oxygen shapes the outcome. Yeast with plenty of air mostly makes more yeast, while without air it makes alcohol and gas. Vinegar bacteria need air to turn alcohol into acid. Stirring and aeration are therefore choices about which product you will get."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_fermentation_technology_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f89_fermentation_technology_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Only use organisms with a long record of safe food use: baking or brewing yeast, the lactic acid bacteria of yoghurt and fermented vegetables, and vinegar bacteria. Obtain them from a trusted starter, a commercial packet or an established household culture with a good record. Do not gather unknown colonies from the environment for scale-up."
+              },
+              {
+                "kind": "table",
+                "columns": ["Healthy sign", "Warning sign"],
+                "rows": [
+                  [
+                    "Clean sour, bready or winey smell",
+                    "Putrid, rotten or solvent-like smell beyond the normal"
+                  ],
+                  ["Steady gas in yeast batches", "No activity after the usual time"],
+                  ["Acidity rising as expected", "Acidity stalls near neutral"],
+                  [
+                    "Uniform cloudiness or set curd",
+                    "Fuzzy mould, pink or black patches, slime where none belongs"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Vessels should be glass, food-grade stainless steel or sound glazed ceramic free of toxic glaze. Acidic liquids dissolve some metals, so avoid copper, galvanised steel and unknown salvaged containers that once held chemicals."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_fermentation_technology_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f89_fermentation_technology_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Contamination is the usual failure. It comes from dirty seals, valves and drain taps, from slow cooling and from tasting spoons. Size matters too: a large vessel cools slowly and holds heat from microbial activity, so a method that worked in a jar may overheat in a barrel."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A pleasant smell does not prove safety. Some harmful organisms and toxins give no sign. Acidity measurement, correct salt, correct temperature and reliable starters give assurance, as described in [[Food and Water Microbiology]]. When in doubt, discard the batch."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Fermentation releases carbon dioxide, which collects in vats, pits and cellars and can cause collapse without warning. Never lean into or enter a vessel or low space; ventilate and keep rescuers out unless they can work safely. Sealed containers can burst, so always fit a pressure release."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Home distillation of fermented liquids carries fire and poisoning risks and is regulated; drinking improvised distillates can blind or kill. It is outside this section."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Changing raw materials also changes results, because sugar content and natural microbe loads vary with season and storage. Note the source of every lot."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f89_fermentation_technology_build",
+    "floorId": "floor_89",
+    "subjectId": "f89_fermentation_technology",
+    "shelf": "Build",
+    "title": "Building a controlled fermenter from scratch",
+    "description": "Scaling up safe microbial transformations under controlled and recorded conditions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f89_fermentation_technology_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f89_fermentation_technology_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Build a 20 litre fermenter for cultured vegetables brine, vinegar or yeast for baking, and prove it with yoghurt-sized trials of one or two litres first. The aim is repeatability: the same inputs should give the same product on the same day of the cycle."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Food-safe vessel with wide opening and lid, from [[Pottery and Kilns]], floor 18 or [[Glassmaking]], floor 45",
+                  "Water lock made of tubing and a small water cup, using [[Pressure and Flow]], floor 41",
+                  "Calibrated temperature probe from [[Sensors]], floor 85",
+                  "Acid test papers or a calibrated meter, from [[Acids and Bases]], floor 47",
+                  "Clean treated water, from [[Water Disinfection]], floor 4",
+                  "Trusted starter culture and a bound logbook, following [[Experiment Records]], floor 32"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a work area away from toilets, animals, compost and chemical stores. It needs washable surfaces, shade and a fairly steady temperature."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before the first trial, practise measuring. Fill the vessel with a known number of litres and mark the side, check the thermometer in ice water, and weigh a known volume of water to confirm the balance. Decide who monitors the batch each day, including rest days. Write the discard rules where everyone can see them, so that nobody is tempted to rescue a doubtful batch because the ingredients were costly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_fermentation_technology_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f89_fermentation_technology_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Write the recipe",
+                    "detail": "State weights, volumes, temperature, expected acidity, expected duration and discard rules before starting. For fermented vegetables use salt at about 2 to 3 percent of the combined weight, following a tested food recipe. Weigh salt; do not estimate by spoon."
+                  },
+                  {
+                    "title": "Clean and sanitise",
+                    "detail": "Scrub vessel, lid, tubing and tools with hot soapy water, rinse well, then treat with boiling water where the material tolerates it. Warm glass first so it does not crack. Air dry on a clean rack without wiping with a used cloth."
+                  },
+                  {
+                    "title": "Prepare the feed",
+                    "detail": "Use sound raw material, trim damaged parts and measure it. For liquid feeds that tolerate heat, bring them to a boil and cool covered to the target temperature within a couple of hours, as slow cooling invites contaminants."
+                  },
+                  {
+                    "title": "Add the starter",
+                    "detail": "Add the maker's stated amount or, for an established culture, a consistent small fraction such as a few percent from a recent good batch. Record its source and age. Mix with a clean tool."
+                  },
+                  {
+                    "title": "Seal and protect",
+                    "detail": "Fill no more than about three quarters to leave room for foam. Fit the water lock for oxygen-free ferments. Vinegar needs air, so cover its wide vessel with a clean tight-woven cloth that excludes insects. Keep solid vegetables below the brine."
+                  },
+                  {
+                    "title": "Hold the temperature",
+                    "detail": "Wrap the vessel or place it in a water jacket. Typical food ferments favour roughly 18 to 22 degrees C for vegetables and 25 to 30 degrees C for baking yeast and vinegar, while yoghurt cultures work near 40 to 45 degrees C. Follow the starter's own range if known."
+                  },
+                  {
+                    "title": "Monitor daily",
+                    "detail": "Log temperature, smell, gas, appearance and acidity at the same time each day, sampling with a sanitised ladle that never returns to the vat. For preserved vegetables, acidity should fall below about pH 4.6 within a few days; if it does not, discard the batch."
+                  },
+                  {
+                    "title": "Harvest and store",
+                    "detail": "Transfer into clean containers when the target is reached. Chill or keep cool to slow further activity. Label with date, batch number and recipe version, and release pressure from containers as needed."
+                  },
+                  {
+                    "title": "Clean down",
+                    "detail": "Wash immediately before residue dries. Dismantle taps and seals, inspect for scratches and store dry."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Move from small to large in stages. Only enlarge a recipe after three small batches agree, and increase by no more than about five times at each stage while watching temperature at the centre of the vessel."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_fermentation_technology_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f89_fermentation_technology_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run three batches with an unchanged recipe. Compare duration, final acidity and yield. Close agreement shows control; wide differences point to temperature swings, inconsistent starter or poor cleaning."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Action"],
+                "rows": [
+                  [
+                    "Slow start",
+                    "Check temperature, starter freshness and excess salt or sanitiser residue"
+                  ],
+                  ["Mould growth", "Discard; improve submergence, lid and cleaning"],
+                  ["Too sour", "Harvest earlier or hold cooler"],
+                  ["Foaming over", "Reduce fill and temperature; keep vent clear"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a small retained sample of each batch, chilled and labelled, until the batch is used up. If anyone becomes ill, stop distribution, keep the sample and seek skilled medical advice. Never taste a suspect batch to test it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plot acidity and temperature against day number for each batch on the same graph. A healthy run has a recognisable shape, and a departure from it appears before smell or look change. Mark on the graph any event such as a cold night, a new starter or a different harvest lot."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If two batches in a row fail, stop production. Replace the starter, inspect every seal and tap, replace scratched plastic parts, and run a small trial with fresh ingredients. Resume only after that trial meets every written target."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_fermentation_technology_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f89_fermentation_technology_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A controlled fermenter supports reliable bread, preserved food, vinegar for cleaning and conservation, and yeast supply for a whole settlement. Spent solids can feed [[Composting]] or livestock where suitable, closing a loop of nutrients."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The habits of defined recipes, monitored conditions and retained samples are the foundation for work with [[Enzymes]], [[Cell Culture Principles]] and [[Medical Biotechnology]]. Automatic temperature holding can come from [[Feedback and Control]] once the manual process is understood."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach a second operator from the written recipe and let them run a batch alone. Any step they have to ask about belongs in the document. Keep a master copy of recipes and starter history safe, since a well documented culture line is a community asset that is hard to rebuild."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f89_enzymes_understand",
+    "floorId": "floor_89",
+    "subjectId": "f89_enzymes",
+    "shelf": "Understand",
+    "title": "How enzymes work",
+    "description": "Using biological catalysts to speed chosen reactions under gentle conditions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f89_enzymes_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f89_enzymes_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An enzyme is a catalyst, usually a protein, that speeds a particular reaction without being used up. Its folded shape forms a pocket called the active site, which holds certain molecules, the substrates, in a position that makes reaction easier. It lowers the energy barrier but does not change the final balance of the reaction."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each enzyme has conditions where it works best. Warming raises the rate until heat begins to unfold the protein, after which activity falls, often permanently. Acidity changes the charges on the protein, so an enzyme from the stomach likes strong acid while many plant and gut enzymes prefer near neutral."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rate rises with substrate concentration until every active site is busy. Adding more enzyme then raises the rate further. Inhibitors, including some metals and strong chemicals, reduce activity. These ideas connect [[Gene Expression]], which makes enzymes, with [[Digestion]], where they break down food."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Names often end in ase and indicate the substrate: amylase acts on starch, lipase on fats."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_enzymes_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f89_enzymes_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Enzyme group", "Natural source", "Visible effect"],
+                "rows": [
+                  [
+                    "Amylases",
+                    "Sprouted barley or other grain",
+                    "Thick starch paste turns thin and sweeter"
+                  ],
+                  [
+                    "Proteases",
+                    "Fresh pineapple or papaya",
+                    "Softens meat; prevents gelatin setting"
+                  ],
+                  [
+                    "Milk-clotting enzymes",
+                    "Calf rennet, some plants and cultures",
+                    "Warm milk forms a clean curd"
+                  ],
+                  [
+                    "Pectinases",
+                    "Ripening fruit and some fungi",
+                    "Cloudy juice clears and yields more"
+                  ],
+                  ["Catalase", "Fresh potato or liver", "Dilute hydrogen peroxide fizzes"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sprouted grain, called malt, is the most practical early enzyme source. Grain is soaked, sprouted until the shoot is about the length of the kernel or somewhat less, and dried gently at a low temperature so the enzymes survive. High heat darkens it and destroys much of the activity."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Presence of an enzyme is recognised by what it does. A control sample, identical but with the source boiled first, shows that the change is due to living-derived catalysts and not simply to time or heat."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_enzymes_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f89_enzymes_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The commonest error is overheating. A mash held a few tens of degrees too hot loses its enzymes within minutes. The next is changing several conditions at once, which leaves you unable to say what caused a result. Crude extracts also contain many substances and vary from harvest to harvest."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Warm, wet, sugary mixtures are ideal for microbes. An enzyme step that lasts many hours between about 20 and 50 degrees C can spoil food, so keep times short or follow with boiling. Practise the rules of [[Safe Food Handling]]."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Concentrated enzyme powders can cause allergy and asthma when inhaled and irritate skin and eyes. Handle them damp where possible, avoid raising dust, wash well and never inject or swallow an industrial preparation as medicine."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Purifying enzymes to a high standard needs refined separation and testing. Until those exist, use crude preparations only where variation is acceptable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Surface area matters as well. A solid substrate such as hide or fibre reacts only where the enzyme can reach, so stirring, chopping and time all affect the outcome. Compare results only between samples prepared in the same way."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f89_enzymes_build",
+    "floorId": "floor_89",
+    "subjectId": "f89_enzymes",
+    "shelf": "Build",
+    "title": "Building a malt enzyme preparation from scratch",
+    "description": "Using biological catalysts to speed chosen reactions under gentle conditions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f89_enzymes_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f89_enzymes_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You will sprout barley, dry it, grind it and measure how well it turns starch into sugars. The same careful comparison method will serve for any enzyme source you later investigate."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Sound untreated barley of known origin, from [[Seed Saving]], floor 12; never use seed dressed with pesticide",
+                  "Clean water prepared by [[Water Filtering]] and disinfection, floor 4",
+                  "Trays, cloth and a drying rack, from [[Basketry]], floor 7",
+                  "Thermometer from [[Measurement]], floor 28 and a hand mill from [[Threshing and Milling]], floor 16",
+                  "Iodine solution if available from salvage or chemical stores, handled as in [[Chemical Safety]], floor 46",
+                  "Starch from grain or potato, small jars and a water bath"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Mouldy grain can carry toxins and spores that harm lungs. Reject any musty or discoloured batch and do not feed it to people or animals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a water bath from a large insulated pot, which holds temperature far better than a small jar standing in air. Practise holding 65 degrees C within 2 degrees for half an hour before using any malt. Label the jars active and control in advance, and set aside separate spoons for each so that live enzyme cannot be carried into the boiled sample."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Iodine stains and is harmful if swallowed in quantity. Keep it in a dark labelled bottle away from children and food preparation areas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_enzymes_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f89_enzymes_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Test germination",
+                    "detail": "Count 100 grains onto a damp cloth and keep them warm for three or four days. At least 90 should sprout. A lower count gives weak malt and rotting grain."
+                  },
+                  {
+                    "title": "Steep",
+                    "detail": "Wash 1 kg of barley, removing floating husks and dead grain. Soak about 8 hours, drain and rest in air about 8 hours, and repeat once. Grain should be plump and bend without breaking."
+                  },
+                  {
+                    "title": "Sprout",
+                    "detail": "Spread in a layer a few centimetres deep, cover loosely and keep around 15 to 20 degrees C. Turn two or three times daily so heat escapes and roots do not mat. Sprinkle only if drying. Expect four to six days."
+                  },
+                  {
+                    "title": "Stop growth by drying",
+                    "detail": "When the inner shoot reaches roughly three quarters of kernel length, dry in moving warm air below about 50 degrees C until brittle, usually over a day or more. Keep away from smoke and open flame."
+                  },
+                  {
+                    "title": "Clean and store",
+                    "detail": "Rub off rootlets, sieve and store airtight, dry and labelled with date and batch."
+                  },
+                  {
+                    "title": "Make starch paste",
+                    "detail": "Boil 10 g starch in 200 ml water, stirring until clear and thick. Cool to about 65 degrees C measured with the thermometer."
+                  },
+                  {
+                    "title": "Run test and control",
+                    "detail": "Divide into two jars. Add 5 g freshly ground malt to one. Add 5 g ground malt that was boiled in a little water to the other. Hold both near 65 degrees C and stir at intervals."
+                  },
+                  {
+                    "title": "Follow the reaction",
+                    "detail": "Every ten minutes remove a drop to a white plate and add a drop of dilute iodine. Blue-black shows starch; reddish brown shows partial breakdown; pale yellow-brown shows starch is largely gone. Never taste samples containing iodine."
+                  },
+                  {
+                    "title": "Explore conditions",
+                    "detail": "Repeat at 40, 55, 65 and 80 degrees C, changing only temperature. Record the time to reach the pale endpoint and graph the results using [[Statistics]]."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_enzymes_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f89_enzymes_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The active jar should thin noticeably and lose the blue colour, while the boiled control stays thick and blue. Duplicate runs should reach the endpoint at similar times."
+              },
+              {
+                "kind": "table",
+                "columns": ["Result", "Likely reason"],
+                "rows": [
+                  [
+                    "No change in either jar",
+                    "Malt overheated in drying or paste too hot when added"
+                  ],
+                  ["Control also changes", "Control not boiled thoroughly or tools contaminated"],
+                  ["Sour smell", "Held too long or too cool; microbes growing"],
+                  ["Large variation", "Uneven grinding, poor temperature hold or mixed batches"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Express batch strength as the time needed to clear a standard paste with a standard weight of malt. This simple unit of your own lets you compare batches and adjust recipes. State clearly that it is a local comparison and not an exact scientific activity unit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make a colour reference by photographing or painting the drop colours from one careful run, so that different observers agree on the endpoint. Have two people judge independently without knowing which time each drop came from. Where they disagree, record both judgements and shorten the sampling interval."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test stored malt each month against a fresh batch. A longer clearing time shows loss of activity, often from damp or warmth in storage. Use older stock first and increase the quantity only according to measured results."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally try a practical check: mash a measured amount of porridge grain with and without malt and compare thickness and sweetness of boiled food portions that never touched iodine."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_enzymes_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f89_enzymes_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable malt enables syrups, better use of grain in baking and a prepared feed for [[Fermentation Technology]]. Milk-clotting preparations extend [[Dairy]] work into consistent cheese."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The habit of using controls, fixed quantities and one changed variable is the core of testing any catalyst. It prepares you for diagnostic reactions in [[Medical Biotechnology]], where an enzyme often produces the visible signal that reports a result."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record your working recipe as weight of malt per weight of starch, water volume, temperature and time. This turns a discovery into a standard method another person can follow, and gives a baseline for judging any new enzyme source."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f89_cell_culture_principles_understand",
+    "floorId": "floor_89",
+    "subjectId": "f89_cell_culture_principles",
+    "shelf": "Understand",
+    "title": "How cell culture works",
+    "description": "Understanding how cells are kept alive outside the organism and why it demands strict cleanliness.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f89_cell_culture_principles_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f89_cell_culture_principles_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cell culture keeps living cells growing outside their source in a controlled liquid or gel. The cells need water, salts, sugar, building blocks, gas exchange, suitable acidity, steady temperature and, for many animal cells, signalling substances that tell them to divide. [[Cells]] describes the structures that depend on these conditions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Microbes grow far faster than plant or animal cells and eat the same food. A single contaminant introduced into a rich medium can take over within a day. Aseptic technique, which keeps unwanted organisms out, is therefore the heart of the craft and rests on [[Sterilisation]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plant tissue is often the most approachable. Small pieces of actively growing tissue can form shoots and roots on a gel, giving many genetically similar plants. Animal and human cells are much more demanding and may carry hidden infections, so they belong only in trained and equipped laboratories."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cells also respond to crowding and age. As food is used and wastes build up, growth slows and tissue darkens, so cultures must be moved to fresh medium at intervals."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_cell_culture_principles_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f89_cell_culture_principles_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Component", "Purpose", "Quality sign"],
+                "rows": [
+                  ["Gelling agent such as agar", "Solid support", "Sets clear and firm"],
+                  [
+                    "Sugar",
+                    "Energy for tissue without full photosynthesis",
+                    "Dry, clean, free of clumps from damp"
+                  ],
+                  ["Mineral salts", "Plant nutrients", "Labelled, known composition"],
+                  [
+                    "Clean vessels with lids",
+                    "Barrier against microbes",
+                    "No chips; lid seats well"
+                  ],
+                  [
+                    "Growth regulators",
+                    "Direct shoots or roots",
+                    "Known source; may be unavailable"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Healthy plant cultures are green or creamy, firm and slowly enlarging in a clear gel. Contamination appears as fuzzy threads, shiny or cloudy spots, coloured patches or haze spreading from the tissue. Browning around a cut piece means damaged tissue is releasing compounds into the gel."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A clean work space may be as simple as a still box with armholes, which reduces falling dust. A filtered-air cabinet is much better. Neither protects the worker from dangerous organisms unless designed and tested for that purpose."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_cell_culture_principles_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f89_cell_culture_principles_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Beginners reach over open vessels, talk while working, leave lids off and use tools that touched an outer surface. Cultures taken from soil-grown plants carry microbes on and sometimes inside their tissue, so some losses are normal. Keep records of the loss rate."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Copies made from one parent share its weaknesses, so a large clonal planting can fail together to one disease. Maintain varied seed stock as taught in [[Plant Breeding]] and [[Biodiversity]]. Repeated culture can also introduce genetic changes, so compare plants with the parent."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never culture material from sick people or animals, sewage or unknown colonies. Doing so can multiply dangerous organisms. If an unexpected growth appears, do not open the vessel; destroy it sealed by validated pressure sterilisation."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Pressure sterilisers can burst or scald. Follow [[Boiler Safety]] principles, keep the relief valve working and open only after pressure has fully fallen."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Success with one species does not guarantee success with another. Woody plants and many cereals are far harder than soft herbs."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f89_cell_culture_principles_build",
+    "floorId": "floor_89",
+    "subjectId": "f89_cell_culture_principles",
+    "shelf": "Build",
+    "title": "Building a simple plant propagation culture from scratch",
+    "description": "Understanding how cells are kept alive outside the organism and why it demands strict cleanliness.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f89_cell_culture_principles_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f89_cell_culture_principles_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "This project propagates a vigorous, harmless garden plant such as mint or African violet type ornamentals from small pieces, to learn clean technique. Treat the first rounds as practice, expecting some jars to be lost. Do not attempt animal or microbial culture."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Heat-proof jars and loose-fitting lids, from [[Glassmaking]], floor 45",
+                  "Pressure cooker with sound gauge and relief valve for sterilising, from [[Sterilisation]], floor 51",
+                  "Agar, sugar and plant mineral mix, using [[Fertiliser Principles]], floor 56 for nutrient roles",
+                  "Fine forceps and blade kept in a heat-proof holder, from [[Medical Instruments]], floor 54",
+                  "A wipeable still-air box and freshly prepared disinfectant, from [[Laundry and Disinfection]], floor 23",
+                  "A bright shelf out of direct sun and a logbook"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Alcohol used for wiping is highly flammable and bleach releases toxic gas if mixed with acids or ammonia. Keep flames away from alcohol, label every bottle and ventilate."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rehearse the whole sequence with empty jars until each movement is smooth: wipe, arrange, open, place, close and label. Plan to handle no more than five or six jars in one sitting. Choose a still time of day, stop sweeping and close windows for half an hour beforehand so that dust settles."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose the parent plant carefully. It should be vigorous, free of spots, mosaic patterns and insects, and clearly identified."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_cell_culture_principles_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f89_cell_culture_principles_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare medium",
+                    "detail": "Per litre of clean water use about 20 to 30 g sugar, 6 to 8 g agar and a plant mineral mix at its stated strength. Warm and stir until dissolved. Check acidity is mildly acidic, around pH 5.5 to 6."
+                  },
+                  {
+                    "title": "Fill and sterilise",
+                    "detail": "Pour about 2 cm depth into each jar, rest lids loosely and process in the pressure vessel, commonly around 121 degrees C for 15 to 20 minutes for small jars. Allow pressure to fall naturally. Let jars set upright."
+                  },
+                  {
+                    "title": "Quarantine the medium",
+                    "detail": "Hold jars for three to five days. Discard any showing growth before adding tissue. This step proves sterilisation worked."
+                  },
+                  {
+                    "title": "Prepare the work space",
+                    "detail": "Tie back hair, wash hands to the elbows, wipe the box and jar exteriors, and let surfaces dry. Arrange items so your hand never passes over an open jar. Keep alcohol containers closed and flames absent."
+                  },
+                  {
+                    "title": "Collect tissue",
+                    "detail": "Take young shoot tips or stem pieces with a bud from a healthy parent kept dry for a few days. Wash gently in soapy water and rinse."
+                  },
+                  {
+                    "title": "Surface clean",
+                    "detail": "Soak in a dilute bleach solution of about 0.5 to 1 percent sodium hypochlorite with a drop of soap for around 10 minutes, then rinse three times in sterile water. Bleached white tissue means exposure was too harsh."
+                  },
+                  {
+                    "title": "Place pieces",
+                    "detail": "With cleaned tools, trim damaged ends and set one piece upright in each jar with the bud above the gel. Close at once. One piece per jar limits the spread of any contamination."
+                  },
+                  {
+                    "title": "Incubate and inspect",
+                    "detail": "Keep around 20 to 25 degrees C with 12 to 16 hours of gentle light. Inspect daily through the glass. Remove contaminated jars unopened for sterilisation."
+                  },
+                  {
+                    "title": "Harden off",
+                    "detail": "Once rooted, wash gel from roots, plant in clean light soil under a clear cover and admit more air over one to two weeks."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_cell_culture_principles_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f89_cell_culture_principles_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Success is a majority of jars remaining clean after two weeks and several producing new growth within a month or two. Record the number started, contaminated, dead and growing."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Remedy"],
+                "rows": [
+                  ["Growth in unused jars", "Sterilisation or lids faulty; check gauge and timing"],
+                  ["Growth from tissue only", "Improve parent cleanliness and surface cleaning"],
+                  ["Tissue turns white", "Shorten bleach contact or weaken it"],
+                  ["Liquid gel", "Check agar quantity and avoid overheating acidic mix"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Shoots may not root without growth regulators. That is a limit of the simple method and not necessarily a fault in your technique; ordinary cuttings may serve better for many plants."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Examine jars against both a dark and a light background with a hand lens from [[Lenses and Mirrors]]. Number every jar and keep its position, so you can see whether losses cluster on one shelf, one preparation day or one operator. Such patterns point to the cause far more quickly than guesswork."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After plants are moved to soil, count survivors at one, two and four weeks. Sudden wilting usually means the cover was removed too fast, while rot at the base suggests waterlogged soil or leftover gel. Keep new plants apart from the main crop until they have grown normally for several weeks."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_cell_culture_principles_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f89_cell_culture_principles_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Clean propagation can multiply disease-free planting stock for [[Seed Cultivation]] programmes and help conserve rare plants. Always inspect new plants before releasing them into fields."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The discipline learned here, including media controls, contamination records and safe disposal, underlies [[Biosafety]] and [[Vaccine Manufacturing Principles]]. Work with animal cells should wait for trained people, proper containment and oversight."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write the successful medium and timings as a species card. Keep ordinary seed or cutting stock of the same plant as insurance, since a power loss or a contaminated batch can destroy a whole culture shelf."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f89_biosafety_understand",
+    "floorId": "floor_89",
+    "subjectId": "f89_biosafety",
+    "shelf": "Understand",
+    "title": "How biosafety works",
+    "description": "Preventing biological work from harming workers, the community or the environment.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f89_biosafety_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f89_biosafety_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Biosafety begins with risk assessment. Ask what organism or material is present, how it could enter a body, how severe the harm would be, whether treatment exists and how easily it could spread. Higher risk demands stronger containment, and some work must not be done at all outside specialised, authorised facilities."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Controls are ranked. Best is to remove the hazard or substitute a safer organism. Next are physical barriers such as closed vessels and tested cabinets. Then come procedures and training. Personal protective equipment is the last layer, because it protects only its wearer and only when used correctly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The routes of exposure are inhalation of droplets or dust, swallowing, contact with eyes or broken skin, and punctures. Many common actions, such as shaking, blending, pouring and popping lids, create invisible droplets. [[Germ Theory]] and [[Microbes]] explain why."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Risk combines how likely harm is with how bad it would be. A rare event with fatal and spreading consequences deserves more care than a frequent minor splash."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_biosafety_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f89_biosafety_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Item", "Use", "Check"],
+                "rows": [
+                  ["Gloves", "Hand barrier", "No tears; changed when soiled"],
+                  ["Eye protection", "Splash barrier", "Covers sides, cleanable"],
+                  ["Washable coat", "Keeps contamination off clothes", "Stays in the work area"],
+                  ["Sharps container", "Holds blades and needles", "Rigid, closed, labelled"],
+                  [
+                    "Pressure steriliser",
+                    "Destroys microbes in waste",
+                    "Verified temperature and time"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Containment levels are usually described in four steps, from work with organisms unlikely to cause disease up to maximum isolation for the most dangerous agents. A rebuilding community should operate only at the lowest level, with food-safe and plant materials, and refer anything else to proper clinical services if any exist."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clear signs, labels with contents, date and owner, and a restricted entrance make hazards visible. An unlabelled container should be treated as hazardous and dealt with by the responsible person."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Disinfectants differ. Chlorine solutions act widely but corrode metal and weaken in light, while alcohol evaporates quickly and burns."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_biosafety_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f89_biosafety_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Familiarity breeds shortcuts: eating at the bench, touching the face, pipetting by mouth, recapping needles and carrying lab coats home. Disinfectant is often wiped away before its contact time has passed or used on dirty surfaces where organic matter weakens it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A mask made of cloth does not protect against fine infectious particles, and a home-built box is not a safety cabinet. Chemical disinfection does not reliably destroy all spores. Know what each control cannot do."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never deliberately grow, concentrate, alter or spread disease-causing organisms. An escaped culture can kill people who never entered the room. Samples from patients belong with trained clinical workers following [[Quarantine and Isolation]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Responsibility extends beyond the laboratory. Released organisms or genes may persist in soil and water and cannot always be recalled. Discuss [[Genetic Ethics]] and obtain community oversight before releasing anything altered or non-native."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Security matters too. Keep stores locked, know who has access, and report any missing material promptly to the responsible council."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f89_biosafety_build",
+    "floorId": "floor_89",
+    "subjectId": "f89_biosafety",
+    "shelf": "Build",
+    "title": "Building a biosafety programme from scratch",
+    "description": "Preventing biological work from harming workers, the community or the environment.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f89_biosafety_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f89_biosafety_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Set up rules and equipment for a small workshop that handles food ferments and plant cultures. Do this before the first jar is filled, and appoint one person with authority to stop unsafe work."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Room with washable surfaces, door and handwash station, from [[Handwashing and Cleanliness]], floor 4 and [[Building Services]], floor 73",
+                  "Soap and disinfectants from [[Soap Making]] and [[Laundry and Disinfection]], floor 23",
+                  "Pressure steriliser and thermometer, from [[Sterilisation]], floor 51",
+                  "Protective clothing from [[Sewing and Patterns]], floor 21",
+                  "Written records and incident book, from [[Health Records]], floor 52",
+                  "A council or group able to review proposals, from [[Councils and Voting]], floor 31"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Begin by walking through the room as each person who might enter it: worker, cleaner, visitor and child. Note where they could touch cultures, waste or chemicals. Agree in writing what the workshop will never do, including any work with patient samples, sewage organisms or unidentified growths, and display that statement at the entrance."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_biosafety_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f89_biosafety_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "List all materials",
+                    "detail": "Write every organism, tissue and chemical with source, quantity, location and responsible person. Remove unidentified items through safe disposal. Review the list monthly."
+                  },
+                  {
+                    "title": "Assess each task",
+                    "detail": "For every procedure note hazards, exposure routes, controls and what to do if it goes wrong. Reject any task involving possible pathogens or unknown environmental cultures."
+                  },
+                  {
+                    "title": "Arrange zones",
+                    "detail": "Place a clean entry with coat hooks and handwashing, a work bench, and a separate waste area. Keep food, drink and children out. Move air from clean areas toward the waste end where the building allows."
+                  },
+                  {
+                    "title": "Write bench rules",
+                    "detail": "Include covered cuts, tied hair, no mouth contact, no recapping of needles, labelled containers, disinfecting before and after work, and washing for at least 20 seconds on leaving."
+                  },
+                  {
+                    "title": "Set waste routes",
+                    "detail": "Collect solid cultures closed in containers that tolerate steam and sterilise them before washing or disposal. Allow time for heat to penetrate large loads. Keep waste dated and never leave it where animals reach it."
+                  },
+                  {
+                    "title": "Verify sterilisation",
+                    "detail": "Check gauge and thermometer against references and, if obtainable, use indicators designed to confirm sterilising conditions. Log each cycle with load, time, temperature and operator."
+                  },
+                  {
+                    "title": "Prepare for spills",
+                    "detail": "Assemble cloths, disinfectant, gloves, eye protection, tongs and a waste bin. For a small spill of food culture, warn others, cover with cloth, apply disinfectant from outside inward, wait the stated contact time, then collect and sterilise."
+                  },
+                  {
+                    "title": "Respond to exposure",
+                    "detail": "Wash skin with soap and running water; rinse eyes with clean water for about 15 minutes; report every puncture, splash or later illness and seek skilled care."
+                  },
+                  {
+                    "title": "Train and drill",
+                    "detail": "Each new worker practises handwashing, spill response and steriliser use under observation and is signed off before working alone. Rehearse twice a year."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the programme whenever a new material, procedure or worker arrives. A proposal should state its purpose, organisms, quantities, waste route and stopping rules. The reviewing group needs at least one person who is not involved in the work and may refuse without having to argue that harm is certain."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_biosafety_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f89_biosafety_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Walk through a normal session as an observer with a checklist. Use a harmless coloured powder or washable paint on practice equipment to show how contamination travels to handles, faces and notebooks."
+              },
+              {
+                "kind": "table",
+                "columns": ["Finding", "Correction"],
+                "rows": [
+                  ["Missing labels", "Stop use until identified; place labels at the bench"],
+                  ["Waste piling up", "Schedule cycles and assign a person"],
+                  ["No incident reports at all", "Encourage reporting without blame"],
+                  ["Rules ignored", "Ask why; fix awkward layouts and retrain"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Audit records every quarter. A good programme finds problems early and records what changed as a result. Confirm that someone other than the worker can locate the inventory, the spill kit and the emergency instructions quickly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check disinfectant preparation by confirming that bottles show contents, strength and mixing date. Make dilute chlorine fresh each day of use. Time a typical surface wipe and confirm the surface stays wet for the whole contact period stated for that product."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interview workers privately about near misses. A dropped jar, a blocked steriliser valve or a hurried cleanup reveals a weak point before anyone is hurt. Assign each correction a person and a date, then verify at the next audit that it was actually done."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_biosafety_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f89_biosafety_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Trustworthy containment makes [[Fermentation Technology]], [[Cell Culture Principles]] and diagnostic work possible without endangering neighbours. It also strengthens [[Epidemics]] preparation, because staff already know how to isolate, disinfect and document."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Publish a plain summary of what the workshop handles. Openness lets the community spot concerns and builds the trust needed for later medical and environmental projects."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a short emergency sheet by the door listing contents of the room, the responsible person, spill actions and first aid steps. Share it with those who would fight a fire so they know what they might meet."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f89_medical_biotechnology_understand",
+    "floorId": "floor_89",
+    "subjectId": "f89_medical_biotechnology",
+    "shelf": "Understand",
+    "title": "How medical biotechnology works",
+    "description": "How living systems and their molecules are used for diagnosis, prevention and treatment, and the safeguards they require.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f89_medical_biotechnology_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f89_medical_biotechnology_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Medical biotechnology uses cells, proteins and genetic information to detect disease, prevent it or treat it. Examples include antibody-based rapid tests, vaccines, protein medicines such as insulin made by engineered cells, blood typing reagents and methods that copy small amounts of genetic material so they can be detected."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Antibodies recognise particular molecular shapes, as taught in [[Immunology]]. A strip test draws a sample along a porous membrane; coloured particles carrying antibodies bind the target and are caught at a test line. A separate control line shows that liquid flowed and the reagents reacted."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No test is perfect. Sensitivity is the share of true cases it detects and specificity is the share of unaffected people it correctly clears. When a condition is rare, even a good test can produce many false positives relative to true ones, which [[Probability]] explains."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Engineered cells make medicines by receiving the instruction for a protein, growing in large clean vessels and releasing material that is then purified. The principle draws on [[Gene Expression]] and fermentation, but purity testing is the hard part."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each use therefore rests on a chain of evidence, from the identity of the starting material to the results seen in patients."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_medical_biotechnology_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f89_medical_biotechnology_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Product type", "Typical need", "Warning sign"],
+                "rows": [
+                  [
+                    "Rapid test strip",
+                    "Dry sealed storage within stated temperature",
+                    "No control line, torn pouch, past date"
+                  ],
+                  ["Vaccine", "Unbroken cold chain", "Unknown storage history or damaged vial"],
+                  [
+                    "Protein medicine",
+                    "Cold, protection from freezing",
+                    "Cloudiness or particles where it should be clear"
+                  ],
+                  [
+                    "Blood grouping reagent",
+                    "Cold storage and controls",
+                    "Known samples react wrongly"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Salvaged medical products need careful checking: label, lot number, expiry, storage history and package integrity. Appearance alone cannot show whether a protein is still active. Follow [[Storage of Medicines]] and record temperatures daily."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Manufacturing therapeutic products requires characterised cell lines, sterile production, purification, testing for contaminants and controlled trials. These are far beyond a village workshop, and improvised injectable products can cause fatal infection or immune reaction."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test results also depend on timing: too early after exposure, the target may be below the level the test can detect."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_medical_biotechnology_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f89_medical_biotechnology_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "People often read a strip after the stated time, use too little sample, ignore the control line or treat a negative result as proof of health. Results must be read together with symptoms and history, as in [[Clinical Observation]]. Repeat testing or referral may be needed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Claims for remedies grown or extracted at home should be treated with deep doubt. Without measured purity, potency and trials described in [[Clinical Trials]], benefit and harm are unknown."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never make or inject home-produced vaccines, blood products, insulin or other biological medicines. They can transmit infection, cause severe allergic reaction or deliver a deadly amount. Seek trained medical care."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Medical information and samples are private. Obtain informed consent, limit access and never use test results to exclude or punish people. Genetic results affect relatives too and need counselling described under [[Genetic Ethics]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f89_medical_biotechnology_build",
+    "floorId": "floor_89",
+    "subjectId": "f89_medical_biotechnology",
+    "shelf": "Build",
+    "title": "Building a safe diagnostic support service from scratch",
+    "description": "How living systems and their molecules are used for diagnosis, prevention and treatment, and the safeguards they require.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f89_medical_biotechnology_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f89_medical_biotechnology_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "What a rebuilding community can responsibly create is a service that stores existing tests and biological medicines properly, uses tests as instructed, records results and refers people onward. It does not manufacture treatments."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A trained health worker responsible for decisions, from [[Nursing Care]], floor 54",
+                  "Cooled storage with a monitored thermometer, from [[Refrigeration]], floor 63",
+                  "Reliable power or backup, from [[Energy Storage]], floor 86 where available, or careful ice-based cooling before then",
+                  "Gloves, sharps containers and disinfection under [[Biosafety]], this floor",
+                  "Register protected from loss and prying, using [[Backups and Recovery]] and [[Authentication]], floor 84",
+                  "A written referral route and transport plan, from [[Health Records]], floor 52"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Since energy storage is on a later floor than this one, plan on existing batteries and ice, and treat that backup as limited."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree beforehand which decisions the service may support and which it may not. List the conditions for which tests are actually in stock, what a positive, negative or invalid result leads to, and who is contacted at any hour. Prepare paper forms so work continues when power or computers fail. Check that lighting is good enough to read faint lines, and that a reliable timer is available."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_medical_biotechnology_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f89_medical_biotechnology_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Inventory stock",
+                    "detail": "Record name, lot, expiry, quantity, required storage range and source for each item. Quarantine anything unlabelled, damaged or of unknown history on a marked shelf."
+                  },
+                  {
+                    "title": "Set up cold storage",
+                    "detail": "Use a dedicated cabinet, commonly held at about 2 to 8 degrees C where the label requires it. Place water bottles to steady temperature, keep items off the walls so they do not freeze, and keep no food inside."
+                  },
+                  {
+                    "title": "Monitor temperature",
+                    "detail": "Read minimum and maximum twice daily and sign the chart. After any excursion, isolate affected items and consult the labelled limits and a qualified person before use."
+                  },
+                  {
+                    "title": "Write test procedures",
+                    "detail": "Copy the maker's instructions into a one-page card with sample type, volume, timing, control criteria and result meaning. Never mix components from different lots unless the instructions allow it."
+                  },
+                  {
+                    "title": "Train with observation",
+                    "detail": "Each user practises under supervision until steps and timing are consistent. Include invalid results and what to do about them."
+                  },
+                  {
+                    "title": "Collect consent and identity",
+                    "detail": "Explain the purpose and limits in plain language. Label the sample container and record before collection, using two identifiers such as name and birth date."
+                  },
+                  {
+                    "title": "Run and read",
+                    "detail": "Perform one test per clean mat, start a timer and read only within the stated window. If the control fails, report invalid, record it and repeat with a new kit."
+                  },
+                  {
+                    "title": "Act on results",
+                    "detail": "A health worker decides care. Urgent warning signs such as difficulty breathing, confusion, severe bleeding or collapse require immediate skilled help regardless of any test result."
+                  },
+                  {
+                    "title": "Dispose safely",
+                    "detail": "Put sharps straight into the rigid container and contaminated items into the biological waste route. Clean the surface and wash hands between people."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rotate stock so that the earliest expiry date is used first. Review quantities each week and warn the health worker well before an essential item runs out. Never relabel or refill packaging, and destroy expired items by the approved route unless a qualified authority has given documented advice."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_medical_biotechnology_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f89_medical_biotechnology_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Periodically run known control materials if they are supplied and compare results between two trained readers who record independently. Check the register against stock to confirm every used test is accounted for."
+              },
+              {
+                "kind": "table",
+                "columns": ["Issue", "Response"],
+                "rows": [
+                  ["Repeated invalid tests", "Stop lot use; check storage, timing and technique"],
+                  [
+                    "Results conflict with symptoms",
+                    "Refer and consider repeat or other examination"
+                  ],
+                  ["Temperature breach", "Quarantine stock, record duration and fix cooling"],
+                  ["Missing records", "Correct openly with date and initials; never invent entries"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold a monthly review of invalid rates, expired stock, referrals completed and incidents. Ask patients whether explanations were clear and whether privacy was respected. Improvements should be written into the procedure cards and old versions withdrawn."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a simple chart of positive results by week and area, without names. A sudden rise may signal an outbreak or a faulty lot, and both deserve prompt investigation. Compare against symptoms recorded by health workers before drawing conclusions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rehearse a power cut: move monitored stock to the prepared ice container with padding so that nothing touches ice directly, log temperatures, and time how long the safe range is held. Use that measured time when planning backup."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f89_medical_biotechnology_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f89_medical_biotechnology_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A disciplined service prepares the ground for [[Vaccination Principles]] campaigns, safer [[Blood and Transfusion]] services and informed partnership with larger laboratories as they are restored. Good records can reveal outbreaks early."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Future manufacturing should grow only with trained staff, quality testing, ethical review and containment. Understanding the principles lets the community judge which capabilities are truly ready and which promises are unsafe."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Document the whole service in a handbook covering storage, testing, recording, referral and disposal. A successor should be able to continue it safely, and visiting specialists can use it to decide what further capability to introduce."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

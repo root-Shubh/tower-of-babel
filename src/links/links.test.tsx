@@ -11,9 +11,9 @@ const graph = buildLinkGraph(pack);
 
 describe("linkText", () => {
   it("links an authored [[name]] once and removes the brackets", () => {
-    const parts = graph.linkText("See [[Chemistry]], then [[chemistry]] again.", new Set());
+    const parts = graph.linkText("See [[Basketry]], then [[basketry]] again.", new Set());
     expect(parts.filter((p) => p.target)).toHaveLength(1);
-    expect(parts.map((p) => p.text).join("")).toBe("See Chemistry, then chemistry again.");
+    expect(parts.map((p) => p.text).join("")).toBe("See Basketry, then basketry again.");
   });
 
   it("links a name of several words found in plain prose", () => {
@@ -32,9 +32,9 @@ describe("linkText", () => {
   });
 
   it("does not link a place already used", () => {
-    const first = graph.linkText("[[Chemistry]]", new Set());
+    const first = graph.linkText("[[Basketry]]", new Set());
     const used = new Set([first.find((p) => p.target)!.target!]);
-    expect(graph.linkText("[[Chemistry]]", used).some((p) => p.target)).toBe(false);
+    expect(graph.linkText("[[Basketry]]", used).some((p) => p.target)).toBe(false);
   });
 });
 
@@ -105,7 +105,7 @@ describe("PlaceLinks", () => {
         onOpen={(p) => opened.push(p)}
       />,
     );
-    fireEvent.click(screen.getByRole("button", { name: /Fire, Tools/ }));
+    fireEvent.click(screen.getByRole("button", { name: /Priorities and Planning/ }));
     expect(opened).toEqual(["floor:floor_02"]);
     rerender(<PlaceLinks title="See" pack={pack} places={[]} onOpen={() => {}} />);
     expect(container).toBeEmptyDOMElement();

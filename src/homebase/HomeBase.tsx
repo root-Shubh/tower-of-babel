@@ -3,6 +3,7 @@ import { resolvePlace } from "../app/places";
 import type { ContentPack } from "../content/schema";
 import type { LogEntry } from "../log/adventureLog";
 import type { Note } from "../notes/notes";
+import { guidePath, nextGuide } from "../progress/path";
 import { Bookshelf } from "../shelf/Bookshelf";
 import type { Shelf } from "../shelf/useShelf";
 import { StudyScene } from "./StudyScene";
@@ -14,6 +15,8 @@ interface Props {
   log: LogEntry[];
   notes: Note[];
   shelf: Shelf;
+  /** Guides marked done on the rebuild path. */
+  done?: ReadonlySet<string>;
   onEnterTower: () => void;
   onOpen: (place: string) => void;
   onSearchAgain: (query: string) => void;
@@ -29,6 +32,10 @@ export function HomeBase(props: Props) {
   const { pack, explored, log, notes, shelf, onEnterTower, onOpen, onSearchAgain } = props;
   const [wholePath, setWholePath] = useState(false);
   const total = pack.floors.length;
+  const done = props.done ?? new Set<string>();
+  const guides = guidePath(pack);
+  const upNext = nextGuide(guides, done);
+  const completed = guides.filter((g) => done.has(g.id)).length;
   const days = pathByDay(log, wholePath ? log.length : SHORT_PATH);
   const visitCount = log.filter((e) => e.type === "visit").length;
   const searches = recentSearches(log, 8);
@@ -45,6 +52,33 @@ export function HomeBase(props: Props) {
       <button type="button" className="primary-action home__enter" onClick={onEnterTower}>
         Enter the Tower
       </button>
+
+      {guides.length > 0 ? (
+        <section className="card rebuild" aria-labelledby="rebuild-title">
+          <h2 id="rebuild-title" className="card__title">
+            Rebuild civilization
+          </h2>
+          <p className="card__empty">
+            {completed} of {guides.length} guides done, in order from the ground up.
+          </p>
+          <progress className="stats__bar" max={guides.length} value={completed} />
+          {upNext ? (
+            <button
+              type="button"
+              className="rebuild__next"
+              onClick={() => onOpen("book:" + upNext.id)}
+            >
+              <span className="trail__meta">
+                {completed === 0 ? "Start here" : "Continue"} · Floor{" "}
+                {pack.floors.find((f) => f.id === upNext.floorId)?.number}
+              </span>
+              <span className="trail__label">{upNext.title}</span>
+            </button>
+          ) : (
+            <p>Every guide is done. Teach someone else.</p>
+          )}
+        </section>
+      ) : null}
 
       <dl className="stats">
         <Stat label="Floors explored" value={`${explored} / ${total}`} />

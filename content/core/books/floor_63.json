@@ -1,0 +1,1758 @@
+[
+  {
+    "id": "f63_laws_of_thermodynamics_understand",
+    "floorId": "floor_63",
+    "subjectId": "f63_laws_of_thermodynamics",
+    "shelf": "Understand",
+    "title": "How the laws of thermodynamics work",
+    "description": "The rules that govern temperature, heat, work and the conservation of energy.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f63_laws_of_thermodynamics_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f63_laws_of_thermodynamics_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Thermodynamics studies a chosen system and its surroundings. A closed system exchanges energy but not matter, an open system exchanges both, and an isolated system exchanges neither. The state of a system is described by quantities such as temperature, pressure, volume and composition."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The zeroth law says that if two bodies are each in thermal equilibrium with a third, they are in equilibrium with each other. This is why a thermometer can compare things. The first law says energy is conserved: the change in a system's internal energy equals heat added minus work done by the system. The second law says heat does not flow by itself from cold to hot, and that no cyclic engine turns heat from one source entirely into work. The third law says that as temperature approaches absolute zero, the entropy of a perfect crystal approaches a minimum, and absolute zero cannot be reached in a finite number of steps."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat and work are energy in transit, not substances stored inside a body. Temperature indicates the direction heat will flow, and is different from the amount of energy held, as first met in [[Heat and Temperature]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_laws_of_thermodynamics_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f63_laws_of_thermodynamics_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You observe the laws through ordinary things. Water has a large heat capacity, about 4.2 kilojoules per kilogram per degree, so it warms slowly and makes a good measuring fluid. Melting and boiling absorb latent heat while temperature stays nearly constant: roughly 334 kilojoules to melt a kilogram of ice and about 2260 to boil away a kilogram of water at ordinary pressure."
+              },
+              {
+                "kind": "table",
+                "columns": ["Process", "What stays fixed", "Everyday sign"],
+                "rows": [
+                  ["Constant volume", "Volume", "Pressure rises in a sealed rigid vessel"],
+                  ["Constant pressure", "Pressure", "Gas expands under a loose piston"],
+                  ["Constant temperature", "Temperature", "Very slow compression with cooling"],
+                  ["No heat exchange", "Heat flow is zero", "Fast pump stroke warms the air"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_laws_of_thermodynamics_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f63_laws_of_thermodynamics_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common mistakes include adding temperatures as if they were energy, using degrees Celsius in gas ratios where the absolute scale in kelvin is required, forgetting the heat absorbed by the pot, and ignoring evaporation. Kelvin equals Celsius plus about 273.15."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The laws describe what is possible, not how fast it happens. Insulation, surface area, mixing and reaction speed need other study. They apply to large collections of particles and to carefully defined boundaries; a poorly drawn boundary produces apparent miracles. Any machine claimed to run for ever while delivering work breaks the first or second law, and the claim should be rejected until the hidden source of energy is found."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never heat a sealed container to demonstrate pressure. Even a small can or bottle can burst into sharp fragments and scalding vapour."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_laws_of_thermodynamics_build",
+    "floorId": "floor_63",
+    "subjectId": "f63_laws_of_thermodynamics",
+    "shelf": "Build",
+    "title": "Building a heat accounting laboratory from scratch",
+    "description": "The rules that govern temperature, heat, work and the conservation of energy.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f63_laws_of_thermodynamics_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f63_laws_of_thermodynamics_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need balances from floor 28 ([[Weights and Balances]]), timekeeping and repeatability from floor 28, thermometers from floors 44 and 45, energy and work ideas from floor 44 ([[Energy and Work]]), experiment records from floor 32, glass vessels from floor 45, and sheet metal from floor 38. Make a calorimeter from a small metal can nested inside a larger one with dry wool, cork or sawdust between, a wooden lid with holes for a thermometer and stirrer, and no tight seal. Collect a pulley, cord, known masses and a hand turned paddle for the work experiment."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_laws_of_thermodynamics_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f63_laws_of_thermodynamics_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Calibrate the thermometer",
+                    "detail": "Place it in well stirred ice and water, then in boiling water, noting readings. Boiling temperature falls with altitude, so record your site and apply corrections only if known."
+                  },
+                  {
+                    "title": "Test the insulation",
+                    "detail": "Put 500 g of water about 30 degrees above room temperature in the cup. Record temperature every two minutes for twenty minutes and plot the cooling."
+                  },
+                  {
+                    "title": "Mix hot and cold",
+                    "detail": "Weigh 200 g of cool water into the cup, record it, add 200 g of warm water below 60 degrees, close and stir. Compare the measured final temperature with the average."
+                  },
+                  {
+                    "title": "Find the cup's share",
+                    "detail": "The final value is usually below the average if hot water enters a cold cup. Calculate the equivalent mass of water that would absorb the missing heat, and repeat three times."
+                  },
+                  {
+                    "title": "Measure a metal",
+                    "detail": "Hang 300 g of iron in hot water until warm throughout, note that temperature, move it quickly into 200 g of cool water and record the peak. Heat gained by water and cup equals heat lost by metal."
+                  },
+                  {
+                    "title": "Convert work to heat",
+                    "detail": "Let a falling mass turn a paddle in a small insulated volume of water. Count drops, calculate work as mass times 9.8 times height in joules, and measure the temperature rise."
+                  },
+                  {
+                    "title": "Estimate losses",
+                    "detail": "Use the cooling record to correct for heat leaking during each run. Repeat the work run starting slightly below room temperature and ending slightly above to cancel part of the leak."
+                  },
+                  {
+                    "title": "Report with uncertainty",
+                    "detail": "Give every result with the spread of repeats and list likely biases, including friction in pulleys and heat held by the paddle."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Warm water at 60 degrees can scald, particularly children. Use stable vessels, tongs and eye protection near hot items."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_laws_of_thermodynamics_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f63_laws_of_thermodynamics_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mixing results should agree with calculation within a few percent once the cup correction is included. The falling mass experiment gives a very small rise: 10 kg falling 2 m releases about 196 joules, enough to warm 100 g of water by under half a degree for each drop. Several drops and a fine thermometer are required, and results may be rough."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Remedy"],
+                "rows": [
+                  [
+                    "Final temperature always low",
+                    "Heat to cup or air",
+                    "Insulate, apply correction"
+                  ],
+                  ["Scattered readings", "Poor stirring", "Stir steadily, read after settling"],
+                  [
+                    "Metal result high or low",
+                    "Hot water carried over",
+                    "Drain quickly and consistently"
+                  ],
+                  [
+                    "Work result large error",
+                    "Friction or tiny rise",
+                    "Reduce friction, add drops, improve insulation"
+                  ],
+                  ["Drifting readings", "Thermometer lag", "Wait for response"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask a second person to repeat the measurement from your notes. Draw an energy diagram for a stove and confirm that inputs equal listed outputs plus an honestly labelled unknown."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_laws_of_thermodynamics_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f63_laws_of_thermodynamics_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable accounts let you assess [[Boilers]], furnaces and [[Energy Efficiency]] measures with numbers. They are the basis for [[Entropy]] and [[Heat Engines]], and later for [[Combustion Engines]] topics such as [[Engine Cycles]] and the planet scale accounts in [[Energy Balance]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_entropy_understand",
+    "floorId": "floor_63",
+    "subjectId": "f63_entropy",
+    "shelf": "Understand",
+    "title": "How entropy works",
+    "description": "Why energy spreads, why processes have a direction and what can never be recovered for free.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f63_entropy_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f63_entropy_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Entropy is a measure connected with the number of microscopic arrangements that look the same on a large scale. A gas spread through a room can be arranged in vastly more ways than one crowded into a corner, so spontaneous spreading is overwhelmingly likely and spontaneous regathering is not. The second law states that the total entropy of an isolated system does not decrease."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For heat moved gently at a fixed absolute temperature, the entropy change equals heat divided by temperature. When heat Q leaves a hot body at temperature H and enters a cold body at temperature C, the hot body loses Q over H while the cold gains Q over C, which is larger. The total rises, and with it an opportunity to obtain work is lost."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Local order can increase. Water freezes, crystals form and living things grow, because they pass at least as much entropy to their surroundings."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_entropy_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f63_entropy_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Irreversible processes surround you: friction, free expansion of gas, mixing, electrical heating, heat flowing across a large temperature difference, and uncontrolled burning. The sign is that running the film backward would look absurd."
+              },
+              {
+                "kind": "table",
+                "columns": ["Process", "Where entropy is produced", "How to reduce it"],
+                "rows": [
+                  ["Heat leak", "Across temperature difference", "Insulate, use counterflow"],
+                  ["Friction", "Rubbing surfaces", "Lubricate, use rolling contact"],
+                  ["Throttling", "Pressure lost in a valve", "Avoid needless restriction"],
+                  ["Mixing", "Hot with cold, pure with impure", "Keep streams separate"],
+                  ["Fire", "Chemical energy to hot gas", "Use heat in stages"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_entropy_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f63_entropy_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The popular description of entropy as untidiness is only a loose picture and often misleads. A shuffled desk is not a thermodynamic measurement. Another mistake is claiming that life or manufacturing violates the second law, which forgets the surroundings and the sunlight or fuel supplying them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reversible processes are ideals that proceed infinitely slowly. Real machines trade some efficiency for useful speed, so the aim is to cut avoidable loss, not all loss. Entropy values for substances depend on measured data; do not invent them. Statistical explanations are strongest for very large numbers of particles, while tiny systems show noticeable fluctuations."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_entropy_build",
+    "floorId": "floor_63",
+    "subjectId": "f63_entropy",
+    "shelf": "Build",
+    "title": "Building entropy demonstrations and loss audits from scratch",
+    "description": "Why energy spreads, why processes have a direction and what can never be recovered for free.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f63_entropy_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f63_entropy_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need the calorimeter and records from [[Laws of Thermodynamics]], arithmetic and ratios from floor 27 ([[Fractions and Ratios]]), thermometers from floor 44, glass jars from floor 45, dried beans of two colours from floor 12, a shallow tray with a removable divider, plant dye from floor 21, and the workshop or kitchen flow sketch made in [[Energy Efficiency]]. Prepare graph paper from floor 26 and coins or marked stones for counting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use only warm tap water below 60 degrees. Nothing needs to be sealed or pressurised."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_entropy_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f63_entropy_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Count arrangements with coins",
+                    "detail": "For four coins list all sixteen head and tail patterns and group them by number of heads. Show that two heads, with six patterns, is most common."
+                  },
+                  {
+                    "title": "Scale the idea",
+                    "detail": "Throw twenty coins fifty times, tally heads and draw the histogram. Results cluster around ten, and all heads should essentially never appear."
+                  },
+                  {
+                    "title": "Mix beans",
+                    "detail": "Fill the two sides of a tray with different colours, remove the divider and shake gently. Record the number of one colour on its original side after every five shakes, up to fifty."
+                  },
+                  {
+                    "title": "Watch diffusion",
+                    "detail": "Add one drop of dye to still cool water and still warm water in identical jars. Draw both at one, five and twenty minutes, keeping them undisturbed."
+                  },
+                  {
+                    "title": "Measure a heat flow",
+                    "detail": "Place a jar of 250 g warm water inside a bowl holding 1 kg cool water. Record both temperatures each minute until nearly equal."
+                  },
+                  {
+                    "title": "Estimate the entropy change",
+                    "detail": "Use each water body's average absolute temperature for each interval. Divide heat gained or lost by that temperature, add the intervals and show that the total is positive."
+                  },
+                  {
+                    "title": "Audit a real task",
+                    "detail": "On the kitchen or forge diagram, mark every place where hot meets much colder, surfaces rub, pressure is wasted or streams mix."
+                  },
+                  {
+                    "title": "Design one cascade",
+                    "detail": "Route a hot stream to its hottest use first, then to a cooler use, for instance stove exhaust through a drying chamber flue before the chimney, without restricting draught or letting smoke into the room."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A modified flue can leak carbon monoxide or collect tar that later catches fire. Follow [[Stoves and Chimneys]], keep cleanout access and inspect after the change."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_entropy_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f63_entropy_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Coin and bean results should drift toward even mixtures and then fluctuate around them. The heat calculation should give a small gain in total entropy; a negative total indicates an arithmetic, sign or unit error."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Remedy"],
+                "rows": [
+                  [
+                    "Beans stay separated",
+                    "Shaking too weak or sizes differ",
+                    "Match size and shake consistently"
+                  ],
+                  [
+                    "Dye sinks as a layer",
+                    "Density difference",
+                    "Add gently, describe it, use less dye"
+                  ],
+                  [
+                    "Negative total entropy",
+                    "Celsius used or signs reversed",
+                    "Convert to kelvin, recheck"
+                  ],
+                  ["Heat totals disagree", "Heat to bowl and air", "Insulate and include vessel"],
+                  [
+                    "Cascade smokes",
+                    "Flue too cool or restricted",
+                    "Restore original route at once"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask learners to name a process that creates order and then identify where entropy went. A good answer includes the surroundings. Have them explain why separating mixed salt and sand needs work or an energy supply, drawing on [[Separation Methods]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_entropy_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f63_entropy_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Entropy explains why [[Heat Engines]] must reject heat and why [[Refrigeration]] needs a power input. It informs sensible [[Material Recycling]], since dispersed material is costly to regather. Later study of [[Probability]] sharpens the counting, and the same mathematics reappears in information, coding and networks."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_entropy_foundations",
+    "floorId": "floor_63",
+    "subjectId": "f63_entropy",
+    "shelf": "Foundations",
+    "title": "Entropy: Foundations",
+    "description": "An introduction to entropy as a measure tied to the direction of natural processes and to disorder.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f63_entropy_foundations_c1",
+        "title": "A One-Way Arrow",
+        "pages": [
+          {
+            "id": "f63_entropy_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Heat flows spontaneously from hot bodies to cold ones, but never the reverse without outside work. Ice melts in a warm room, and a dropped cup breaks but does not reassemble. Such one-way behavior is a central fact that any theory of heat must explain.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "In the nineteenth century, researchers introduced entropy to describe this direction. For a closed system, entropy tends to increase in natural processes, and the idea gave a precise way to talk about irreversibility.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Heat flows from hot to cold by itself",
+                  "Mechanical energy can fully convert to heat",
+                  "Heat cannot fully convert back to work in a cycle",
+                  "Entropy of an isolated system does not decrease"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_entropy_foundations_c2",
+        "title": "Disorder and Counting",
+        "pages": [
+          {
+            "id": "f63_entropy_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Entropy is often described as disorder, and this picture is useful. A system has more possible microscopic arrangements when its energy is spread out, and such spread-out states are far more common than concentrated ones.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The word disorder is an analogy and can mislead if taken too literally. Entropy depends on how energy and particles are distributed, and a crystal can be highly ordered while still having entropy at a given temperature.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The term was coined by a physicist in the 1860s, who built it from a Greek root meaning transformation, reflecting its link to change in a system."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The second law can be stated in several equivalent ways. One common version says that heat does not flow spontaneously from a colder body to a hotter one. Another says that no cyclic process can convert heat completely into work. These statements look different but describe the same underlying direction of natural change.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_entropy_practice",
+    "floorId": "floor_63",
+    "subjectId": "f63_entropy",
+    "shelf": "Practice",
+    "title": "Entropy: Practice",
+    "description": "Practical ways to estimate entropy changes in simple processes and to reason about efficiency limits.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f63_entropy_practice_c1",
+        "title": "Estimating Entropy Change",
+        "pages": [
+          {
+            "id": "f63_entropy_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "For a reversible process at a fixed temperature, the entropy change equals the heat transferred divided by the absolute temperature. This relation lets a student estimate how much a system's entropy rises when heat enters it.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "When heat flows between two bodies, the total entropy change is the sum of the changes in each body. Heat leaving a hot body and entering a cold one raises total entropy, because the cold body gains more entropy than the hot body loses.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Identify the system and its surroundings",
+                  "Use heat divided by temperature for each part",
+                  "Add the changes to find the total",
+                  "Check that the total is zero or positive"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_entropy_practice_c2",
+        "title": "Reasoning About Limits",
+        "pages": [
+          {
+            "id": "f63_entropy_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Entropy sets limits on how efficiently heat can be turned into work. A machine working between two temperatures cannot exceed the efficiency that the temperatures allow, however carefully it is built. Such limits are useful as sanity checks for designs.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some popular accounts describe entropy as a force that drives everything toward decay. This framing goes beyond the physics, because local order can increase when a system exports entropy to its surroundings, as living things and refrigerators both do.",
+                "evidence": "disputed"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Students should keep the sign of each entropy change clear, and they should state which system they are analyzing. Most errors in entropy problems come from mixing up the system with its surroundings.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Entropy is a state function, so its change depends only on the starting and ending states, not on the path taken. This property makes it possible to calculate entropy changes for a reversible path even when the actual process is irreversible. Students often find this idea surprising at first.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_heat_engines_understand",
+    "floorId": "floor_63",
+    "subjectId": "f63_heat_engines",
+    "shelf": "Understand",
+    "title": "How heat engines work",
+    "description": "Machines that convert part of a heat flow into work, and the limits on them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f63_heat_engines_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f63_heat_engines_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A heat engine takes heat from a hot source, converts part into work and rejects the rest to a colder sink. A working fluid, often steam or air, expands when hot and pushing hard, and is compressed or condensed when cooler and easier to squeeze. The difference is the net work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Efficiency equals work out divided by heat in. The ideal upper limit, the Carnot limit, is one minus cold temperature divided by hot temperature, both in kelvin. With a source at 450 K and a sink at 300 K, no engine can exceed about one third. Real engines fall well below because of friction, heat leaks, incomplete expansion, pressure losses and temperature drops between fire and fluid."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Common cycles include the steam cycle with boiler, engine, condenser and feed pump; the hot air or Stirling cycle with a sealed or nearly sealed gas moved between hot and cold ends; and internal combustion, where fuel burns inside the working chamber."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_heat_engines_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f63_heat_engines_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A sound engine uses a hot end that withstands heat, a cold end that sheds it well, close fitting pistons with low friction, and a flywheel to carry motion through idle parts of the cycle. Iron and steel suit hot parts; copper and brass conduct heat; glass or smooth metal cylinders can reduce friction in small models."
+              },
+              {
+                "kind": "table",
+                "columns": ["Engine", "Where heat enters", "Strength", "Limit"],
+                "rows": [
+                  [
+                    "Reciprocating steam",
+                    "Boiler",
+                    "Strong starting force",
+                    "Pressure vessel hazard"
+                  ],
+                  ["Steam turbine", "Boiler", "Large steady power", "Precision and high speed"],
+                  ["Stirling", "Outer wall", "Quiet, any heat source", "Low power for its size"],
+                  ["Internal combustion", "Inside cylinder", "Compact", "Needs refined fuel"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_heat_engines_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f63_heat_engines_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Builders often confuse power with efficiency. A large wasteful engine may deliver much power; an efficient one may deliver little. Neglecting the cold side is another error: if the sink warms up, the engine slows and stops. Poor seals and tight bearings consume all the output of small models."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Raising source temperature increases the theoretical limit but demands stronger materials and greater control. Never raise pressure on a vessel to chase performance. Published efficiencies depend on what was counted, so compare only figures with the same boundaries, and treat unverified ones as uncertain."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A steam boiler stores enormous energy. Do not improvise one from drums, cylinders or pipe. Any boiler must follow [[Boiler Safety]] and be built, tested and run by qualified people."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_heat_engines_build",
+    "floorId": "floor_63",
+    "subjectId": "f63_heat_engines",
+    "shelf": "Build",
+    "title": "Building a small hot air engine from scratch",
+    "description": "Machines that convert part of a heat flow into work, and the limits on them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f63_heat_engines_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f63_heat_engines_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need metalworking and the lathe from floor 37 ([[The Lathe]]), soldering and wire from floor 38, precision fits from floor 39, glass from floor 45, gears and shafts from floor 40, steam mechanisms from floor 58 ([[Mechanisms]]), heat theory from this floor and workshop safety from floor 37. A low temperature Stirling style model is preferred because it runs without a pressure vessel."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather a shallow metal drum about 15 cm across with thin flat top and bottom, a light loose disc about 1 cm smaller in diameter to act as displacer, a thin shaft and snug guide bush, a small power cylinder with piston or a flexible membrane, a crankshaft with two throws about a quarter turn apart, connecting links, a balanced flywheel and a rigid frame."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_heat_engines_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f63_heat_engines_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw the cycle",
+                    "detail": "Sketch four crank positions showing the displacer moving air between warm and cool plates while the power piston responds with about a quarter turn delay."
+                  },
+                  {
+                    "title": "Make the chamber",
+                    "detail": "Cut and flatten plates, join them to a ring wall about 3 to 4 cm high, and make joints airtight. Avoid solder where heat may soften it, and use sheet free of toxic coatings."
+                  },
+                  {
+                    "title": "Fit the displacer",
+                    "detail": "Use dry, light, insulating material that will not smoke. Set its travel so it nearly reaches both plates without touching."
+                  },
+                  {
+                    "title": "Fit the power element",
+                    "detail": "A membrane of thin sheet rubber over a short wide tube is forgiving. Keep its swept volume small, perhaps a twentieth of the displacer swept volume as a starting guess."
+                  },
+                  {
+                    "title": "Align the crank",
+                    "detail": "Mount shaft bearings square, set throws about 90 degrees apart and adjust link lengths so both parts move freely through full travel."
+                  },
+                  {
+                    "title": "Test friction and leaks cold",
+                    "detail": "Spin the flywheel; it should coast for several turns. Gently press the membrane and watch for slow, minimal leakage."
+                  },
+                  {
+                    "title": "Apply gentle heat",
+                    "detail": "Stand the engine above a bowl of hot water with the top exposed to cool air. After a minute, flick the flywheel in the expected direction, then try the other if needed."
+                  },
+                  {
+                    "title": "Measure performance",
+                    "detail": "Record plate temperatures and revolutions per minute. Add a tiny friction load on the shaft and note the speed change."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Use hot water as the first heat source. Open flames can ignite parts, melt solder and cause pressure if a path becomes blocked. Guard spinning parts and secure the frame."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_heat_engines_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f63_heat_engines_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A successful model turns steadily while a temperature difference remains and slows as the plates approach equal temperature."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Cause", "Remedy"],
+                "rows": [
+                  [
+                    "Will not turn when cold",
+                    "Friction or misalignment",
+                    "Straighten shaft, ease bearings"
+                  ],
+                  ["Bounces back", "Leak or wrong phase", "Seal joints, recheck crank angle"],
+                  ["Runs briefly", "Cold plate warming", "Cool the top with a damp cloth or fins"],
+                  ["Knocking", "Displacer hitting plates", "Shorten travel"],
+                  ["Very slow", "Excess dead volume or heavy parts", "Lighten, shorten passages"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Calculate the Carnot limit from your temperatures. Hot water at about 360 K against air near 295 K permits less than one fifth, and your model will achieve far less. That result is a lesson, not a failure."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_heat_engines_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f63_heat_engines_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The model builds skill in seals, phasing and balance used in [[Steam Engines]] maintenance and [[Engine Cycles]]. The theory guides [[Generators and Motors]] sources such as steam driven [[Alternators]], and reversing the idea leads directly to [[Refrigeration]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_heat_engines_foundations",
+    "floorId": "floor_63",
+    "subjectId": "f63_heat_engines",
+    "shelf": "Foundations",
+    "title": "Heat Engines: Foundations",
+    "description": "An introduction to how heat engines turn thermal energy into work and why they can never be perfectly efficient.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f63_heat_engines_foundations_c1",
+        "title": "Taking Heat and Making Work",
+        "pages": [
+          {
+            "id": "f63_heat_engines_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A heat engine absorbs heat from a hot source, converts part of it into mechanical work, and releases the remainder to a cooler sink. A steam engine, a gasoline engine and a diesel engine are all examples, differing mainly in how they heat their working fluid.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The cycle must return the working substance to its starting state, so that the process can repeat. Each cycle therefore produces work only by moving heat from a hotter place to a cooler one.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Heat input from a hot reservoir",
+                  "Work output through a piston or turbine",
+                  "Heat rejected to a cold reservoir",
+                  "A closed cycle that repeats"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_heat_engines_foundations_c2",
+        "title": "The Efficiency Ceiling",
+        "pages": [
+          {
+            "id": "f63_heat_engines_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Efficiency is the fraction of input heat that becomes useful work. The best possible efficiency for an engine working between two temperatures depends only on those temperatures, and it is never 100 percent unless the cold sink were at absolute zero.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Real engines fall well below this ideal because of friction, heat leaks and irreversible steps. Engineers therefore aim to get as close to the limit as the materials and costs allow.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The study of how efficient heat engines could be led to the formal limit that bears the name of the early nineteenth-century engineer who first analyzed an ideal cycle."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Refrigerators and heat pumps run the same cycle in reverse. They use work input to move heat from a cold space to a warmer one. The same limits on efficiency apply, but the measure of performance is the heat moved per unit of work rather than the work produced per unit of heat.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_heat_engines_practice",
+    "floorId": "floor_63",
+    "subjectId": "f63_heat_engines",
+    "shelf": "Practice",
+    "title": "Heat Engines: Practice",
+    "description": "Practical methods for estimating engine efficiency and keeping a heat engine running safely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 11,
+    "chapters": [
+      {
+        "id": "f63_heat_engines_practice_c1",
+        "title": "Estimating Efficiency",
+        "pages": [
+          {
+            "id": "f63_heat_engines_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Measured efficiency is the work output divided by the heat input over the same period. Both quantities must use the same units and time basis, or the result will be meaningless. Engineers often compare the measured value with the ideal limit to judge how much room for improvement remains.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Losses can be grouped as heat carried away by exhaust, heat conducted through the casing, and friction within moving parts. Measuring each loss separately shows where a design can be improved most cheaply.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Measure fuel or heat input",
+                  "Measure shaft or piston work",
+                  "Compute the ratio of work to input",
+                  "Compare with the theoretical limit"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_heat_engines_practice_c2",
+        "title": "Running an Engine Safely",
+        "pages": [
+          {
+            "id": "f63_heat_engines_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Engines produce hot exhaust, high-pressure fluids, moving parts and flammable fuel. Operate them only in a ventilated area, never inside an enclosed room, and keep fire extinguishers nearby. Carbon monoxide from combustion can be lethal and has no warning odor."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before starting an engine, check the fluid levels, cooling system and fuel lines for leaks. Allow hot components to cool before handling them, and follow the manufacturer's start and stop sequence.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Regular maintenance such as oil changes, filter replacement and inspection of belts and seals keeps efficiency high and reduces the risk of sudden failure. Keeping a log of these tasks is a simple way to detect trends early.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Power output and efficiency are different measures. A large engine may have a high power output but a modest efficiency, while a small engine may be very efficient yet deliver little power. Choosing an engine requires deciding which measure matters most for the task at hand.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_refrigeration_understand",
+    "floorId": "floor_63",
+    "subjectId": "f63_refrigeration",
+    "shelf": "Understand",
+    "title": "How refrigeration works",
+    "description": "Moving heat out of a cold space to preserve food and medicines.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f63_refrigeration_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f63_refrigeration_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Refrigeration moves heat from a colder place to a warmer one. It does not create cold. Because heat will not flow that way by itself, work or a higher temperature heat supply is needed. The heat released outside equals heat removed inside plus the energy driving the machine."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Evaporation is a powerful cooling tool, since liquid takes latent heat from its surroundings as it becomes vapour. In a vapour compression machine, a refrigerant evaporates at low pressure inside the cold space, a compressor raises its pressure, it condenses outside while releasing heat, and a narrow valve drops its pressure again. Absorption machines replace most of the mechanical work with heat and a pair of fluids. Ice storage and evaporative cooling need no complex machine."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_refrigeration_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f63_refrigeration_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Insulation is as important as the cooling method: cork, straw, wool, sawdust or porous ash held dry. Unglazed pottery weeps slightly and cools by evaporation. A glazed pot will not. Evaporative cooling works well in dry, moving air and poorly in humid weather."
+              },
+              {
+                "kind": "table",
+                "columns": ["Method", "Typical use", "Main limit"],
+                "rows": [
+                  ["Shaded cellar", "Roots, fruit", "Ground temperature"],
+                  ["Evaporative pot", "Vegetables", "Needs dry air and water"],
+                  ["Ice box", "Short term perishable food", "Needs ice supply"],
+                  ["Compression machine", "Food and medicine", "Needs power and sealed system"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_refrigeration_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f63_refrigeration_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Putting hot food into a cold store, leaving lids open, wet insulation, no drain for melt water and crowded contents all reduce performance. An evaporative cooler is not a refrigerator: it rarely reaches temperatures safe for meat, milk, cooked food or most medicines. A common food guide is to hold perishables at about 5 degrees or below."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Natural ice may carry germs, so keep it away from drinking use unless made from safe water. Salvaged refrigeration circuits contain pressurised fluids that may be toxic, flammable, suffocating or harmful to the atmosphere."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not cut, charge or build pressurised refrigerant circuits without trained technicians. Ammonia and other refrigerants can injure or kill, and compressors can burst lines."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A discarded refrigerator can trap a child. Remove or block its door latch."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_refrigeration_build",
+    "floorId": "floor_63",
+    "subjectId": "f63_refrigeration",
+    "shelf": "Build",
+    "title": "Building passive cooling from scratch",
+    "description": "Moving heat out of a cold space to preserve food and medicines.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f63_refrigeration_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f63_refrigeration_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need pottery from floor 18 ([[Forming Vessels]] and [[Pottery and Kilns]]), earth building and drainage from floor 19, masonry from floor 20, food storage and safety from floors 16 and 22 ([[Safe Food Handling]]), clean water from floor 4, thermometers from floor 44 and the heat accounts from this floor. Obtain one large and one smaller unglazed pot with a few centimetres gap all round, washed coarse sand, a woven cloth, a stand and a shaded breezy spot."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_refrigeration_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f63_refrigeration_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Fire the pots",
+                    "detail": "Use porous unglazed ware without cracks. Soak a sample and confirm its outer surface slowly darkens and damps."
+                  },
+                  {
+                    "title": "Prepare the base",
+                    "detail": "Raise the large pot on a stand or bricks in shade, out of reach of animals, with air moving around it."
+                  },
+                  {
+                    "title": "Lay sand",
+                    "detail": "Place several centimetres of washed sand in the bottom, set the small pot level on it and fill the gap with sand to near the rim."
+                  },
+                  {
+                    "title": "Wet the jacket",
+                    "detail": "Pour clean water into the sand until saturated but not overflowing into the inner pot. Refill morning and evening or whenever the surface dries."
+                  },
+                  {
+                    "title": "Cover",
+                    "detail": "Lay a clean damp cloth or fitted lid over the top, with a separate dry inner cover over food."
+                  },
+                  {
+                    "title": "Log temperatures",
+                    "detail": "Place one thermometer inside the cooler and one beside it in shade. Read both at dawn, midday and evening for a week, noting wind and humidity impression."
+                  },
+                  {
+                    "title": "Load sensibly",
+                    "detail": "Store whole vegetables and fruit in clean containers with space between them. Inspect daily and remove spoiled items."
+                  },
+                  {
+                    "title": "Build an ice box if ice is available",
+                    "detail": "Nest two lidded boxes with 10 cm or more of dry insulation, set ice on a rack above a drain tray, food in covered containers beside or below, and open briefly."
+                  },
+                  {
+                    "title": "Clean weekly",
+                    "detail": "Empty, scrub, dry in sun and replace smelly or crusted sand."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Standing water breeds mosquitoes and slimes. Keep sand covered, drain trays emptied and surroundings dry."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_refrigeration_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f63_refrigeration_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In hot dry weather the interior may sit several degrees, sometimes ten or more, below shade air. In humid weather the difference may be very small; record what you actually get."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Remedy"],
+                "rows": [
+                  ["Little cooling", "Humid still air or dry sand", "Move to breeze, keep damp"],
+                  ["Pot surface crusted white", "Mineral salts", "Scrub, use lower salt water"],
+                  ["Water drains fast", "Crack or very porous pot", "Replace or reduce leakage"],
+                  [
+                    "Mouldy contents",
+                    "Wet crowding or damaged produce",
+                    "Space out, dry lids, discard"
+                  ],
+                  ["Ice melts quickly", "Thin or wet insulation", "Thicken and keep dry"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare matched produce inside and outside by weight and appearance. Never use smell alone to declare food safe. Discard perishable food that has been warm for more than a couple of hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_refrigeration_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f63_refrigeration_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cooling reduces waste, supports [[Community Nutrition]] and protects supplies described in [[Storage of Medicines]]. With reliable electricity from [[Electrical Power]] and trained technicians, compression refrigeration becomes feasible, and the heat pump idea later informs efficient [[Building Services]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_kinetic_theory_understand",
+    "floorId": "floor_63",
+    "subjectId": "f63_kinetic_theory",
+    "shelf": "Understand",
+    "title": "How kinetic theory works",
+    "description": "Explaining temperature, pressure and gas behaviour through moving particles.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f63_kinetic_theory_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Matter consists of particles in constant motion, as suggested by [[Elements and Compounds]]. In a gas they are far apart compared with their size, move in straight lines between collisions and bounce off the walls. Pressure is the combined effect of those impacts. Absolute temperature is proportional to the average kinetic energy of the particles' straight line motion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a fixed amount of an ideal gas, pressure times volume divided by absolute temperature stays constant. At fixed temperature, halving the volume doubles the absolute pressure, because particles strike the walls twice as often. At fixed pressure, volume grows in proportion to kelvin temperature. At the same temperature, lighter molecules move faster on average, so they diffuse and leak more quickly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_kinetic_theory_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Evidence comes from simple observations. Fine dust or fat droplets in water jiggle unpredictably under a microscope, known as Brownian motion, caused by uneven molecular collisions. Smell spreads across a room. Warm dye spreads faster than cold."
+              },
+              {
+                "kind": "table",
+                "columns": ["State", "Particle arrangement", "Behaviour"],
+                "rows": [
+                  ["Solid", "Close, fixed positions, vibrating", "Holds shape"],
+                  ["Liquid", "Close, able to slide", "Takes vessel shape, hardly compresses"],
+                  ["Gas", "Widely spaced, free", "Fills container, compresses easily"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Evaporation occurs when the fastest particles escape a liquid, lowering the average energy of those left behind. This is why sweating and porous pots cool."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_kinetic_theory_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Particles do not individually expand when heated, nor do they stop moving at ordinary cold temperatures. Gauge pressure reads zero at atmospheric pressure, so add atmospheric pressure, about 101 kilopascals at sea level, before using gas ratios. Convection currents spread smells and dye much faster than diffusion and can be mistaken for it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The ideal gas picture fails near condensation and at high pressure, where particle size and attraction matter. Solids and liquids need further models, and quantum effects appear at very low temperature or small scales, taken up in [[Atomic Models]]."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Compressed gas stores energy and burst vessels throw fragments. Use only low pressure syringes or tubes made for the job, and never heat a closed gas space."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_kinetic_theory_build",
+    "floorId": "floor_63",
+    "subjectId": "f63_kinetic_theory",
+    "shelf": "Build",
+    "title": "Building gas and particle experiments from scratch",
+    "description": "Explaining temperature, pressure and gas behaviour through moving particles.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f63_kinetic_theory_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need glass tubing and vessels from floor 45 ([[Glassmaking]]), a microscope from floor 45 ([[Microscopes]]), pressure and flow ideas from floor 41 ([[Pressure and Flow]]), balances and length standards from floor 28, thermometers from floor 44, graphing and ratios from floor 27, and a clear tube with one end sealed. Prepare coloured water, a metre rule, a water bath, diluted milk, clean slides and a tray with marbles or dry peas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_kinetic_theory_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Model a gas",
+                    "detail": "Shake marbles in a shallow lidded tray gently, then more vigorously. Count taps against one wall for short intervals and discuss temperature and pressure, noting where the model differs from molecules."
+                  },
+                  {
+                    "title": "Observe Brownian motion",
+                    "detail": "Place a tiny drop of well diluted milk under a cover glass. At high magnification sketch one droplet's position every few seconds. Reject steady drift caused by flow."
+                  },
+                  {
+                    "title": "Make an air column",
+                    "detail": "In a uniform tube sealed at one end, trap air behind a short plug of coloured water with the tube horizontal. Support it on the rule."
+                  },
+                  {
+                    "title": "Vary temperature",
+                    "detail": "Immerse the sealed air section in water baths from near freezing to about 60 degrees, leaving the open end free. Wait several minutes at each point and record air length and temperature."
+                  },
+                  {
+                    "title": "Plot and extend",
+                    "detail": "Graph length against Celsius temperature. Draw the best straight line and extend it toward zero length to estimate absolute zero. Rough equipment may miss by many tens of degrees."
+                  },
+                  {
+                    "title": "Vary pressure",
+                    "detail": "Make a J shaped tube or use a graduated syringe with a free moving seal. With a J tube, add water to the long arm and measure height difference; each 10 cm of water adds close to 1 kilopascal."
+                  },
+                  {
+                    "title": "Compare products",
+                    "detail": "Add atmospheric pressure and calculate pressure times trapped length for each step. Wait for temperature to settle between additions."
+                  },
+                  {
+                    "title": "Compare diffusion",
+                    "detail": "Time dye spread in cold and warm water in undisturbed jars."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Glass tubing breaks into sharp edges. Fire polish ends, never force tube through a stopper without lubrication and cloth protection, and avoid mercury completely."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_kinetic_theory_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The temperature graph should be nearly straight, and pressure times volume should remain nearly constant. With low water columns the pressure change is only a few percent, so careful reading is required."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Cause", "Remedy"],
+                "rows": [
+                  ["Plug breaks apart", "Wide or dirty tube", "Use narrower clean tube"],
+                  ["Length drifts", "Leak or temperature not settled", "Check seal, wait"],
+                  [
+                    "Curve bends near boiling",
+                    "Water vapour adds volume",
+                    "Stay below about 60 degrees or dry the method"
+                  ],
+                  ["No jiggle seen", "Magnification low", "Improve lens and light"],
+                  ["Streaming motion", "Evaporating slide", "Seal edges lightly, wait"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repeat each series twice, once heating and once cooling. Agreement suggests that the air did not leak."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_kinetic_theory_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "These ideas explain boiler pressure, engine cycles and [[Vacuum Technology]]. They support [[Meteorology]], gas handling in [[Process Design]], and the later [[Atomic Structure of Materials]]. The statistical viewpoint ties back to [[Entropy]] and forward to [[Statistics]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_kinetic_theory_foundations",
+    "floorId": "floor_63",
+    "subjectId": "f63_kinetic_theory",
+    "shelf": "Foundations",
+    "title": "Kinetic Theory: Foundations",
+    "description": "An introduction to describing gases as large numbers of moving particles and linking their motion to temperature and pressure.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f63_kinetic_theory_foundations_c1",
+        "title": "Particles in Motion",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Kinetic theory models a gas as a very large number of tiny particles moving in straight lines and colliding with each other and with container walls. The average kinetic energy of these particles rises with temperature.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pressure arises from the steady stream of particle collisions with a surface. More frequent or more energetic collisions produce higher pressure, which is why heating a sealed gas raises its pressure.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Particles move constantly and randomly",
+                  "Collisions are treated as elastic in the simplest model",
+                  "Temperature reflects average kinetic energy",
+                  "Pressure reflects the rate of wall collisions"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_kinetic_theory_foundations_c2",
+        "title": "Why the Model Works",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The model explains several observed gas laws. Doubling the number of particles in a fixed volume roughly doubles the pressure at constant temperature, and keeping the particles fixed while heating the gas increases the pressure as well.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Scientists in the nineteenth century debated whether particles were real physical objects or convenient mathematical fictions. Experiments on diffusion and on the motion of tiny suspended particles eventually strengthened the case for real particles.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The random jiggling of small particles suspended in liquid, first described in detail in the early nineteenth century, was later used as evidence that molecules are in constant motion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gas molecules at room temperature move at hundreds of meters per second, yet a gas diffuses slowly because each molecule collides many times and changes direction. This picture explains why a scent spreads through a room gradually rather than instantly, and it links the microscopic motion to everyday observations.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Graham's observations on how gases of different masses diffuse at different rates were explained by the kinetic picture. Lighter molecules move faster at a given temperature, so they spread more quickly through a small opening or porous barrier.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_kinetic_theory_practice",
+    "floorId": "floor_63",
+    "subjectId": "f63_kinetic_theory",
+    "shelf": "Practice",
+    "title": "Kinetic Theory: Practice",
+    "description": "Practical calculations relating gas pressure, volume and temperature, with attention to units and sensible assumptions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f63_kinetic_theory_practice_c1",
+        "title": "Using the Gas Law",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The ideal gas law relates pressure, volume, amount of gas and absolute temperature through a constant. Temperature must be in kelvin for the relation to hold, so converting from degrees Celsius is the first step in most problems.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Real gases deviate from the ideal law at high pressure and low temperature, when particle sizes and attractions become important. Students should state when the ideal assumption is reasonable and when it is not.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Convert temperature to kelvin",
+                  "Identify which quantities stay constant",
+                  "Apply the relation to find the unknown",
+                  "Check the answer for reasonable size"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_kinetic_theory_practice_c2",
+        "title": "Handling Pressurized Gas",
+        "pages": [
+          {
+            "id": "f63_kinetic_theory_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Pressurized gas cylinders can rupture or release gas violently, and some gases are toxic or flammable. Secure cylinders upright, keep them away from heat, and use only regulators and fittings rated for the gas and pressure involved."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sealed containers can build pressure when heated, so they must have a vent, a relief valve or enough strength for the expected temperature. A closed container left in the sun or near a heater can fail even when it appeared sound before.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Training and written procedures are the main protection for anyone working with compressed gases. Reading the supplier's safety data before a task reduces surprises during handling.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mixtures of gases behave according to partial pressures, with each gas contributing a share of the total pressure in proportion to its amount. Adding the partial pressures gives the total, a rule that is useful for many laboratory and industrial calculations involving gas mixtures.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Units deserve special care in gas problems. Pressure may be given in kilopascals, atmospheres or millimeters of mercury, and volume in liters or cubic meters. Converting everything to a consistent set before calculating avoids most mistakes.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

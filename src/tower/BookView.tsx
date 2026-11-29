@@ -7,6 +7,13 @@ interface Props {
   graph: LinkGraph;
   onBack: () => void;
   onOpen: (place: string) => void;
+  /** Place on the rebuild path (SVTOB-89). */
+  progress?: {
+    done: boolean;
+    onToggle: () => void;
+    previous?: Book;
+    next?: Book;
+  };
 }
 
 /** Linked text for each paragraph and list item, keyed by its position in the book. */
@@ -16,7 +23,7 @@ type Linked = Map<string, Part[]>;
  * The book reader (SVTOB-82). Shows the book's chapters in order, each page's blocks as
  * readable text, and the licence and authorship on the last section.
  */
-export function BookView({ book, graph, onBack, onOpen }: Props) {
+export function BookView({ book, graph, onBack, onOpen, progress }: Props) {
   // Only the first mention of each place in a book becomes a link, as in a wiki.
   const linked = useMemo(() => {
     const result: Linked = new Map();
@@ -66,6 +73,37 @@ export function BookView({ book, graph, onBack, onOpen }: Props) {
           ))}
         </section>
       ))}
+
+      {progress ? (
+        <nav className="path-nav" aria-label="Rebuild path">
+          <button
+            type="button"
+            className="primary-action"
+            aria-pressed={progress.done}
+            onClick={progress.onToggle}
+          >
+            {progress.done ? "✓ Done (tap to undo)" : "Mark as done"}
+          </button>
+          {progress.next ? (
+            <button
+              type="button"
+              className="path-nav__step"
+              onClick={() => onOpen("book:" + progress.next!.id)}
+            >
+              Next: {progress.next.title}
+            </button>
+          ) : null}
+          {progress.previous ? (
+            <button
+              type="button"
+              className="path-nav__step"
+              onClick={() => onOpen("book:" + progress.previous!.id)}
+            >
+              Previous: {progress.previous.title}
+            </button>
+          ) : null}
+        </nav>
+      ) : null}
 
       <footer className="book__colophon">
         <p>

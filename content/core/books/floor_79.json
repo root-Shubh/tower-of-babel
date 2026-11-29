@@ -1,0 +1,1475 @@
+[
+  {
+    "id": "f79_binary_numbers_understand",
+    "floorId": "floor_79",
+    "subjectId": "f79_binary_numbers",
+    "shelf": "Understand",
+    "title": "How binary numbers work",
+    "description": "Representing quantities, signs and text using only two states.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f79_binary_numbers_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f79_binary_numbers_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A binary system uses two symbols, 0 and 1, because an electronic switch has two states that are easy to tell apart. Each digit, a bit, stands for a power of two. From the right the places are worth 1, 2, 4, 8, 16, 32, 64 and 128. The pattern 00101101 therefore equals 32 plus 8 plus 4 plus 1, which is 45. With n bits there are two to the power n different patterns, so eight bits, a byte, give 256."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Counting works like decimal counting with earlier carries: 0, 1, 10, 11, 100. Addition follows four facts, and one plus one gives zero carry one. Hexadecimal groups four bits into one symbol, 0 to 9 then A to F, so 00101101 is written 2D and long patterns become readable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Negative whole numbers are commonly stored in two's complement: invert every bit and add one. In eight bits this covers minus 128 to plus 127, and ordinary addition then works for both signs. These ideas extend the place value taught in [[Number Systems]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_binary_numbers_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f79_binary_numbers_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Anything with two distinct states can hold a bit: a bead pushed left or right, a card with two faces, a switch, a lamp, a voltage near zero or near the supply, a hole or no hole in a paper strip, a magnetised spot. A good representation is easy to read, hard to change by accident and cheap. Character codes assign numbers to letters; in the widespread ASCII code, capital A is 65 and the digit zero is 48. Surviving reference tables are worth copying exactly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_binary_numbers_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f79_binary_numbers_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A bit pattern has no meaning by itself. The same byte may be an unsigned number, a signed number, a letter or part of a picture, and mistaking one for another yields nonsense. Overflow occurs when a result needs more bits than are available: 200 plus 100 in eight unsigned bits gives 44. Reading bits in the wrong order and confusing which byte comes first in a longer number are frequent when exchanging data."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fractions can be stored with a fixed point or a floating point, but many decimal fractions, such as one tenth, have no exact binary form. Money is therefore better counted in whole smallest units, matching careful practice from [[Accounting]]. Longer words increase range but cost more switches, wires and power."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f79_binary_numbers_build",
+    "floorId": "floor_79",
+    "subjectId": "f79_binary_numbers",
+    "shelf": "Build",
+    "title": "Building binary tools and codes from scratch",
+    "description": "Representing quantities, signs and text using only two states.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f79_binary_numbers_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f79_binary_numbers_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need counting from [[Tallies and Counting]] on floor 9, arithmetic from [[Arithmetic]] and the bead frame of [[The Abacus]] on floor 27, powers from [[Algebra]] on floor 74, switches, lamps and cells from [[Circuits]] on floor 64, paper from [[Papermaking]] on floor 26 and signal codes from [[Signal Codes]] on floor 68."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Eight two sided cards, black on one side and white on the other",
+                  "A board with eight switches and eight lamps or LEDs with resistors",
+                  "A 6 volt battery with fuse, insulated wire and screws",
+                  "Paper strip about 25 mm wide, a hole punch and a ruled notebook"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Use only low voltage batteries for teaching boards, and fit a fuse near the battery so that a stray wire cannot overheat."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_binary_numbers_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f79_binary_numbers_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make place value cards",
+                    "detail": "Write 128 down to 1 above eight positions. Learners flip cards to show numbers called out. Success is any number to 255 shown within half a minute."
+                  },
+                  {
+                    "title": "Count in sequence",
+                    "detail": "Count from 0 to 31, noting that the right card flips every step, the next every second step, and so on. Anyone who loses the rhythm should restart from the last correct value."
+                  },
+                  {
+                    "title": "Convert both ways",
+                    "detail": "To go from decimal to binary, subtract the largest fitting power of two and repeat. Check by adding the places back. Practise ten random values."
+                  },
+                  {
+                    "title": "Learn hexadecimal",
+                    "detail": "Make a table of sixteen rows with decimal, binary and hex. Split bytes into halves and read each half from the table."
+                  },
+                  {
+                    "title": "Wire the lamp register",
+                    "detail": "Connect each switch in series with a resistor and LED between supply and ground. Arrange the highest bit at the left and label every position."
+                  },
+                  {
+                    "title": "Add by hand",
+                    "detail": "Add columns from the right, writing carries above. Compare with decimal addition. Include cases that overflow eight bits and discuss the lost carry."
+                  },
+                  {
+                    "title": "Subtract with complements",
+                    "detail": "To compute 20 minus 7, write 7, invert it, add one, add to 20 and discard the ninth bit. The result should read 13."
+                  },
+                  {
+                    "title": "Encode text",
+                    "detail": "Punch each letter of a short message as eight positions across a paper strip, with a small guide hole line to fix orientation. A partner decodes it without hearing the message."
+                  },
+                  {
+                    "title": "Add a check bit",
+                    "detail": "Reserve the eighth bit so that every character has an even number of ones. Deliberately damage one hole and confirm that the receiver detects it."
+                  },
+                  {
+                    "title": "Send over distance",
+                    "detail": "Transmit patterns by lamp or buzzer with an agreed start mark and steady timing, one bit per second to begin."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_binary_numbers_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f79_binary_numbers_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run paired trials: one learner encodes, another decodes, a third checks against the original. Record error counts and time taken."
+              },
+              {
+                "kind": "table",
+                "columns": ["Error seen", "Likely cause", "Remedy"],
+                "rows": [
+                  ["Value doubled or halved", "Place shifted", "Rule columns, label bits"],
+                  [
+                    "Message scrambled after one point",
+                    "Lost or extra bit",
+                    "Use start marks and fixed groups"
+                  ],
+                  [
+                    "Negative result looks large",
+                    "Read as unsigned",
+                    "State the number type on the sheet"
+                  ],
+                  [
+                    "Check bit passes but text wrong",
+                    "Two bits damaged",
+                    "Add block totals and resend"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A parity bit detects any single flipped bit but misses pairs. Add a checksum, the sum of all bytes kept to eight bits, at the end of each block. For stronger protection, arrange bits in a square and give each row and column its own parity; a single error then shows its row and column and can be repaired. Test this by flipping one bit secretly and asking the group to locate it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_binary_numbers_build_c4",
+        "title": "A shared convention sheet",
+        "pages": [
+          {
+            "id": "f79_binary_numbers_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Write one page that fixes bit order, character code, number sizes, signed format, check method and strip orientation. Copy it into [[Libraries and Archives]] and keep one with each machine. Data without its format description may become unreadable even though the holes or signals survive. Revise the sheet only by agreement, give each version a number, and punch that number at the start of every strip."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Store paper strips rolled loosely in labelled tins, away from damp, heat and rodents. Copy important strips before they fray and verify the copy by comparing checksums. Practise reading an old strip each year using only the written sheet."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_binary_numbers_build_c5",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f79_binary_numbers_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Binary notation is needed for [[Logic Gates]], [[Arithmetic Units]], [[Instruction Sets]] and [[Storage]]. Check bits and formats lead to [[Packet Switching]] and [[Backups and Recovery]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f79_logic_gates_understand",
+    "floorId": "floor_79",
+    "subjectId": "f79_logic_gates",
+    "shelf": "Understand",
+    "title": "How logic gates work",
+    "description": "Circuits whose outputs follow simple rules about their inputs.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f79_logic_gates_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f79_logic_gates_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A gate takes one or more two state inputs and produces an output by a fixed rule. NOT inverts. AND gives 1 only when all inputs are 1. OR gives 1 when any input is 1. NAND and NOR are inverted AND and OR. Exclusive OR gives 1 when two inputs differ. A truth table lists the output for every input combination and defines the gate completely."
+              },
+              {
+                "kind": "paragraph",
+                "text": "NAND alone, or NOR alone, can build every other gate, so a workshop may standardise on one type. Boolean algebra manipulates these rules. One useful law, named after De Morgan, says that inverting an AND equals OR of the inverted inputs. Simplifying an expression saves parts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gates can be made from relays, valves, diodes with transistors or integrated chips. Electrically, a range of voltages counts as low and another as high, with a forbidden gap between. The difference between what a gate sends and what the next accepts is the noise margin. Logical thinking from [[Logic and Reasoning]] applies directly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_logic_gates_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f79_logic_gates_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Relays from vehicles and telephone equipment show a coil and spring contacts, often with a diagram on the case. Transistor gates use parts from [[Transistors]]. Logic chips usually come in 14 or 16 pin packages; widespread families carry numbers beginning 74 for supplies near 5 volts, or 4000 for roughly 3 to 15 volts, though limits differ between variants. A quad two input NAND is a very useful find. Always confirm pin functions with a data card."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_logic_gates_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f79_logic_gates_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Joining two ordinary outputs lets one drive against the other and may damage both. Unused complementary inputs left floating behave randomly. Mixing families without checking voltage levels gives marginal circuits that fail on warm days. Each output can drive only a limited number of inputs or a limited current."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gates are not instantaneous. Each adds a delay, from billionths of a second in chips to several thousandths in relays. When two paths of different length meet, the output may briefly show a wrong value called a glitch. Relay contacts bounce and wear. Truth tables describe settled behaviour only, so timing must be considered separately, as in [[Sequential Circuits]]."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Relay coils produce a high voltage spike when switched off. Fit a diode backward across each coil to protect switches, transistors and fingers."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f79_logic_gates_build",
+    "floorId": "floor_79",
+    "subjectId": "f79_logic_gates",
+    "shelf": "Build",
+    "title": "Building logic gates and combinational circuits from scratch",
+    "description": "Circuits whose outputs follow simple rules about their inputs.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f79_logic_gates_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f79_logic_gates_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need [[Binary Numbers]] from this floor, [[Transistors]], [[Diodes]], [[Integrated Circuit Principles]] and [[Circuit Boards]] on floor 78, electromagnets from [[Electromagnetism]] on floor 65, meters from [[Test Instruments]] on floor 76 and power from [[Batteries and Cells]] on floor 64."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Four relays or six small transistors, assorted resistors and diodes",
+                  "Logic chips if available, with sockets and 0.1 microfarad capacitors",
+                  "A fused 5 or 6 volt supply, switches, LEDs with 470 ohm to 1 kilohm resistors",
+                  "A contact board, coloured wire and a notebook"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Check chip supply voltage before connecting. Many 5 volt types are damaged by a 9 volt battery. Disconnect power while rewiring."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_logic_gates_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f79_logic_gates_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Fix conventions",
+                    "detail": "Define high as 1 and low as 0, use red for supply, black for ground, and always place inputs at left and outputs at right."
+                  },
+                  {
+                    "title": "Build input switches",
+                    "detail": "Each input has a 10 kilohm resistor to ground and a switch to supply, so it is never floating."
+                  },
+                  {
+                    "title": "Make relay gates",
+                    "detail": "Series contacts give AND, parallel contacts give OR, a normally closed contact gives NOT. Test every row and listen for clean operation."
+                  },
+                  {
+                    "title": "Make a transistor inverter",
+                    "detail": "Base through 10 kilohm from the input, 100 kilohm base to ground, 1 kilohm from collector to supply, emitter grounded. The output should be near supply for low input and under about 0.3 volt for high."
+                  },
+                  {
+                    "title": "Make a NOR",
+                    "detail": "Join two transistor collectors to one shared load resistor, each base with its own resistors. Either high input pulls the output low."
+                  },
+                  {
+                    "title": "Make a NAND",
+                    "detail": "Stack two transistors in series under one load. Check that the low output stays low enough to switch off the next stage; add a diode in the emitter path of later stages if needed."
+                  },
+                  {
+                    "title": "Chain gates",
+                    "detail": "Connect three inverters in a row. Outputs should alternate cleanly. A weak level shows resistor values need adjustment."
+                  },
+                  {
+                    "title": "Design from a table",
+                    "detail": "For a three person majority vote, write all eight rows, list those giving 1, and form the expression AB or AC or BC. Build it using NAND gates only."
+                  },
+                  {
+                    "title": "Build exclusive OR",
+                    "detail": "Use four NAND gates, naming each internal node on the drawing, and verify each node against its own predicted column."
+                  },
+                  {
+                    "title": "Make a seven segment decoder section",
+                    "detail": "Design the logic for one segment of a digit display for inputs 0 to 9 and test all ten."
+                  },
+                  {
+                    "title": "Move to a board",
+                    "detail": "Once stable, solder the useful gates as labelled modules with common connectors."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_logic_gates_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f79_logic_gates_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test every input combination, in order, and record the measured voltage as well as the lamp state."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Check"],
+                "rows": [
+                  ["Output always high", "No base drive or open ground", "Measure base voltage"],
+                  ["Output always low", "Shorted transistor or bridge", "Remove part and retest"],
+                  ["Middle voltage", "Two outputs joined or overload", "Separate and measure"],
+                  [
+                    "Fails when another switches",
+                    "Poor decoupling or thin ground",
+                    "Add capacitor, thicken wire"
+                  ],
+                  ["One table row wrong", "Wiring error", "Trace nodes from input forward"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "To locate a fault, apply the failing input combination and hold it, then measure node by node until a value disagrees with the prediction. The fault lies at that gate or its wiring."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Load an output with five following inputs and confirm that voltage levels stay within range. Warm the board gently and repeat the full table. Keep margins of at least several tenths of a volt."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_logic_gates_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f79_logic_gates_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Tested gates combine into [[Sequential Circuits]], [[Memory Circuits]] and [[Arithmetic Units]]. The same relay and gate logic runs interlocks in [[Track and Signals]] style safety systems and later [[Industrial Controllers]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f79_logic_gates_foundations",
+    "floorId": "floor_79",
+    "subjectId": "f79_logic_gates",
+    "shelf": "Foundations",
+    "title": "Logic Gates: Foundations",
+    "description": "An introduction to the circuits that compute Boolean functions from two-state electrical signals.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f79_logic_gates_foundations_c1",
+        "title": "Signals as True and False",
+        "pages": [
+          {
+            "id": "f79_logic_gates_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A logic gate takes one or more input signals, each representing a true or false value, and produces an output that is a fixed function of the inputs. In electronics, the two values are usually two voltage ranges, one high and one low.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The algebra of such values was developed in the nineteenth century, and it was later shown to describe switching circuits. This link between logic and switches made it possible to design computing machines from relays and then from electronic parts.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "AND: true only when all inputs are true",
+                  "OR: true when any input is true",
+                  "NOT: reverses its single input",
+                  "XOR: true when the inputs differ"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_logic_gates_foundations_c2",
+        "title": "Building Circuits From Gates",
+        "pages": [
+          {
+            "id": "f79_logic_gates_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Combining gates produces circuits for arithmetic and for control. A half adder uses an XOR gate for the sum and an AND gate for the carry, and chaining such stages builds adders for multi-bit numbers.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Any Boolean function can be built from NAND gates alone or from NOR gates alone, which is why these gates are often used as a standard building block in chip design.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early electronic computers used thousands of vacuum tubes to form their logic, and the reliability of each gate was a major engineering concern."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Propagation delay is the time a gate takes to change its output after an input changes. In a chain of gates, these delays add up and limit the speed of the whole circuit. Designers account for delay carefully, because a wrong timing relationship can produce a brief incorrect output.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clock signals coordinate the timing of storage elements in a synchronous circuit. Between clock edges, combinational gates settle to their final outputs, and the clock must be slow enough for that settling to finish before the next edge arrives.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f79_logic_gates_practice",
+    "floorId": "floor_79",
+    "subjectId": "f79_logic_gates",
+    "shelf": "Practice",
+    "title": "Logic Gates: Practice",
+    "description": "Practical steps for writing truth tables, simplifying logic and testing gate circuits on a breadboard safely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f79_logic_gates_practice_c1",
+        "title": "Truth Tables and Simplification",
+        "pages": [
+          {
+            "id": "f79_logic_gates_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A truth table lists every combination of inputs and the resulting output. For n inputs, there are two to the power n rows, so tables grow quickly, and careful ordering of the rows helps avoid omissions.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simplifying a Boolean expression reduces the number of gates needed. Algebraic identities and Karnaugh maps are two common methods, and both should give the same function when applied correctly.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "List all input combinations",
+                  "Write the output for each row",
+                  "Derive a simplified expression",
+                  "Check the simplified form against the table"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_logic_gates_practice_c2",
+        "title": "Breadboard Testing",
+        "pages": [
+          {
+            "id": "f79_logic_gates_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Logic chips are damaged by wrong supply voltage, reversed power pins and shorted outputs. Check the pinout and supply rating before powering the board, and use only a regulated low-voltage supply."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Unused gate inputs should be tied to a defined level, because floating inputs can cause erratic output and extra current. Datasheets explain the correct handling for each family.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Testing a circuit one gate at a time makes faults easier to locate. Recording the expected and measured outputs for each input combination gives a clear picture of where a design went wrong.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Circuits built on a breadboard can be tested exhaustively when the number of inputs is small. Applying every combination and recording the outputs gives a complete check. For larger circuits, testing selected cases and checking the design against the truth table is more practical.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Logic probes and simple indicator LEDs make gate behavior visible during testing. Labeling each input and output on the breadboard and recording readings in a table keeps the test organized and easy to repeat by another person.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f79_sequential_circuits_understand",
+    "floorId": "floor_79",
+    "subjectId": "f79_sequential_circuits",
+    "shelf": "Understand",
+    "title": "How sequential circuits work",
+    "description": "Logic with memory, in which outputs depend on past inputs and a clock.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f79_sequential_circuits_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f79_sequential_circuits_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Combinational logic answers only to present inputs. Sequential logic feeds outputs back so the circuit remembers. Two cross coupled NOR gates form a set-reset latch: a pulse on set makes the output 1, a pulse on reset makes it 0, and with both inputs 0 it holds. Both inputs active together is forbidden because the result after release is unpredictable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A gated D latch copies its data input while enable is high and holds when enable is low. An edge triggered flip-flop samples data only at the instant a clock changes, commonly built from two latches in sequence. When all flip-flops share one clock, the system moves in orderly steps, called synchronous design."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Chains of flip-flops form registers, which store words; shift registers, which move bits along; and counters. A state machine holds its current state in flip-flops, and gates decide the next state from state and inputs. Timing ideas grow from [[Timekeeping]] and feedback from [[Oscillators]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_sequential_circuits_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f79_sequential_circuits_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Flip-flop, counter and shift register chips are common on salvaged boards, as are timer chips useful for clocks. Relays with a holding contact make a visible latch, a method used in motor starters. Clock sources include the transistor multivibrator, a timer chip, a quartz crystal oscillator and, for teaching, a single push button."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_sequential_circuits_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f79_sequential_circuits_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mechanical switches bounce, producing many edges in a few thousandths of a second, so a counter jumps by several. Debounce with a latch on a two way switch or with a resistor and capacitor feeding a gate with hysteresis. Another error is changing data just as the clock arrives. Each flip-flop needs data stable for a setup time before and a hold time after the edge; violating this can leave it briefly undecided, called metastability."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The clock cannot be faster than the slowest path of gate delays plus these times. Ripple counters, where each stage clocks the next, are simple but show false intermediate values. Unknown states at power up require a reset circuit. Signals from outside should pass through two flip-flops before use, which reduces but never completely removes risk."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not trust a home-built sequence controller alone to protect people from moving machinery. Add independent mechanical guards and a stop switch that cuts power directly."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f79_sequential_circuits_build",
+    "floorId": "floor_79",
+    "subjectId": "f79_sequential_circuits",
+    "shelf": "Build",
+    "title": "Building latches, counters and controllers from scratch",
+    "description": "Logic with memory, in which outputs depend on past inputs and a clock.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f79_sequential_circuits_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f79_sequential_circuits_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need [[Logic Gates]] and [[Binary Numbers]] from this floor, a clock from [[Transistors]] floor 78 or [[Oscillators]] floor 76, an oscilloscope from [[Test Instruments]] floor 76, relays from [[Electromagnetism]] floor 65 and boards from [[Circuit Boards]] floor 78."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Two NOR and two NAND chips or equivalent transistor modules",
+                  "Flip-flop and shift register chips if available",
+                  "A push button with two way contact, LEDs, resistors and capacitors from 0.1 to 100 microfarad",
+                  "A fused 5 volt supply and a state drawing sheet"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_sequential_circuits_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f79_sequential_circuits_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Build the latch",
+                    "detail": "Cross connect two NOR gates, add switches with pull down resistors, and LEDs on both outputs. Pulse set and reset and see that the state holds after release."
+                  },
+                  {
+                    "title": "Debounce a button",
+                    "detail": "Use a two way switch driving a NAND latch. Verify later that each press advances a counter exactly once over 50 presses."
+                  },
+                  {
+                    "title": "Make a D latch",
+                    "detail": "Add two input gates and an inverter so data passes only with enable high. Test by changing data with enable low; nothing should move."
+                  },
+                  {
+                    "title": "Make an edge flip-flop",
+                    "detail": "Chain two D latches with opposite enables. The output should change only on one clock edge."
+                  },
+                  {
+                    "title": "Make a slow clock",
+                    "detail": "Build a flasher at about one pulse per second so that every step is visible. Provide a switch to select single step."
+                  },
+                  {
+                    "title": "Divide by two",
+                    "detail": "Feed the inverted output back to data. The output toggles at half the clock rate."
+                  },
+                  {
+                    "title": "Count to sixteen",
+                    "detail": "Chain four toggling stages with LEDs. Check the full sequence 0000 to 1111, remembering the direction depends on which edge and output you use."
+                  },
+                  {
+                    "title": "Count to ten",
+                    "detail": "Add a gate that detects ten and resets the stages, and note the very short false state."
+                  },
+                  {
+                    "title": "Shift bits",
+                    "detail": "Connect four flip-flops output to input on a shared clock. Load a pattern serially and watch it travel."
+                  },
+                  {
+                    "title": "Design a crossing controller",
+                    "detail": "Draw four states for a lamp model, encode them in two bits, write the next state table, derive gate equations and build it. Add a reset to a safe all-stop state."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Test controllers on lamps or small models for many cycles before connecting any relay that switches real equipment."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_sequential_circuits_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f79_sequential_circuits_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Step slowly and compare each state with the table. Then run fast and watch timing with the oscilloscope."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Cause", "Remedy"],
+                "rows": [
+                  [
+                    "Counts by two or more",
+                    "Switch bounce or noisy clock",
+                    "Debounce, clean clock edge"
+                  ],
+                  ["Random start state", "No power up reset", "Add capacitor reset circuit"],
+                  [
+                    "Skips states at speed",
+                    "Delay too long or late data",
+                    "Slow clock, shorten paths"
+                  ],
+                  [
+                    "Stuck in unused state",
+                    "Unplanned transitions",
+                    "Route every unused state to reset"
+                  ],
+                  ["Upset by motors nearby", "Supply noise", "Decouple, separate supplies"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Force each unused state deliberately and confirm that the machine returns to a safe one. Run a counter overnight from a known count of clock pulses and compare the final value; any difference reveals rare errors."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_sequential_circuits_build_c4",
+        "title": "Documentation",
+        "pages": [
+          {
+            "id": "f79_sequential_circuits_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "For every design keep the state diagram, table, equations, wiring drawing and measured highest reliable clock rate. Operate well below that rate, for example at half, to allow for temperature, ageing and supply variation."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_sequential_circuits_build_c5",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f79_sequential_circuits_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Registers and counters are essential to [[Memory Circuits]], [[Arithmetic Units]] and [[Processor Design]]. Counters improve clocks and instruments, shift registers carry data in [[Input and Output]], and state machines are the heart of [[Industrial Controllers]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f79_memory_circuits_understand",
+    "floorId": "floor_79",
+    "subjectId": "f79_memory_circuits",
+    "shelf": "Understand",
+    "title": "How memory circuits work",
+    "description": "Storing many bits and retrieving them by address.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f79_memory_circuits_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f79_memory_circuits_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A memory is an array of storage cells with a way to choose one location. An address of n bits selects among two to the power n locations; a decoder turns the address into a single active row. Data lines carry the word in or out, and control signals choose reading or writing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Static memory uses a latch, typically several transistors, per bit and keeps data while powered. Dynamic memory stores charge on a tiny capacitor, uses fewer parts but leaks, so it must be refreshed many times a second. Read only memory keeps data without power: fixed patterns of diodes, or programmable types erased by ultraviolet light or electrically. Magnetic cores, small ferrite rings threaded with wires, remember the direction of magnetisation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Several devices can share data lines if only one drives them at a time, using outputs that can be switched to a disconnected, high impedance condition. Building blocks come from [[Sequential Circuits]] and [[Logic Gates]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_memory_circuits_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f79_memory_circuits_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Memory chips often appear in groups of identical packages, with many address pins and four or eight data pins. Types with a quartz window are erasable with ultraviolet light; keep the window covered with opaque foil. Flash memory is found in cards and drives. For hand built memory you need many diodes, switches, or ferrite rings and fine enamelled wire."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_memory_circuits_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f79_memory_circuits_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common errors are driving the data bus from two sources at once, changing the address during a write pulse, which corrupts other locations, and ignoring timing limits. Volatile memory loses everything at power failure unless a backup cell sustains it. Programmable memories fade over decades, and the actual retention of old stock is uncertain, so copy important contents now."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Capacity built from separate parts is tiny: one hundred and twenty eight bits of transistor latches is already a serious construction project. Each extra address line doubles capacity and decoder size. Larger arrays suffer more from noise and a single bad solder joint. Cosmic rays and electrical interference can flip bits, so important data should carry check bits."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Ultraviolet erasing lamps injure eyes and skin. Use only a fully closed box with a switch that cuts the lamp when the lid opens."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f79_memory_circuits_build",
+    "floorId": "floor_79",
+    "subjectId": "f79_memory_circuits",
+    "shelf": "Build",
+    "title": "Building small memories from scratch",
+    "description": "Storing many bits and retrieving them by address.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f79_memory_circuits_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f79_memory_circuits_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need [[Sequential Circuits]] and [[Logic Gates]] from this floor, [[Diodes]], [[Integrated Circuit Principles]] and [[Circuit Boards]] on floor 78, ferrite and induction from [[Induction]] on floor 65, oscilloscope use from [[Test Instruments]] floor 76 and test records from [[Experiment Records]] floor 32."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "About 40 small diodes and eight switches or links for a read only memory",
+                  "Latch chips or a salvaged static memory chip with data card",
+                  "Decoder logic, LEDs, address and data switches, 10 kilohm resistors",
+                  "A 5 volt supply with fuse and a backup cell with series diode"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_memory_circuits_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f79_memory_circuits_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Build a decoder",
+                    "detail": "Use inverters and AND gates to turn two address switches into four row lines. Exactly one LED should light for each address."
+                  },
+                  {
+                    "title": "Make a diode memory",
+                    "detail": "Lay four row wires across four column wires. Connect a diode from row to column wherever a 1 is wanted, band toward the column. Add a pull down resistor to each column."
+                  },
+                  {
+                    "title": "Program it",
+                    "detail": "Store a useful table, such as the squares of 0 to 3 or four display patterns. Read each address and compare."
+                  },
+                  {
+                    "title": "Make a four bit register",
+                    "detail": "Use four D flip-flops with shared clock. Load a value from switches and confirm it holds while switches change."
+                  },
+                  {
+                    "title": "Expand to four words",
+                    "detail": "Use four registers. Gate the write pulse with each row line so that only the chosen word loads."
+                  },
+                  {
+                    "title": "Select the output",
+                    "detail": "Combine word outputs through AND gates enabled by the row lines and an OR per bit. This avoids joining outputs directly."
+                  },
+                  {
+                    "title": "Wire a memory chip",
+                    "detail": "Tie every address pin to a switch or ground, hold write disabled, power up, then set address and data before pulsing write. Release data drivers before enabling the chip output."
+                  },
+                  {
+                    "title": "Add backup power",
+                    "detail": "Feed the memory supply through diodes from main and backup cell, and disable chip select when main power falls. Measure standby current."
+                  },
+                  {
+                    "title": "Try one magnetic bit",
+                    "detail": "Thread a ferrite ring with a drive winding and a sense winding. Reverse a current pulse and watch the larger sense pulse when magnetisation flips. Results depend strongly on the ferrite and may be weak."
+                  },
+                  {
+                    "title": "Automate addressing",
+                    "detail": "Drive the address from a counter and watch the stored sequence appear, a simple programme sequencer."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A backup battery must never receive uncontrolled charging current. Check the diode direction with a meter before connecting the cell."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_memory_circuits_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f79_memory_circuits_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Write patterns designed to expose faults: all zeros, all ones, alternating 55 and AA in hexadecimal for eight bit parts, and each address written with its own number."
+              },
+              {
+                "kind": "table",
+                "columns": ["Failure pattern", "Probable fault"],
+                "rows": [
+                  ["Same bit wrong everywhere", "Data line open or shorted"],
+                  ["Two addresses always match", "Address line stuck"],
+                  ["Writing one word changes another", "Decoder overlap or late address change"],
+                  ["Contents fade", "Poor backup or leaky storage"],
+                  ["Errors only at speed", "Timing limit exceeded"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Walk a single 1 through the address lines and data lines. Leave a pattern stored for a day, including a power cycle with backup, and verify it by checksum. Record failed locations; a chip with a few bad cells may still serve if those addresses are avoided."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_memory_circuits_build_c4",
+        "title": "Preserving contents",
+        "pages": [
+          {
+            "id": "f79_memory_circuits_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Copy any surviving programme memory by reading every address twice and comparing. Write the contents on paper in hexadecimal blocks with checksums, noting the source equipment. Store two copies in different buildings."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_memory_circuits_build_c5",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f79_memory_circuits_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Addressable memory allows [[Processor Design]], stored programmes under [[Instruction Sets]], buffers for [[Input and Output]], and understanding of larger [[Storage]] devices and [[Backups and Recovery]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f79_arithmetic_units_understand",
+    "floorId": "floor_79",
+    "subjectId": "f79_arithmetic_units",
+    "shelf": "Understand",
+    "title": "How arithmetic units work",
+    "description": "Circuits that add, subtract, compare and combine binary words.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f79_arithmetic_units_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f79_arithmetic_units_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A half adder takes two bits and gives a sum, their exclusive OR, and a carry, their AND. A full adder also accepts a carry from the previous column; it can be made from two half adders and an OR gate. Joining eight full adders gives an eight bit adder in which carries ripple from the low end to the high end."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Subtraction reuses the adder. Exclusive OR gates invert the second number when a subtract line is high, and the same line feeds the first carry input, producing two's complement. An arithmetic logic unit adds a selector that chooses among add, subtract, AND, OR, exclusive OR and shift. Status flags report zero result, carry, negative result and signed overflow."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Multiplication in binary is repeated shifting and adding; division is repeated shifting and subtracting. Both can be done by a sequence of steps under control, trading time for parts. The arithmetic extends [[Binary Numbers]] and the long methods of [[Arithmetic]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_arithmetic_units_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f79_arithmetic_units_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Four bit adder chips and arithmetic logic chips can be salvaged from older industrial and computing boards. Otherwise use exclusive OR, AND and OR gate chips, or transistor modules. A full adder from discrete transistors needs a dozen or more devices, so relays or chips are usually kinder. Multiplexer chips make clean function selectors."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_arithmetic_units_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f79_arithmetic_units_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reversing bit order, leaving the first carry input floating and reading results before carries settle are the usual errors. Carry out and signed overflow are different: carry matters for unsigned numbers, while signed overflow occurs when two numbers of the same sign give a result of the opposite sign."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ripple delay grows in proportion to width. Look ahead carry computes carries in parallel with more gates. Fixed width limits range, though longer numbers can be processed in several passes using the carry flag. Hardware division and floating point are complex enough to leave to programmes at first. A unit that passes a few examples may still hide faults, so systematic testing is essential before it is trusted with real accounts or measurements."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f79_arithmetic_units_build",
+    "floorId": "floor_79",
+    "subjectId": "f79_arithmetic_units",
+    "shelf": "Build",
+    "title": "Building an arithmetic unit from scratch",
+    "description": "Circuits that add, subtract, compare and combine binary words.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f79_arithmetic_units_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f79_arithmetic_units_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need [[Logic Gates]], [[Binary Numbers]], [[Sequential Circuits]] and [[Memory Circuits]] from this floor, [[Circuit Boards]] and [[Integrated Circuit Principles]] on floor 78, instruments from floor 76 [[Test Instruments]] and checking habits from [[Error and Repeatability]] on floor 28."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Exclusive OR, AND, OR gates sufficient for four full adders, or two adder chips",
+                  "Four bit input switch banks, five or more LEDs and selector switches",
+                  "Multiplexers or AND and OR gates, a register chip, a debounced step button",
+                  "A fused 5 volt supply rated for the total current, and decoupling capacitors"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Many chips together draw considerable current. Measure supply current stage by stage and feel for hot packages in the first minute."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_arithmetic_units_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f79_arithmetic_units_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Build one half adder",
+                    "detail": "Wire sum and carry gates and test all four input pairs."
+                  },
+                  {
+                    "title": "Make a full adder",
+                    "detail": "Combine two half adders with an OR gate. Verify all eight rows and label the module."
+                  },
+                  {
+                    "title": "Copy it four times",
+                    "detail": "Build identical layouts, test each alone, then chain carry out to carry in. Ground the first carry input."
+                  },
+                  {
+                    "title": "Test addition",
+                    "detail": "Try 0 plus 0, 15 plus 1, 7 plus 8, 5 plus 10 and ten random pairs, predicting each answer first."
+                  },
+                  {
+                    "title": "Add subtraction",
+                    "detail": "Insert an exclusive OR on each bit of the second input, controlled by a subtract switch that also drives the first carry. Check 9 minus 4 gives 5 and 4 minus 9 gives 1011, meaning minus 5."
+                  },
+                  {
+                    "title": "Add logic functions",
+                    "detail": "Compute AND, OR and exclusive OR in parallel with the adder. Select one output per bit using two selector lines decoded to four enables."
+                  },
+                  {
+                    "title": "Add flags",
+                    "detail": "Zero is the NOR of all result bits. Negative is the top bit. Signed overflow is the exclusive OR of the carry into and out of the top bit."
+                  },
+                  {
+                    "title": "Add an accumulator",
+                    "detail": "Store the result in a register and feed it back to the first input. Each button press adds the switch value to the running total."
+                  },
+                  {
+                    "title": "Multiply by sequence",
+                    "detail": "For each bit of the multiplier from the lowest, add the shifted multiplicand if the bit is 1. First do this by hand with the switches, recording every partial total; automate later."
+                  },
+                  {
+                    "title": "Widen to eight bits",
+                    "detail": "Join two identical four bit boards through the carry and recheck."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_arithmetic_units_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f79_arithmetic_units_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "For four bits there are only 256 input pairs per function, so test all of them for addition and subtraction. Drive inputs from an eight bit counter and compare outputs with a printed table, or with a diode memory holding expected values."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause"],
+                "rows": [
+                  ["Errors only when carry passes one point", "Broken carry link there"],
+                  ["Subtraction off by one", "First carry not set"],
+                  ["One bit wrong for subtraction only", "Faulty inverting gate"],
+                  ["Wrong results at high speed", "Reading before carry settles"],
+                  ["Logic results mixed", "Two selector lines active"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure the longest delay by switching between adding 0 and 1 to 15 and watching the carry output on the oscilloscope. Keep the clock period several times longer than this. Compare machine results with a second method, such as the abacus, before relying on it. Mark verified boards with date and tester."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_arithmetic_units_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f79_arithmetic_units_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An arithmetic unit with registers and memory is the core of [[Processor Design]] and determines much of [[Instruction Sets]]. It serves counting instruments, surveying calculations and later [[Algorithms]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

@@ -20,6 +20,7 @@ import { PlaceLinks } from "../links/PlaceLinks";
 import type { ContentPack } from "../content/schema";
 import { resolvePlace } from "./places";
 import { OwnReader } from "../shelf/OwnReader";
+import { doneSections, guidePath, loadDone, neighbours, saveDone } from "../progress/path";
 import { useShelf } from "../shelf/useShelf";
 import { SearchView } from "../search/SearchView";
 import { loadVisitedFloors, saveVisitedFloors } from "../progress/visitedFloors";
@@ -44,6 +45,17 @@ export function App() {
   const [notes, setNotes] = useState<Note[]>(loadNotes);
   const [log, setLog] = useState<LogEntry[]>(loadLog);
   const [lastQuery, setLastQuery] = useState("");
+  const [done, setDone] = useState(loadDone);
+  const guides = useMemo(() => guidePath(pack), [pack]);
+  const finished = useMemo(() => doneSections(guides, done), [guides, done]);
+  const toggleDone = useCallback((id: string) => {
+    setDone((prev) => {
+      const next = new Set(prev);
+      if (!next.delete(id)) next.add(id);
+      saveDone(next);
+      return next;
+    });
+  }, []);
   const shelf = useShelf();
   const { books: ownBooks, texts: ownTexts, loadTexts } = shelf;
   // Both are built on first use, so they do not slow the app's launch.
@@ -141,6 +153,7 @@ export function App() {
         log={log}
         notes={notes}
         shelf={shelf}
+        done={done}
         onEnterTower={() => navigate({ type: "switch", environment: "tower" })}
         onOpen={open}
         onSearchAgain={(query) => {
@@ -189,6 +202,15 @@ export function App() {
           graph={graph()}
           onBack={() => navigate({ type: "back" })}
           onOpen={open}
+          progress={
+            guides.some((g) => g.id === book.id)
+              ? {
+                  done: done.has(book.id),
+                  onToggle: () => toggleDone(book.id),
+                  ...neighbours(guides, book.id),
+                }
+              : undefined
+          }
         />
       ) : (
         <TowerView floors={floors} visited={visited} onEnterFloor={enterFloor} />
@@ -208,6 +230,7 @@ export function App() {
           books={pack.books.filter((b) => b.subjectId === subject.id)}
           onBack={() => navigate({ type: "back" })}
           onOpenBook={openBook}
+          done={done}
         >
           <SubjectLinks pack={pack} graph={graph()} subjectId={subject.id} onOpen={open} />
         </SubjectView>
@@ -220,6 +243,7 @@ export function App() {
           subjects={subjects}
           onBack={() => navigate({ type: "back" })}
           onOpenSubject={openSubject}
+          done={finished}
         >
           <PlaceLinks
             title="Connected floors"

@@ -1,0 +1,1405 @@
+[
+  {
+    "id": "f35_iron_ores_understand",
+    "floorId": "floor_35",
+    "subjectId": "f35_iron_ores",
+    "shelf": "Understand",
+    "title": "How iron ores work",
+    "description": "How to find, test and prepare rocks that yield iron.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f35_iron_ores_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f35_iron_ores_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Iron rarely occurs as metal. It is usually combined with oxygen, water, carbon dioxide or sulphur. An ore is a rock holding enough of a useful compound to repay the fuel and labour of treating it. For a small bloomery this means rich material, since the furnace needs part of the iron to form a fluid waste. Poor ore may give slag and nothing else."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In a bloomery, iron oxide combines with silica from the rock and clay to form slag. This is necessary, because slag shields the metal and carries impurities away, but each unit of silica locks up a good share of iron. Ore with much sand therefore yields little. As a rough guide, which should be treated as approximate, you want ore in which iron minerals clearly make up most of the weight."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Impurities matter. Sulphur makes iron crumble when forged hot. Phosphorus makes it harder but liable to crack when cold. Manganese is usually helpful."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_iron_ores_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f35_iron_ores_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Rub a fresh piece across unglazed fired pottery and examine the streak, a skill from [[Reading Rocks]]."
+              },
+              {
+                "kind": "table",
+                "columns": ["Ore", "Appearance", "Streak", "Notes"],
+                "rows": [
+                  [
+                    "Hematite",
+                    "Red, grey metallic or earthy",
+                    "Red brown",
+                    "Rich, common, excellent"
+                  ],
+                  [
+                    "Magnetite",
+                    "Black, heavy, magnetic",
+                    "Black",
+                    "Rich, benefits from roasting and crushing"
+                  ],
+                  [
+                    "Limonite and goethite",
+                    "Yellow brown, earthy or crusted",
+                    "Yellow brown",
+                    "Includes bog iron, contains water"
+                  ],
+                  [
+                    "Siderite",
+                    "Pale to brown, cleaves well",
+                    "White to pale",
+                    "Carbonate, must be roasted"
+                  ],
+                  ["Pyrite", "Brassy yellow cubes", "Greenish black", "Sulphur rich, reject"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heavy weight in the hand is a useful clue. A suspended fragment of naturally magnetic stone, called lodestone, or any salvaged magnet will attract magnetite strongly, and will attract many other ores after they have been roasted in a charcoal fire. Bog iron forms lumps and crusts in wet ground where water seeps out, often marked by rusty slime and an oily looking film that breaks into plates when touched. Black sands in rivers may be rich in magnetite, though some contain titanium minerals that make smelting difficult."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_iron_ores_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f35_iron_ores_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Colour alone deceives, since many red soils and brown stones hold only a little iron. Always compare weight and streak, then confirm with a small trial smelt. Wet ore wastes heat and bursts. Large lumps reduce only on the outside before reaching the hot zone, while pure dust is blown out or chokes the shaft."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Old slag heaps and rusty salvage are also sources, but their quality varies greatly. Digging into banks, pits and old workings carries collapse and bad air risks covered in [[Mine Safety]] and [[Digging and Shoring]]. Take surface material first."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A deposit must also be judged by quantity and access. A small rich seam near the furnace may be worth more than a large lean one a day of walking away, yet it will run out. Estimate length, width and thickness, and revise the figure as you dig. Place the furnace with fuel in mind as well, because charcoal is bulky and breaks into dust when carried far."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f35_iron_ores_build",
+    "floorId": "floor_35",
+    "subjectId": "f35_iron_ores",
+    "shelf": "Build",
+    "title": "Preparing iron ore from scratch",
+    "description": "How to find, test and prepare rocks that yield iron.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f35_iron_ores_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f35_iron_ores_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Assemble the following before collecting in quantity."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Prospecting knowledge from [[Prospecting for Ores]] and maps from [[Mapping the Area]].",
+                  "Picks, baskets and hammers from floors 6 and 33.",
+                  "A streak plate of unglazed pottery from floor 18 and a magnet or lodestone if available.",
+                  "Dry firewood and charcoal from [[Firewood and Fuel]] and [[Charcoal Making]].",
+                  "A sieve woven as in [[Basketry]], a washing trough, a stone crushing bed and scales.",
+                  "A dry, raised store with a roof, and a record book."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Rock fragments fly when ore is broken. Wear eye cover, keep bystanders back, and damp the pile to reduce stone dust, which can scar the lungs over years of work."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never enter unsupported pits, undercut banks or old mine passages to collect ore. Collapse and suffocating air kill without warning."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_iron_ores_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f35_iron_ores_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Survey and sample",
+                    "detail": "Walk streams, banks and wet hollows looking for rusty staining, heavy dark stones and red or yellow earth. Collect a fist sized sample from each place, number it, and mark the spot on your map with an estimate of how much lies there."
+                  },
+                  {
+                    "title": "Test each sample",
+                    "detail": "Break it to a fresh face, record colour, streak, weight and magnetism. Compare heft against a similar sized piece of common stone. Rich ore feels clearly heavier. Reject brassy sulphide minerals and anything giving a sulphur smell on heating."
+                  },
+                  {
+                    "title": "Collect the best deposit",
+                    "detail": "Gather an initial 50 to 100 kilograms of the most promising ore. Pick by hand, throwing back obvious sand, quartz and clay. Do not strip a deposit before a trial smelt proves it."
+                  },
+                  {
+                    "title": "Wash",
+                    "detail": "Agitate earthy or bog ore in the trough, pour off muddy water and repeat until it runs nearly clear. Spread to drain for several days. Direct wash water to a settling pit and away from drinking sources."
+                  },
+                  {
+                    "title": "Roast",
+                    "detail": "Lay a bed of dry wood about 20 centimetres deep, spread ore in a layer 10 to 15 centimetres thick, and add alternate layers if the heap is large. Burn outdoors until it cools by itself, usually overnight. Roasting removes water and carbon dioxide and cracks the rock. Good pieces turn dark red, purple or black."
+                  },
+                  {
+                    "title": "Cool and check",
+                    "detail": "Let the heap become cold right through, which may take a day. Probe with a stick before handling. Roasted ore should break far more easily and respond more strongly to a magnet."
+                  },
+                  {
+                    "title": "Crush and grade",
+                    "detail": "Break to pieces between pea and walnut size, ideally mostly 5 to 20 millimetres. Sieve out dust. Save some fines to sprinkle back in small amounts or to use in later trials."
+                  },
+                  {
+                    "title": "Hand pick again",
+                    "detail": "Remove pale stony pieces that are now easier to see. Weigh the finished ore and compare it with the starting weight."
+                  },
+                  {
+                    "title": "Store and label",
+                    "detail": "Keep each source separate and dry. Record location, preparation and weight, so smelting results can be traced."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_iron_ores_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f35_iron_ores_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Prepared ore is dry, heavy, evenly sized and mostly dark. A basket of it should weigh noticeably more than the same basket of broken field stone. The final proof is a trial run in [[Bloomery Smelting]], where a good ore gives a clear metal mass and flowing slag."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Weigh a measured volume of prepared ore from each source and write down the figure. A steady value shows consistent sorting, while a sudden drop warns that more waste rock is getting through. Split two or three suspicious pieces and look for pale cores that roasting did not reach."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Cores that remain unchanged call for smaller pieces or a longer roast.",
+                  "Fused, glassy lumps show the roast was too hot in places and these are harder to reduce.",
+                  "Ore that returns to sticky mud was roasted too coolly or stored damp.",
+                  "A trial giving mostly slag suggests a lean ore, so sort harder or try another deposit.",
+                  "Metal that crumbles when hot suggests sulphur, so roast thoroughly in free air or abandon the source."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run small comparison trials in the forge hearth before committing to a deposit. Bury a few roasted pieces in glowing charcoal with gentle air for half an hour, cool them and break them open. Pieces that show grey metallic skins or become strongly magnetic are reducing readily. This is only an indication, not a measure of yield."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the store every few weeks. Ore left uncovered takes up water, grows plants and gathers soil. Dry it again beside a fire before use."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_iron_ores_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f35_iron_ores_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A dependable supply of prepared ore feeds [[Bloomery Smelting]] and eventually larger furnaces for [[Cast Iron]]. The surveying records show how long each deposit will last, which helps the council plan under [[Project Planning]] later. Red and yellow roasted earths also serve as pigments for [[Paints and Pigments]], and fine red oxide becomes a polishing powder for [[Lenses and Mirrors]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Share findings with neighbouring settlements, since knowledge of where good ore lies can support exchange, and agree who restores the ground after digging."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f35_bloomery_smelting_understand",
+    "floorId": "floor_35",
+    "subjectId": "f35_bloomery_smelting",
+    "shelf": "Understand",
+    "title": "How a bloomery works",
+    "description": "How to reduce iron ore to a solid bloom in a charcoal fired shaft furnace.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f35_bloomery_smelting_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f35_bloomery_smelting_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A bloomery is a vertical furnace filled with charcoal, with air blown in near the bottom. Iron melts near 1538 degrees, hotter than this furnace normally delivers to the metal, so the iron is produced as a solid. Charcoal burning at the air inlet gives carbon monoxide, which rises through the shaft and strips oxygen from the descending ore."
+              },
+              {
+                "kind": "paragraph",
+                "text": "By the time particles reach the hot zone, around 1200 degrees or more, many have become metal. Slag melts and trickles down, while sticky particles of iron weld together below the air inlet into a spongy mass called the bloom. The slag protects it from the blast."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The balance of ore and charcoal controls the product. Too much ore cools the furnace and sends iron into the slag. Much charcoal, a tall hot zone and gentle charging allow the iron to absorb more carbon, giving steely patches or even brittle cast iron. Air supply controls the burning rate, and a useful guide is that a furnace around 30 centimetres across consumes roughly a kilogram of charcoal every 6 to 12 minutes. This figure is approximate and depends on fuel and design."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_bloomery_smelting_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f35_bloomery_smelting_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Walls need sandy clay mixed generously with chopped straw, as used in [[Earth Building]]. Charcoal should be from sound wood, broken to about 2 to 4 centimetres and sieved. Soft and hard woods both work if consistent. Ore should be roasted and graded as in [[Iron Ores]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Flame and sound are your instruments. A steady pale flame at the top shows gas rising evenly. Looking through a peep hole behind the tuyere, a dazzling yellow white glow with drops passing down is a good sign. A darkening view means blockage or cooling. Runny slag looks like thick glowing syrup and sets black, dense and often with a ropy surface."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A metal bloom is dark, rough and heavy, deforms under hammering and shows bright metal where filed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_bloomery_smelting_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f35_bloomery_smelting_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common errors are a damp shaft, uneven charging, irregular bellows work and a tuyere set too low, so that slag rises and blocks it. A tuyere set far too high leaves a cold bottom where slag freezes early."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Expect a bloom weighing perhaps a tenth to a quarter of the ore charged, with first attempts often giving less or nothing useful. A smelt consumes tens of kilograms of charcoal and many hours from several people, so protect forests as taught in [[Replanting]]. Larger furnaces need powered air supply, which arrives with [[Waterwheels]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Because so many factors act together, change only one between runs. A written record of furnace shape, ore source, charge weights, intervals and results turns scattered attempts into a method that others can learn, following [[Scientific Method]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Patience and honest records matter as much as strength."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f35_bloomery_smelting_build",
+    "floorId": "floor_35",
+    "subjectId": "f35_bloomery_smelting",
+    "shelf": "Build",
+    "title": "Building and running a bloomery from scratch",
+    "description": "How to reduce iron ore to a solid bloom in a charcoal fired shaft furnace.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f35_bloomery_smelting_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f35_bloomery_smelting_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Plan a full day with at least six people."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Bellows able to supply a strong continuous blast, built as in [[Furnaces and Bellows]] on floor 34, preferably two pairs.",
+                  "About 25 kilograms of prepared ore from [[Iron Ores]] on this floor.",
+                  "About 60 to 80 kilograms of sorted charcoal from floor 17.",
+                  "Clay, sand and straw from floor 18, tuyeres fired as pottery, spare plugs of clay.",
+                  "Long green wood tongs, iron or bronze rods, wooden mallets and a log anvil.",
+                  "Scales, two matched baskets for measuring charges, and a sand timer or counted pendulum.",
+                  "Leather protective clothing, face protection and a first aid station."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "The furnace produces large amounts of carbon monoxide and flames from the top and tapping hole. Work only outdoors, rotate operators, never put your face over the shaft or in line with an opening, and keep a clear escape path on all sides."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_bloomery_smelting_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f35_bloomery_smelting_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Build the shaft",
+                    "detail": "On dry ground make a cylinder with an inside diameter near 30 centimetres, walls about 10 centimetres thick and total height 90 to 110 centimetres, tapering slightly inward toward the top. Raise it in layers, letting each stiffen."
+                  },
+                  {
+                    "title": "Fit the openings",
+                    "detail": "Place the tuyere 20 to 25 centimetres above the floor, angled downward about 15 to 20 degrees and projecting about 5 centimetres. At the front or side, leave an arched opening at the base about 20 by 25 centimetres for removing the bloom."
+                  },
+                  {
+                    "title": "Dry and preheat",
+                    "detail": "Allow several days to weeks under cover, then burn a wood fire inside for hours. Patch cracks. Close the arch with a removable clay and stone plug."
+                  },
+                  {
+                    "title": "Fill and heat",
+                    "detail": "Fill with charcoal, light at the bottom and begin gentle air. Once flames reach the top, blow strongly for 45 to 60 minutes, topping up so the shaft stays full."
+                  },
+                  {
+                    "title": "Begin charging",
+                    "detail": "Add ore on top of the charcoal at a ratio of about half a unit of ore to one of charcoal by weight, for example 1 kilogram of ore and 2 of charcoal. Add the next charge when the level has dropped enough to take it."
+                  },
+                  {
+                    "title": "Raise the ore burden",
+                    "detail": "If the view at the tuyere stays bright, increase gradually to about equal weights, such as 2 kilograms each. Tally every charge. Note the minutes between charges."
+                  },
+                  {
+                    "title": "Manage slag and tuyere",
+                    "detail": "Clear crusts through the back of the tuyere with a rod, holding your face to one side. If slag rises to the air inlet, pierce a small hole low in the front plug to let some run into a dry sand hollow, then reseal with clay."
+                  },
+                  {
+                    "title": "Burn down",
+                    "detail": "After the last ore, add two charges of charcoal alone and keep blowing while the level sinks to just above the tuyere, usually 30 to 45 minutes."
+                  },
+                  {
+                    "title": "Extract the bloom",
+                    "detail": "Stop the air, remove the bellows pipes, break the front plug and drag the glowing mass out with long tongs. Only the briefed team stays near."
+                  },
+                  {
+                    "title": "Consolidate at once",
+                    "detail": "Set the bloom on the log anvil and strike gently with wooden mallets to close pores and shed slag. Once compact, cut it partly into halves to show quality. Reheat in a forge for further work."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "The bloom and slag are above 1000 degrees. Keep water and wet ground away, wear leather over the feet, and agree who moves where before the furnace is opened."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_bloomery_smelting_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f35_bloomery_smelting_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A good bloom holds together under light blows, grows denser and shows bright metallic spots on filing. Weigh it and divide by the ore used. Draw the furnace and record all timings and charges."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Nothing but slag points to lean ore or too much ore per charge.",
+                  "Small scattered pellets indicate low heat in the base, so preheat longer and check air.",
+                  "A bloom that shatters like glass is high in carbon, so use slightly more ore or a shallower tuyere angle next time.",
+                  "Crumbling when hot suggests sulphur or phosphorus problems may be present, so test another ore."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Examine the furnace after it cools. Measure how far the lining has eroded around the tuyere, scrape off loose slag and patch with fresh sandy clay. A well kept shaft can serve several smelts. Keep a cover over it so rain cannot soak the walls."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check the slag too. Dense, smoothly flowed slag is a sign of adequate heat. Heavy rusty slag that is strongly magnetic may still hold much iron and can be crushed and added in small amounts to a later charge. Pale glassy slag with plenty of metal often comes with a hot, strongly reducing run, though appearance varies between ores and should be judged against your own samples."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold a short meeting while memories are fresh. Ask each person what went wrong, what was dangerous and what to repeat, and write the answers beside the charge tally before anyone goes home."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_bloomery_smelting_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f35_bloomery_smelting_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Wrought blooms supply [[Forging]] and the tool set in [[Blacksmith Tools]]. Steely fragments can be sorted for edges, leading to [[Heat Treatment]] and [[Carbon and Steel]] on the next floor."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Once two or three runs give similar blooms, train a second team so that the knowledge does not depend on one person."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f35_forging_understand",
+    "floorId": "floor_35",
+    "subjectId": "f35_forging",
+    "shelf": "Understand",
+    "title": "How forging works",
+    "description": "How to shape hot iron by hammering and weld pieces together.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f35_forging_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f35_forging_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Hot iron is softer and recrystallises as it is worked, so it can be moved a long way without cracking. A smith heats a small zone, strikes it while it holds heat and returns it to the fire when it dulls. Metal flows away from the hammer face, mostly across the shorter dimension of the contact. A narrow edge or rounded anvil horn therefore lengthens the bar, while a flat face spreads it more evenly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The basic operations are drawing out to make longer and thinner, upsetting to make shorter and thicker, bending, punching holes, cutting and forge welding. Volume stays nearly constant apart from losses as scale, the dark oxide flakes that form on hot iron."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Forge welding joins two clean surfaces at near white heat by pressure. A flux, usually clean dry sand, melts into the scale and runs out of the joint when struck."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat travels slowly into thick sections, so the surface of a heavy bar may look ready while the centre is still too cool. Give large pieces time to soak, turning them so that all sides glow evenly. Thin ends heat quickly and burn if left in the blast."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_forging_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f35_forging_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Judge heat in shade. These values are approximate."
+              },
+              {
+                "kind": "table",
+                "columns": ["Colour", "About degrees Celsius", "Use"],
+                "rows": [
+                  ["Dull red", "650", "Only light truing"],
+                  ["Cherry red", "800", "Light work, finishing"],
+                  ["Orange", "950", "General forging"],
+                  ["Yellow", "1100", "Heavy forging"],
+                  ["Near white", "1250 and above", "Forge welding"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wrought bloomery iron is soft, fibrous and tolerates high heat well, but contains slag stringers. Steel with more carbon is harder under the hammer and burns at lower temperatures. Burning shows as a shower of bright sparks from the bar, and the burnt part becomes crumbly and must be cut off. Salvaged metal may be galvanised, shown by a dull grey spangled coating, and must not be heated because it releases harmful zinc fume."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_forging_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f35_forging_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The classic fault is working too cold, which causes cracks and tiring effort. Another is pounding one place so a thin fold laps over itself, leaving a hidden seam. Drawing a round bar by striking it round tends to split the centre, so draw it square, then eight sided, then round."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A new bloom is uneven and needs repeated folding and welding to become sound bar, losing a large share of its weight, sometimes a third or more. Hand forging also limits size. Pieces much heavier than a few kilograms need helpers with sledges or a powered hammer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cooling also matters. A piece left to cool in still air is usually safe and moderately tough, while one dipped in water may become unexpectedly hard if it contains carbon. Until you know your metal, let work cool slowly on dry sand. Plan each heat before taking the bar from the fire, because only a few useful seconds are available and hesitation wastes them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f35_forging_build",
+    "floorId": "floor_35",
+    "subjectId": "f35_forging",
+    "shelf": "Build",
+    "title": "Building a forge and first forgings from scratch",
+    "description": "How to shape hot iron by hammering and weld pieces together.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f35_forging_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f35_forging_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Gather these and clear the floor of trip hazards."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Consolidated iron from [[Bloomery Smelting]] or sound salvage identified through [[Salvage and Reuse]].",
+                  "Charcoal from floor 17 and bellows from [[Furnaces and Bellows]].",
+                  "An anvil stone or metal block set on a stump at the height of your knuckles when your arm hangs.",
+                  "A hammer of bronze or iron of about 1 to 1.5 kilograms on a handle from [[Hafting and Handles]].",
+                  "Green wood or bronze tongs, a water trough, a bucket of dry sand and a wire or twig brush.",
+                  "Leather apron, closed leather footwear, eye protection and ear plugs."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Hot scale and sparks fly with every blow, and black iron can still be hot enough to burn deeply. Protect eyes and feet, treat any piece on the floor as hot, and keep loose hair and plant fibre clothing away from the fire."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practise first with a cold bar of clean soft clay shaped to the same size. Clay moves much like hot iron and lets a beginner see how each blow spreads or lengthens the material before spending charcoal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_forging_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f35_forging_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Build the hearth",
+                    "detail": "Raise a clay and stone table to waist height with a hollow about 20 centimetres across and 10 deep. Let the tuyere enter from the side or back just below the rim of the hollow, protected by a thick clay wall."
+                  },
+                  {
+                    "title": "Lay the fire",
+                    "detail": "Light kindling, pile charcoal around it and blow gently. Keep a mound over the work area so the bar sits in glowing fuel above the air stream, with fuel on top to hold heat."
+                  },
+                  {
+                    "title": "Consolidate the bloom",
+                    "detail": "Heat to yellow white, add a pinch of sand, and strike from light to firm. Turn a quarter turn often. Reheat as soon as it reaches cherry red. Flatten, notch, fold, flux and weld two or three times until it no longer crumbles."
+                  },
+                  {
+                    "title": "Draw out a bar",
+                    "detail": "Heat to orange or yellow and strike near the end on the anvil edge, turning 90 degrees back and forth. Work from the tip toward the body, then smooth on the flat face."
+                  },
+                  {
+                    "title": "Upset and bend",
+                    "detail": "To thicken an end, heat only that part, stand the bar upright and strike down, straightening at once if it kinks. To bend, heat the bend zone and tap the overhanging part over the anvil edge."
+                  },
+                  {
+                    "title": "Punch a hole",
+                    "detail": "Heat to yellow, drive a tapered hard punch most of the way through over the solid face, flip, find the dark spot and punch back over a hole. Cool the punch often."
+                  },
+                  {
+                    "title": "Cut",
+                    "detail": "Set a chisel in the heated bar, or lay the bar on an upright cutting edge, strike nearly through and finish by bending, so the hammer never meets the cutting edge."
+                  },
+                  {
+                    "title": "Forge weld",
+                    "detail": "Thicken and bevel both ends, bring to welding heat together, sprinkle sand, bring again to near white, lay them in place and strike quickly with light blows from the centre outward. Make two or three heats."
+                  },
+                  {
+                    "title": "Finish and normalise",
+                    "detail": "Brush off scale with the last dull red heat, correct the shape and let the piece cool in still air."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_forging_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f35_forging_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A sound piece rings clearly when hung and tapped, has no dark lines along its surface and survives a cold bend of modest angle. Test welds by nicking and bending a practice piece, then examine the break."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Flaky surfaces and splits mean cold work or slag, so work hotter and reweld.",
+                  "Welds that open show scale in the joint or insufficient heat.",
+                  "Sparks and pitted surfaces indicate burning, so lift the work higher above the blast and heat less.",
+                  "Cracks when cold may indicate phosphorus or hardened steel, so anneal and test again."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare each finished item with a pattern or drawing. Measure length, width and thickness with marked sticks or dividers, and note the number of heats used. A skilled smith needs fewer heats for the same job, so this count is a fair measure of progress."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Put products into trial service. A hook should hold twice its intended load briefly without opening, tested with the load close to the ground and nobody beneath it. A hoe or wedge should survive a day of ordinary work. Inspect again afterwards for cracks near bends, holes and welds, which are the usual weak places."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the forge safe at closing time. Bank or spread the fire, count hot pieces into the sand bed, empty or cover the trough and check the surrounding ground for live scale."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_forging_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f35_forging_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Forging makes nails, hooks, hoes, plough parts, axles and the tools in [[Blacksmith Tools]]. It prepares you for [[Files and Chisels]], [[Springs]] and [[Welding and Soldering]], and it strengthens [[Carts]] and building work on floors already climbed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sell or share simple goods first, such as nails and hooks, to build consistency. Apprentices learn the basic operations in order, drawing, upsetting, bending, punching, then welding, with each step checked before the next."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f35_blacksmith_tools_understand",
+    "floorId": "floor_35",
+    "subjectId": "f35_blacksmith_tools",
+    "shelf": "Understand",
+    "title": "How smithing tools work",
+    "description": "How to make and care for the anvil, hammers, tongs, punches and chisels of a smithy.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f35_blacksmith_tools_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f35_blacksmith_tools_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Each smith's tool controls force. The anvil resists the blow, and the heavier and more rigid it is, the more of the hammer's energy goes into the work. A useful aim is an anvil at least thirty to fifty times the weight of the hammer, although much lighter blocks will serve for small work. The base must be firmly seated."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The hammer stores energy in motion. A moderate head swung freely does more with less strain than a heavy one forced. Tongs are two levers on a pivot, so long reins and short jaws give great grip. Punches and chisels concentrate force on a small area, and their ends must be harder than the hot metal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tools make tools. A crude stone anvil and borrowed grip can produce a first pair of tongs, which allow a better hammer, which allows a better anvil. Plan the order so each item eases the next."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Shape also guides the work. A horn or rounded edge on the anvil lengthens and curves bar, a sharp square edge sets shoulders, and a hole allows punching and bending."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_blacksmith_tools_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f35_blacksmith_tools_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A first anvil may be a dense, fine grained, uncracked rock such as basalt. Tap it, since a clear ring suggests soundness and a dull sound suggests hidden cracks. Heat can burst stone, so never leave hot metal resting on it longer than needed. A large salvaged steel block or section of rail is excellent."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tool steel can be recognised by a spark trial and a hardening trial. Held to a spinning grindstone, soft iron gives long, smooth streaks, while higher carbon gives shorter, bushier, bursting sparks. A heated sample quenched in water that then resists a file and snaps cleanly is hardenable. Bloomery steel is uneven, so test each piece."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Handles need straight grained, seasoned hardwood from [[Seasoning Timber]], shaped oval so that the hand can feel the direction of the face."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_blacksmith_tools_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f35_blacksmith_tools_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Loose hammer heads are a major danger, as are hard struck ends that chip. A struck tool such as a chisel should have a soft top and hard working end. Hardening two steel faces and striking them together can throw sharp fragments. Burrs that mushroom on a chisel top must be ground off before they break away."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Poorly fitted tongs let hot work slip. Making one pair for every shape is normal practice. Stone and bronze substitutes work, but wear quickly and limit the pressure you can apply."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Care extends tool life. Keep faces smooth, wipe a film of oil on metal in damp weather, store handles out of strong sun and fire, and never quench a hot hammer head with its handle fitted. A short written inventory shows what is missing and who borrowed it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f35_blacksmith_tools_build",
+    "floorId": "floor_35",
+    "subjectId": "f35_blacksmith_tools",
+    "shelf": "Build",
+    "title": "Building a smithy tool kit from scratch",
+    "description": "How to make and care for the anvil, hammers, tongs, punches and chisels of a smithy.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f35_blacksmith_tools_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f35_blacksmith_tools_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need these items from earlier work."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A working hearth and basic skill from [[Forging]] on this floor.",
+                  "Iron bar and a few tested steely pieces from [[Bloomery Smelting]].",
+                  "Seasoned handle wood from floor 8 and wedges.",
+                  "Sandstone grinding blocks from [[Grinding and Polishing]].",
+                  "A hardwood stump about as wide as your forearm is long.",
+                  "Length marks from [[Length and Volume Standards]] to size tools consistently.",
+                  "Temper knowledge, studied in [[Heat Treatment]], before finishing any edge."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Check every handle and wedge before each session. A flying hammer head can break bones. Stand where you are outside the swing path of any helper."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide the order of work in advance. Tongs come first because every later piece must be held, then punches and chisels, then the hammer. Allow several days, with failures expected. Cut a length stick marked with the main dimensions so that measurements can be checked beside the fire without handling a fine ruler."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_blacksmith_tools_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f35_blacksmith_tools_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Set the anvil",
+                    "detail": "Bury the foot of the stump in firm ground or bed it on a flat stone. Seat the anvil block snugly with its flattest face up, packing with clay or wedges. The face should be level with your knuckles."
+                  },
+                  {
+                    "title": "Make flat jaw tongs",
+                    "detail": "Take two bars about 50 centimetres long and 12 millimetres square. On each, flatten a jaw of 6 centimetres, offset a pivot boss, then draw the rein thinner. Punch a hole through both bosses, insert a rivet, and work the joint while hot until it moves freely."
+                  },
+                  {
+                    "title": "Fit the jaws",
+                    "detail": "Heat the jaws, clamp them on a bar of the thickness to be held and hammer until they touch along their length, with the reins about a hand width apart. Make further pairs for round and flat stock."
+                  },
+                  {
+                    "title": "Forge a punch and drift",
+                    "detail": "Draw a steely bar to a smooth round or square taper about 20 centimetres long. Leave the struck end soft with a slight chamfer. The drift is a thicker, polished taper used to shape handle eyes."
+                  },
+                  {
+                    "title": "Forge a hammer head",
+                    "detail": "Start with about 1.2 kilograms of metal. Square it, punch an oval eye from both sides, drift it so it is slightly wider at the top and bottom than in the middle, then shape one flat face and one rounded cross peen."
+                  },
+                  {
+                    "title": "Make chisels",
+                    "detail": "Forge a thin edged hot chisel and a thicker cold chisel. Grind the hot one at around 30 degrees and the cold one around 60 degrees. Weld on or select harder metal for the edge."
+                  },
+                  {
+                    "title": "Harden and temper",
+                    "detail": "Treat only the working ends following [[Heat Treatment]]. Hammer faces and chisel edges need toughness more than extreme hardness."
+                  },
+                  {
+                    "title": "Haft",
+                    "detail": "Saw a slot in the handle end, drive the head on, then drive a dry hardwood wedge into the slot. Trim, and check after a day."
+                  },
+                  {
+                    "title": "Add holding and shaping tools",
+                    "detail": "Make a cutting edge that sits in a stump, a nail heading plate with a tapered hole, and a few rounded forming blocks. Hang everything on a rack within one step of the anvil."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_blacksmith_tools_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f35_blacksmith_tools_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The anvil should give a lively rebound to a dropped hammer if it is metal, and should not rock. Tongs should hold a bar so that a helper cannot pull it free with moderate force. The hammer face must leave smooth, shallow marks."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A face that dents is too soft, so harden again or choose better steel.",
+                  "A face that chips is too hard, so temper further and soften the corners.",
+                  "Loose heads need new wedges or a better fitted handle.",
+                  "Slipping tongs need jaws refitted while hot.",
+                  "Cracks near an eye mean the punching was done too cold."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Try every tool on a practice bar before relying on it. Punch three holes, cut three lengths and draw one taper. Examine the tool ends under side light for mushrooming, tiny cracks or rounding. Redress them early, since small repairs are quick and large ones may need a full reforge and fresh heat treatment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check the layout of the workplace by walking through a typical job. The path from fire to anvil should be one turn of the body, tongs and hammers should be within reach, and the floor should be clear of offcuts. An assistant with a sledge needs room to swing without facing the smith across the line of a possible slipped blow."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record the weight, size and steel source of each tool on the inventory board. When one breaks, note how it failed so that its replacement can be improved."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_blacksmith_tools_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f35_blacksmith_tools_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A complete kit lets one smith supply farmers, carpenters and masons, and it is the starting point for workshop topics such as [[Saws and Drills]], [[The Lathe]] and [[Files and Chisels]]. Record dimensions and keep pattern tools so apprentices under [[Apprenticeship]] can copy them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spare handles, wedges and rivets should be made in batches and seasoned ahead of need. A travelling set of tongs, hammer and portable anvil block allows repairs at farms and building sites, while the main smithy keeps the heavier work."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f35_heat_treatment_understand",
+    "floorId": "floor_35",
+    "subjectId": "f35_heat_treatment",
+    "shelf": "Understand",
+    "title": "How heat treatment works",
+    "description": "How controlled heating and cooling change the hardness and toughness of steel.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f35_heat_treatment_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f35_heat_treatment_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Steel is iron with a small amount of carbon, roughly 0.3 to 1.5 parts in a hundred for hardenable tools. When heated above a critical range, around 730 to 850 degrees depending on carbon, the crystal arrangement changes and dissolves carbon evenly. If cooled slowly, the carbon separates into soft layered structures. If cooled very fast, it is trapped, producing a hard and brittle structure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tempering is a second, much gentler heating that relieves strain and trades some hardness for toughness. The higher the tempering heat, the softer and tougher the result. Annealing means very slow cooling to make steel as soft as possible for filing. Normalising means cooling in still air to even out the grain after forging."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Iron with very little carbon does not harden usefully by quenching. Its surface can be enriched by long heating packed in charcoal in a sealed clay box, called case hardening, giving a hard skin over a tough core."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Thickness influences the outcome. Plain carbon steel must cool very quickly to harden, so the centre of a thick bar may stay softer than its surface. This can be helpful, giving a hard skin with a tougher heart."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_heat_treatment_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f35_heat_treatment_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A magnet is the best simple guide. Steel stops being attracted at about 770 degrees, close to or just below the hardening range. Heat until it no longer attracts, then a shade hotter."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Temper colours are thin oxide films on bright metal. Values are approximate."
+              },
+              {
+                "kind": "table",
+                "columns": ["Colour", "About degrees Celsius", "Suits"],
+                "rows": [
+                  ["Pale straw", "220", "Scrapers, files in light use"],
+                  ["Deep straw", "240", "Metal cutting chisel edges, punches"],
+                  ["Bronze brown", "260", "Wood tools"],
+                  ["Purple", "280", "Axes, cold chisel toughness"],
+                  ["Blue", "295", "Springs, saws"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Water cools fastest, salty water faster still, and clean plant or animal oil more gently, which reduces cracking."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_heat_treatment_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f35_heat_treatment_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Overheating enlarges the grain, leaving a sparkling coarse break and a weak tool. Quenching unevenly or moving the piece sideways warps it. Delaying the temper can let a hardened tool crack on the bench hours later. Guessing at unknown salvage steel is risky, since alloy steels may need different treatment, so always test an offcut."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Colour judgement depends on light, so always work in the same shaded place. Thick and thin parts heat and cool at different rates, which limits how complex a shape can be treated safely."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Bloomery steel adds another difficulty, since carbon can differ from one end of a bar to the other. Folding and welding evens it out but may also remove some carbon in the fire. Treat each tool as slightly individual, and trust the file and the working trial more than any table. Mark successful stock so that more tools can be made from the same bar."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Case hardened parts have only a thin hard skin, perhaps less than a millimetre after a few hours of packing. Heavy grinding removes it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f35_heat_treatment_build",
+    "floorId": "floor_35",
+    "subjectId": "f35_heat_treatment",
+    "shelf": "Build",
+    "title": "Building a heat treatment routine from scratch",
+    "description": "How controlled heating and cooling change the hardness and toughness of steel.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f35_heat_treatment_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f35_heat_treatment_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Prepare the area before lighting the fire."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Forged and filed steel tools from [[Forging]] and [[Blacksmith Tools]].",
+                  "A clean charcoal fire with controlled bellows.",
+                  "A magnet or lodestone hung on a cord.",
+                  "A deep water trough, and a lidded pot holding oil from [[Oils and Fats]], with a lid or damp cloth and dry sand nearby.",
+                  "Sandstone for brightening metal, a thick iron plate or tray of sand for tempering.",
+                  "Face protection, gloves, tongs and a logbook as in [[Experiment Records]]."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Hot steel can ignite quenching oil. Use a deep metal or thick fired pot only partly full, outdoors, plunge the work fully under, keep a close fitting lid ready, and never throw water on burning oil."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practise on scrap pieces before touching a finished tool. Harden five small coupons cut from one bar, temper each to a different colour, and then file, bend and break them with eye protection. Keep them tied to a labelled board as a physical reference that shows what each colour means for that particular steel."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work at the same time of day or in the same shaded corner, so that heat colours look alike from one session to the next."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_heat_treatment_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f35_heat_treatment_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Test the steel",
+                    "detail": "Heat the end of an offcut to just past non magnetic, quench in water and try a file. If the file skates, it hardens. Break it with eye protection and look for a fine, even grey grain."
+                  },
+                  {
+                    "title": "Normalise",
+                    "detail": "Heat the whole tool evenly to a little above the non magnetic point and let it cool in still air. Repeat two or three times, each slightly cooler, to refine the grain."
+                  },
+                  {
+                    "title": "Brighten and check",
+                    "detail": "Grind off scale on the working end and remove sharp inside corners, which start cracks. Leave edges slightly thick."
+                  },
+                  {
+                    "title": "Heat to harden",
+                    "detail": "Bring the working end slowly to an even cherry red, test with the magnet, and give a little more heat for a few seconds. Avoid sparks or yellow colour."
+                  },
+                  {
+                    "title": "Quench",
+                    "detail": "Plunge straight down, long axis vertical, and move gently up and down. Use oil for thin or unknown pieces first, and water if oil leaves it soft. Hold until the hissing stops and it is cool enough that drops no longer sizzle."
+                  },
+                  {
+                    "title": "Verify hardness",
+                    "detail": "A file should slide without biting. Handle carefully, since the piece can shatter if dropped."
+                  },
+                  {
+                    "title": "Polish for colour",
+                    "detail": "Within minutes, rub a face bright with sandstone so the temper colours can be seen."
+                  },
+                  {
+                    "title": "Temper",
+                    "detail": "Lay the tool on a heated plate or sand, with the thick part toward the heat. Watch the colours travel toward the edge, and quench the moment the chosen colour reaches it. For struck tools, keep the struck end soft."
+                  },
+                  {
+                    "title": "Finish",
+                    "detail": "Sharpen with water cooled abrasive so friction does not undo the temper. Oil lightly against rust and record steel source, quench and colour."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Quenching throws steam, hot water and oil smoke. Stand to one side, keep your face back, and ventilate well."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_heat_treatment_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f35_heat_treatment_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Try the tool on its real job gently, then harder. Inspect the edge in good light."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "An edge that rolls is too soft, so temper at a lower colour or recheck hardening.",
+                  "An edge that chips is too hard, so temper further.",
+                  "No hardening means too little carbon, too low a heat or too slow a quench.",
+                  "Cracks suggest overheating, sharp corners, a harsh quench or late tempering.",
+                  "Warping suggests uneven heating or entry at an angle."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "For case hardening, pack the soft iron part in crushed charcoal inside a lidded clay box sealed with clay, leaving a small gap for gas to escape. Hold it at orange heat for two to four hours outdoors, then quench the part from cherry red. Treat the box as a source of carbon monoxide and keep well clear of the smoke. Break a trial piece to see how deep the hard grey skin reaches."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect tools again the next day, since delayed cracks may appear. Tap each one and listen for a clear ring, because a flat buzz suggests a crack. Wipe on oil and look for a fine dark line where it seeps back out."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare service results with your records over weeks. If one group of tools chips in cold weather or dulls quickly in hard timber, adjust the temper by one colour step and note the change. Alter only one setting each time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When a tool must be sharpened heavily, check hardness afterwards, because grinding can reveal softer metal beneath. Repeat the full treatment if the file now bites."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f35_heat_treatment_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f35_heat_treatment_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable heat treatment gives durable files, saws, chisels, springs and cutting tools, opening [[Files and Chisels]], [[Springs]] and the cutting bits of [[Machine Tools]]. The use of controlled trials prepares you for [[Quality Testing]] and later [[Strength and Failure]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write the routine on a board in the smithy: test, normalise, harden, check, polish, temper and sharpen. Teach apprentices to say each colour aloud as it arrives, with an experienced smith confirming until their judgement agrees."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Include a safety check in the same routine. Before lighting the fire, one person confirms that the oil pot lid and sand are in reach, that the water trough is full and that nobody can trip on the path between fire and quench. Afterwards, cover the oil, remove ash from it and store the pot away from the hearth and from living quarters."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

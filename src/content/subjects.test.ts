@@ -4,9 +4,9 @@ describe("core subjects", () => {
   const pack = loadCorePack();
   const floors = floorsInOrder(pack);
 
-  it("gives every floor four subjects", () => {
+  it("gives every floor at least four subjects", () => {
     for (const floor of floors) {
-      expect(subjectsOnFloor(pack, floor.id)).toHaveLength(4);
+      expect(subjectsOnFloor(pack, floor.id).length).toBeGreaterThanOrEqual(4);
     }
   });
 

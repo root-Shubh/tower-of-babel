@@ -1,0 +1,1563 @@
+[
+  {
+    "id": "f72_atomic_structure_of_materials_understand",
+    "floorId": "floor_72",
+    "subjectId": "f72_atomic_structure_of_materials",
+    "shelf": "Understand",
+    "title": "How the structure of materials works",
+    "description": "Explain solid behaviour through bonding, crystals, defects and microstructure, and observe these directly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f72_atomic_structure_of_materials_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f72_atomic_structure_of_materials_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Solids are built from atoms held together by bonds, and the type of bond sets the broad character. Metallic bonding shares electrons freely among many atoms, so metals conduct heat and electricity and can deform without shattering. Ionic and covalent bonds are directional or charge balanced, giving the hardness and brittleness of ceramics. Polymers are long covalent chains held to each other by much weaker forces. These ideas rest on [[Elements and Compounds]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Many solids are crystalline: atoms repeat in a regular three dimensional pattern. Common metal patterns include face centred cubic (copper, aluminium, lead), body centred cubic (iron at room temperature) and hexagonal close packed (zinc, magnesium). Iron changes from body centred to face centred near 912 degrees Celsius, which is why heat treatment of steel works at all."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Real crystals contain defects. Missing or foreign atoms, line faults called dislocations, and boundaries between crystals (grain boundaries) control strength far more than the bonds alone would suggest. Metals deform when dislocations glide. Anything that obstructs that glide, such as fine grains, dissolved atoms, hard particles or tangled dislocations from cold work, makes the metal stronger and usually less ductile."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_atomic_structure_of_materials_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f72_atomic_structure_of_materials_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A fresh fracture is informative. A dull, fibrous, torn surface indicates ductile failure. Bright flat facets that sparkle indicate brittle cleavage through grains, or separation along boundaries. Coarse facets mean large grains, often from overheating."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Polished and etched metal shows grains under a [[Microscopes]] at 50 to 500 times magnification. In annealed low carbon steel you typically see pale ferrite grains with darker patches of pearlite; more carbon means more dark area. Quenched steel shows a needle like structure. Cast irons show black graphite as flakes or rounded nodules."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Glasses lack long range order. They soften gradually over a temperature range instead of melting sharply, and break with curved shell like surfaces. A crystalline solid shows a distinct plateau on a cooling curve while it freezes, which you can record with a thermometer or thermocouple."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_atomic_structure_of_materials_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f72_atomic_structure_of_materials_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Appearance can mislead. A smeared polish hides true grains, and over etching blackens everything. Compare against specimens of known history, and prepare at least two samples from different places and directions, because rolled and forged metal is not the same along and across the working direction."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Visible light cannot show atoms. Optical microscopes resolve features down to roughly a fraction of a micrometre, thousands of times larger than atomic spacing. Atomic arrangements are inferred from crystal shapes, densities, chemical ratios and, much later, diffraction and electron methods that depend on technology from floors above this one. Treat models as useful pictures supported by evidence, and keep clear what you have observed and what you have deduced. The quantum explanation of bonding comes in [[Atomic Models]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f72_atomic_structure_of_materials_build",
+    "floorId": "floor_72",
+    "subjectId": "f72_atomic_structure_of_materials",
+    "shelf": "Build",
+    "title": "Building a structure of materials laboratory from scratch",
+    "description": "Explain solid behaviour through bonding, crystals, defects and microstructure, and observe these directly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f72_atomic_structure_of_materials_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f72_atomic_structure_of_materials_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need grinding supplies, a microscope, safe etchants and a heat source with temperature control."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A reflecting microscope built or adapted from [[Microscopes]] (floor 45), with a side mirror to send light down onto the specimen.",
+                  "Graded abrasives from [[Grinding and Polishing]] (floor 6), flat plates from [[Flat Surfaces]] (floor 39).",
+                  "Dilute acid and alcohol prepared under [[Laboratory Practice]] (floor 46).",
+                  "A furnace (floor 34) and a thermocouple read by [[Electrical Measurement]] (floor 64).",
+                  "Salts such as alum for crystal growing (floor 47), soap solution (floor 23), and notebooks (floor 32)."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Nitric acid in alcohol, a classic steel etchant, can become violently unstable if made strong or stored. Use only a very dilute solution of a few percent, mix small amounts fresh, add acid to alcohol slowly, never seal it for storage, and keep it from flame. Wear eye protection and work in moving air under the rules of [[Chemical Safety]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set aside a clean bench for polishing, well away from grinding and forging dust, because one stray coarse grain will scratch hours of work. Collect reference pieces of known origin first, such as soft iron wire, a good file, grey cast iron, copper wire and tin bronze, so every later specimen can be compared with something understood."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_atomic_structure_of_materials_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f72_atomic_structure_of_materials_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Grow single crystals",
+                    "detail": "Dissolve alum in hot clean water until no more dissolves, filter, and let it cool covered for a day. Hang a small seed on a thread in the solution. Over one to three weeks it should grow clear faces; note that the angles between matching faces stay constant. Cloudy growth means cooling was too fast."
+                  },
+                  {
+                    "title": "Model grains with bubbles",
+                    "detail": "Blow equal bubbles of about 1 to 2 mm through a fine tube under the surface of soapy water in a shallow dark tray until they form one layer. Push gently with a card and watch rows slip at dislocations and see boundaries between differently oriented patches."
+                  },
+                  {
+                    "title": "Record cooling curves",
+                    "detail": "Melt a small crucible of tin in good ventilation, insert a protected thermocouple and log temperature every 15 seconds as it cools. A flat plateau near 232 degrees Celsius marks freezing. Repeat with lead tin mixtures only under the precautions of [[Zinc, Lead and Tin Handling]]."
+                  },
+                  {
+                    "title": "Cut and mount specimens",
+                    "detail": "Saw a piece about 10 to 20 mm across, cooling often with water so it does not temper. Bevel sharp edges. Set small pieces in resin or a low melting holder."
+                  },
+                  {
+                    "title": "Grind in stages",
+                    "detail": "Rub on wet abrasive from coarse to very fine, perhaps five or six grades. At each change turn the specimen 90 degrees and continue until all earlier scratches vanish. Rinse hands and specimen between grades to stop grit carrying over."
+                  },
+                  {
+                    "title": "Polish",
+                    "detail": "Use fine alumina or well washed rouge on damp cloth until it shines like a mirror with no visible scratches under the microscope."
+                  },
+                  {
+                    "title": "Etch and rinse",
+                    "detail": "Swab with dilute etchant for 5 to 20 seconds until the mirror turns slightly dull, then flood with water, rinse with alcohol and dry in warm air."
+                  },
+                  {
+                    "title": "Observe and draw",
+                    "detail": "View at low then high power. Draw what you see with a scale bar made by viewing a ruled reference, and count grains crossed by a line of known length."
+                  },
+                  {
+                    "title": "Compare heat histories",
+                    "detail": "Prepare identical steel pieces that were annealed, normalised and quenched as in [[Heat Treatment]], and relate each structure to its hardness."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_atomic_structure_of_materials_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f72_atomic_structure_of_materials_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A good preparation shows sharp grain outlines, no scratches crossing grains, and the same features on a second attempt."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Parallel scratches",
+                    "Skipped grit or contamination",
+                    "Go back one or two grades"
+                  ],
+                  [
+                    "Blurred, smeared grains",
+                    "Heavy pressure on soft metal",
+                    "Light polish, etch, repolish"
+                  ],
+                  ["Black surface", "Etched too long", "Repolish and shorten time"],
+                  ["Comet tail pits", "Polishing in one direction", "Move specimen in a circle"],
+                  ["Nothing visible", "Weak etch or greasy surface", "Degrease and etch again"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mean grain width is the line length divided by the number of grains it crosses. Take at least five lines in different directions. Ask a second observer to measure the same specimen without seeing your value, and compare. Keep etched specimens labelled in a dry box with a little lubricating oil if rusting is a risk."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Hot molten metal reacts violently with moisture. Dry crucibles, moulds and stirring rods thoroughly by preheating, wear face and foot protection, and follow [[Metal Fume Safety]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a drawn atlas: one page per material giving its source, treatment, etchant, magnification, sketch, grain width and hardness. When a tool breaks or a casting disappoints, place its sketch beside the atlas pages and ask which known structure it most resembles. State your confidence, since two different histories can look alike at low magnification."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_atomic_structure_of_materials_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f72_atomic_structure_of_materials_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A reference collection of specimens lets smiths and founders diagnose cracked tools and faulty castings by evidence. It supports the testing in [[Strength and Failure]], guides [[Alloy Design]] and prepares the ground for growing pure crystals in [[Pure Materials]]. Careful microscopy and drawing also strengthen the laboratory habits used in medicine on later floors."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f72_strength_and_failure_understand",
+    "floorId": "floor_72",
+    "subjectId": "f72_strength_and_failure",
+    "shelf": "Understand",
+    "title": "How strength and failure work",
+    "description": "Test how materials deform and break, and design so that structures give warning and keep a margin.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f72_strength_and_failure_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f72_strength_and_failure_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Stress is force divided by area, and strain is change in length divided by original length. At small loads most solids are elastic: strain is proportional to stress and disappears on unloading. The slope is the stiffness, about 200 gigapascals for steel, 70 for aluminium and roughly 10 along the grain for many timbers. These extend [[Loads and Stresses]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Beyond the yield point ductile materials stretch permanently, then reach a maximum, neck and break. Strength, stiffness, hardness and toughness are different properties. Toughness is the energy absorbed before breaking and the resistance to a crack growing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cracks and sharp corners concentrate stress, often several times the average. A crack grows suddenly when the stress and crack length together exceed what the material can resist, which is why large structures can break well below their yield stress. Repeated loading causes fatigue: a small crack starts at a surface flaw and creeps forward each cycle until the remainder snaps. At high temperature, loaded metals slowly creep."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_strength_and_failure_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f72_strength_and_failure_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Read broken parts. A fatigue fracture often shows a smooth area with curved beach like marks spreading from one origin, beside a rough final break. A brittle overload shows flat, granular surfaces, sometimes with chevron ridges pointing back to the start. A ductile overload shows necking and a cup and cone shape."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Typical approximate tensile strengths help sanity checks: mild steel 350 to 500 megapascals, hard drawn wire well over 1000, ordinary cast iron 150 to 300 in tension but far more in compression, sound softwood along the grain perhaps 50 to 100, ordinary concrete only 2 to 5 in tension. These vary widely, so measure your own supply."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some steels turn brittle in the cold, shifting from tough to glassy as temperature falls. Notched samples struck at different temperatures reveal this."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_strength_and_failure_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f72_strength_and_failure_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The common error is testing a few good samples and designing to the average. Design must consider the weakest likely piece, flaws, corrosion from [[Corrosion and Protection]], poor joints and unexpected loads. A factor of safety divides measured strength to give working stress; values of 1.5 to 3 may suit well controlled steel, while brittle or variable materials often need 5 or more. These are rough guides, not rules for any particular structure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hardness correlates with tensile strength for many steels but says little about toughness. A very hard part may shatter. Small test pieces also overstate the strength of large ones, because a large volume is more likely to contain a serious flaw. Slow tests do not predict impact, and short tests do not predict fatigue or creep."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Environment changes behaviour too. Moisture weakens timber, salt water speeds crack growth in metals, and sunlight makes many plastics brittle, so a test done indoors on fresh material may flatter it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f72_strength_and_failure_build",
+    "floorId": "floor_72",
+    "subjectId": "f72_strength_and_failure",
+    "shelf": "Build",
+    "title": "Building a materials testing shop from scratch",
+    "description": "Test how materials deform and break, and design so that structures give warning and keep a margin.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f72_strength_and_failure_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f72_strength_and_failure_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Build simple machines that apply known force and measure small movements."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A heavy frame of steel or hardwood from [[Steel and Foundry Work]] (floor 36) or [[Timber Framing]] (floor 19).",
+                  "Levers with knife edges (floor 24), calibrated masses from [[Weights and Balances]] (floor 28).",
+                  "A screw or hydraulic jack from [[Pressure and Flow]] (floor 41) with a gauge you have calibrated.",
+                  "Dial indicators or lever magnifiers from [[Precision Measurement]] (floor 39).",
+                  "Specimens made on a lathe (floor 37), graph paper and records (floor 32)."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A breaking specimen releases stored energy and can fling fragments, and falling weights crush feet and hands. Fit a solid shield, wear eye protection, keep masses low over padded supports, stand aside from the line of pull and never reach under a loaded lever."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide the largest force each machine must apply, then design its frame and pins for at least four times that value. Draw the load path from specimen through grips, lever, pivot and frame to the floor, and check that every link in it is stronger than anything you will test. Bolt the frame down so it cannot tip when a specimen breaks."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_strength_and_failure_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f72_strength_and_failure_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Standardise specimens",
+                    "detail": "Turn round tensile bars with a reduced middle section, for example 6 mm diameter and 30 mm gauge length, with smooth generous shoulders. Mark gauge points lightly. File timber and cast samples to one agreed size and record grain direction."
+                  },
+                  {
+                    "title": "Build a lever tester",
+                    "detail": "Mount a beam on a hardened knife edge so the specimen sits 100 mm from the pivot and the load pan 1000 mm away, giving ten times the hanging force. Include the weight of the beam itself in the force. A 6 mm mild steel bar needs around 12 kilonewtons, so about 120 kg on the pan plus frame margin."
+                  },
+                  {
+                    "title": "Calibrate",
+                    "detail": "Hang known masses and check the lever ratio against a second balance or a proving bar whose deflection you have measured. Repeat monthly."
+                  },
+                  {
+                    "title": "Load in steps",
+                    "detail": "Add load by water poured slowly into a container or small shot, and read extension at each step. Note the point where extension jumps, then maximum load and break."
+                  },
+                  {
+                    "title": "Measure after fracture",
+                    "detail": "Fit the halves together, measure gauge length and neck diameter, and calculate elongation and reduction of area."
+                  },
+                  {
+                    "title": "Test bending",
+                    "detail": "Rest a bar on two rounded supports, load the middle and record deflection. For a rectangular beam, peak stress equals 3 times load times span divided by 2 times width times depth squared."
+                  },
+                  {
+                    "title": "Test hardness",
+                    "detail": "Press a hardened ball of 5 or 10 mm into a flat surface with a fixed load for 15 seconds, and measure the dent width. Smaller dents mean harder metal."
+                  },
+                  {
+                    "title": "Test impact",
+                    "detail": "Swing a pendulum hammer against a notched bar. The loss of swing height times the hammer weight gives the energy absorbed. Enclose the swing path."
+                  },
+                  {
+                    "title": "Test fatigue",
+                    "detail": "Rotate a polished, end loaded round bar with a motor and count turns to failure at several loads, with a guard and an automatic cutoff."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_strength_and_failure_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f72_strength_and_failure_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test a reference batch kept from one good bar every time the machines are used. Results should agree within roughly 5 percent for steel; timber and castings scatter far more."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Fix"],
+                "rows": [
+                  [
+                    "Breaks at shoulder",
+                    "Sharp corner or misalignment",
+                    "Enlarge radius, use swivel grips"
+                  ],
+                  ["Slips in grips", "Smooth jaws", "Threaded ends or wedge grips"],
+                  ["Extension curve starts bent", "Slack taking up", "Preload gently, then zero"],
+                  ["Wide scatter", "Varied material or speed", "Control source and loading rate"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plot stress against strain using [[Functions and Graphs]] from floor 74 once learned, or by careful hand graphing now. Report the number of samples, the lowest value and the average. When a part fails in service, protect the fracture from rubbing and rust, sketch its position, find the origin, and ask whether design, material, making or use was at fault."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never proof test pressure vessels with gas. Use water, which stores far less energy, and follow [[Boiler Safety]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare your numbers with the approximate ranges given earlier. A result several times outside them usually means a calculation slip, a wrong lever ratio or an unrecognised material. Convert units carefully: force in newtons equals mass in kilograms times about 9.8, and stress in megapascals equals newtons divided by area in square millimetres."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_strength_and_failure_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f72_strength_and_failure_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Measured properties turn building by rule of thumb into design by calculation, directly serving [[Reinforced Concrete]], [[Steel Frames]] and [[Aircraft Principles]]. A failure investigation habit improves [[Quality Control]] and [[Worker Safety]]. The scatter you record is an excellent first dataset for [[Statistics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Post a short table of tested working stresses for local timber, steel, rope and brick where builders can consult it, with the date and sample count beside each entry. Revise it when the supplier, forest or furnace changes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Train smiths, carpenters and builders to bring broken pieces to the shop with a short note on load, age and weather. Each one is a free test result."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f72_alloy_design_understand",
+    "floorId": "floor_72",
+    "subjectId": "f72_alloy_design",
+    "shelf": "Understand",
+    "title": "How alloy design works",
+    "description": "Develop metal mixtures with chosen properties through planned, recorded and safe trials.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f72_alloy_design_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f72_alloy_design_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An alloy is a metal with other elements added. Added atoms may dissolve in the host crystal, distorting it and hindering dislocations (solution strengthening), or they may form a second phase of separate particles or layers. Which happens depends on atomic size, chemistry, amount and temperature."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A phase diagram maps which phases are stable at each composition and temperature. It shows where melting begins and ends, and the eutectic, a composition that melts and freezes at one low temperature; tin with about 38 percent lead melts near 183 degrees Celsius. In the iron carbon system, steel of about 0.8 percent carbon transforms near 727 degrees into pearlite. Diagrams describe slow equilibrium; fast cooling produces other structures."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Properties are tuned by composition, working and heat. Quenching steel traps carbon in hard martensite, and tempering trades some hardness for toughness. Some aluminium alloys harden by age: heated to dissolve the additions, quenched, then held warm or at room temperature while fine particles form. Cold working strengthens, annealing softens."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_alloy_design_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f72_alloy_design_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Keep alloying metals separate and labelled. Useful identification aids include colour, density measured by weighing in air and water, magnetism, spark pattern on a grinder and careful chemical tests from [[Assaying]]. Carbon steel gives bright branching sparks that increase with carbon; many stainless and high alloy steels spark differently, and some are barely magnetic."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Common families include bronze (copper with about 8 to 12 percent tin), brass (copper with roughly 30 to 40 percent zinc), solders (low melting), carbon steels, and alloy steels containing manganese, chromium, nickel or molybdenum. Around 11 percent or more chromium gives steel a self repairing oxide film that resists rust."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Scrap is the main source for many rebuilders and is often of unknown content. A small amount of an unwanted element can ruin a melt: sulphur makes steel crack when hot, phosphorus makes it brittle when cold, and iron contamination weakens some copper and aluminium alloys."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_alloy_design_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f72_alloy_design_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Volatile elements burn or boil off, so the finished metal differs from what was weighed in. Zinc boils near 907 degrees, below the melting point of copper alloys with much copper. Segregation leaves different compositions at the centre and edge of a casting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Changing several things at once makes results uninterpretable. An alloy that tests stronger may corrode faster, weld badly or crack in service. Never replace a proven material in a critical part until the new one has passed strength, impact, corrosion and trial service tests."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Beryllium and cadmium bearing alloys release extremely toxic dust and fume, and lead fumes poison slowly. Never melt unknown plated or specialist scrap."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Costs matter as well. An alloy needing a scarce element may be unusable at scale, and one that cannot be forged, welded or recycled with common stock can create more problems than it solves."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f72_alloy_design_build",
+    "floorId": "floor_72",
+    "subjectId": "f72_alloy_design",
+    "shelf": "Build",
+    "title": "Building an alloy development practice from scratch",
+    "description": "Develop metal mixtures with chosen properties through planned, recorded and safe trials.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f72_alloy_design_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f72_alloy_design_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Work in small melts of 100 to 500 g with complete records."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Furnace, crucibles and tongs from [[Furnaces and Bellows]] (floor 34) and [[Crucible Steel]] (floor 36).",
+                  "Pure or well characterised metals from [[Electrorefining Principles]] (floor 48) and [[Material Recycling]] (floor 48).",
+                  "Accurate balance (floor 28) and thermocouple (floor 64).",
+                  "Testing machines from [[Strength and Failure]] and microscope methods from [[Atomic Structure of Materials]] (this floor).",
+                  "Ventilated space, dry sand and protective clothing."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Molten metal causes deep burns, and water or damp scrap can make it erupt. Preheat all charge and moulds, wear a face shield, leather apron and leggings, pour over a dry sand bed, and keep water and bystanders away. Melt zinc containing alloys only with effective ventilation as in [[Metal Fume Safety]]; chills, fever and tight chest after work are warning signs needing medical attention."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before the first melt, label storage for each metal and for each verified alloy, and decide who may issue them. Calculate charges on paper and have a second person check the arithmetic. For example, a 300 g melt of 10 percent tin bronze needs 270 g of copper and 30 g of tin before any loss allowance. Prepare identical moulds in advance so that cooling rate does not become a hidden variable between samples."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_alloy_design_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f72_alloy_design_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "State the aim",
+                    "detail": "Write the property wanted and its measure, for example a bearing alloy that wears slowly against steel, or a spring bronze that bends further without setting."
+                  },
+                  {
+                    "title": "Choose a series",
+                    "detail": "Start with tin bronze because it is well behaved. Plan five compositions such as 4, 6, 8, 10 and 12 percent tin, plus a repeat of one."
+                  },
+                  {
+                    "title": "Weigh the charge",
+                    "detail": "Weigh each element to 0.1 g. Add a small allowance for volatile loss based on earlier melts, and write it down."
+                  },
+                  {
+                    "title": "Melt in order",
+                    "detail": "Melt the high melting metal under a charcoal cover, then add the lower melting one, pushing it below the surface. Stir with a dry preheated rod. Do not overheat; pour about 50 to 100 degrees above full melting."
+                  },
+                  {
+                    "title": "Cast test bars",
+                    "detail": "Pour into identical preheated moulds, one bar for tension, one for hardness and microscopy. Stamp a code on each at once."
+                  },
+                  {
+                    "title": "Treat consistently",
+                    "detail": "Anneal or work all bars the same way. For copper alloys a typical anneal is around 500 to 700 degrees; confirm by trial."
+                  },
+                  {
+                    "title": "Measure",
+                    "detail": "Record density, hardness, tensile strength, elongation, bend behaviour and microstructure. Weigh a strip, expose it to the intended environment for weeks and weigh again."
+                  },
+                  {
+                    "title": "Analyse and narrow",
+                    "detail": "Plot each property against composition, find the useful range, and make a second series with smaller steps around it."
+                  },
+                  {
+                    "title": "Scale and specify",
+                    "detail": "Cast a larger melt, check that properties survive, and write the recipe, temperatures, treatment and acceptance tests."
+                  },
+                  {
+                    "title": "Trial in service",
+                    "detail": "Make a few real parts, mark them, fit them beside parts of the proven material, and inspect at fixed intervals for wear, cracking, rust and loosening. Withdraw them at the first sign of danger and record the hours of use."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_alloy_design_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f72_alloy_design_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A sound result reproduces in three separate melts. Check composition by mass balance and density, and where possible by assay."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Cause", "Remedy"],
+                "rows": [
+                  [
+                    "Porous bar",
+                    "Dissolved gas or damp mould",
+                    "Dry thoroughly, avoid overheating"
+                  ],
+                  ["Hard spots", "Incomplete mixing", "Stir and remelt"],
+                  [
+                    "Cracks while cooling",
+                    "Constrained shrinkage or impurity",
+                    "Redesign mould, change charge"
+                  ],
+                  ["Lower alloy content than planned", "Burn off", "Cover melt, add late"],
+                  ["Results unlike last batch", "Scrap variation", "Hold one verified stock"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a master register that links every sample to its charge, temperatures, cooling and test numbers. Keep unsuccessful compositions in it too; they stop others repeating them. Label stored bars permanently and never return unidentified metal to the verified stock."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Read results as trade offs. As tin rises in bronze, hardness usually climbs while ductility eventually falls, so the highest strength sample may crack during working. Write down what the part actually needs and rank samples against that, not against a single number. If two properties conflict, consider treating the surface, changing the shape or using two materials in one part."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check density against the value predicted from the recipe; a clearly low figure points to porosity, while an unexpected high or low value after sectioning may reveal lost zinc or unmixed lumps. Section one casting in each series and examine centre and edge separately."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_alloy_design_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f72_alloy_design_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A controlled alloy practice supplies better bearings, springs, tools and corrosion resistant fittings, and gives [[Steel Frames]] reliable sections. It supports [[Precision Measurement]] instruments with stable metals and later the demanding conductors and solders of [[Circuit Boards]]. The method of planned series and honest records is the same one used in [[Experiment Records]] and in modern research generally."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When a recipe is adopted, keep a sealed reference bar from an accepted melt. Compare colour, hardness and fracture of later batches against it before they are released to workshops."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the register with smiths and founders twice a year, since their complaints about casting, forging or soldering are data too. Retire recipes that nobody can make consistently."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f72_polymers_understand",
+    "floorId": "floor_72",
+    "subjectId": "f72_polymers",
+    "shelf": "Understand",
+    "title": "How polymers work",
+    "description": "Understand, identify, form and test long chain materials safely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f72_polymers_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f72_polymers_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A polymer is a very long molecule built from many repeating small units. Natural examples include cellulose, wool and silk proteins, natural rubber and shellac. Synthetic ones are made by joining reactive small molecules, either by opening double bonds in a chain reaction or by condensing pairs of groups with release of a small molecule such as water."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Behaviour depends on how chains are arranged and linked. Thermoplastics have separate chains that slide when heated, so they can be remelted and reshaped. Thermosets form a continuous cross linked network during curing and cannot be remelted; heat eventually chars them. Elastomers are lightly cross linked coils that stretch greatly and spring back, as when rubber is vulcanised with sulphur."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Longer chains generally give tougher, more viscous material. Aligned or partly crystalline regions add strength, as in drawn fibres. Plasticisers push chains apart and soften. Each polymer has a glass transition temperature below which it is stiff and often brittle."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_polymers_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f72_polymers_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Start identification with markings, previous use, density and feel. In water, polyethylene and polypropylene float, while PVC, nylon and PET sink; solid polystyrene sits only slightly above water density and sinks in fresh water but floats in strong brine. Foams mislead because of trapped gas."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Polyethylene feels waxy and scratches with a fingernail. Polypropylene is stiffer and survives repeated folding as a hinge. Polystyrene is clear or foamed and brittle, with a ringing click. PET is the tough clear stuff of many drink bottles. Nylon is slippery and strong. Cured resins are hard and do not soften."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Burning plastics to identify them is not worth the risk. PVC releases hydrogen chloride and other toxic products, and many polymers give off poisonous smoke and drip burning material. Prefer density, hardness and gentle softening tests in ventilated conditions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat gently to tell the two great classes apart: a thermoplastic softens under a warm metal rod and stiffens again on cooling, while a thermoset stays hard and eventually scorches. Do this only on tiny chips with good ventilation."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_polymers_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f72_polymers_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mixing different plastics during recycling often gives weak, layered material, because most do not dissolve in each other. Overheating breaks chains, discolours the melt and releases fumes. Sunlight, oxygen, heat and some solvents age polymers into chalky or cracked states."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Polymers creep under steady load far more than metals, so a part that holds today may sag in months. Strength figures change greatly with temperature. Food and water contact requires material known to be suitable; salvaged containers that held chemicals must never be reused for food or drink."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Synthesis from basic chemicals involves flammable, pressurised and toxic substances and belongs in properly designed plants following [[Process Design]]. A small community gains far more from sorting, reshaping and caring for existing polymers and from natural ones."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Static charge, flammability and slow release of additives are further limits, especially where polymers are used near fuel, heat or food."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f72_polymers_build",
+    "floorId": "floor_72",
+    "subjectId": "f72_polymers",
+    "shelf": "Build",
+    "title": "Building a polymer workshop from scratch",
+    "description": "Understand, identify, form and test long chain materials safely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f72_polymers_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f72_polymers_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Concentrate on sorting, testing, reforming thermoplastics and curing natural based materials."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Rubber and basic plastics knowledge from [[Rubber and Plastics Basics]] (floor 62).",
+                  "A temperature controlled oven or hot plate on electric supply (floors 64 and 67) with thermometer.",
+                  "Metal moulds made with [[Machine Tools]] (floor 39), lever or screw press (floor 24).",
+                  "Balance and brine for density (floors 28 and 47).",
+                  "Oils from [[Oils and Fats]] (floor 22), casein from [[Dairy]] (floor 15), resins from [[Glues and Finishes]] (floor 8)."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Heating plastic releases fumes and fine particles even without burning. Work with an extraction fan to outdoors, keep temperature as low as will do the job, never use cooking vessels or ovens used for food, and keep sand and a metal lid ready."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a first product that tolerates variation, such as floor tiles, washers, tool handles or drip catchers. Estimate how much clean sorted scrap is available each month before building large presses. Fix a thermometer so it reads the plate or mould surface, since air temperature in an oven can differ from the material by tens of degrees. Keep the work area separate from sleeping and cooking spaces."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_polymers_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f72_polymers_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Set up sorting",
+                    "detail": "Provide labelled bins by type. Wash and dry items, remove metal, paper and mixed layers, and reject anything that held oil, pesticide or unknown chemicals from clean uses."
+                  },
+                  {
+                    "title": "Run density tests",
+                    "detail": "Cut a small chip, wet it with a drop of soap solution to release bubbles, and test in water, then in brine made up to a recorded density. Keep known reference chips in the same jars."
+                  },
+                  {
+                    "title": "Shred and dry",
+                    "detail": "Cut to flakes under about 10 mm. Dry well, particularly PET and nylon, which degrade if heated wet."
+                  },
+                  {
+                    "title": "Press sheets",
+                    "detail": "Spread one polymer type in a lined metal frame. Warm polyethylene to roughly 130 to 180 degrees or polypropylene to about 170 to 200 until clear and fused, then press and cool under load for even flatness. Do not process PVC this way."
+                  },
+                  {
+                    "title": "Mould simple parts",
+                    "detail": "Fill closed moulds with softened material, apply steady pressure and cool before opening. Smooth rounded designs with even wall thickness fill and shrink best."
+                  },
+                  {
+                    "title": "Make casein plastic",
+                    "detail": "Warm skim milk gently, add vinegar until curds form, wash, press, knead and shape small buttons. Dry slowly over days to weeks. It swells in water, so reserve it for dry uses."
+                  },
+                  {
+                    "title": "Cure oil films",
+                    "detail": "Brush thin coats of drying oil such as linseed on cloth or wood, allowing each to set for a day or more. Hang oily rags flat outdoors or submerge them in water, as they can ignite themselves."
+                  },
+                  {
+                    "title": "Test specimens",
+                    "detail": "Cut dumbbell strips from each batch, measure strength, stretch, impact and sag under a hanging load for a week at room temperature and warm."
+                  },
+                  {
+                    "title": "Maintain the equipment",
+                    "detail": "Before each session check wiring, guards and thermostat, scrape residue from plates with a wooden or soft metal tool while warm, and never leave heaters unattended. A stuck thermostat that overshoots is a leading cause of workshop fires."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_polymers_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f72_polymers_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good pressed sheet is uniform in colour, free from voids and does not separate into layers when bent."
+              },
+              {
+                "kind": "table",
+                "columns": ["Defect", "Cause", "Remedy"],
+                "rows": [
+                  ["Layers peel apart", "Mixed types or too cool", "Resort, raise heat slightly"],
+                  ["Brown and smelly", "Overheated", "Lower temperature, shorten time"],
+                  ["Bubbles", "Moisture", "Dry longer"],
+                  ["Warped part", "Uneven cooling", "Cool slowly under weight"],
+                  ["Sticky oil film", "Coat too thick", "Thinner coats, more air"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record source, type, temperature, time and test results for each batch. Mark finished parts with their polymer type so they can be recycled again, and note that each reheating lowers quality somewhat. Never use recycled sheet for pressure pipes or life critical parts without extensive testing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare each batch with a retained reference piece. Falling stretch or a growing brittleness across batches suggests the scrap has been reheated too often or is sun damaged; blend in better stock or downgrade the use. If one contaminant keeps appearing, trace it back to the collection point and change the instructions given to households."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For sag testing, mark two points on a strip, hang a known mass and measure the gap after one hour, one day and one week. A design should use only a small part of the load that caused steady creeping. Place one set of strips outdoors and keep another in the dark, then compare bending behaviour after a season to learn how weather affects each type."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_polymers_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f72_polymers_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable polymers give insulation for [[Wire and Insulation]], seals, pipes, protective gear and sterile friendly containers. They form the matrix of [[Ceramics and Composites]] and later the insulating boards of [[Circuit Boards]]. Sorting and tracing materials also strengthens [[Pollution Control]] by keeping waste out of fields and water."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach collectors to separate materials at the source, which saves far more labour than sorting later. Where a plastic cannot be identified or reformed safely, store it dry and covered for future processors instead of burning it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a short table of what each local polymer stock can safely be used for, and revise it as tests accumulate."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f72_polymers_foundations",
+    "floorId": "floor_72",
+    "subjectId": "f72_polymers",
+    "shelf": "Foundations",
+    "title": "Polymers: Foundations",
+    "description": "An introduction to long molecular chains made of repeating units, and the materials they form.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f72_polymers_foundations_c1",
+        "title": "Repeating Units",
+        "pages": [
+          {
+            "id": "f72_polymers_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A polymer is a large molecule built from many smaller units, called monomers, joined in a repeating pattern. The number of repeats determines the molecular mass, and the chain length strongly affects properties such as strength and melting behavior.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Natural polymers such as cellulose, rubber and proteins were used for centuries before their chemistry was understood. The nineteenth century brought modified natural materials, and the twentieth brought fully synthetic polymers.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Monomer: a small repeating unit",
+                  "Polymerization: linking monomers into chains",
+                  "Thermoplastic: softens on heating and can be reshaped",
+                  "Thermoset: sets permanently after curing"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_polymers_foundations_c2",
+        "title": "Structure and Properties",
+        "pages": [
+          {
+            "id": "f72_polymers_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Polymer chains can be straight, branched or cross-linked. Straight chains that pack closely tend to be stiffer and more crystalline, while branched chains pack less neatly and often form softer materials.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cross-linking connects chains with chemical bridges, which makes a material hold its shape under heat and stress. Rubber becomes tough and elastic when cross-linked, a change that was important in the development of practical rubber goods.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early disputes among chemists about whether large molecules were real or merely aggregates of small ones were settled gradually by experiment, a process that took several decades."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Biological polymers such as DNA and proteins are built from repeating units in precise sequences. Their function depends on that sequence, which is a different idea from the random mixtures of many synthetic plastics. Comparing the two shows how control over structure shapes behavior.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Glass transition temperature marks the point where an amorphous polymer changes from a hard, brittle state to a softer, rubbery one. Knowing this temperature helps engineers decide which plastic suits a given use, such as a container, a fiber or a seal.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f72_polymers_practice",
+    "floorId": "floor_72",
+    "subjectId": "f72_polymers",
+    "shelf": "Practice",
+    "title": "Polymers: Practice",
+    "description": "Practical considerations for testing polymers, recycling them and handling them without exposure hazards.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f72_polymers_practice_c1",
+        "title": "Identifying a Plastic",
+        "pages": [
+          {
+            "id": "f72_polymers_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Recycling codes printed on plastic items indicate the general resin family, but they are not guarantees of composition or recyclability. Additives and blends can change how a plastic behaves in practice.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simple tests such as density, flame behavior and solubility can help narrow down a sample's identity. Each test has limits, so careful workers combine several observations before drawing a conclusion.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Check the item for any printed resin code",
+                  "Note the density and feel",
+                  "Observe the behavior of a tiny sample in a safe test",
+                  "Compare with reference data"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_polymers_practice_c2",
+        "title": "Heating and Fumes",
+        "pages": [
+          {
+            "id": "f72_polymers_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Burning or overheating plastics can release toxic smoke and irritant gases. Never burn plastic to test it outside a controlled laboratory with ventilation, never heat sealed containers, and keep fire extinguishers nearby."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some polymer precursors and curing agents are sensitizers that can cause allergic reactions after repeated contact. Gloves, eye protection and good ventilation are the basic protections for anyone mixing resins.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recycling and disposal schemes vary by region, and the safest route is usually the one designated by local authorities. Keeping materials separated by type makes recycling more practical and reduces contamination.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sorting plastics for recycling typically relies on density separation, optical sensors and manual checks. Mixed materials can contaminate a batch and reduce its value. Clean, single-type items are the most useful to recycling facilities, which is why local guidance matters.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mechanical tests such as tensile strength and impact resistance show how a polymer responds to stress. Test specimens must be prepared consistently and conditioned at a stated temperature and humidity, so that results can be compared across laboratories.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f72_ceramics_and_composites_understand",
+    "floorId": "floor_72",
+    "subjectId": "f72_ceramics_and_composites",
+    "shelf": "Understand",
+    "title": "How ceramics and composites work",
+    "description": "Make stronger, more reliable ceramics and combine materials so that each covers the weakness of the other.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f72_ceramics_and_composites_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f72_ceramics_and_composites_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ceramics are inorganic non metals, usually hardened by firing or by chemical setting. Their strong ionic and covalent bonds give hardness, stiffness, heat resistance and chemical stability, but dislocations barely move, so cracks run easily. They are strong in compression and weak, unpredictable in tension."
+              },
+              {
+                "kind": "paragraph",
+                "text": "During firing, particles bond and pores shrink, a process called sintering, often helped by a small amount of glassy liquid. Less porosity generally means more strength, less water uptake and lower insulating value. Thermal expansion matters: uneven heating of a stiff body builds stress, and the best resistance to thermal shock comes from low expansion, fair toughness and thin even sections."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A composite joins a reinforcement, such as fibres or particles, to a matrix that holds them, transfers load and protects them. Wood is a natural composite. Stiff strong fibres carry tension along their length; the matrix lets a crack be stopped or deflected at each fibre. Along the fibres, stiffness roughly equals each component's stiffness weighted by its volume share; across them it is far lower."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_ceramics_and_composites_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f72_ceramics_and_composites_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Fireclay rich in alumina withstands high heat and fires pale to buff. Silica sand, feldspar and other fluxes come from [[Reading Rocks]]. A well fired body rings clearly when struck; a dull note suggests cracks or underfiring. To estimate porosity, weigh a dry piece, boil it in water for several hours, cool, wipe and weigh: the percentage gain is water absorption. Bricks may take up 10 to 20 percent, dense stoneware only a few percent or less."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fibre choices include flax, hemp and other bast fibres from [[Fibre and Cordage]], glass fibre drawn from melts, and steel wire. Matrices include lime, cement, clay, natural resins and synthetic thermosets."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Dry silica and ceramic dust causes silicosis, a permanent lung disease, and fine glass or mineral fibres irritate skin, eyes and lungs. Mix and cut wet, never dry sweep, and use well fitting respiratory protection where dust cannot be prevented."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_ceramics_and_composites_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f72_ceramics_and_composites_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Natural fibres rot if water gets in and can swell and break the bond. Poorly wetted fibres leave voids that act as cracks. Putting fibres in the wrong direction wastes them. Alkaline cement slowly attacks ordinary glass and many plant fibres, so long term strength can fall."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ceramic strength varies greatly from piece to piece, depending on the largest flaw. Design them to stay in compression, avoid sharp internal corners and test many samples. Composites can fail by hidden delamination that visual inspection misses; tapping may reveal a dull patch, though not always."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Joints are another weak point. Bolts and holes cut the fibres that carry load, so joints need extra layers, generous edge distance and testing of their own."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, repair is harder than with metals, because a fired body cannot be welded and a patched laminate rarely regains its full strength."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f72_ceramics_and_composites_build",
+    "floorId": "floor_72",
+    "subjectId": "f72_ceramics_and_composites",
+    "shelf": "Build",
+    "title": "Building ceramics and composite production from scratch",
+    "description": "Make stronger, more reliable ceramics and combine materials so that each covers the weakness of the other.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f72_ceramics_and_composites_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f72_ceramics_and_composites_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Improve on basic pottery by controlling recipes and firing."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Clays and kiln skill from [[Pottery and Kilns]] (floor 18), lime and cement from [[Concrete and Cement]] (floor 42).",
+                  "Ball mill or stamp for grinding with water drive (floor 40) and sieves woven from fine wire (floor 38).",
+                  "Temperature measurement (floor 64) and test cones or trial rings.",
+                  "Fibres (floor 7), glass (floor 45), resins or drying oils (floors 8 and 62).",
+                  "Testing equipment from [[Strength and Failure]] (this floor)."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Opening a hot kiln causes burns and fires, and kilns burning fuel release carbon monoxide. Follow [[Kiln Safety]], fire outdoors or in a fully vented space, and let ware cool before handling."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan the work so that wet grinding, mixing, drying, firing and resin work each have their own place. Make a shrinkage rule: if bars shrink 8 percent from wet to fired, a mould for a 200 mm fired part must be about 217 mm long, since the wet length equals the fired length divided by 0.92. Record the weight of every batch ingredient dry, because moisture varies with the weather."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_ceramics_and_composites_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f72_ceramics_and_composites_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Characterise raw materials",
+                    "detail": "Dry, sieve and label each deposit. Fire small marked bars 100 mm long and record shrinkage, colour, absorption and break load."
+                  },
+                  {
+                    "title": "Blend test bodies",
+                    "detail": "Vary one ingredient in steps, for example fireclay with 10, 20, 30 and 40 percent grog (crushed fired clay) by dry mass. Grog lowers shrinkage and improves thermal shock resistance."
+                  },
+                  {
+                    "title": "Mix and age",
+                    "detail": "Blend wet to even consistency, remove air by wedging or pressing, and rest covered for several days."
+                  },
+                  {
+                    "title": "Form consistently",
+                    "detail": "Press into steel or wooden moulds with the same moisture and pressure. Mark the length on each bar."
+                  },
+                  {
+                    "title": "Dry slowly",
+                    "detail": "Dry shaded for a week or more, turning pieces, until weight stops falling. Cracks now mean uneven drying or too much shrinkage."
+                  },
+                  {
+                    "title": "Fire with a schedule",
+                    "detail": "Warm gently below about 200 degrees to drive off water, rise slowly through 500 to 600 where combined water leaves and quartz expands, reach the chosen peak, soak 30 to 60 minutes, and cool slowly."
+                  },
+                  {
+                    "title": "Lay up a fibre panel",
+                    "detail": "On a waxed flat mould, brush on matrix, lay combed or woven dry fibre, roll out all bubbles, and alternate directions at 0 and 90 degrees in a balanced stack. Aim for roughly 30 to 50 percent fibre by volume, treating this as a starting range."
+                  },
+                  {
+                    "title": "Cure under pressure",
+                    "detail": "Cover with release cloth, weight evenly and leave undisturbed for the matrix's full cure time."
+                  },
+                  {
+                    "title": "Cut test pieces",
+                    "detail": "Cut bars along and across the fibres and bend them to failure alongside unreinforced matrix."
+                  },
+                  {
+                    "title": "Prove a batch",
+                    "detail": "Before issuing ware, pick pieces at random from top, middle and bottom of the kiln or from separate panel batches. Ring, measure, weigh and break the agreed number. Reject the whole batch if any falls below the written minimum, and find the cause before the next firing."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_ceramics_and_composites_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f72_ceramics_and_composites_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Compare at least ten ceramic bars per recipe and record the weakest. Soak composite bars in water for a week and test again against dry ones."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Meaning", "Action"],
+                "rows": [
+                  ["Black core in ceramic", "Fired too fast", "Slow the early firing"],
+                  ["Cracks from cooling", "Too rapid near quartz change", "Cool more gently"],
+                  ["High absorption", "Underfired", "Raise peak or add flux in trials"],
+                  ["White dry patches in panel", "Poor wetting", "Thinner matrix, roll longer"],
+                  [
+                    "Clean break through fibres and matrix",
+                    "Brittle bond or degraded fibre",
+                    "Revise treatment and matrix"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A good composite breaks gradually with noise and visible splitting instead of one sudden snap. Heat and quench a ceramic sample set only behind a shield to compare thermal shock resistance."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Resins and hardeners can cause lasting skin and breathing allergies. Use gloves, ventilation and careful measured mixing, and mix small batches since curing releases heat."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For bending tests use identical span, width and thickness, and calculate stress as in [[Strength and Failure]]. Report strength per unit mass as well, since a panel that is both lighter and as strong is a real advance. Change only one variable per series: fibre type, fibre amount, direction or cure. If results scatter widely, inspect broken faces for voids, dry bundles and clumped filler before changing the recipe."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep one broken bar from every firing, labelled and dated, in a rack for visual comparison. Over months this shows slow drift in clay supply or kiln behaviour long before a failure in use does."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_ceramics_and_composites_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f72_ceramics_and_composites_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Better refractories raise furnace life and temperatures, supporting [[Process Design]]. Insulating ceramics serve [[Distribution and Wiring]], dense wares serve laboratories and medicine, and composites feed [[Wind Turbines]] and light structures. Understanding how reinforcement shares load leads straight into [[Reinforced Concrete]] on the next floor."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write a production card for each approved ware giving recipe, forming moisture, drying days, firing curve and rejection limits. A potter who was not present for the trials should be able to produce the same result from the card alone."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Suppliers of clay, fibre and binder should hear the results too, so that digging, retting and storage can improve at the source."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

@@ -1,0 +1,1392 @@
+[
+  {
+    "id": "f73_reinforced_concrete_understand",
+    "floorId": "floor_73",
+    "subjectId": "f73_reinforced_concrete",
+    "shelf": "Understand",
+    "title": "How reinforced concrete works",
+    "description": "Combine concrete and steel bars into beams, slabs and columns that give warning before failure.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f73_reinforced_concrete_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f73_reinforced_concrete_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Concrete is strong when squeezed and weak when stretched. In a beam resting on two supports, the top is compressed and the bottom is stretched, so steel bars are placed near the bottom to carry tension after the concrete cracks. Over an internal support or in a cantilever the tension is at the top, and the steel must go there instead. Misplacing it is a classic cause of collapse."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The partnership works because the two materials bond, expand with heat by similar amounts, and because the alkaline concrete protects steel from rust. Bond transfers force through the surface of the bar, so each bar needs enough embedded length, often 40 to 60 bar diameters as a rough guide, and hooks or bends where space is short."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Shear forces near supports cause diagonal cracks, resisted by closed loops called stirrups. Columns need vertical bars held by closely spaced ties that stop bars buckling and confine the core. A well designed beam is under reinforced: the steel yields and the beam sags and cracks visibly before the concrete crushes. These extend [[Concrete and Cement]] and [[Strength and Failure]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_reinforced_concrete_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f73_reinforced_concrete_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cement should be a fine dry powder without hard lumps; old damp cement loses strength. Sand should be sharp, graded and clean: shake a sample with water in a clear jar and let it settle, and a silt layer more than a few percent of the sand depth calls for washing. Gravel or crushed stone should be hard, clean and mostly 5 to 20 mm. Water should be fit to drink; sea water and sea sand corrode steel."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reinforcing bars should be of known, tested steel with ribs or hooked ends. Light surface rust is acceptable, but flaking scale, oil, mud and loss of section are not. Test samples from each batch for yield and bending. Very hard brittle scrap that cracks on bending must be rejected. Bamboo and unknown scrap are not substitutes in structural members that protect lives."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_reinforced_concrete_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f73_reinforced_concrete_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Extra water makes placing easy and ruins strength and durability. Water to cement ratio by mass of about 0.45 to 0.55 is a common structural range. Too little cover lets water and air reach the steel, which swells as it rusts and splits the concrete. Poor compaction leaves honeycombed voids, and drying out in the first days stops hardening early."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Formwork collapse injures many builders because wet concrete weighs about 2.4 tonnes per cubic metre and pushes sideways like a liquid. Removing props too soon is equally dangerous. Concrete hardens for weeks; strength at 7 days is only part of the 28 day value and is slower in cold weather."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rules of thumb here do not replace structural calculation. Spans beyond a few metres, more than one storey above, cantilevers and water retaining works need an experienced designer and independent checking."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f73_reinforced_concrete_build",
+    "floorId": "floor_73",
+    "subjectId": "f73_reinforced_concrete",
+    "shelf": "Build",
+    "title": "Building reinforced concrete members from scratch",
+    "description": "Combine concrete and steel bars into beams, slabs and columns that give warning before failure.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f73_reinforced_concrete_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f73_reinforced_concrete_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Begin with test beams and lintels on the ground, long before casting a roof people will stand beneath."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Cement and aggregates from [[Concrete and Cement]] (floor 42).",
+                  "Tested steel bar from [[Steel and Foundry Work]] (floor 36) and rolling or drawing (floor 38).",
+                  "Timber or steel forms (floors 8 and 38), batch boxes and weighing gear (floor 28).",
+                  "Load calculations from [[Loads and Stresses]] (floor 42) and levels from [[Levelling]] (floor 29).",
+                  "Sound foundations as in [[Foundations and Drainage]] (floor 19)."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Wet cement is strongly alkaline and causes deep burns, often without pain at first. Wear waterproof boots and gloves, never kneel in wet concrete without protection, and flush skin and eyes with plenty of clean water for at least 15 minutes, seeking skilled care for eyes or burns."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Appoint one responsible supervisor for each structure, with authority to stop a pour. Store cement off the floor in a dry shed and use the oldest first. Keep aggregates in separate drained bays so soil is not shovelled up with them. Before the pour day, confirm enough material, water, labour and tools to finish the member without a long break, because an unplanned cold joint creates a plane of weakness."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_reinforced_concrete_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f73_reinforced_concrete_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Calculate and draw",
+                    "detail": "List self weight (about 24 kilonewtons per cubic metre) and the intended use load. Draw every bar with size, number, position, bend and lap. Have a second person check before buying or cutting."
+                  },
+                  {
+                    "title": "Make trial mixes",
+                    "detail": "A starting mix by loose volume is 1 part cement, 2 sand and 3 gravel with only enough water for a stiff plastic mix. Cast at least six 150 mm cubes per trial, cure them in water and crush them at 7 and 28 days."
+                  },
+                  {
+                    "title": "Measure slump",
+                    "detail": "Fill a 300 mm cone in three rodded layers, lift it and measure the drop. About 50 to 100 mm suits ordinary beams and slabs."
+                  },
+                  {
+                    "title": "Build formwork",
+                    "detail": "Make it straight, tight and braced, with props on firm sole plates about 0.6 to 1.2 m apart as calculated. Oil the faces lightly without touching the steel. Allow for safe later release using wedges."
+                  },
+                  {
+                    "title": "Fix reinforcement",
+                    "detail": "Tie bars firmly with wire. Hold cover with small dense mortar spacers: roughly 25 mm indoors, 40 mm or more outdoors and 75 mm against soil. Anchor stirrups around the main bars and hook their ends into the core."
+                  },
+                  {
+                    "title": "Inspect before pouring",
+                    "detail": "Check bar count, spacing, laps, cover, cleanliness, levels and props. Sign the record. Nothing may be added or removed afterwards."
+                  },
+                  {
+                    "title": "Place and compact",
+                    "detail": "Pour within about an hour of mixing, in layers near 300 mm, without dropping from great height. Rod or vibrate until large bubbles stop and a paste sheen appears, without over vibrating until stones sink."
+                  },
+                  {
+                    "title": "Finish and cure",
+                    "detail": "Level the top, cover when firm and keep continuously wet for at least 7 days, longer in cold or with slow cements. Protect from freezing."
+                  },
+                  {
+                    "title": "Strike carefully",
+                    "detail": "Remove side forms after a day or more when edges are firm, but keep props under beams and slabs until cube tests show adequate strength, commonly two to four weeks. Ease props gradually from midspan outward."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_reinforced_concrete_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f73_reinforced_concrete_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Load test a sacrificial beam. Support it, add weights in equal steps, measure midspan deflection and mark cracks. A good one shows many fine cracks and clear sagging well before failure."
+              },
+              {
+                "kind": "table",
+                "columns": ["Sign", "Likely cause", "Action"],
+                "rows": [
+                  [
+                    "Honeycomb surface",
+                    "Poor compaction or leaking form",
+                    "Assess depth, engineer decides repair or removal"
+                  ],
+                  [
+                    "Wide crack at midspan",
+                    "Too little or misplaced steel",
+                    "Do not load; investigate"
+                  ],
+                  [
+                    "Diagonal crack near support",
+                    "Weak shear steel",
+                    "Prop at once and get advice"
+                  ],
+                  [
+                    "Rust stains and spalling",
+                    "Low cover or salty materials",
+                    "Open up, treat cause"
+                  ],
+                  ["Low cube strength", "Water, cement or curing fault", "Hold loading, retest"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record date, mix, slump, weather, cube codes and pour location. Survey completed members for sag at intervals. A crack that keeps widening is a warning to clear the area."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never stand beneath a loaded test member or a floor whose props are being removed. Use catch supports under test beams and keep non essential people away."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Judge test results against the figure the designer assumed. If cubes fall short, do not simply hope the structure is adequate: restrict loading, review batch records and obtain engineering advice. Hammer tapping can reveal hollow sounding areas, and a thin probe measures crack depth roughly. Mark the ends of each crack with a date so growth can be seen. Hairline cracks in the tension zone of a loaded beam are normal, while wide, offset or growing cracks are not."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_reinforced_concrete_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f73_reinforced_concrete_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reinforced concrete provides strong foundations, floors, water tanks, retaining walls and earthquake resisting frames. It pairs with [[Steel Frames]] in composite floors and gives [[Fire Protection]] a material that insulates its own steel. Batch records and cube tests extend [[Quality Control]] to the building site."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A yard that casts lintels, drain covers, fence posts and water tank rings on the ground builds skill with low consequences. Move to suspended floors only after repeated batches have met their strength targets and crews can set steel and cover accurately without reminders."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f73_steel_frames_understand",
+    "floorId": "floor_73",
+    "subjectId": "f73_steel_frames",
+    "shelf": "Understand",
+    "title": "How steel frames work",
+    "description": "Plan and erect a skeleton of beams, columns and bracing that carries loads safely to the ground.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f73_steel_frames_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f73_steel_frames_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A frame carries floor and roof loads through beams to columns and down to foundations, while walls may be only light enclosure. Beams resist bending best when material is far from the middle of the section, which explains the I shape: flanges take tension and compression, and the web takes shear."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Columns fail by buckling long before the steel crushes if they are slender. Buckling load falls with the square of the unbraced length, so halving the length with a brace roughly quadruples the load for a slender member. Beams can also twist sideways under bending unless the compression flange is held."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A frame must resist sideways forces from wind and shaking. Three systems are used: diagonal bracing, which forms triangles; rigid moment resisting joints; and stiff walls. Pin jointed rectangles without one of these simply collapse. Floors tie the frame together and deliver sideways forces to the bracing, using ideas from [[Forces]] and [[Geometry]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_steel_frames_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f73_steel_frames_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Structural steel should be ductile, weldable low carbon steel, typically below about 0.25 percent carbon. Sound sections are straight with smooth rolled surfaces, no laminations visible at cut ends and consistent thickness. Salvaged beams must be measured, and samples tested for strength and bend; reject pieces that were in a severe fire and are distorted, heavily rusted, cracked or full of unexplained holes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cast iron looks similar when painted but is brittle. It sounds duller, has a grainy broken surface, often shows mould seams and thick uneven sections, and gives different short sparks. It should not be used as a beam in new work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Bolts and rivets need known strength, matched nuts and washers. Never mix unknown bolts into structural joints. Protective paint, zinc coating or concrete encasement guards against [[Corrosion and Protection]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check new stock against supplier or furnace records, and mark grade and test number on each length so identity is not lost once it is cut."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_steel_frames_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f73_steel_frames_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Most collapses involve connections or the unfinished state. A strong beam fails if its end bolts shear or its seat tears. During erection a frame lacks floors and bracing and may fall in light wind. Temporary guys and braces are essential."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cutting holes or notches in flanges after design, welding on cracked or high carbon steel, and adding floors to an old frame without checking columns and foundations are serious errors. Deflection matters even when strength is adequate: floor beams are often limited to about span divided by 360 under use load."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Steel loses roughly half its strength near 550 to 600 degrees Celsius, so unprotected frames can fail in fire without melting. Multi storey frames require qualified design and inspection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Drawings that cannot be built are another trap. A bolt hole that no spanner can reach tempts a crew to leave it out."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f73_steel_frames_build",
+    "floorId": "floor_73",
+    "subjectId": "f73_steel_frames",
+    "shelf": "Build",
+    "title": "Building steel frames from scratch",
+    "description": "Plan and erect a skeleton of beams, columns and bracing that carries loads safely to the ground.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f73_steel_frames_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f73_steel_frames_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Start with a single storey shed of modest span, such as 4 to 6 m, with bolted connections."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Tested sections and bolts from [[Steel and Foundry Work]] (floor 36) and workshops (floors 37 to 39).",
+                  "Welding equipment and trained welders from [[Welding and Soldering]] (floor 38).",
+                  "Lifting gear from [[Ropes and Cranes]] (floor 24).",
+                  "Foundations of [[Reinforced Concrete]] (this floor) with set anchor bolts.",
+                  "Surveying instruments from [[Surveying]] (floor 29) and drawings from [[Technical Drawing]] (floor 57)."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Falls and swinging loads are the chief killers in frame erection. Use tied scaffolds, guard rails, harnesses anchored to secure points, taglines to steer loads, one appointed signaller and a cleared drop zone. Stop work in strong wind, rain on steel or poor light, following [[Worker Safety]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a lift plan before steel arrives: where each piece is stacked, the order of erection, the weight of the heaviest member, the capacity of the lifting gear with a generous margin, and the firm ground on which it stands. Lay members on timber blocks so slings can pass beneath. Nobody should improvise this on the day."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_steel_frames_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f73_steel_frames_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Fix loads and layout",
+                    "detail": "Draw the grid, spans and heights. List roof, floor, wind, snow if any and earthquake loads. Choose where bracing goes in both directions and in the roof plane."
+                  },
+                  {
+                    "title": "Size members",
+                    "detail": "For a simply supported beam with evenly spread load, maximum bending moment equals load per metre times span squared divided by 8. Divide by a conservative allowable stress to get the needed section modulus. Check deflection, shear and buckling, and have another engineer verify."
+                  },
+                  {
+                    "title": "Detail joints",
+                    "detail": "Draw each connection with plate sizes, hole positions, bolt number and edge distances of at least about one and a half hole diameters. Make joints so they can be reached with tools."
+                  },
+                  {
+                    "title": "Fabricate with templates",
+                    "detail": "Mark, cut and drill from jigs. Number every piece to match the drawing. Remove burrs and paint, leaving specified contact faces as designed."
+                  },
+                  {
+                    "title": "Set the bases",
+                    "detail": "Level base plates on packs to within 2 or 3 mm and check the grid by equal diagonals. Fill beneath with stiff grout after alignment."
+                  },
+                  {
+                    "title": "Trial lift",
+                    "detail": "Weigh or calculate each piece, inspect slings and anchors, and raise it a few centimetres to check balance before going higher."
+                  },
+                  {
+                    "title": "Erect a braced bay first",
+                    "detail": "Stand two columns, guy them, connect beams with at least two bolts per end and fit diagonals. Plumb this bay and use it to steady the next."
+                  },
+                  {
+                    "title": "Align and tighten",
+                    "detail": "Plumb columns to within about 1 in 500 using a weighted line. Tighten bolts in sequence from the stiff centre of each joint outward and mark each when done."
+                  },
+                  {
+                    "title": "Complete floor and roof",
+                    "detail": "Fix purlins, decking and permanent bracing before removing temporary guys. Do not stack heavy materials on partly fixed members."
+                  },
+                  {
+                    "title": "Protect and record",
+                    "detail": "Repair paint, seal water traps, apply fire protection and file as built drawings."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_steel_frames_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f73_steel_frames_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Check", "Acceptable result", "Correction"],
+                "rows": [
+                  ["Column plumb", "Within set tolerance", "Adjust before final tightening"],
+                  ["Bolts", "All marked, threads fully through nut", "Replace or retighten"],
+                  [
+                    "Welds",
+                    "Even, fused, no cracks or undercut",
+                    "Grind out and reweld under procedure"
+                  ],
+                  [
+                    "Beam deflection under test load",
+                    "Near calculated, recovers",
+                    "Investigate joints and section"
+                  ],
+                  ["Sway when pushed", "Very small", "Add or tighten bracing"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tap rivets and bolts: a loose one sounds dull and may weep rust. Sample welds should be sectioned or bend tested as in [[Quality Testing]]. Inspect yearly and after storms, impacts or earthquakes for bent braces, cracked welds, rust at column feet and settlement."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Welding on a frame can start hidden fires and damage nearby members. Clear combustibles, keep a fire watch for at least half an hour afterwards and never weld a loaded member without an engineer's approval."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If a piece will not fit, do not force it with the lifting gear or burn the holes larger. Find the cause, which is usually a base set out of position, a member installed back to front or a fabrication error, and agree the correction with the designer. Record it on the drawing. A frame that was forced together carries hidden stresses and may have connections that are not bearing as intended."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_steel_frames_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f73_steel_frames_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Steel frames give wide workshops, halls, bridges and multi storey buildings that can be altered and recycled. They need [[Fire Protection]] and carefully detailed [[Earthquake Resistance]], and they house the [[Building Services]] of hospitals and laboratories. Experience in jig based fabrication also strengthens [[Interchangeable Parts]] in construction."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the numbering system, templates and as built drawings together. A frame recorded this way can be extended, repaired or taken down and reused, with each bolt and beam identified."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f73_building_services_understand",
+    "floorId": "floor_73",
+    "subjectId": "f73_building_services",
+    "shelf": "Understand",
+    "title": "How building services work",
+    "description": "Plan water, drainage, ventilation, heating, power and lighting as one safe, maintainable system.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f73_building_services_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f73_building_services_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A building is useful only if people can drink, wash, breathe, stay warm or cool and see. Services move something from a source to a use and often onward to disposal. Water flows from high pressure to low; ten metres of height gives about 100 kilopascals. Drainage mostly relies on gravity, with enough slope to carry solids. Air moves by wind, by buoyancy of warm air or by fans. Electricity flows in complete circuits and must be interrupted automatically when faults occur."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat passes by conduction, convection and radiation, and moisture follows air. Orientation, shade, insulation, thermal mass and controlled ventilation reduce the work any machine must do. Good services are planned with the structure so that pipes do not require cutting through beams."
+              },
+              {
+                "kind": "paragraph",
+                "text": "These systems draw on [[Pressure and Flow]], [[Distribution and Wiring]] and [[Refrigeration]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good design also considers failure. Each service should have a clear way to stop it, and the loss of one should not disable the others."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_building_services_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f73_building_services_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Potable water pipes should be of materials known not to poison: suitable steel, copper or food safe plastic. Lead pipe is soft, dull grey, shows a bright silver mark when scratched and is not magnetic; do not install it. Drain pipes may be fired clay, concrete, cast iron or suitable plastic, with smooth joints."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electrical cable needs conductors of adequate area and sound insulation. Brittle, cracked, sticky or scorched insulation must be rejected. Ducts can be sheet metal, which should be smooth inside and cleanable. Insulation such as straw, wool or mineral fibre must stay dry and be checked for fire behaviour and pests."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Valves, traps, switches and filters should be of repeatable sizes so spares fit. Label salvaged parts with their tested rating and the date of testing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_building_services_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f73_building_services_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cross connections between drinking water and dirty water can sicken a whole building; never join them, and leave an air gap above any tank or basin filling point. Drains without water seals let foul gas inside, and without vents the seals get sucked dry. Warm stagnant water in tanks and long dead legs can grow dangerous bacteria; keep hot storage near 60 degrees and cold water cool, while limiting delivery temperature to prevent scalds."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Overloaded circuits, undersized cable, missing earthing and hidden joints cause fire and shock. Sealed rooms with burning stoves cause carbon monoxide death. Services that cannot be reached for cleaning will eventually fail. Electrical and gas work should only be done by trained, tested people."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Noise, fire spread through shafts and leaks hidden inside walls are further problems that planning can prevent. A damp wall invites mould that harms breathing and rots timber long before the source is found."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f73_building_services_build",
+    "floorId": "floor_73",
+    "subjectId": "f73_building_services",
+    "shelf": "Build",
+    "title": "Building building services from scratch",
+    "description": "Plan water, drainage, ventilation, heating, power and lighting as one safe, maintainable system.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f73_building_services_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f73_building_services_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Plan all services on the drawings before foundations are poured."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Clean water supply from [[Water Works]] (floor 41), pipes and valves (floor 41).",
+                  "Drain and treatment design from [[Sewer Design]] (floor 41).",
+                  "Power supply with [[Protection and Earthing]] (floor 67) and [[Lighting]] (floor 67).",
+                  "Chimneys from [[Stoves and Chimneys]] (floor 19) and refrigeration knowledge (floor 63).",
+                  "Sheet metal work (floor 38) and test gauges (floor 41)."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Mains electricity kills. Isolate the supply, lock or physically guard the switch, test that conductors are dead with a tester proven on a live source before and after, and follow [[Electrical Safety]]. Only competent people may work on installations."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a single drawing set showing every service in a different line style, and resolve clashes on paper. Water pipes should not run above electrical boards. Keep drinking water pipes above and apart from drains where they cross in the ground, with several metres of side separation between wells and any sewage soakaway as set by local ground conditions."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_building_services_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f73_building_services_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "List needs",
+                    "detail": "Count occupants and uses. Allow rough daily water of about 50 to 100 litres per resident, more for clinics, and size storage for at least one day. Treat these as planning estimates."
+                  },
+                  {
+                    "title": "Zone the plan",
+                    "detail": "Group wet rooms above one another near the outer wall. Draw a vertical service shaft with access doors and fire stopping at each floor."
+                  },
+                  {
+                    "title": "Install water supply",
+                    "detail": "Run mains to a covered, screened tank. Fit a shutoff valve for the building, each floor and each fitting. Support pipes at regular spacing, slope them to drain points and label hot, cold and non drinking lines."
+                  },
+                  {
+                    "title": "Install drainage",
+                    "detail": "Lay branch drains at falls of about 1 in 40 and larger mains near 1 in 60 to 1 in 80. Give every fixture a trap with roughly 50 to 75 mm water seal, carry a vent above the roof, and put cleaning access at bends and junctions."
+                  },
+                  {
+                    "title": "Provide ventilation",
+                    "detail": "Place low and high openings on opposite sides. Give kitchens, latrines and sickrooms their own outward extraction so foul air does not pass through living spaces. Aim for several complete air changes each hour in crowded rooms."
+                  },
+                  {
+                    "title": "Handle heat and damp",
+                    "detail": "Shade sun facing windows, insulate roofs first, flue every combustion appliance outdoors and slope outside ground away from walls."
+                  },
+                  {
+                    "title": "Wire the building",
+                    "detail": "Run separate fused circuits for lighting, sockets and heavy loads from a labelled board. Size cable for current and voltage drop, bond metal services to earth and fit earth leakage protection where available."
+                  },
+                  {
+                    "title": "Add emergency features",
+                    "detail": "Fit independent emergency lamps, a hand pump or high tank for water failure, and clearly marked shutoffs."
+                  },
+                  {
+                    "title": "Hand over",
+                    "detail": "Draw what was built, label valves and circuits and teach a named caretaker."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_building_services_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f73_building_services_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test each system before walls and floors cover it."
+              },
+              {
+                "kind": "table",
+                "columns": ["Test", "Pass sign", "If failing"],
+                "rows": [
+                  [
+                    "Water pressure hold, filled with water",
+                    "No drop or weeping over one hour",
+                    "Remake joint"
+                  ],
+                  ["Drain water test", "Level stays steady", "Locate leak, relay"],
+                  ["Flush several fixtures", "Trap seals remain", "Improve venting"],
+                  [
+                    "Smoke wisp at vents",
+                    "Moves in intended direction",
+                    "Enlarge or relocate openings"
+                  ],
+                  ["Insulation and earth tests", "Within safe limits", "Do not energise"],
+                  ["Trip test of protective devices", "Cuts supply", "Replace device"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Disinfect new drinking water pipes under the guidance of [[Drinking Water Protection]], then flush thoroughly. Make a calendar for tank cleaning, filter changes, drain clearing, lamp checks and protective device tests. Slow drains, damp patches, warm switches, burning smells or headaches near stoves require immediate investigation."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Roof tanks, pits and large drains are confined or high places. Entry into a pit or tank can kill through bad air. Never enter without ventilation, testing, a rope and a trained watcher outside."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Trace faults from the source toward the outlet one section at a time, closing valves or switching off circuits to isolate them. Weak water flow may come from a part closed valve, scale, a clogged screen or too little height. A repeatedly tripping protective device is reporting a real fault, so never bypass it or fit a larger fuse. Foul smells usually mean an empty trap, a broken vent or a cracked drain."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_building_services_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f73_building_services_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Well serviced buildings make clinics hygienic, support surgery and laboratories, and protect stored medicines. They prepare sites for [[Solar Power]] and [[Energy Storage]] and later the cabling of [[Local Networks]]. Careful maintenance records connect to [[Maintenance Routines]] and cut long term cost in materials and labour."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Costs fall when one caretaker's logbook shows which parts wear out. Standardise on those parts, keep spares and use the records to improve the next building's design."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f73_fire_protection_understand",
+    "floorId": "floor_73",
+    "subjectId": "f73_fire_protection",
+    "shelf": "Understand",
+    "title": "How fire protection works",
+    "description": "Prevent building fires, slow their spread and get every person out.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f73_fire_protection_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f73_fire_protection_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Fire needs fuel, oxygen, heat and a sustaining chain reaction, as introduced in [[Fire Safety]]. In a room, hot gases collect under the ceiling, thicken downward and heat everything below. Flashover, when most contents ignite almost together, can come within minutes. Smoke and toxic gases cause most fire deaths."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protection works in layers. Prevent ignition; limit fuel; detect and warn early; provide safe routes out; contain fire in compartments; keep the structure standing; and support firefighting. No single layer is reliable, so each should work even if another fails. Escape comes first and saving property second."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Time is the measure that ties these layers together. The time people need to notice, decide and walk out must be comfortably shorter than the time until routes become untenable."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_fire_protection_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f73_fire_protection_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Brick, stone, concrete and gypsum plaster resist fire well. Gypsum releases water when heated, which delays temperature rise. Heavy timber chars slowly, often near 0.6 to 0.8 mm per minute in standard conditions, while thin boards burn quickly. Steel does not burn but weakens. Glass cracks and falls, and ordinary plastics and foams can burn fiercely with black toxic smoke."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Intumescent coatings swell into an insulating char, but their performance depends on exact product and thickness, so treat salvaged paint of unknown type as ordinary paint. Test unfamiliar lining materials outdoors on small samples, noting ease of ignition, spread, smoke and dripping. Such comparisons rank materials but do not certify them."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Old fireproofing sprays, boards and rope may contain asbestos. Do not disturb unknown fibrous material."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Earth plaster over lath can add useful protection when thick and well keyed, but it falls away if poorly fixed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_fire_protection_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f73_fire_protection_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common deadly faults are locked or blocked exits, a single stair filled with smoke, fire doors wedged open, gaps around pipes through walls, combustible linings and no night alarm. Crowded sleeping rooms and unattended flames add risk."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Extinguishers suit only small early fires. Water thrown on burning oil causes a fireball, and water on live electrical equipment can electrocute. Small fires can become uncontrollable within a minute or two, so raise the alarm first and fight only with a clear exit behind you."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fire resistance times from standard tests do not translate directly to improvised construction. Mark estimates as uncertain and favour wider margins in hospitals, schools and places where people sleep."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Maintenance faults matter too: empty buckets, perished hoses, silent alarms and new holes left by later trades quietly remove protection."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f73_fire_protection_build",
+    "floorId": "floor_73",
+    "subjectId": "f73_fire_protection",
+    "shelf": "Build",
+    "title": "Building fire protection from scratch",
+    "description": "Prevent building fires, slow their spread and get every person out.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f73_fire_protection_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f73_fire_protection_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Combine design, equipment, rules and practice."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Masonry, plaster and concrete from floors 20 and 42 and [[Mortar and Plaster]].",
+                  "Water supply and pumps from [[Pumps]] (floor 41).",
+                  "Electrical protection (floor 67) and bells or horns (floors 34 and 64).",
+                  "Buckets, sand, blankets of tightly woven wool (floor 21) and ladders.",
+                  "Council backing from [[Rules and Dispute Settlement]] (floor 11) and records (floor 32)."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never train people by sending them into smoke or by lighting fires inside buildings. A smoke filled room can kill in a few breaths. Practise routes with eyes lightly shaded and hands on walls only in a safe, clear, supervised space."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Name a fire warden for each building and give them authority to remove blockages and stop unsafe practices. Hold a short meeting with occupants to hear where they store fuel, how they light rooms at night and who cannot walk unaided, because plans that ignore daily habits will not be followed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_fire_protection_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f73_fire_protection_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Survey hazards",
+                    "detail": "Walk every room. List ignition sources, fuel stores, sleeping places, people who need help and every route outside. Rank by likelihood and harm."
+                  },
+                  {
+                    "title": "Separate dangers",
+                    "detail": "Put kitchens, forges, fuel and chemical stores in detached or masonry enclosed spaces. Keep at least about 1 m clearance around stoves and heaters."
+                  },
+                  {
+                    "title": "Plan escape",
+                    "detail": "Provide two independent exits from large or upper rooms. Make doors open in the direction of travel from crowded spaces, with simple latches needing no key. Keep routes about 1.2 m wide for groups and stairs enclosed."
+                  },
+                  {
+                    "title": "Build compartments",
+                    "detail": "Extend fire walls from foundation to above or tight against the roof. Seal pipe and cable holes with mortar or tested fire stopping. Fit close fitting solid doors that shut by weight or spring."
+                  },
+                  {
+                    "title": "Protect structure",
+                    "detail": "Encase steel in concrete, masonry or thick well anchored plaster layers. Maintain concrete cover over reinforcement."
+                  },
+                  {
+                    "title": "Install warning",
+                    "detail": "Place manual alarm bells at exits and detectors where available. Appoint night watches in sleeping buildings. Test the signal weekly."
+                  },
+                  {
+                    "title": "Provide water and tools",
+                    "detail": "Keep an elevated tank or static pool, buckets, hoses that fit standard couplings, sand and blankets. Place them beside exits and mark them."
+                  },
+                  {
+                    "title": "Write the drill",
+                    "detail": "Raise alarm, help those nearby, leave low under smoke, close doors, meet at a set place and count names. Nobody goes back in."
+                  },
+                  {
+                    "title": "Drill and review",
+                    "detail": "Practise day and night at set intervals, timing full evacuation and fixing delays."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_fire_protection_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f73_fire_protection_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Item", "Good sign", "Remedy"],
+                "rows": [
+                  [
+                    "Evacuation time",
+                    "A few minutes at most and improving",
+                    "Add exit, clear route, assign helpers"
+                  ],
+                  ["Alarm", "Heard in every room, wakes sleepers", "Add sounders"],
+                  ["Fire door", "Self closes and latches", "Rehang or refit"],
+                  ["Water supply", "Strong stream at farthest point", "Larger pipe, higher tank"],
+                  ["Seals", "No light or gaps through walls", "Repair after any new pipe"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a log of tests, drills, small fires and near misses. After any fire, make the site safe, keep people clear of damaged walls and investigate where it started. Cool burns with cool running water for about 20 minutes and seek skilled care for large, deep, facial or airway injuries, as in [[Wound Care]]."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "If clothing catches fire, stop, drop and roll, or smother with a heavy natural fibre blanket. Do not run."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After each drill ask what slowed people down. Common answers are people searching for belongings, uncertainty about whether the alarm was real, narrow doorways and nobody assigned to infants or bedridden patients. Assign two helpers to each person who needs assistance so one absence does not leave them stranded. Vary the blocked exit between drills so that both routes become familiar."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_fire_protection_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f73_fire_protection_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Fire safe buildings protect libraries, seed stores, clinics and sleeping families, preserving the knowledge in [[Libraries and Archives]]. The layered defence idea reappears in [[Boiler Safety]], [[Radiation Protection]] and [[Disaster Preparedness]]. Compartment planning also coordinates directly with [[Building Services]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Share findings with builders so that new designs remove the problems found in old ones. Insurance style community funds, discussed later in [[Insurance and Risk]], can reward households that keep clear exits, safe stoves and ready water."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f73_earthquake_resistance_understand",
+    "floorId": "floor_73",
+    "subjectId": "f73_earthquake_resistance",
+    "shelf": "Understand",
+    "title": "How earthquake resistance works",
+    "description": "Design and retrofit buildings so that they bend, hold together and let people survive shaking.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f73_earthquake_resistance_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f73_earthquake_resistance_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Earthquakes move the ground under a building while its mass tends to stay where it was. The resulting sideways force is roughly mass times acceleration, so heavy buildings, especially with heavy roofs, attract larger forces. Shaking reverses direction many times."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every building has a natural period of sway, roughly longer for taller ones; a rough estimate is about a tenth of a second per storey. If ground shaking matches it, motion grows, an effect of resonance related to [[Waves and Sound]]. Soft deep soils can amplify and lengthen shaking, and loose wet sand may liquefy and stop supporting weight."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The goal is a continuous load path from roof through floors and walls to foundations, with ductility: parts that yield and absorb energy without sudden breaking. Columns should be stronger than the beams they join, so damage spreads through beams instead of flattening a storey."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Strength, stiffness and ductility are separate needs. A stiff weak wall attracts force and breaks early, while a very flexible frame may survive but wreck its walls and contents."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_earthquake_resistance_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f73_earthquake_resistance_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Light, well tied timber frames perform well. Reinforced masonry and well detailed reinforced concrete and steel can perform very well. Unreinforced earth, rubble stone and brick are heavy and brittle, and cause many deaths when walls fall outward."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Look at existing buildings for clues: diagonal or X shaped cracks show shear damage; gaps between walls at corners show poor bonding; roofs resting loosely on walls, round river stones in walls and thick roofs of earth are warning signs. A good site is firm rock or dense ground away from steep slopes, cliff edges, riverbanks and old fill."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good mortar, overlapping corner bonds and flat bedded units raise the resistance of masonry considerably, though they do not replace ties."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_earthquake_resistance_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f73_earthquake_resistance_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A soft storey, such as an open ground floor under stiff walls, concentrates all movement there. Irregular L shaped or lopsided plans twist. Large openings near corners weaken walls. Neighbouring buildings with small gaps can pound each other. Heavy unanchored parapets, chimneys, tanks and shelves injure people even when the frame survives."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In concrete, widely spaced ties and stirrups with ends that open out are lethal faults. Good materials cannot rescue poor detailing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No building is earthquake proof. Aim to prevent collapse in rare strong shaking and limit damage in moderate shaking. Prediction of the exact time of earthquakes is not reliable. Local ground motion estimates are uncertain, especially without long records."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Later alterations, such as removing a wall or adding a heavy tank, can undo a sound design, so changes need the same review as new work."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f73_earthquake_resistance_build",
+    "floorId": "floor_73",
+    "subjectId": "f73_earthquake_resistance",
+    "shelf": "Build",
+    "title": "Building earthquake resistant structures from scratch",
+    "description": "Design and retrofit buildings so that they bend, hold together and let people survive shaking.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f73_earthquake_resistance_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f73_earthquake_resistance_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Use local history, careful site choice and simple shapes."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Accounts of past shaking from [[Libraries and Archives]] (floor 26) and mapping (floor 9).",
+                  "Reinforced concrete and steel skills (this floor) and timber joinery from [[Timber Framing]] (floor 19).",
+                  "Masonry skill from [[Walls]] (floor 20).",
+                  "Materials testing from [[Strength and Failure]] (floor 72).",
+                  "A small hand driven shaking table made from [[Mechanisms]] (floor 58)."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Entering damaged buildings after an earthquake is extremely dangerous because aftershocks can finish a collapse. Keep people out, shut off fuel, power and water where safe, and leave rescue in unstable ruins to organised, equipped teams."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set priorities because not everything can be strengthened at once. Rank buildings by number of occupants, how helpless they are, how vital the service is and how weak the structure appears. Schools, clinics, water works and food stores come first. Record each building on a one page sheet with a sketch plan, wall type, roof weight and visible defects."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_earthquake_resistance_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f73_earthquake_resistance_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Assess the site",
+                    "detail": "Dig test pits, note water level, fill and slope, and ask elders and archives about past damage. Reject slide paths and liquefiable ground for important buildings."
+                  },
+                  {
+                    "title": "Choose a simple form",
+                    "detail": "Use compact, symmetrical plans with length under about three times width, equal storey heights and walls stacked directly above one another. Keep roofs light."
+                  },
+                  {
+                    "title": "Place bracing",
+                    "detail": "Provide shear walls or braced bays in both directions, near the outer edges, balanced about the centre."
+                  },
+                  {
+                    "title": "Tie the base",
+                    "detail": "Use continuous reinforced footings and anchor sill plates, columns and walls to them with bolts or hooked bars at regular spacing, roughly 1 to 2 m for light walls."
+                  },
+                  {
+                    "title": "Confine masonry",
+                    "detail": "Limit openings, keep them at least about 600 mm from corners, build the wall first with toothed edges, then cast reinforced tie columns at corners and openings and a continuous ring beam at each floor and roof."
+                  },
+                  {
+                    "title": "Detail concrete",
+                    "detail": "Use closely spaced closed ties near joints, often around 100 mm or less in column end zones, with hooks bent 135 degrees into the core. Stagger bar laps away from the most stressed places."
+                  },
+                  {
+                    "title": "Connect floors and roof",
+                    "detail": "Strap every rafter and joist to walls or beams and brace the roof plane so it acts as a stiff plate."
+                  },
+                  {
+                    "title": "Secure contents",
+                    "detail": "Fix tall shelves, tanks, batteries and equipment; fit flexible pipe joints and automatic or easily reached shutoffs."
+                  },
+                  {
+                    "title": "Test models",
+                    "detail": "Build scale frames with and without bracing, shake them at several speeds and film by drawing or watch carefully. Models show weaknesses but do not give exact strength."
+                  },
+                  {
+                    "title": "Train people",
+                    "detail": "Teach drop, cover under sturdy furniture and hold on, then evacuate when shaking stops and gather in open ground."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_earthquake_resistance_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f73_earthquake_resistance_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Inspect during construction, since hidden ties cannot be seen later."
+              },
+              {
+                "kind": "table",
+                "columns": ["Check", "Pass sign", "Remedy"],
+                "rows": [
+                  [
+                    "Load path walk through",
+                    "Every part connected to ground",
+                    "Add straps, anchors, bracing"
+                  ],
+                  ["Tie spacing and hooks", "Matches drawing", "Refix before pouring"],
+                  ["Plan symmetry", "Stiffness balanced", "Add wall on weak side"],
+                  [
+                    "Existing weak wall",
+                    "Retrofit tied to floor and roof",
+                    "Add ring beam or mesh with anchors"
+                  ],
+                  ["Drills", "All reach assembly point", "Clear routes"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "After shaking, rate buildings as usable, restricted or unsafe, looking for leaning, crushed column ends, buckled bars, broken braces, shifted foundations and fallen ground. When unsure, treat as unsafe. If low ground near sea or lake shakes strongly or for a long time, move to high ground at once without waiting for notice."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Retrofit work can weaken a wall while in progress. Prop floors and treat short sections one at a time under experienced supervision."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For shaking table trials keep mass, table stroke and sequence identical between models, and increase speed in steps until damage appears. Add small weights to floors to represent contents. Note which joint opens first, then strengthen only that detail and test again. This shows how weakness moves to the next link and why the whole path matters."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f73_earthquake_resistance_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f73_earthquake_resistance_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Buildings that stay standing protect families, hospitals and stores, and shorten recovery. This work underpins [[Resilient Infrastructure]] and links to [[Natural Hazards]] and [[Plate Tectonics]], which later explain where shaking is likely. The practice of designing for rare extreme events serves dams, bridges and [[Disaster Preparedness]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review standards after every felt earthquake. Photographs may be unavailable, so measured sketches and written observations should go to the archive for builders generations later."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

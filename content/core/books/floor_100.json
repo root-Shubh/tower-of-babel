@@ -1,0 +1,1755 @@
+[
+  {
+    "id": "f100_knowledge_organisation_understand",
+    "floorId": "floor_100",
+    "subjectId": "f100_knowledge_organisation",
+    "shelf": "Understand",
+    "title": "How knowledge organisation works",
+    "description": "Arranging, linking, checking and copying knowledge so that it can be found, trusted and renewed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f100_knowledge_organisation_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f100_knowledge_organisation_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Stored knowledge is useful only when a person who needs it can find it, understand it, judge it and act. Organisation provides names, groupings, indexes and links. It should serve a worried newcomer looking for help as well as an expert who already knows the correct term."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A single tree of subjects is easy to browse but forces each item into one place. Added subject words, cross references and prerequisite links let a topic be reached by many routes, as in this tower, where [[Fire]] supports [[Pottery and Kilns]], which supports metal and chemistry. Stable identifiers let links survive a change of title."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every claim has a history. Record author, date, source, method, tests and later corrections. Distinguish established procedure, local experience, historical practice and speculation. This extends [[Libraries and Archives]] and [[Databases]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Different kinds of writing answer different needs. A tutorial leads a beginner through a first success, a procedure serves someone who must act now, a reference table gives exact values and an explanation shows why. Mixing all four on one page slows every reader, so label each and link between them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_knowledge_organisation_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f100_knowledge_organisation_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Tool", "Serves", "Weakness"],
+                "rows": [
+                  ["Shelf classification", "Browsing related books", "One physical place per item"],
+                  ["Card or digital index", "Many access points", "Falls out of date"],
+                  ["Glossary", "Shared meaning", "Needs agreement and examples"],
+                  ["Prerequisite map", "Order of learning", "May hide alternative routes"],
+                  ["Change log", "Trust and recovery", "Useless if not kept"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A trustworthy document states its purpose, audience, required materials, hazards, steps, success tests and limits. Warning signs include no date, unexplained numbers, copied errors, missing pages, absolute claims and instructions that nobody can report having tried."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Durable copies use several forms: printed volumes for reading without power, digital copies for search and rapid duplication, and large diagrams or taught routines for emergencies. Each form fails differently."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tacit knowledge, such as how a sound bearing feels or how ripe grain smells, needs a named person who can demonstrate it. Record that name or role in the catalogue so that the library points to living teachers as well as pages."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_knowledge_organisation_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f100_knowledge_organisation_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Collectors often gather more than they can describe, so important items disappear in the heap. Elaborate classification that only its creator understands is nearly as bad. Test with real users and keep rules short."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Many copies are not independent evidence if all descend from one source. Overwriting old versions removes the means to detect when an error entered. Central control makes consistency easy but creates one point of failure and possible censorship."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some knowledge can cause serious harm if applied carelessly, and some belongs to people who limit its sharing. Access decisions need stated reasons, review and appeal."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Outdated medical, electrical or structural instructions can kill. Mark superseded pages clearly, remove them from working shelves and keep an archive copy labelled as not for use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Search tools can hide what they fail to match. Spelling variants, local names and missing descriptions make a document invisible although it is present, so keep browsing routes and printed indexes alongside search."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f100_knowledge_organisation_build",
+    "floorId": "floor_100",
+    "subjectId": "f100_knowledge_organisation",
+    "shelf": "Build",
+    "title": "Building a linked knowledge library from scratch",
+    "description": "Arranging, linking, checking and copying knowledge so that it can be found, trusted and renewed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f100_knowledge_organisation_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f100_knowledge_organisation_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Turn a collection of books, notes and files into a library with a catalogue, prerequisite links, review dates and independent copies. Begin with the subjects whose loss would hurt first, such as water, food, health and power."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Archive room and register from [[History and Preservation]], floor 95",
+                  "Printing and binding from [[Printing Presses]] and [[Bookbinding]], floors 57 and 26",
+                  "Computer storage and search from [[File Systems]] and [[Databases]], floor 82",
+                  "Copy and restore routine from [[Backups and Recovery]], floor 84",
+                  "Offline sharing from [[Offline-First Systems]], floor 83",
+                  "Subject reviewers drawn from working trades, teachers and health workers"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Appoint a librarian and a deputy. Agree what goes in, who may change a working instruction and how a reader reports an error without needing special standing. Write these rules on one page and keep it at the entrance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set up a work table, numbered labels, a ruled register and a marked tray for items awaiting description. Estimate the effort honestly by describing twenty items and timing the work, then plan the rest in monthly portions. Decide which language or languages the catalogue uses and who will translate urgent guides."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree a short record form that anyone can complete. Required fields should be few: number, title, location, date or best estimate, and who entered it. Further description can follow, and an empty field is better than an invented one."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_knowledge_organisation_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f100_knowledge_organisation_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Take inventory",
+                    "detail": "List every item with a unique number, title, form, location and condition. Do not stop to perfect descriptions. Flag fragile or single copies for early copying."
+                  },
+                  {
+                    "title": "Choose subject groups",
+                    "detail": "Start with about ten broad groups and no more than two further levels. Try twenty varied items and revise unclear boundaries before labelling the rest."
+                  },
+                  {
+                    "title": "Describe records",
+                    "detail": "For each item note author, date, source, language, subject words, prerequisites, hazard level, review status and next review date."
+                  },
+                  {
+                    "title": "Create links",
+                    "detail": "Connect each practical guide to what must be known first, what it enables and related warnings. Check for circles in which two topics each require the other, and add a basic introduction to break them."
+                  },
+                  {
+                    "title": "Review by risk",
+                    "detail": "Give safety-critical guides to two independent knowledgeable reviewers, who test steps where this can be done safely. Check them at least yearly."
+                  },
+                  {
+                    "title": "Build indexes",
+                    "detail": "Provide indexes by subject, need and plain symptom or problem, such as water tastes salty. Include local words as pointers to standard terms."
+                  },
+                  {
+                    "title": "Make editions",
+                    "detail": "Number each version and list changes. Print an emergency set in large clear type and distribute copies to at least two other buildings."
+                  },
+                  {
+                    "title": "Copy digitally",
+                    "detail": "Keep at least three copies on more than one kind of medium, one of them elsewhere. Record checksums and test restoration."
+                  },
+                  {
+                    "title": "Maintain the collection",
+                    "detail": "Each month collect error reports and missing topics, assign work, correct, announce changes and withdraw old working copies."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_knowledge_organisation_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f100_knowledge_organisation_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Give a newcomer five realistic problems and time how long it takes to find the right guide, warnings and prerequisites. Most tasks should succeed without the librarian. Watch silently, then ask which words and routes were tried."
+              },
+              {
+                "kind": "table",
+                "columns": ["Failure", "Remedy"],
+                "rows": [
+                  ["Cannot find topic", "Add problem words and cross references"],
+                  ["Finds old edition", "Improve withdrawal and version labels"],
+                  ["Cannot follow guide", "Add missing prerequisite, diagram or definition"],
+                  ["Broken link", "Check identifiers automatically or by sampling"],
+                  ["Restore fails", "Replace copy and examine medium and procedure"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Once a year simulate the loss of the main room. Using only the off-site copy, rebuild the catalogue entry list and open a random sample of files with equipment that would still be available. Note unreadable formats and migrate them while a working reader exists. Compare the printed emergency set against current master versions. Publish the number of overdue reviews so neglected areas become visible, and ask trades to take responsibility for them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sample the catalogue by drawing record numbers at random. For each, confirm that the item exists, the location is right, links open and the review date is current. Keep a tally of faults by type, so repeated mistakes lead to a clearer rule or better training."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the emergency set under realistic conditions: poor light, no computer and a reader who is hurried. Check that headings can be found by thumbing, that print is legible and that hazards appear before the step that creates them. Pages that fail should be redesigned and tried again."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Follow one guide back to its sources. A reader should be able to learn who wrote it, what evidence supports the key numbers and what was changed in the last revision. Where this chain is broken, mark the guide as unverified until someone checks it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_knowledge_organisation_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f100_knowledge_organisation_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A usable library allows a settlement to recover skills after a death, fire or migration and lets new communities start from tested guidance. It supports [[Teaching the Next Generation]] with ordered learning routes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Visible links also reveal dependencies, preparing for [[Systems Thinking]]. Share copies with neighbours, accept their corrections and keep notes on disagreements. The library should be treated as living work that every generation checks and extends."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold an occasional reading day where trades compare guides with their practice, write corrections and describe gaps. The visit keeps the collection known to people who may need it in a crisis, and it recruits future custodians."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan succession for the library itself. The deputy should perform every routine at least once a year, including restoration from copies and approval of a revised guide."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f100_systems_thinking_understand",
+    "floorId": "floor_100",
+    "subjectId": "f100_systems_thinking",
+    "shelf": "Understand",
+    "title": "How systems thinking works",
+    "description": "Understanding how connected parts, flows, delays and feedback produce behaviour over time.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f100_systems_thinking_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f100_systems_thinking_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A system is a set of connected parts whose interactions produce behaviour that no part shows alone. Define its boundary, purpose, inputs, outputs and the things that accumulate. Water in a reservoir, grain in a store, trained people and public trust are stocks; filling and draining them are flows."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Feedback loops link a stock back to its flows. Balancing loops push toward a goal, as when low stores prompt rationing. Reinforcing loops amplify change, as when breakdowns consume the time needed for maintenance and cause more breakdowns. Delays between action and effect lead to overshoot and swings, as seen in [[Feedback and Control]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Parts affect one another through shared resources and dependencies. A pump needs power, power needs fuel or water, and both need skilled people. Improving one part may move the bottleneck elsewhere or burden another group."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Capacity is also a limit on rate. A full tank cannot help a village if the pipe is too narrow at the busiest hour."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Behaviour over time is often a better clue than any single event."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_systems_thinking_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f100_systems_thinking_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Pattern", "Sign", "Question"],
+                "rows": [
+                  ["Overshoot", "Growth then sharp fall", "What limit responded late"],
+                  [
+                    "Fix that backfires",
+                    "Short relief then worse trouble",
+                    "What side effect built up"
+                  ],
+                  ["Shared resource decline", "Each gains while all lose", "Who limits use"],
+                  ["Single point failure", "One loss stops many services", "What can substitute"],
+                  ["Slow drift", "Standards quietly fall", "Compared with what reference"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The materials of analysis are time records, maps of flows, interviews with those doing the work and simple calculations. A causal diagram uses arrows marked plus when two quantities move in the same direction and minus when they move oppositely."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask workers what happens when something is late or missing. Informal repairs and favours often reveal links that official drawings omit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Useful records are taken at intervals shorter than the changes of interest. Monthly readings may completely miss a nightly leak or a short overload."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_systems_thinking_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f100_systems_thinking_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Diagrams can grow until they explain everything and test nothing. Keep only what matters for a stated question. An arrow expresses a claimed cause that needs evidence, because two things that change together may share another cause."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Computer models give exact-looking results from rough assumptions. Vary uncertain values and report which conclusions survive. Behaviour outside past experience is especially uncertain."
+              },
+              {
+                "kind": "paragraph",
+                "text": "People are not passive parts. They adapt to rules, may game a measured target and have rights that efficiency cannot override. Include those affected in defining the purpose."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not test a live water, power or health system by deliberately disabling protection. Use models, tabletop exercises or isolated equipment, with qualified supervision and a way to stop, because a rehearsal can become a real disaster."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Optimising for one measure tends to remove spare capacity that looked wasteful but absorbed shocks. Ask what each reserve protects against before cutting it, and remember that rare failures seldom appear in short records."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f100_systems_thinking_build",
+    "floorId": "floor_100",
+    "subjectId": "f100_systems_thinking",
+    "shelf": "Build",
+    "title": "Building a system map and stock model from scratch",
+    "description": "Understanding how connected parts, flows, delays and feedback produce behaviour over time.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f100_systems_thinking_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f100_systems_thinking_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Study one real concern, such as dry season water or spare parts for pumps. Produce a map and a simple model that helps choose and monitor an improvement."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Past records from [[Health Records]], [[Supply Inventory]] and daily logs, floors 52 and 2",
+                  "Knowledge of flows and boundaries from [[Nutrient Cycles]], floor 90",
+                  "Graphs from [[Functions and Graphs]], floor 74",
+                  "A spreadsheet or program from [[Programming Languages]], floor 81, or ruled paper",
+                  "People who operate, use and pay for the system",
+                  "A named body able to act, from [[Public Works Administration]], floor 31"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "State the question with a time span, for example whether the cistern will last each dry season for the next ten years. Collect at least one full cycle of observations if possible. Mark estimates separately from measurements so that nobody later mistakes one for the other."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Walk the system with the people who run it, following water, parts or information from source to final user. Count and measure at a few points to learn what records can be trusted. A bucket and a timed period can measure a flow, and a marked stick can measure a tank. Note every place where something can accumulate or be lost."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a table of quantities with name, unit, best value, low value, high value and source. This table becomes the input to the model and shows at a glance which assumptions rest on thin evidence."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_systems_thinking_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f100_systems_thinking_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw the boundary",
+                    "detail": "List what is inside, what crosses it and who is affected. Revisit the boundary if an outside factor controls the result."
+                  },
+                  {
+                    "title": "Graph history",
+                    "detail": "Plot the main stock and flows against time. Mark droughts, breakdowns, rule changes and gaps."
+                  },
+                  {
+                    "title": "Name stocks and flows",
+                    "detail": "Draw boxes for accumulations and arrows with units for rates. Check that litres per day alter litres, with no mixing of units."
+                  },
+                  {
+                    "title": "Find loops and delays",
+                    "detail": "Trace each circle of cause, mark whether it balances or reinforces and estimate response time."
+                  },
+                  {
+                    "title": "Calculate step by step",
+                    "detail": "For each week set new stock to old stock plus inflow minus outflow, limited between zero and capacity. Record overflow and unmet demand."
+                  },
+                  {
+                    "title": "Test against the past",
+                    "detail": "Run historical inputs and compare predicted with observed stock. Adjust only uncertain values with a real explanation, then check a period not used for adjustment."
+                  },
+                  {
+                    "title": "Try stress cases",
+                    "detail": "Run a long drought, a doubled leak, a pump out for six weeks, population growth and two failures together."
+                  },
+                  {
+                    "title": "Compare actions",
+                    "detail": "Evaluate leak repair, extra storage, a second source and demand rules for benefit, labour, upkeep, side effects and fairness."
+                  },
+                  {
+                    "title": "Choose and monitor",
+                    "detail": "Adopt a manageable action, state expected measurements and warning levels, and set responsibility and review dates."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_systems_thinking_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f100_systems_thinking_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "With zero inflow and outflow the stock must stay constant. Total starting water plus all inflow should equal final storage plus use, losses and overflow. Extreme inputs should not create negative stocks or capacity above the tank."
+              },
+              {
+                "kind": "table",
+                "columns": ["Mismatch", "Investigate"],
+                "rows": [
+                  ["Model always too full", "Unrecorded use, leaks or evaporation"],
+                  ["Timing wrong", "Missing delay or coarse time step"],
+                  ["Fits past only", "Too many adjusted values or conditions changed"],
+                  ["Action has odd effect", "People respond differently than assumed"],
+                  ["Users reject map", "Missing purpose, group or informal practice"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask a colleague to explain the chain from one action to its predicted result and to name evidence that would prove it wrong. After implementation, compare predictions at the agreed dates. Keep the old model and its assumptions when you revise it. If a simple change in an uncertain value reverses the preferred option, choose a reversible step and gather better measurements before committing large effort."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work three time steps by hand and compare them with the program or the ruled sheet. Then halve the time step, for example from a week to about three days with flows adjusted to match, and confirm that the main result barely changes. A large change means the step is too coarse."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Vary one uncertain input at a time between its low and high values and note how the date of shortage moves. Then vary the two most influential together. Present the outcomes as a short table, since one curve alone suggests a certainty that does not exist."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Show the map to a person from the group with the least say, such as those who carry water furthest. Ask what is missing and who would pay for the proposed action. Add their loop or constraint and run the comparison again."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review warning levels after the first real use. An alarm that comes too late is useless, while one that sounds constantly will be ignored."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_systems_thinking_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f100_systems_thinking_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "System maps help protect interconnected water, food, power and health services and support [[Resilient Infrastructure]]. They show maintenance and training as stocks that decay unless renewed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The same questions about boundaries, delays and affected people guide [[Ethics of Technology]] and [[Planning the Next Century]]. Teach the method with physical buckets and measured flows first, then with diagrams and programs, so understanding does not depend on a particular machine."
+              },
+              {
+                "kind": "paragraph",
+                "text": "File the question, map, data, calculations and decision together. The next study of a related concern can reuse measured flows and learn which earlier assumptions proved wrong."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose one second system that shares a resource with the first, such as power for pumping, and sketch the connection."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f100_systems_thinking_foundations",
+    "floorId": "floor_100",
+    "subjectId": "f100_systems_thinking",
+    "shelf": "Foundations",
+    "title": "Systems Thinking: Foundations",
+    "description": "How feedback, delays and boundaries shape the behavior of wholes.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f100_systems_thinking_foundations_c1",
+        "title": "Parts and Wholes",
+        "pages": [
+          {
+            "id": "f100_systems_thinking_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Systems thinking studies how the parts of a system interact to produce behavior that no single part explains alone. The boundary drawn around a system determines what is treated as inside and outside. Choosing a boundary is an important modeling decision."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Feedback loops are central. Reinforcing loops amplify change, while balancing loops push a system back toward a goal. Delays between cause and effect can make these loops hard to read."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Systems often have unintended consequences, because interventions propagate through feedback loops in ways that were not anticipated. Thinking in systems helps teams look beyond the immediate effect of a change and consider what else it might influence."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Behavior emerges from interactions.",
+                  "Boundaries define what is included.",
+                  "Reinforcing loops amplify change.",
+                  "Delays can hide cause and effect."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_systems_thinking_foundations_c2",
+        "title": "Mapping a System",
+        "pages": [
+          {
+            "id": "f100_systems_thinking_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A causal loop diagram maps the variables of a system and the links between them. Drawing the map helps teams discuss assumptions and see how changes propagate. Maps are simplifications and should be revised as understanding improves. Recognizing that every model is incomplete encourages teams to keep their maps open to revision as new evidence and new perspectives arrive."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stock and flow diagrams add the accumulation of quantities over time, which helps explain why systems respond slowly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mental models shape how people see systems. Making these models explicit allows a group to compare views, discover disagreements and build a shared understanding that is more complete than any one view."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Systems thinking drew on cybernetics and engineering in the twentieth century, and it has been applied to many fields since."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f100_systems_thinking_practice",
+    "floorId": "floor_100",
+    "subjectId": "f100_systems_thinking",
+    "shelf": "Practice",
+    "title": "Systems Thinking: Practice",
+    "description": "Applying systems thinking to a real problem.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f100_systems_thinking_practice_c1",
+        "title": "Working a Problem",
+        "pages": [
+          {
+            "id": "f100_systems_thinking_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Start by describing the problem in terms of symptoms, goals and the stakeholders involved. Then identify key variables and the feedback loops that connect them. Test the map by asking whether it explains patterns seen in past data. Groups often find it helpful to assign one member to play the role of a skeptic who asks what the map leaves out, which keeps the model honest."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Look for leverage points, which are places where small changes can produce large effects. Leverage points are often found in rules and information flows rather than in physical quantities."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask each stakeholder to describe the problem in their own words before drawing a map. Different descriptions often reveal different boundaries, and noticing them early makes the eventual model more inclusive."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Describe symptoms, goals and stakeholders.",
+                  "Identify key variables and loops.",
+                  "Test the map against past patterns.",
+                  "Look for leverage points."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_systems_thinking_practice_c2",
+        "title": "Testing Interventions",
+        "pages": [
+          {
+            "id": "f100_systems_thinking_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test interventions in a model before applying them in the real system, when possible. Models show how delays and side effects might play out, which reduces the risk of surprises. Teams that revisit their maps after each cycle of action build a shared memory of what worked, which makes later decisions faster and better informed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan to monitor the system after a change, because feedback may reveal effects that the model did not anticipate."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the map by predicting how the system would respond to a small change, and then checking that prediction when the change occurs. Each test improves the map and the team understanding of it."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Simulation of policy options before implementation became common as computing made complex models accessible."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f100_teaching_the_next_generation_understand",
+    "floorId": "floor_100",
+    "subjectId": "f100_teaching_the_next_generation",
+    "shelf": "Understand",
+    "title": "How generational teaching works",
+    "description": "Passing on skills, judgement and the ability to teach so that knowledge survives its holders.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f100_teaching_the_next_generation_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f100_teaching_the_next_generation_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A skill survives when new people can perform it, adapt it and teach it. Books preserve descriptions, while much practical judgement lies in sound, feel, timing and recognition of trouble. Demonstration, guided practice and gradual responsibility carry this knowledge."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A good sequence sets a clear goal, shows the whole task, practises parts safely and returns to the whole. Learners explain why, meet varied cases and receive prompt correction. Understanding is shown by sound action in a new situation, building on [[Learning and Memory]] and [[Apprenticeship]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Education should develop curiosity, honesty, cooperation and the courage to question, along with literacy, numbers and trades. Teachers also learn from students, who notice unclear assumptions. Every essential field needs more than one capable person and someone being trained next."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Judgement grows when learners hear how an experienced person weighs doubtful signs, including cases where the right action was to stop and ask."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Trust between teacher and learner is part of the method. A learner who fears ridicule hides confusion, and hidden confusion surfaces later as an accident or ruined work."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_teaching_the_next_generation_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f100_teaching_the_next_generation_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Stage", "Evidence of readiness"],
+                "rows": [
+                  ["Observer", "Names tools and hazards"],
+                  ["Assisted practice", "Performs steps with prompts"],
+                  ["Independent work", "Handles ordinary cases and knows limits"],
+                  ["Skilled practitioner", "Diagnoses unusual faults"],
+                  ["Teacher", "Coaches another to demonstrate competence"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Materials include real tools, safe practice pieces, diagrams, worked examples, fault samples, checklists and stories of past mistakes. Old failed parts are valuable when cleaned and safe to handle."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A prepared learner is identified by interest, patience and growing judgement as much as speed. Give people of different backgrounds and abilities a real chance, adapting methods without lowering safety requirements."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Group learning helps when each person has a real role and later demonstrates individually, so that nobody hides behind a stronger partner."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_teaching_the_next_generation_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f100_teaching_the_next_generation_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Experts skip steps that have become automatic. Ask them to work slowly and narrate decisions while another person records. Memorised recitation without practice produces false confidence, while long unpaid service without instruction exploits apprentices."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Certificates age. Confirm competence periodically for rare or hazardous tasks. Do not let one honoured teacher become beyond question or let a family control a skill the community depends upon."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No timetable fits every learner or trade. Some knowledge requires years of experience that cannot be compressed. Record which parts remain poorly taught."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Learners are injured when asked to do hazardous work before they are ready. Machines, furnaces, electricity, heights and chemicals require direct supervision, working guards and an unconditional right to stop."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Protect children from abuse and exploitation. Teaching should be open to observation, with clear complaint routes and no secret one-to-one arrangements."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teaching consumes time that could produce goods today. A community that never budgets for it will appear efficient until the last skilled person is gone."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teachers also differ in skill. Pairing a new teacher with an experienced one, and inviting kind observation, improves explanation without turning every lesson into an examination of the person giving it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f100_teaching_the_next_generation_build",
+    "floorId": "floor_100",
+    "subjectId": "f100_teaching_the_next_generation",
+    "shelf": "Build",
+    "title": "Building a succession and teaching programme from scratch",
+    "description": "Passing on skills, judgement and the ability to teach so that knowledge survives its holders.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f100_teaching_the_next_generation_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f100_teaching_the_next_generation_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Create a skills register and train at least two successors for one essential task, using observed demonstrations and a learner-teaches stage."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Schools and trade agreements from [[Schooling Children]] and [[Apprenticeship]], floor 32",
+                  "Linked guides from [[Knowledge Organisation]], this floor",
+                  "Child development guidance from [[Child Development]], floor 94",
+                  "Safety rules and protective equipment from [[Worker Safety]], floor 59",
+                  "A willing experienced practitioner and reserved teaching hours",
+                  "Training records stored with [[History and Preservation]], floor 95"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "List essential skills and for each write holders, apprentices, age or availability risks if voluntarily shared, and how soon loss would cause harm. Begin where only one capable person remains and failure affects water, food or health."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree the terms between learner, teacher and household: hours, duties, support, rest, how progress will be judged and how either side may end the arrangement fairly. Prepare a practice space apart from urgent production, with spare material and the same safety equipment used in real work. Give each learner a log for questions, attempts and corrections."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask the experienced practitioner whether coaching comes naturally. A fine worker may need a partner who explains well, observes patiently and writes things down."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_teaching_the_next_generation_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f100_teaching_the_next_generation_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Define competence",
+                    "detail": "Write observable actions, conditions, quality standard, hazards and when to ask for help. Have another practitioner review them."
+                  },
+                  {
+                    "title": "Capture expertise",
+                    "detail": "Watch the task several times, including setup and recovery from faults. Record sounds, visual cues, measurements and reasons."
+                  },
+                  {
+                    "title": "Check starting knowledge",
+                    "detail": "Ask the learner to show related skills. Fill gaps in reading, arithmetic or safety before adding complexity."
+                  },
+                  {
+                    "title": "Demonstrate",
+                    "detail": "Show the complete task once, then slowly in sections. Invite prediction before key decisions and allow questions."
+                  },
+                  {
+                    "title": "Coach practice",
+                    "detail": "Use safe scrap or isolated equipment. Give one or two focused corrections soon after an attempt, then let the learner repeat."
+                  },
+                  {
+                    "title": "Fade support",
+                    "detail": "Move from joint work to supervised independent work after repeated successful trials, for instance three on separate days. Raise the requirement for dangerous work."
+                  },
+                  {
+                    "title": "Vary conditions",
+                    "detail": "Introduce ordinary variations and safe simulated faults. Require explanation of the stop point."
+                  },
+                  {
+                    "title": "Make the learner teach",
+                    "detail": "Let the learner coach a newcomer under observation and revise confusing instructions."
+                  },
+                  {
+                    "title": "Renew competence",
+                    "detail": "Schedule refreshers, update the skills register and reserve time for experienced workers to continue learning."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_teaching_the_next_generation_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f100_teaching_the_next_generation_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Use an assessor who did not provide most of the teaching. Ask for performance with the normal written aids, an explanation of hazards and a response to an unfamiliar but safe fault. Record observations rather than personality judgements and provide another attempt after further practice."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Correction"],
+                "rows": [
+                  ["Passes lesson, forgets", "Add spaced practice and real use"],
+                  ["Depends on teacher prompts", "Fade help and provide visible success cues"],
+                  ["Many fail same step", "Redesign explanation and tools"],
+                  ["Learners leave", "Ask about hardship, treatment and relevance"],
+                  ["No teaching time", "Give teaching formal priority in work plans"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each year choose one essential task and simulate the absence of its main holder without interrupting vital service. The successor performs it from the register and guides while the expert watches silently unless safety requires intervention. Update missing instructions and compare incident, quality and repair records. Ask apprentices anonymously whether they can stop unsafe work and report poor treatment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Have the learner draw or explain the task from memory a week after passing, then perform it again a month later. Compare with the first assessment and restore weak steps with short practice before they become habits."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check the guide as well as the person. If two successors make the same error while following it, correct the wording, picture or tool marking and retest the changed step with someone new."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Watch the learner teach one part. Gaps often appear when they cannot say why a step matters or fail to notice a beginner's unsafe grip or position. Treat these as the next learning goals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count how many essential tasks have none, one, two or more competent people, and show the count to the council. Direct time and support toward the thinnest areas first, and watch the numbers over several years."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_teaching_the_next_generation_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f100_teaching_the_next_generation_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Overlapping competence lets services continue and gives workers time to rest, move or explore new ideas. It turns the written tower into living practice across generations."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Students able to question and teach are prepared for [[Ethics of Technology]] and long planning. Encourage each trained person to leave one clearer instruction, repaired tool or tested improvement for the next, with the reason recorded and open to challenge."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Invite successors to propose improvements through a trial with clear safety limits and a record of results. A skill that is only copied slowly loses its reasons, while one that is questioned and tested stays understood."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Arrange visits between settlements so that learners see other methods and form contacts who can help when local expertise is lost."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record which teaching methods worked so the next teacher starts ahead."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f100_ethics_of_technology_understand",
+    "floorId": "floor_100",
+    "subjectId": "f100_ethics_of_technology",
+    "shelf": "Understand",
+    "title": "How technology ethics works",
+    "description": "Judging who gains, who bears risks and how people retain control when powerful tools are adopted.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f100_ethics_of_technology_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f100_ethics_of_technology_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Tools change what people can do, who holds power and which choices remain easy. Their effects arise from design, ownership, maintenance, rules and use together. Ask about purpose and distribution of benefits before treating invention as progress."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Important values include safety, dignity, privacy, fairness, truthful information, environmental care and meaningful consent. A project may help most people while concentrating severe risks on a few. Affected people need influence and a route to remedy, extending [[Ethics]] and [[Rights and Duties]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Precaution matters when harm may be severe, widespread or irreversible. It does not require refusing every uncertainty. Test safer alternatives, begin small, monitor, preserve a fallback and set conditions for stopping. Responsibility cannot be passed to a machine."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dependence builds gradually. Once old skills, spare tools and other suppliers disappear, a convenient choice becomes nearly compulsory, and whoever controls it gains leverage."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Distance weakens responsibility. When a harm falls far away, many years later or on those with no voice, it is easy to overlook, so an assessment should name such people deliberately."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_ethics_of_technology_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f100_ethics_of_technology_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Question", "Evidence"],
+                "rows": [
+                  ["Is it needed", "Clear problem and simpler alternatives"],
+                  ["Who bears harm", "Maps, affected accounts and exposure data"],
+                  ["Can it be stopped", "Tested shutoff and manual fallback"],
+                  ["Can it be repaired", "Parts, manuals and trained people"],
+                  ["Can errors be challenged", "Appeal route and accountable decision maker"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Warning signs include secrecy without justification, claims of impossibility of failure, no budget for maintenance or disposal, collection of unnecessary personal data and benefits measured while harms are ignored."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather incident reports, independent tests, environmental observations and views of workers and neighbours. A promotional demonstration under ideal conditions is weak evidence."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The people who maintain a system often know its real failure habits. Protect their ability to report concerns without losing work."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_ethics_of_technology_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f100_ethics_of_technology_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "People may accept a system because it already exists, or reject one only because it is unfamiliar. Compare real alternatives, including present harms from doing nothing. A single average score can hide unacceptable injury or discrimination."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Consent offered when refusal means loss of food, work or care is not freely given. A person watching an automatic system may lack time or power to override it, so nominal supervision is insufficient."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Long term and combined effects are hard to predict. Seek diverse criticism and revisit approval. Technology review should not itself become a way to protect insiders from useful change."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never deploy critical automation, medical technology or hazardous industry without competent safety review and independent safeguards. Do not turn systems toward weapons, covert surveillance, coercion or attacks, regardless of promised short-term benefit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rules written for today's tool may miss what a modified version can do, so describe effects and thresholds as well as device names."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Knowledge itself may call for restraint. Where a detail would mainly help someone cause serious harm, teaching principles, safety and detection is the responsible limit, and the reason for that limit should be stated and open to review by accountable people."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f100_ethics_of_technology_build",
+    "floorId": "floor_100",
+    "subjectId": "f100_ethics_of_technology",
+    "shelf": "Build",
+    "title": "Building a technology assessment process from scratch",
+    "description": "Judging who gains, who bears risks and how people retain control when powerful tools are adopted.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f100_ethics_of_technology_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f100_ethics_of_technology_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Set up a proportionate public assessment for new or substantially changed tools. A new hand mill may need a brief check, while a power station or automated medical selection needs deep independent review."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Ethics panel from [[Ethics]], floor 94",
+                  "System map from [[Systems Thinking]], this floor",
+                  "Risk and disaster planning from [[Disaster Preparedness]], floor 92",
+                  "Information protections from [[Digital Ethics]], floor 84",
+                  "Evaluation methods from [[Evaluating Models]], floor 96 where automated predictions are involved",
+                  "A public decision and incident register"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Give reviewers authority to request evidence, pause urgent hazards and refer decisions to a representative council. State appeal and conflict-of-interest rules. Budget time and materials for review, maintenance and eventual removal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sort proposals into three depths of review. Light review covers small, local and reversible tools. Standard review covers shared services or personal information. Deep review covers anything able to cause death, large environmental damage or loss of rights. Publish the sorting questions and let any member of the panel move a case to a deeper level."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a one page form that asks for need, alternatives, affected people, worst credible failure, maintenance, disposal and the person responsible."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_ethics_of_technology_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f100_ethics_of_technology_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Describe need",
+                    "detail": "State the problem and current baseline without naming the proposed device as the only answer."
+                  },
+                  {
+                    "title": "List alternatives",
+                    "detail": "Include repair, a simpler tool, changed organisation, delay and doing nothing."
+                  },
+                  {
+                    "title": "Map affected groups",
+                    "detail": "Include operators, neighbours, children, excluded users, future caretakers and living systems."
+                  },
+                  {
+                    "title": "Assess consequences",
+                    "detail": "For normal use, misuse and failure record severity, likelihood, spread, reversibility and uncertainty. Do not publish details that enable attacks."
+                  },
+                  {
+                    "title": "Check rights and control",
+                    "detail": "Set limits on data, ensure informed choice, accessible service, human appeal and ownership of responsibility."
+                  },
+                  {
+                    "title": "Require safeguards",
+                    "detail": "Specify physical interlocks, isolation, manual fallback, maintenance staff and safe retirement."
+                  },
+                  {
+                    "title": "Run a limited trial",
+                    "detail": "Choose a small reversible deployment, success measures, harm thresholds, duration and authority to stop. Get consent."
+                  },
+                  {
+                    "title": "Decide publicly",
+                    "detail": "Approve, change or refuse with reasons and minority views. List conditions and who verifies them."
+                  },
+                  {
+                    "title": "Monitor and renew",
+                    "detail": "Review early, then at least yearly for important systems. Investigate near misses and withdraw permission when conditions fail."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_ethics_of_technology_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f100_ethics_of_technology_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Rehearse failure of the sensor, power, communications, operator and supplier on an isolated system or tabletop. Staff should know how to reach a safe state and continue essential service. Ask an affected user to challenge a decision and trace whether someone can actually correct it."
+              },
+              {
+                "kind": "table",
+                "columns": ["Finding", "Response"],
+                "rows": [
+                  ["Unequal errors", "Pause affected use and fix or replace design"],
+                  ["Fallback forgotten", "Practise and restore tools before expansion"],
+                  ["Maintenance deferred", "Reduce dependence or stop operation"],
+                  ["Complaints silent", "Provide independent and accessible route"],
+                  ["Purpose expands", "Require a new assessment and consent"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare observed benefits and harms with the baseline using stated measurements and personal accounts. Record who could not participate. Test whether disabling the new tool is practical after months of use; if dependence has erased alternatives, rebuild them or acknowledge the increased risk. Publish incidents with private information removed and verify that promised corrections occurred."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Confirm each safeguard with direct evidence. A listed shutoff must be located and operated under controlled conditions, a promised data deletion must be checked and a named maintainer must know the duty. Paper compliance alone proves little."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the quality of predictions made at approval. Note harms nobody listed and benefits that did not arrive, then add questions to the form that would have revealed them. Share the lesson without shaming those who disclosed it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check access for people with limited sight, hearing, mobility or literacy, and for those who refuse the new tool. They should still obtain essential services on fair terms. Time how long a complaint takes from first report to correction."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rehearse retirement on paper: how the system is switched off, what replaces it, where hazardous parts and records go and who pays. An unanswered step is a condition to settle before expansion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, ask an independent reader to find the weakest reason in the published decision, then answer in writing or reopen the case."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_ethics_of_technology_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f100_ethics_of_technology_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A visible assessment process supports useful experimentation while preserving power to refuse and repair. It connects safety engineering with democratic accountability and long environmental care."
+              },
+              {
+                "kind": "paragraph",
+                "text": "These records give [[Planning the Next Century]] a realistic list of dependencies, obligations and reversible choices. Revisit the assessment rules as new capabilities appear, retaining the reasons behind earlier decisions so future people can improve them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a casebook of assessments, including refused and withdrawn tools, with the evidence available then. It helps later reviewers recognise familiar promises and notice when circumstances really have changed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use cases from the casebook in schools, so young people practise asking who benefits, who can say no and how a mistake would be repaired."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Begin with one modest tool already in daily use, assess it fully, and adjust the form and timings from that experience before applying the process to larger and more disputed proposals."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f100_planning_the_next_century_understand",
+    "floorId": "floor_100",
+    "subjectId": "f100_planning_the_next_century",
+    "shelf": "Understand",
+    "title": "How century planning works",
+    "description": "Preparing for long timescales through shared goals, scenarios, maintenance and regular correction.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f100_planning_the_next_century_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f100_planning_the_next_century_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A century plan is a living commitment to preserve conditions in which future people can flourish and choose. It cannot predict their world. It sets protected essentials, direction, near actions and ways to notice when assumptions fail."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Different timescales need different decisions: daily operation, annual budgets, decade infrastructure and multi-generation forests or archives. Maintenance, depreciation and training must appear beside new construction. Reserves and diverse routes protect against surprise, following [[Resilient Infrastructure]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Intergenerational fairness asks which benefits, debts, waste and damaged systems are passed forward. Future people cannot attend a present meeting, so name their interests explicitly. Favour reversible choices and preserve knowledge that allows reconsideration."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Trusted institutions make long work possible. Open accounts, peaceful transfer of responsibility and fair settlement of disputes allow a project begun by one group to be finished by another."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Planning also needs humility about values. Later generations may judge some present aims differently, so record why each was chosen and make respectful change possible."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_planning_the_next_century_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f100_planning_the_next_century_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Item to track", "Warning sign"],
+                "rows": [
+                  ["Water and soil", "Falling quantity or quality"],
+                  ["Health and schooling", "Groups losing access"],
+                  ["Infrastructure", "Growing repair backlog"],
+                  ["Skills", "One holder and no apprentice"],
+                  ["Institutions", "Hidden budgets and uncorrected abuse"],
+                  ["Archive", "Failed restores and overdue review"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Evidence includes measured trends, maps, asset registers, public accounts and accounts from many ages and groups. A scenario is a coherent possible future used to test choices, not a forecast with a promised probability."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A useful goal names the condition desired, who benefits, its present state, a measure, a review date and an owner. Some values, such as dignity, need discussion beyond a single number."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some changes are slow enough that each generation accepts a poorer state as normal. Keep early baselines and compare with them, not only with last year."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Photographs from fixed points, preserved samples and unchanged measurement methods give successors evidence that memory cannot supply."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_planning_the_next_century_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f100_planning_the_next_century_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Large visions often fund monuments while neglecting ordinary repairs. Fixed detailed schedules become obsolete. Opposite error occurs when constant revision prevents any long project from being completed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Growth can hide declining stocks or unequal burdens. Measures may become targets that reward misleading reports. Pair them with field inspection and independent review."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No institution can guarantee survival for a century. Spread capabilities, make succession normal and record uncertainties. Preserve rights while responding to emergencies and give temporary powers firm end dates."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not postpone known dangers such as unstable dams, hazardous waste or failing water protection because a long plan lists them for later. Isolate people from immediate risk and obtain competent action promptly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Scenarios should challenge comfortable assumptions, yet a small group cannot prepare for everything. Favour broad capacities such as health, skills, reserves and cooperation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A plan can also become a tool of control if criticising it is treated as disloyalty. Protect those who report failure, publish disagreement and let independent people examine accounts and conditions."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f100_planning_the_next_century_build",
+    "floorId": "floor_100",
+    "subjectId": "f100_planning_the_next_century",
+    "shelf": "Build",
+    "title": "Building a living hundred-year plan from scratch",
+    "description": "Preparing for long timescales through shared goals, scenarios, maintenance and regular correction.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f100_planning_the_next_century_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f100_planning_the_next_century_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Create a short public charter, a ten-year programme and a yearly work plan. Link them to measured conditions and a regular process of renewal."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Inclusive decisions from [[Councils and Voting]] and [[Institutions and Accountability]], floors 31 and 93",
+                  "Natural system records from [[Biodiversity]] and [[Climate Systems]], floors 90 and 92",
+                  "Dependency maps from [[Systems Thinking]], this floor",
+                  "Technology review from [[Ethics of Technology]], this floor",
+                  "Training register from [[Teaching the Next Generation]], this floor",
+                  "Asset inventory, accounts and archive from [[Accounting]] and [[Knowledge Organisation]], floors 30 and 100"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Invite children through suitable activities, adults, elders and neighbouring communities. Offer private input and accessible meetings. Explain that today's plan guides revision and cannot remove future rights to choose differently."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather the existing yearly budgets, repair lists and commitments before writing new ambitions. Estimate the labour truly available after food, care and other essential work, since a plan that assumes spare people who do not exist will fail early. Prepare large maps and simple charts so that participants can see the baseline."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree how the plan itself may be changed: ordinary tasks by the responsible body, ten-year outcomes by council after public notice and enduring commitments only through a slower and broader process."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_planning_the_next_century_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f100_planning_the_next_century_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Name enduring commitments",
+                    "detail": "Choose a few such as safe water, learning, health, fair government and healthy land. Describe the minimum condition and rights protected."
+                  },
+                  {
+                    "title": "Record the baseline",
+                    "detail": "Map present stocks, assets, skills, debts, hazards and unequal access. Date evidence and mark gaps."
+                  },
+                  {
+                    "title": "Imagine futures",
+                    "detail": "Build several scenarios: long drought, population change, isolation, rapid recovery, illness and loss of power. Include combinations."
+                  },
+                  {
+                    "title": "Find common weaknesses",
+                    "detail": "Test which services fail under many scenarios and identify actions useful across them."
+                  },
+                  {
+                    "title": "Set horizons",
+                    "detail": "Choose ten-year outcomes and concrete one-year tasks with owner, labour, materials, maintenance cost and completion test."
+                  },
+                  {
+                    "title": "Reserve capacity",
+                    "detail": "Protect time and resources for repair, emergency stores, teaching and ecological restoration before expansion."
+                  },
+                  {
+                    "title": "Define triggers",
+                    "detail": "State warning levels and prepared responses, for example when water reserve or successor numbers fall below an agreed floor."
+                  },
+                  {
+                    "title": "Publish and store",
+                    "detail": "Print plain summaries, keep supporting records and share copies in separate places. Include dissent and uncertainties."
+                  },
+                  {
+                    "title": "Renew regularly",
+                    "detail": "Review operations monthly, progress yearly, assumptions every five years and the whole charter with new participants at least once each decade."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_planning_the_next_century_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f100_planning_the_next_century_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ask people who did not write the plan to identify next actions, responsibility, funding and warning signs. Run a scenario where one leader, one building and one power source are unavailable. Essential records, delegated authority and a safe response should remain accessible."
+              },
+              {
+                "kind": "table",
+                "columns": ["Sign of failure", "Correction"],
+                "rows": [
+                  ["Goals with no work", "Assign resources or state that goal is deferred"],
+                  ["Repairs steadily slip", "Reduce expansion and fund upkeep"],
+                  ["Same groups excluded", "Change meeting methods and decision representation"],
+                  ["Indicators improve but lives worsen", "Inspect measures and listen directly"],
+                  ["Assumption breaks", "Hold early review and update affected actions"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "At each annual meeting compare the original expected result with evidence and say what was completed, changed or abandoned. Verify a sample of reported assets in the field and restore a copy of the plan from the second archive. Ask what future choices have narrowed. Record corrections openly so later planners can learn from error instead of inheriting a polished but misleading story."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Trace three enduring commitments down to a task being done this month. If a chain breaks, either add the missing action or admit that the commitment currently has no support. Trace three large expenses upward to confirm that each serves a stated purpose."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimate the upkeep of every long lived asset and compare the total with labour and materials set aside. Show the difference openly. A growing shortfall is a debt handed to children, even when no money has been borrowed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record warning triggers on a single sheet and check them each month. When one is crossed, confirm that the prepared response begins and note how long it took. Revise a response that proved unworkable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold one session led by younger members in which they question assumptions and propose removals. Give a written answer to each proposal, including the reasons for refusal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f100_planning_the_next_century_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f100_planning_the_next_century_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The plan connects all floors into stewardship: [[Fire]] and water remain protected beneath advanced systems, while knowledge and judgement pass to people who may improve them. It gives each generation a manageable part of work longer than a life."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Completion of the tower is an invitation to inspect its foundations again. Share what was learned, help neighbouring settlements, retire unsafe methods and leave room for new questions. A civilization endures when its people can notice mistakes, repair them together and teach others to do the same."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plant, build or record something whose main benefit arrives after twenty years, such as a mixed woodland block or a long measurement series, and name successive caretakers. Visible long work teaches patience and shows whether the community can keep a promise."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Close each renewal by thanking those handing over duties and introducing those who accept them, with the files, keys and open problems passed across in person."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

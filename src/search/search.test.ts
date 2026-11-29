@@ -21,7 +21,7 @@ describe("search", () => {
   it("finds a word that appears in a subject", () => {
     const result = search(index, "bronze");
     expect(
-      result.hits.some((h) => h.doc.kind === "subject" && h.doc.title.includes("Copper")),
+      result.hits.some((h) => h.doc.kind === "subject" && h.doc.title.includes("Bronze")),
     ).toBe(true);
   });
 

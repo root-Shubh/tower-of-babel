@@ -1,0 +1,1518 @@
+[
+  {
+    "id": "f83_packet_switching_understand",
+    "floorId": "floor_83",
+    "subjectId": "f83_packet_switching",
+    "shelf": "Understand",
+    "title": "How packet switching works",
+    "description": "Sending data as small addressed blocks that share links and find their way through a network.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f83_packet_switching_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f83_packet_switching_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Early telephone exchanges from [[Exchanges]] gave two callers a dedicated path for the whole call, even during silence. Packet switching instead cuts data into small blocks called packets. Each carries a destination address and travels over shared links, so many conversations interleave and no line sits reserved and idle."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each switching node receives a whole packet or its beginning, checks it, looks up the destination in a table and sends it onward, queueing it if the outgoing link is busy. This is called store and forward, much like sorting letters in [[Postal Systems]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Packets may be lost, damaged, delayed, duplicated or arrive out of order. A network can be built simply if it only does its best and the end computers repair these problems."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Delay has four parts: processing, waiting in queues, putting the bits on the link, and travel time. Sending 1,000 bytes, which is 8,000 bits, at 1,200 bits per second takes about 6.7 seconds, not counting start and stop bits. At 1,000,000 bits per second it takes 8 milliseconds."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The end points keep final responsibility for correctness. Even when every link checks its own frames, data can be damaged inside a node's memory, so an important file should also carry a check over its whole contents that the final receiver verifies."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_packet_switching_understand_c2",
+        "title": "Anatomy of a packet",
+        "pages": [
+          {
+            "id": "f83_packet_switching_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Field", "Purpose"],
+                "rows": [
+                  ["Start marker", "find the beginning"],
+                  ["Destination address", "where it should go"],
+                  ["Source address", "where replies go"],
+                  ["Type", "what the contents are"],
+                  ["Sequence number", "order and duplicates"],
+                  ["Length", "where it ends"],
+                  ["Hop limit", "stop endless circulation"],
+                  ["Payload", "the data"],
+                  ["Check value", "detect damage"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A parity bit detects any single flipped bit but misses pairs. A simple sum of bytes catches more but not swapped order. A cyclic redundancy check, computed by repeated shifting and exclusive-or with an agreed pattern, detects common burst errors far better. None protects against deliberate alteration."
+              },
+              {
+                "kind": "paragraph",
+                "text": "To recover losses, the receiver sends an acknowledgement. If the sender hears none within a timeout, it sends again. Sequence numbers let the receiver discard repeats. Allowing several unacknowledged packets at once, called a window, keeps long links busy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_packet_switching_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f83_packet_switching_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Large packets waste more when one error forces resending, and block others longer; very small packets spend most of the link on headers. Noisy radio links favour smaller packets. A timeout shorter than the real round trip causes needless repeats that add to congestion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When arrivals exceed capacity, queues grow and then packets are dropped. If every sender responds by repeating faster, useful traffic can collapse. Senders must slow down, doubling their waiting time after repeated failure and adding a small random amount."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Routing loops circulate packets until the hop limit ends them. Capacity is finite: noise and bandwidth set a ceiling on any channel, and no protocol can exceed it. Delivery can never be guaranteed over a broken path; software can only retry, store and report."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Addresses need management too. Two nodes with the same address cause replies to arrive unpredictably, so keep one register, give out numbers in writing and reserve a special value for messages meant for everyone."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f83_packet_switching_build",
+    "floorId": "floor_83",
+    "subjectId": "f83_packet_switching",
+    "shelf": "Build",
+    "title": "Building packet switching from scratch",
+    "description": "Sending data as small addressed blocks that share links and find their way through a network.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f83_packet_switching_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f83_packet_switching_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need computers and serial input and output from [[Input and Output]], wires from [[Wire and Insulation]] and [[Cables]], programs from floor 81 and drivers from [[Operating Systems]]. Signalling ideas come from [[Telegraphy]] and [[Signal Codes]]. A multimeter and, if available, an oscilloscope from [[Test Instruments]] greatly shorten fault finding."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use at least three computers so that forwarding can be tested. Prepare insulated paired wire, connectors, a paper address register and a log book."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Confirm that the electrical levels of the ports match before joining them. Salvaged equipment uses differing voltages."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never join signal wires to mains-powered circuits, and do not run network cable beside power conductors or between buildings without the isolation and lightning protection described in [[Protection and Earthing]]. A fault or strike can send dangerous voltage along it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose limits before coding: the number of nodes, the largest payload, the longest expected delay and the memory available for queues. For ten nodes and 128-byte packets, eight queued packets per port needs only about 1 kilobyte of payload space per port, plus headers."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_packet_switching_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f83_packet_switching_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Join two machines",
+                    "detail": "Cross transmit to receive and connect the signal reference as the port manual shows. Keep the first cable short, under a few metres. Set the same speed, such as 1,200 bits per second, data bits, parity and stop bits at both ends."
+                  },
+                  {
+                    "title": "Prove raw transfer",
+                    "detail": "Send a repeating pattern of all 256 byte values 100 times and count errors. Garbage characters usually mean mismatched speed or format; silence usually means swapped or open wires."
+                  },
+                  {
+                    "title": "Frame the data",
+                    "detail": "Begin and end each packet with a marker byte. If that byte or the escape byte occurs inside, send an escape followed by a substitute, and reverse this on receipt."
+                  },
+                  {
+                    "title": "Add header and check",
+                    "detail": "Use 1 byte each for destination, source, type, sequence, length and hop limit, up to 128 bytes of payload, and a 2-byte cyclic check from a documented standard in your archive."
+                  },
+                  {
+                    "title": "Add acknowledgement",
+                    "detail": "Send one packet, wait, repeat after a timeout of about three times the measured round trip, and give up with an error after perhaps 8 tries."
+                  },
+                  {
+                    "title": "Discard duplicates",
+                    "detail": "Remember the last sequence number accepted from each source. Acknowledge a repeat again but deliver it only once."
+                  },
+                  {
+                    "title": "Forward through a middle node",
+                    "detail": "Give it two ports and a table mapping destination to port. Reduce the hop limit and drop the packet at zero."
+                  },
+                  {
+                    "title": "Add queues",
+                    "detail": "Give each port a queue of fixed length. When full, drop new packets and count them."
+                  },
+                  {
+                    "title": "Learn routes",
+                    "detail": "Start with hand-written tables. Later let neighbours periodically report the destinations they reach and the distance, and expire reports not refreshed."
+                  },
+                  {
+                    "title": "Publish the protocol",
+                    "detail": "Write byte-by-byte layouts, timers, state diagrams and examples so another builder can interoperate."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "As a worked case, suppose node 1 sends sequence 5 to node 3 through node 2. Node 2 checks the frame, sees destination 3, reduces the hop limit from 8 to 7, recalculates the check and forwards it. Node 3 delivers it and returns an acknowledgement for 5. If that reply is lost, node 1 sends 5 again; node 3 recognises it, acknowledges once more and does not deliver it twice. If sequence numbers use one byte, they wrap from 255 to 0, so compare them with that wrap in mind and never allow a window approaching half the range."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_packet_switching_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f83_packet_switching_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Transfer a file of at least 100 kilobytes and compare it exactly. Then disturb the link: unplug briefly, use a longer cable or have a test program corrupt and drop a known share of packets. The file must still arrive intact or fail with a clear report."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Capture and print raw bytes of several packets and check each field by hand against the specification. Ask a second programmer to write a receiver from the document alone."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Look at"],
+                "rows": [
+                  ["Every check fails", "byte order or check starting value"],
+                  ["Delivered twice", "duplicate detection"],
+                  ["Stalls under load", "full queues or mutual waiting"],
+                  ["Packets circle", "inconsistent routing tables"],
+                  ["Slow though error free", "timeout and window size"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure useful bytes delivered per second at several packet sizes and choose the best for each kind of link."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep counters on every node for packets sent, received, repeated, dropped and failed checks. Review them weekly; rising damage counts reveal a failing cable before users notice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run an overnight soak test in which every node sends numbered messages to every other. In the morning, each receiver should report no gaps, duplicates or order errors among delivered messages, and every failure should appear in the sender's log."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_packet_switching_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f83_packet_switching_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Your packet layer is the base for [[Internet Protocols]], shared [[Local Networks]] and links over [[Emergency Radio Nets]], subject to the rules of [[Transmitters and Licensing]]. Because packets can wait in storage, it also supports [[Offline-First Systems]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The same frame format can travel over wire, light or a legally operated radio link with only the lowest driver changed."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f83_internet_protocols_understand",
+    "floorId": "floor_83",
+    "subjectId": "f83_internet_protocols",
+    "shelf": "Understand",
+    "title": "How internet protocols work",
+    "description": "Layered agreements that let separate networks of different kinds carry data between any two machines.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f83_internet_protocols_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f83_internet_protocols_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A protocol is an agreement about message formats, their order and what to do when something goes wrong. An internetwork joins networks that differ in wiring and speed by giving all of them one common packet and address format on top."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work is split into layers. The link layer moves frames between neighbours. The internet layer addresses and routes packets across networks. The transport layer connects programs. The application layer defines the actual service. Each layer places its own header around the data from the layer above, and removes it at the other end."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In the widely used Internet protocol family, version 4 addresses have 32 bits, usually written as four numbers from 0 to 255. Version 6 uses 128 bits. A prefix length states how many leading bits name the network; the rest name the machine."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Routers choose the table entry with the longest matching prefix, and use a default route when nothing else matches."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Layering lets one part change without rewriting the others. A radio link can replace a cable while the transport and application programs continue unchanged, provided the new link carries internet packets and its slower speed is tolerated."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_internet_protocols_understand_c2",
+        "title": "Main protocols and how to recognise them",
+        "pages": [
+          {
+            "id": "f83_internet_protocols_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Protocol", "Job", "Note"],
+                "rows": [
+                  ["IP", "address and forward packets", "best effort only"],
+                  ["ICMP", "error and test messages", "used by ping"],
+                  ["UDP", "send single datagrams", "no repeat or ordering"],
+                  ["TCP", "reliable ordered stream", "connection and flow control"],
+                  ["ARP", "find a local hardware address", "version 4 local links"],
+                  ["DHCP", "hand out settings", "one managed source"],
+                  ["DNS", "names to addresses", "distributed lookup"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A prefix of 24 bits, for example 192.168.10.0/24, holds 256 addresses, of which 254 are ordinarily usable by machines, because the first names the network and the last is broadcast. The blocks beginning 10, 172.16 to 172.31, and 192.168 are set aside for private use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A port number from 0 to 65,535 identifies the program at each end. TCP starts a connection with a three-message exchange, numbers every byte, acknowledges what arrives, and limits sending to what receiver and network can accept."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a worked case, a machine at 192.168.10.20 with a 24-bit prefix sends to 192.168.10.45 directly, because the first three numbers match. A packet for 192.168.11.7 does not match and goes to the router."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_internet_protocols_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f83_internet_protocols_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The commonest faults are duplicate addresses, a wrong prefix length, a missing default route, no return route, and confusing a name failure with a connection failure. If a numeric address works but the name does not, examine name service."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A full TCP and IP implementation is large and subtle. Writing one from memory is unlikely to interoperate; use preserved implementations and specifications whenever they exist, and mark any gaps in your copy as uncertain."
+              },
+              {
+                "kind": "paragraph",
+                "text": "These protocols were designed to deliver data, not to keep it secret or prove who sent it. Add protection from [[Ciphers]] and [[Authentication]]. TCP performs poorly over links with very long delays or frequent disconnection; use stored messages there."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fragmentation is another trap. Each link has a largest frame it can carry, and a packet too large for a later link must be split or refused. If the error message reporting this is blocked, connections appear to open and then stall."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f83_internet_protocols_build",
+    "floorId": "floor_83",
+    "subjectId": "f83_internet_protocols",
+    "shelf": "Build",
+    "title": "Building internet protocols from scratch",
+    "description": "Layered agreements that let separate networks of different kinds carry data between any two machines.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f83_internet_protocols_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f83_internet_protocols_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need the framed links of [[Packet Switching]], an operating system with timers and buffers from [[Operating Systems]], binary arithmetic from [[Binary Numbers]] and test methods from [[Software Testing]]. Salvaged systems often include a working protocol stack; check for one before writing code, and copy its manuals and installation media."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Collect specifications from the archive. Prepare an address plan on paper and, ideally, a machine that can display captured packets."
+              },
+              {
+                "kind": "paragraph",
+                "text": "You need three computers and one of them with two network connections to act as a router."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write a table with columns for device name, location, hardware address, internet address, prefix, router, and date. Choose names that describe function, such as clinic-records, and never reuse an address until the old device is known to be gone."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_internet_protocols_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f83_internet_protocols_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Plan addresses",
+                    "detail": "Give each network its own private block with a 24-bit prefix. Reserve the first few addresses for routers and servers, a range for fixed devices and a range for automatic assignment. Record every assignment."
+                  },
+                  {
+                    "title": "Configure two hosts",
+                    "detail": "Set addresses and prefix on one link. Send an echo request and confirm replies. Record the round-trip time."
+                  },
+                  {
+                    "title": "Add a router",
+                    "detail": "Enable forwarding on the two-connection machine. Set it as the default route on both sides. Test each hop in turn from nearest to farthest."
+                  },
+                  {
+                    "title": "Check binary by hand",
+                    "detail": "Convert two addresses and the mask to bits and combine with logical and. Matching results mean the same local network; different results mean send to the router."
+                  },
+                  {
+                    "title": "Implement datagrams if building",
+                    "detail": "Build the internet header with version, length, hop limit, protocol number, addresses and header checksum exactly as the specification states. Answer echo first."
+                  },
+                  {
+                    "title": "Add port delivery",
+                    "detail": "Implement the simple datagram transport and a table linking port numbers to waiting programs."
+                  },
+                  {
+                    "title": "Add a reliable stream",
+                    "detail": "Start with one outstanding segment, then add windows, adaptive timeout and orderly closing. Test each connection state from a diagram."
+                  },
+                  {
+                    "title": "Add name service",
+                    "detail": "Begin with one shared hosts list, later a server that answers lookups for local names."
+                  },
+                  {
+                    "title": "Automate settings",
+                    "detail": "Run one address assignment service per network, with lease times of perhaps a day, and exclude fixed addresses."
+                  },
+                  {
+                    "title": "Document and map",
+                    "detail": "Draw every network, router, address block and cable, date it and post a copy by the equipment."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "When reading captures, convert each header byte yourself the first few times. In version 4 the first byte is commonly hexadecimal 45, meaning version 4 and a header of five 32-bit words, or 20 bytes. Note the hop limit and check that it drops by one at each router. A sample worked by hand becomes a test case: feed those exact bytes to your parser and compare every field. For checksums, use the worked example in the specification if your copy has one, and treat your routine as uncertain until another implementation accepts its packets."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Change one setting at a time and note it, so a working state can always be restored. Save configuration files from every router and server beside the network map."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_internet_protocols_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f83_internet_protocols_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ping your own address, a neighbour, the router, the far side of the router and a far host. The first failing step localises the fault. Then look up names and open an application."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Send datagrams and count losses under load. Transfer a large file over the stream transport while briefly removing a cable; it should resume or report failure, never silently truncate. Compare file fingerprints."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "One direction works and replies vanish: add the return route.",
+                  "Intermittent access to one address: search for a duplicate.",
+                  "Small messages pass but large ones stall: check the maximum frame size along the path.",
+                  "Nothing gets an address: confirm one assignment service is running and reachable."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test interoperation between two different implementations if you have them. Two copies of your own code can share the same misunderstanding."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not connect critical equipment controllers to a general network merely for convenience. Keep them separate or strictly limit what may reach them, and ensure they remain safe if the network floods or fails."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test restart behaviour by powering off the router, then the name server, then one host in turn. Note which services recover on their own. Any step that requires a person to remember an unwritten command should be made automatic or added to the written procedure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the captured exchange from a successful session in the archive. Comparing a failing session against that known good one, message by message, is usually quicker than reasoning from the specification alone."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_internet_protocols_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f83_internet_protocols_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Routed addressing allows neighbouring villages to join networks, provides the platform for [[Network Services]] and prepares the ground for [[Public Key Cryptography]] to protect traffic. Keep the address plan under [[Version Control]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It also gives students a complete worked example of layered design. Tracing one request from application to wire and back is an excellent lesson linking software, electricity and agreed standards."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the address plan whenever a building or device is added."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f83_local_networks_understand",
+    "floorId": "floor_83",
+    "subjectId": "f83_local_networks",
+    "shelf": "Understand",
+    "title": "How local networks work",
+    "description": "Connecting the computers of a building or settlement reliably and safely with cables and short radio links.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f83_local_networks_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f83_local_networks_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A local network joins machines over a limited area under one organisation's care. All members share a medium or connect to switching equipment, and each interface has a hardware address used for delivery on that segment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "On a shared medium, only one station can usefully send at a time. Methods include listening before sending and waiting a random time after a collision, passing a token that grants permission, or having a master poll each station in turn."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A switch learns which hardware address is reached through which port by reading the source of arriving frames, then forwards only there. An unknown destination is sent to all other ports."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electrical signals weaken and distort with distance. Differential signalling sends the signal as the difference between two twisted wires, so noise picked up equally by both largely cancels."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Throughput is always below the advertised signalling rate because headers, pauses and repeats consume part of it. For planning, assume a real file copy may achieve noticeably less than the nominal figure and measure once installed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_local_networks_understand_c2",
+        "title": "Layouts and parts",
+        "pages": [
+          {
+            "id": "f83_local_networks_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Layout", "Description", "Failure effect"],
+                "rows": [
+                  ["Star", "each machine to a central switch", "one cable affects one machine"],
+                  ["Bus", "all share one cable", "one break or short can stop all"],
+                  ["Ring", "each passes to the next", "needs a bypass method"],
+                  ["Tree", "stars joined to stars", "upper link affects a branch"],
+                  ["Radio cell", "stations share a channel", "interference and range limits"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Typical twisted-pair computer networks are limited to about 100 metres per cable segment; check the manual of the equipment you have. Longer simple serial buses can run hundreds of metres or more at low speeds. A bus normally needs a terminating resistor matching the cable, often near 100 to 120 ohms, at each of its two ends."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Optical fibre carries light, ignores electrical interference and does not conduct lightning surges along the glass, though some cables have metal strength members. Making and joining it needs specialised supplies, so reuse salvaged runs where possible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a star of twelve rooms, one switch with at least sixteen ports leaves room for repair and growth. A chain of small switches works but means that losing power at an early one cuts off all that follow."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_local_networks_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f83_local_networks_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Loops between ordinary switches cause frames to multiply until the network seizes, unless the switches run a loop-blocking protocol. Long stubs on a bus reflect signals. Untwisting pairs far back at connectors or mixing pairs produces errors that pass a simple continuity test."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Water entry, crushed cable, rodents and loose connectors cause most intermittent faults. Radio links lose strength through walls, foliage and rain to a degree that depends on frequency and materials, so survey on site."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Capacity is shared. One large copy can slow everyone. Anyone who can plug in or receive the signal may be able to observe unprotected traffic."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Power is part of the network. A perfect cable system is useless if the switch loses supply during every storm, so list the power source of each active device and decide which need stored energy."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f83_local_networks_build",
+    "floorId": "floor_83",
+    "subjectId": "f83_local_networks",
+    "shelf": "Build",
+    "title": "Building a local network from scratch",
+    "description": "Connecting the computers of a building or settlement reliably and safely with cables and short radio links.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f83_local_networks_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f83_local_networks_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need computers with network or serial interfaces from [[Input and Output]], cable made or salvaged using [[Cables]] and [[Wire and Insulation]], circuit repair skills from [[Circuit Boards]], and power wiring knowledge from [[Distribution and Wiring]]. For maps use [[Scale Drawing]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather a meter, crimping or soldering tools from [[Welding and Soldering]], labels, conduit or clay pipe, and spare connectors."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Walk the site and mark each point needing service, its distance, power source and what happens if that link is lost."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Ladders, roof work and trenching cause serious falls and crush injuries, and buried or overhead power lines can kill. Isolate and verify power with a trained person, secure ladders, and never dig where services are unmapped without hand probing carefully."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count users and tasks, then place the server and switch near most of them and near reliable power. Draw one plan view with distances and a second logical diagram showing which port serves which room."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check each salvaged switch and interface on the bench for a full day before installing it. Reject units that overheat, smell of burning or lose their links, and mark tested ones with the date. Prefer low-power models where electricity is scarce, and keep their power supplies matched to them, because a wrong voltage or polarity destroys equipment."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_local_networks_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f83_local_networks_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose topology",
+                    "detail": "Prefer a star from a switch in a dry, shaded, lockable cupboard. Use a bus only for slow sensor or controller links."
+                  },
+                  {
+                    "title": "Measure and plan routes",
+                    "detail": "Add slack of about one metre at each end. Keep data cable some distance from power cable, commonly tens of centimetres where parallel, and cross at right angles."
+                  },
+                  {
+                    "title": "Install cable",
+                    "detail": "Avoid sharp bends, as a guide not tighter than about eight times the cable diameter. Do not staple through it. Seal entries and form a drip loop outside walls."
+                  },
+                  {
+                    "title": "Terminate consistently",
+                    "detail": "Write the colour order on the wall and use it at both ends. Keep pairs twisted to within about a centimetre of each contact."
+                  },
+                  {
+                    "title": "Label both ends",
+                    "detail": "Give each run a number matching the map."
+                  },
+                  {
+                    "title": "Test before connecting",
+                    "detail": "Check continuity of every wire, no shorts between wires, correct order and correct pairing. On a bus, an unpowered meter across the pair should read about half of one terminator when both are fitted."
+                  },
+                  {
+                    "title": "Protect power",
+                    "detail": "Use earthing and surge protection designed by someone competent. Between buildings use fibre, radio or properly isolated interfaces."
+                  },
+                  {
+                    "title": "Connect in stages",
+                    "detail": "Add one machine, confirm link and addresses, then the next."
+                  },
+                  {
+                    "title": "Add radio links",
+                    "detail": "Where cabling is impractical, mount antennas using [[Antennas]] knowledge, stay within agreed power and channel rules, and enable protection against eavesdropping."
+                  },
+                  {
+                    "title": "Keep spares",
+                    "detail": "Store a spare switch, interfaces, connectors and cable with the map."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "For example, three buildings might share one dry central cupboard. Rooms in the same building connect by copper runs under the segment limit. The other buildings connect by salvaged fibre or a short radio link, each ending in its own small switch. Calculate cable by adding measured route lengths, vertical drops, the slack at each end and a reserve of around a tenth. Pull a spare cord through each conduit so another cable can be added without reopening it. Photograph or sketch every joint before covering it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_local_networks_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f83_local_networks_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Copy a large file between each pair of important machines, time it and compare the result. Record the baseline speed. Read error counters after a day, including a rainy or hot day."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Disconnect each link deliberately and see what stops. Restart all equipment after a power cut and confirm that service returns without hand adjustment."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause"],
+                "rows": [
+                  ["No link light or response", "open wire, wrong order, dead port"],
+                  ["Slow with errors", "split pair, long run, interference"],
+                  ["Whole network freezes", "cabling loop or faulty interface flooding"],
+                  ["Fails in wet weather", "water in joint"],
+                  ["Bus works only briefly", "missing or extra terminator"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "When faults are unclear, disconnect half the network, see which half keeps the problem, and repeat."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record results in a table with run number, date, continuity, pair order and copy speed. This baseline is what makes a later fault visible, since a link running at a fraction of its former speed may otherwise be accepted as normal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After lightning or flooding, inspect before restoring power: look for scorching, moisture and corroded contacts, and let a competent person confirm earthing is sound. Test runs one at a time against the baseline table and replace any that fall short."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_local_networks_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f83_local_networks_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A dependable local network supports shared [[Databases]], [[Network Services]], school lessons, and links to [[Industrial Controllers]] on floor 85. The map and labels let a new technician repair it quickly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It also lets one printer, one backup store and one reference collection serve many people, saving scarce hardware. Schedule a yearly inspection of cable entries, labels, earthing checks by a competent person and spare stock."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the old map versions as a history of the installation."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f83_network_services_understand",
+    "floorId": "floor_83",
+    "subjectId": "f83_network_services",
+    "shelf": "Understand",
+    "title": "How network services work",
+    "description": "Programs that answer requests across a network, providing files, names, messages and records to many users.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f83_network_services_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f83_network_services_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In the client and server arrangement, a server waits for requests and clients ask. One machine can run several services, distinguished by port numbers. In peer arrangements each machine both asks and answers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A service protocol defines requests, replies, error codes, limits and who may do what. Text-based protocols are easy to inspect and debug; binary ones are compact. Either needs clear message boundaries and a version number."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A server that remembers nothing between requests can restart without confusing clients. One that keeps session state must handle clients that vanish. A request that has the same effect if repeated is safe to retry, which matters because a lost reply looks the same as a lost request."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Shared services concentrate both value and risk: backing them up and keeping them running becomes a community duty."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It is useful to distinguish a service from the machine that hosts it. Giving services their own names means one can move to a replacement computer by changing a single register, while users continue to ask for the same name."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_network_services_understand_c2",
+        "title": "Useful services and how to recognise needs",
+        "pages": [
+          {
+            "id": "f83_network_services_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Service", "Provides", "Care needed"],
+                "rows": [
+                  ["Name lookup", "names for addresses", "accurate register"],
+                  ["Address assignment", "automatic settings", "only one source per range"],
+                  ["File sharing", "common documents", "permissions and conflicts"],
+                  ["Web server", "pages and forms", "safe input handling"],
+                  ["Message store", "mail between users", "storage limits"],
+                  ["Time service", "agreed clock", "one good reference"],
+                  ["Database service", "shared records", "transactions and backup"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Time matters because logs, backups and record merging rely on it. One machine can be set from a trusted clock using [[Timekeeping]] and others can follow it, allowing for travel delay by halving the measured round trip."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A web server receives a request naming a resource and returns a status, headers and content. This simple pattern can deliver an entire offline library to any machine with a browser program."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Message delivery between users is often best done by storing: the server keeps each message until the recipient connects, reports delivery and removes or archives it according to an agreed rule. This works well where people share devices or connect only at certain hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_network_services_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f83_network_services_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Servers must treat every received byte as possibly wrong. Check lengths before storing, refuse file names that climb outside the shared folder, and limit request size and waiting time. A single slow client should not stall others."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Giving a service full administrative power means any fault in it can damage everything. Run it with only the access it needs. Logs that grow without limit eventually fill the disk and stop the service."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Capacity depends on processor, memory, storage and links together. A single server is a single point of failure; a spare helps only if it has current data and someone has practised switching to it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Overload deserves a planned response. A server that refuses extra requests with a clear busy reply, and finishes those already accepted, is far more useful than one that accepts everything and completes nothing. Clients should then wait longer before each retry."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f83_network_services_build",
+    "floorId": "floor_83",
+    "subjectId": "f83_network_services",
+    "shelf": "Build",
+    "title": "Building network services from scratch",
+    "description": "Programs that answer requests across a network, providing files, names, messages and records to many users.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f83_network_services_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f83_network_services_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need transport connections from [[Internet Protocols]], a working [[Local Networks]] installation, processes and permissions from [[Operating Systems]], storage from [[File Systems]] and [[Databases]], and a language from [[Programming Languages]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pick one dependable machine with spare storage, a stable power supply and ideally battery support from [[Batteries and Cells]]. Name a keeper and a deputy."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask users what they need first. A shared reference library and stock lookup are good starting services."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write down expected numbers of users, the largest file, daily growth in storage and the hours when the service matters most. A library of 20 gigabytes plus one gigabyte of yearly records shows at once what disk and backup media are required."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide who may read, who may add and who may delete before the first account is created, and have the group that owns each collection approve those rules in writing. Check that the machine runs for a week without unexplained restarts before anyone depends on it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_network_services_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f83_network_services_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare the server",
+                    "detail": "Install a known system, set a fixed address, correct the clock, create separate accounts for administration and services, and record every setting."
+                  },
+                  {
+                    "title": "Write an echo service",
+                    "detail": "Accept a connection, return each line and close on request. Test with two clients at once and one that stays silent."
+                  },
+                  {
+                    "title": "Define a protocol",
+                    "detail": "For example a request line GET followed by an item name, a reply line with status and byte count, then the data. Define errors for not found, too large and malformed."
+                  },
+                  {
+                    "title": "Implement defensively",
+                    "detail": "Limit line length, for example 1,000 bytes, close idle connections after a few minutes, and accept names only from permitted characters."
+                  },
+                  {
+                    "title": "Serve files",
+                    "detail": "Publish one read-only folder holding the library. Confirm that nothing outside it can be requested."
+                  },
+                  {
+                    "title": "Add names and addresses",
+                    "detail": "Run lookup and assignment services so users need not type numbers."
+                  },
+                  {
+                    "title": "Add shared records",
+                    "detail": "Let only the server program write the database. Give each change request a unique identity so repeats are recognised."
+                  },
+                  {
+                    "title": "Add logging",
+                    "detail": "Record time, client, request, result and errors. Rotate logs at a fixed size and keep a set number."
+                  },
+                  {
+                    "title": "Start and monitor automatically",
+                    "detail": "Start services at boot, restart a failed one a limited number of times, and show a simple status page including free space."
+                  },
+                  {
+                    "title": "Back up and rehearse",
+                    "detail": "Copy data daily, keep one copy elsewhere, and restore onto a spare machine at planned intervals."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Introduce one service at a time and use it for a week before adding the next. A trace of the echo exchange makes a good first lesson: the server listens on a chosen port, accepts a connection, reads until the line ends, writes the same bytes and waits for the next. Handle the case in which the line arrives in several pieces, because a stream transport does not preserve message boundaries. For file replies, send the declared byte count exactly, and make the client treat a short reply as a failure. Where tested server programs already exist, configure those and keep their settings under version control instead of writing replacements."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write an automated client that exercises every request type and compares replies with expected ones. Run it after each configuration change or update."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_network_services_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f83_network_services_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "From several clients, request existing and missing items, send an oversized line, break a connection midway and repeat a change request. The server must stay running, report errors and apply the change once."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run a load test with more simultaneous users than expected and note response time. Cut power on a test copy during writes, restart and verify data."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Service unreachable but machine answers ping: check that the program listens on the expected port and address.",
+                  "Works locally only: check access rules between client and server.",
+                  "Slows over days: look for connections or memory never released.",
+                  "Wrong times in logs: repair the clock source."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write a one-page recovery card: how to start, stop, restore, and whom to call. Test it with the deputy."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not make urgent safety warnings depend only on a server. Keep bells, radio, notices and paper contact lists working for emergencies and power cuts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Time a full restore, from blank disk to answered request, and write that figure on the recovery card. If the community cannot tolerate that delay, prepare a spare disk in advance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the logs weekly for repeated errors, growing response times and unfamiliar clients, and record what was done about each finding. A short written report to the community keeps responsibility visible."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_network_services_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f83_network_services_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Shared services deliver the offline library to many readers, support [[Libraries and Archives]], [[Health Records]] and workshop documents, and create the need for [[Authentication]] and [[Backups and Recovery]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Over time the server becomes a meeting point for schools and workshops, which can contribute corrections and new local guides through a reviewed upload process."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Document each service on one page: purpose, port, data location, keeper and restore steps."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f83_offline_first_systems_understand",
+    "floorId": "floor_83",
+    "subjectId": "f83_offline_first_systems",
+    "shelf": "Understand",
+    "title": "How offline-first systems work",
+    "description": "Designing software that stays fully useful without a connection and synchronises safely when one returns.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f83_offline_first_systems_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f83_offline_first_systems_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In an offline-first system each device holds the data it needs and performs its main work locally. The network is used to exchange changes when available. A broken cable, flat battery at a relay or washed-out road delays sharing but does not stop work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Changes are recorded in an outbox as small events, each with a unique identity: device name plus a counter that never repeats. The receiver ignores identities it already holds, so sending twice is harmless."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Because two people can change the same thing while apart, the design must say how to combine changes. Time alone is unreliable, since device clocks drift or are wrong. A counter per device, or a record of which versions each change had seen, shows whether one change followed another or whether they were concurrent."
+              },
+              {
+                "kind": "paragraph",
+                "text": "This design changes the question from whether the network is available to how old the shared information is. Many community tasks tolerate hours or days of delay if the delay is visible and local work is safe."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_offline_first_systems_understand_c2",
+        "title": "Merge methods and how to recognise the right one",
+        "pages": [
+          {
+            "id": "f83_offline_first_systems_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Data", "Method", "Example"],
+                "rows": [
+                  ["Facts only added", "union of events", "stock movements"],
+                  ["Totals", "calculate from events", "grain in store"],
+                  ["Single setting", "latest by agreed order", "display preference"],
+                  ["Conflicting text", "keep both, person decides", "case notes"],
+                  ["One owner per record", "only owner edits", "village register"],
+                  ["Deletion", "keep a deletion marker", "cancelled entry"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Adding movements of plus 20 and minus 5 gives the same total in any order. Overwriting the total with each device's figure loses one change. Design data as additions wherever possible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Synchronisation compares what each side has, often by the highest counter held from every device, then sends the missing events. It can travel by cable, radio or a carried storage device, a pattern called store and carry."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For example, two stores each record issues while apart. After exchange, both hold both sets of events and calculate the same stock. If the sum is negative, the system reports a discrepancy for a person to investigate and does not erase either event."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_offline_first_systems_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f83_offline_first_systems_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Silent discarding of one side's edit is the worst failure. Using clock time to pick a winner may favour a device whose date is badly wrong. Removing a record entirely can make it reappear when an old copy synchronises."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rules such as never issue more than is in stock cannot be strictly enforced by devices acting independently. Either give each device its own allocation, require connection for that action, or allow it and flag the shortfall for correction."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Local copies spread sensitive information onto more devices that can be lost. Hold only what each needs and protect it. Offline systems cannot tell a user about changes that have not arrived, so every screen should show when it last synchronised."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Storage growth is a further limit, since keeping every event forever consumes space. Estimate daily volume and decide how history will be archived before devices fill."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f83_offline_first_systems_build",
+    "floorId": "floor_83",
+    "subjectId": "f83_offline_first_systems",
+    "shelf": "Build",
+    "title": "Building an offline-first system from scratch",
+    "description": "Designing software that stays fully useful without a connection and synchronises safely when one returns.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f83_offline_first_systems_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f83_offline_first_systems_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a local database with a log from [[Databases]], files with safe replacement from [[File Systems]], message exchange from [[Packet Switching]] or [[Network Services]], and testing from [[Software Testing]]. The comparison of histories borrows from [[Version Control]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather at least three devices, removable media, and the paper process used when equipment fails."
+              },
+              {
+                "kind": "paragraph",
+                "text": "List which tasks must work with no link at all, which may wait, and which genuinely need agreement from others."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For each task write what the user sees when the link is absent, what is stored, and what must happen later. Rehearse the answers with users using paper cards passed between tables to imitate delayed messages."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree how long a device may go without synchronising before its owner is asked to seek a connection or deliver media, and who investigates devices that fall silent."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_offline_first_systems_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f83_offline_first_systems_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Name every device",
+                    "detail": "Assign a permanent unique identifier. A replacement machine gets a new one, even if it takes the old one's place."
+                  },
+                  {
+                    "title": "Define events",
+                    "detail": "Each holds device, counter, entity identifier, kind, values, author, local date and format version. Create entity identifiers from device and counter so two devices never clash."
+                  },
+                  {
+                    "title": "Save locally first",
+                    "detail": "Write the event and update local views in one transaction, then confirm to the user. Show it as not yet shared."
+                  },
+                  {
+                    "title": "Build the views",
+                    "detail": "Calculate current stock or registers by replaying events. Provide a command to discard views and rebuild them."
+                  },
+                  {
+                    "title": "Summarise holdings",
+                    "detail": "Keep for each source device the highest unbroken counter received."
+                  },
+                  {
+                    "title": "Exchange differences",
+                    "detail": "Send summaries, then missing events in counter order, in batches of perhaps 100, each with a check value. Mark progress after a batch is safely stored."
+                  },
+                  {
+                    "title": "Handle conflicts",
+                    "detail": "Apply the chosen rule for each data kind. Put unresolved cases in a visible list with both versions and who resolved them."
+                  },
+                  {
+                    "title": "Support carried media",
+                    "detail": "Export events to a file, verify it on import and return an acknowledgement file on the next trip."
+                  },
+                  {
+                    "title": "Protect and trim",
+                    "detail": "Limit access, and compact old history only after all registered devices confirm receipt and an archive copy exists."
+                  },
+                  {
+                    "title": "Show status",
+                    "detail": "Display last exchange, pending count and conflicts plainly."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A worked exchange: device A holds its own events up to 12 and B's up to 7. Device B holds A up to 9 and its own up to 10. A sends A10 to A12; B sends B8 to B10. Both then hold A up to 12 and B up to 10. If the transfer breaks after A10 is stored, B reports A up to 10 next time and the exchange resumes at A11. Reject a batch containing a gap until the missing events arrive. Keep events immutable: correct a mistake by adding a new event that refers to the old one, so every device learns the correction in the same way."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Version every event format. A device with older software must keep and pass on events it cannot yet display, never discard them. Show the user a clear notice that an update is needed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_offline_first_systems_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f83_offline_first_systems_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Disconnect all devices, make different and overlapping changes on each, then synchronise in several orders: first to second to third, and the reverse. All must finish with identical data and the same conflict list."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repeat an import, interrupt a transfer halfway, set one clock a year wrong, delete on one device while editing on another, and restore an old backup onto a device. The last case is dangerous because counters could repeat; give a restored device a new identifier."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Cause to check"],
+                "rows": [
+                  ["Totals differ", "events missing or applied twice"],
+                  ["Deleted item returns", "no deletion marker"],
+                  ["Edit vanished", "silent overwrite rule"],
+                  ["Sync never completes", "one bad event blocks the batch"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare a fingerprint of each device's ordered data after exchange; matching values are quick evidence of agreement."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Where a stale record could harm someone, such as allergies or water test results, show its age prominently and require confirmation from the person or the source before acting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run a randomised test that creates thousands of events across five imitation devices with random disconnections and repeated deliveries, then connects them all and checks equality. Save the random starting number of any failing run so it can be replayed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, hold a field exercise with real users: disconnect for a week, work normally, reconnect and review each conflict together. Frequent conflicts of one kind suggest changing who owns that data or splitting it into smaller facts."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_offline_first_systems_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f83_offline_first_systems_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Offline-first design lets scattered settlements share one knowledge base and records, resilient in the sense of [[Resilient Infrastructure]]. It supports [[Backups and Recovery]], keeps the library itself usable anywhere and fits long-term [[Knowledge Organisation]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It allows work to begin before any network is built. Villages can exchange carried media with travellers from [[Trade Networks]], then move the same events over cable or radio when those arrive."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the event specification with the archive copies."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

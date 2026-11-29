@@ -1,0 +1,1540 @@
+[
+  {
+    "id": "f66_dynamos_understand",
+    "floorId": "floor_66",
+    "subjectId": "f66_dynamos",
+    "shelf": "Understand",
+    "title": "How dynamos work",
+    "description": "A direct current generator that uses a commutator to deliver current in one direction.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f66_dynamos_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f66_dynamos_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A dynamo relies on [[Induction]]: when a conductor moves across a magnetic field, a voltage appears along it. Spin a loop of wire between two magnet poles and the voltage rises, falls to zero and reverses once in every turn. The size of the voltage grows with the strength of the field, the number of turns, the area of the loop and the speed of rotation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The commutator is a split ring that rotates with the loop and swaps the connections to two fixed brushes at the moment the voltage reverses. The outside circuit therefore sees current in one direction only. With a single loop the output pulses strongly; with many coils spread evenly around a drum, each connected to its own pair of commutator segments, the pulses overlap into a fairly smooth voltage."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A generator is not a source of free energy. Drawing current from it creates a magnetic drag that opposes rotation, so the turbine or crank must supply all the electrical power plus the losses. You can feel this directly: a hand-cranked machine turns easily with the circuit open and becomes heavy when a lamp is connected."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_dynamos_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f66_dynamos_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The field may come from permanent magnets or from field coils on iron poles. Strong salvaged magnets from loudspeakers or dead motors work well for small machines. Wound fields need soft iron, which magnetises easily and keeps only a faint remanence. Test a candidate by touching it to a magnet: soft iron is strongly attracted but picks up few filings once the magnet is removed."
+              },
+              {
+                "kind": "table",
+                "columns": ["Part", "Good material", "How to check it"],
+                "rows": [
+                  [
+                    "Armature core",
+                    "Stack of thin varnished soft iron sheets",
+                    "Sheets separate; each has a dull insulating coat"
+                  ],
+                  [
+                    "Windings",
+                    "Enamelled or varnished copper wire",
+                    "Insulation unbroken when bent; continuity but no contact to core"
+                  ],
+                  [
+                    "Commutator",
+                    "Copper segments separated by mica or tough insulator",
+                    "No continuity between neighbouring segments except through coils"
+                  ],
+                  [
+                    "Brushes",
+                    "Carbon or graphite blocks",
+                    "Black, slippery, marks paper like a pencil"
+                  ],
+                  ["Frame and poles", "Cast or wrought iron", "Heavy, strongly magnetic"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The core is laminated because a solid iron drum spinning in a field has circulating eddy currents induced in it. These waste power as heat. Thin sheets of roughly half a millimetre, insulated from each other with varnish or oxide, cut this loss greatly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_dynamos_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f66_dynamos_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The commonest failures are a large air gap, loose coils, poor brush contact and wires connected to the wrong commutator segment. The gap between armature and pole faces should be as small as the machine can run without rubbing, often about a millimetre on a hand-built unit. Doubling the gap weakens the field badly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A self-excited dynamo feeds its own field coils from its output. It starts from the small remanent magnetism left in the poles. If the field is connected backwards, the first current cancels that remanence and nothing builds up. Reversing the field leads, or briefly flashing the field from a battery in the correct direction, cures it."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Shunt field (across the output): fairly steady voltage, good for charging and lighting.",
+                  "Series field (in line with the load): voltage rises steeply with load, hard to regulate.",
+                  "Compound field (both): can hold voltage nearly constant from no load to full load.",
+                  "Heat limits output: enamel and cotton insulation char long before copper melts."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Commutators limit speed, voltage and power because they spark and wear. For large power or long distances, [[Alternators]] are the better machine."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f66_dynamos_build",
+    "floorId": "floor_66",
+    "subjectId": "f66_dynamos",
+    "shelf": "Build",
+    "title": "Building a dynamo from scratch",
+    "description": "A direct current generator that uses a commutator to deliver current in one direction.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f66_dynamos_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f66_dynamos_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Insulated copper wire from [[Wire and Insulation]] (floor 65): about 100 to 200 m of 0.4 to 0.6 mm for a small machine.",
+                  "Two strong magnets from salvage, or wound poles built as in [[Electromagnetism]] (floor 65).",
+                  "Thin iron sheet, from [[Sheet Metal]] (floor 38), for the laminations.",
+                  "A straight steel shaft and bearings turned on [[The Lathe]] (floor 37).",
+                  "Copper tube or bar for the commutator, from [[Coppersmithing]] (floor 34).",
+                  "A voltmeter or galvanometer, from [[Electrical Measurement]] (floor 64).",
+                  "A crank, pulley or small waterwheel as in [[Waterwheels]] (floor 40)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Begin with a small machine meant to give a few volts. It teaches every skill needed for a larger one and any mistake costs little wire. Sketch the armature end view first and number the slots and commutator segments; an eight-slot, eight-segment drum is a manageable first design."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Keep this first machine at low voltage. Many turns at high speed can produce a painful or dangerous voltage, especially when a field circuit is suddenly opened."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_dynamos_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f66_dynamos_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Cut the laminations",
+                    "detail": "Cut 70 to 80 discs about 60 mm across, each with a centre hole that is a tight fit on the shaft and eight equal slots about 8 mm deep. Flatten them, remove burrs and varnish both faces. Burrs that bridge sheets will cause heating."
+                  },
+                  {
+                    "title": "Assemble the armature",
+                    "detail": "Press the stack onto the shaft between two washers to a length near 40 mm. It must not slip when you twist it by hand. Line slots with two layers of varnished paper or cloth that stand slightly proud at the ends."
+                  },
+                  {
+                    "title": "Make the commutator",
+                    "detail": "Fit a copper sleeve over a hardwood or fibre bush, anchor it with insulated end rings, then saw it into eight equal bars. Fill each cut with mica or hard varnished fibre set just below the copper surface, about 0.5 to 1 mm. Turn the surface true."
+                  },
+                  {
+                    "title": "Wind the coils",
+                    "detail": "Wind each coil with the same count, for example 30 turns, from one slot to the slot nearly opposite. Connect the end of one coil and the start of the next to the same commutator bar, working steadily round in one direction until the loop closes. Wedge each slot with a thin hardwood strip."
+                  },
+                  {
+                    "title": "Solder, bind and varnish",
+                    "detail": "Scrape enamel off the ends, solder with a non-corrosive flux as in [[Welding and Soldering]], bind the end windings with cord, soak in varnish and dry gently for a day or more until no longer tacky or smelling of solvent."
+                  },
+                  {
+                    "title": "Mount the field",
+                    "detail": "Fix the two poles in an iron yoke so opposite poles face each other. Shape pole faces to cover about two thirds of the circumference between them. Set bearings so the armature turns freely with an even gap."
+                  },
+                  {
+                    "title": "Fit the brushes",
+                    "detail": "Hold two carbon blocks in insulated holders on opposite sides, pressed by light springs. Bed them to the commutator curve by drawing fine glass paper under each, grit side to the brush, then blow away dust."
+                  },
+                  {
+                    "title": "Set the brush position and test",
+                    "detail": "Crank steadily with a voltmeter connected. Rock the brush holder a few degrees either way and lock it where sparking is least and voltage is good."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Varnish and solvent vapours are flammable and soldering gives off fumes. Cure windings away from open flame and ventilate the room."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_dynamos_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f66_dynamos_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Before spinning, test continuity from each commutator bar to its neighbour. All eight readings should be nearly equal. A high reading means a broken coil or bad joint; a very low one means shorted turns. There must be no connection at all between any bar and the shaft."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "No voltage",
+                    "Open brush lead, no magnetism, field reversed",
+                    "Check continuity, flash or reverse field"
+                  ],
+                  [
+                    "Weak voltage",
+                    "Wide air gap, low speed, weak magnets",
+                    "Close gap, gear up, improve iron path"
+                  ],
+                  [
+                    "Heavy sparking",
+                    "Brushes misplaced, high insulation, rough bars",
+                    "Shift brushes, undercut insulation, true surface"
+                  ],
+                  ["One coil runs hot", "Shorted turns", "Unsolder and rewind that coil"],
+                  [
+                    "Hard to turn with no load",
+                    "Rubbing or shorted winding",
+                    "Realign bearings, test coils"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record voltage at several speeds with no load, then again with a known lamp or resistor, in the manner of [[Experiment Records]]. Voltage should rise roughly in proportion to speed with permanent magnets. Run at full load for half an hour. If you cannot keep the back of a finger on the stationary frame, or you smell hot varnish, reduce the load."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Keep hair, sleeves, cords and gloves away from the shaft, pulleys and belts. Fit a guard before connecting any water or engine drive; a rotating shaft can pull a person in faster than they can react."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_dynamos_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f66_dynamos_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A working dynamo charges the accumulators described in [[Batteries and Cells]], supplies workshop lamps, and drives electroplating and the copper purification outlined in [[Electrorefining Principles]]. It can also excite the field of a larger generator."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The same machine fed with current turns as a motor, which leads straight to [[Electric Motors]]. Skills in laminating, winding and balancing carry over to [[Alternators]] and to the repairs in [[Motor Maintenance]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a notebook for each machine you build: wire gauge, turns per coil, gap, speed, voltage and temperature rise. With three or four machines recorded you can predict the next design rather than guess it, and an apprentice can reproduce your work without you."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f66_alternators_understand",
+    "floorId": "floor_66",
+    "subjectId": "f66_alternators",
+    "shelf": "Understand",
+    "title": "How alternators work",
+    "description": "Generators that deliver alternating current, usually with a rotating field and fixed output windings.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f66_alternators_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f66_alternators_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An alternator uses the same induction as a dynamo but leaves the output alternating. Because no commutator is needed, it is usual to hold the output windings still in the outer frame, called the stator, and spin the magnetic field on the inner part, called the rotor. Heavy output current then never passes through a sliding contact."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Frequency depends only on speed and the number of magnetic poles: frequency in hertz equals poles multiplied by revolutions per minute, divided by 120. A four-pole rotor at 1500 revolutions per minute gives 50 hertz, and at 1800 gives 60 hertz. A twelve-pole machine needs only 500 revolutions per minute for 50 hertz, which suits slow water drives."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If three sets of coils are spaced evenly so their voltages peak one third of a cycle apart, the machine is three-phase. It delivers steadier power, uses copper more economically and produces a rotating field that starts motors easily. In a star connection the voltage between any two lines is about 1.73 times the voltage of one phase."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_alternators_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f66_alternators_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Small machines can use a permanent magnet rotor. Powerful rare-earth magnets from salvage are bright metallic, often plated, brittle and far stronger than their size suggests. Ceramic magnets are dull dark grey, weaker, and more resistant to corrosion. Larger machines use wound rotor poles fed with direct current through two smooth slip rings, so output voltage can be adjusted by changing field current."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Stator core: slotted stack of varnished iron laminations; salvaged motor stators are excellent.",
+                  "Coils: enamelled copper, all of equal turns and identical shape.",
+                  "Rotor discs or poles: mild steel, which also closes the magnetic path behind the magnets.",
+                  "Rectifier: salvaged semiconductor diodes, usually marked with a band at one end, to convert output to direct current.",
+                  "Resin or varnish: to lock coils and magnets against vibration."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Large rare-earth magnets snap together with enough force to crush fingers and shatter into sharp pieces. Handle one at a time, keep spare ones clamped in wooden holders, and keep them away from anyone with an implanted heart device."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_alternators_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f66_alternators_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The usual wiring error is reversing one coil so that its voltage subtracts from the others. Mark the start and finish of every coil as it is wound. Another is arranging magnet polarity incorrectly: on a disc rotor, adjacent magnets must show opposite poles. Check each with a compass before gluing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Alternating voltage is usually quoted as the effective, or root mean square, value, about 0.71 of the peak for a clean sine wave. Insulation must withstand the peak. Output also sags under load because the windings have resistance and reactance, so a machine measured at open circuit will promise more than it delivers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Two alternators cannot simply be joined. Before paralleling, they must match in voltage, frequency, phase order and phase position. Closing the switch out of step produces violent current and torque that can break shafts and burn windings. Until you have trained operators and indicating instruments, run each alternator on its own separate circuit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A permanent magnet machine has no easy voltage control: speed and load set the output. Overspeed after a load is lost can destroy equipment, so the drive needs a governor or a diversion load."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f66_alternators_build",
+    "floorId": "floor_66",
+    "subjectId": "f66_alternators",
+    "shelf": "Build",
+    "title": "Building an alternator from scratch",
+    "description": "Generators that deliver alternating current, usually with a rotating field and fixed output windings.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f66_alternators_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f66_alternators_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Coil wire and varnish from [[Wire and Insulation]] (floor 65).",
+                  "Knowledge of flux paths and winding from [[Coils and Transformers]] (floor 65).",
+                  "Two steel discs, a shaft and bearings made with [[Machine Tools]] (floor 39).",
+                  "Twenty-four matched flat magnets from salvage, twelve for each disc.",
+                  "Resin or oil varnish; see [[Paints and Pigments]] (floor 62).",
+                  "Meters from [[Electrical Measurement]] (floor 64) and a way to count revolutions."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The disc type described here needs no slotted iron and is forgiving of hand work. A rotor of 250 to 300 mm with twelve magnet positions and a stator of nine coils is a common small three-phase layout. Its output depends heavily on magnet strength, so wind one test coil and measure it before making the rest."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Spinning discs store a lot of energy. A badly glued magnet becomes a flying fragment. Clamp or band magnets and stand clear of the plane of rotation during first runs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan the electrical target before cutting steel. A battery charging machine must exceed the battery voltage, after the diode drops, at the speed the drive reaches in an ordinary breeze or stream. Below that cut-in speed no current flows at all. A machine meant for direct alternating supply must instead reach its rated voltage at exactly the speed that gives correct frequency."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_alternators_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f66_alternators_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Wind a test coil",
+                    "detail": "Wind 100 turns on a former matching the magnet face. Pass magnets over it at the intended spacing and speed on a temporary rig and read the alternating voltage. Scale turns in proportion to reach the target, choosing thicker wire when you need more current."
+                  },
+                  {
+                    "title": "Mark and mount magnets",
+                    "detail": "Divide each steel disc into twelve equal angles with dividers. Place magnets alternately north and south, using a wooden jig so none can jump. Bond them and add a non-magnetic restraining band."
+                  },
+                  {
+                    "title": "Wind the stator coils",
+                    "detail": "Wind nine identical coils on the same former, counting every turn. Tie each coil in four places before removing it. Label start S and finish F on each."
+                  },
+                  {
+                    "title": "Lay out and cast the stator",
+                    "detail": "Arrange coils flat in a mould with equal spacing. Connect every third coil in series, finish to start, to make three phases. Check continuity, then embed in resin with cloth reinforcement and allow it to cure fully."
+                  },
+                  {
+                    "title": "Join the phases",
+                    "detail": "Link the three finishing ends to form the star point, insulate it well, and bring the three starting leads out through a strain-relief clamp."
+                  },
+                  {
+                    "title": "Assemble on the shaft",
+                    "detail": "Mount one rotor disc, the fixed stator and the second disc, with opposite poles facing across the stator. Use jacking screws to lower the second disc. Set an air gap of about 1 to 2 mm on each side."
+                  },
+                  {
+                    "title": "Balance the rotor",
+                    "detail": "Rest the shaft on level knife edges. The heavy spot settles at the bottom. Add small weights opposite until it stays wherever you leave it."
+                  },
+                  {
+                    "title": "Test and rectify",
+                    "detail": "Spin at measured speeds. Compare the three line voltages, then connect six diodes as a three-phase bridge if you need direct current for charging."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never assemble the second magnet disc by hand alone. The attraction can trap and crush fingers between the disc and stator. Use threaded rods, spacers and two people."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_alternators_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f66_alternators_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "With no load, the three line voltages should agree within a few per cent. One low phase group points to shorted turns; a zero reading means a broken joint; unequal readings with correct coil resistance suggest a reversed or misplaced coil. Check frequency from speed and pole count and confirm it matches any frequency meter you have."
+              },
+              {
+                "kind": "table",
+                "columns": ["Test", "Good result", "If it fails"],
+                "rows": [
+                  ["Spin open circuit", "Turns freely, no scraping", "Reset gap or flatten stator"],
+                  [
+                    "Short all three leads briefly at very low speed",
+                    "Even, smooth heavy drag",
+                    "Jerky drag means unequal phases"
+                  ],
+                  [
+                    "Insulation to frame",
+                    "No reading on continuity or insulation test",
+                    "Find the damaged insulation"
+                  ],
+                  [
+                    "Thirty minute load run",
+                    "Warm, steady temperature",
+                    "Reduce load or use thicker wire"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure output into a known resistance at several speeds and draw a curve, or simply tabulate it. Match this to the power your turbine produces so that the drive is neither stalled nor racing."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A permanent magnet machine is live whenever it turns, even with every switch open. Brake it or short its leads at standstill before working on the wiring, remove the short before restarting under load, and label it so others know."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fault finding is easiest if you keep every coil identical and accessible until the electrical tests pass. Make the casting only after a trial spin of the loose coils on a board shows three balanced voltages."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_alternators_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f66_alternators_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Alternators are the heart of every power station. Their alternating output can be stepped up and down by transformers, which makes [[Transmission]] over distance possible, as developed on the next floor."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pair the machine with a turbine for [[Hydroelectric Plants]], or drive it from [[Steam Engines]] or the engines of [[Engine Cycles]]. Small rectified units charge batteries for radio stations and clinics."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The coil jig, magnet layout and test records you made here let you produce matching spare stators, so a burnt winding means a few days of work instead of a lost power supply."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f66_electric_motors_understand",
+    "floorId": "floor_66",
+    "subjectId": "f66_electric_motors",
+    "shelf": "Understand",
+    "title": "How electric motors work",
+    "description": "Machines that turn electrical power into rotation.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f66_electric_motors_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f66_electric_motors_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A wire carrying current in a magnetic field feels a sideways force, as shown in [[Electromagnetism]]. A motor arranges many such wires on a rotor so that the forces all push the same way round. The turning effort is called torque, and mechanical power is torque multiplied by the rate of rotation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A spinning motor also acts as a generator and produces a back voltage that opposes the supply. At standstill there is no back voltage, so the starting current may be five to eight times the running current. As speed rises the current falls. A stalled motor therefore overheats quickly, and many burnt windings come from jammed machines left switched on."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In a direct current motor the commutator keeps reversing the rotor current so torque stays in one direction. In an induction motor, alternating current in the stator creates a field that rotates; it induces current in bars on the rotor, which is dragged round slightly slower than the field. That lag, called slip, is commonly a few per cent at full load."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_electric_motors_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f66_electric_motors_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Salvage is the richest source. Read the nameplate for voltage, current, power, speed, frequency, phases and duty. A speed such as 1440 on a 50 hertz plate indicates a four-pole induction motor. Photograph or copy every plate before it corrodes."
+              },
+              {
+                "kind": "table",
+                "columns": ["Type", "How to recognise it", "Best use"],
+                "rows": [
+                  [
+                    "Squirrel cage induction",
+                    "No brushes; solid bars in the rotor",
+                    "Pumps, mills, lathes"
+                  ],
+                  [
+                    "Single-phase induction",
+                    "Extra start winding, often a capacitor can",
+                    "Small workshop machines"
+                  ],
+                  [
+                    "Shunt direct current",
+                    "Commutator; field of many fine turns",
+                    "Steady speed drives"
+                  ],
+                  [
+                    "Series direct current",
+                    "Commutator; field of few thick turns",
+                    "High starting torque, traction"
+                  ],
+                  ["Universal", "Commutator, light, very fast, noisy", "Hand tools for short use"],
+                  [
+                    "Permanent magnet",
+                    "Brushes or electronic drive, magnets inside",
+                    "Battery equipment"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check a find by turning the shaft: it should rotate smoothly with no grinding. Black, flaking windings or a sharp burnt smell mean rewinding is needed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_electric_motors_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f66_electric_motors_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Connecting a motor to the wrong voltage or frequency is the quickest way to destroy it. A motor run on a lower frequency than designed draws more magnetising current and overheats unless voltage is lowered in proportion. A three-phase motor that loses one phase hums, fails to start or runs very hot."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A series direct current motor with no load can speed up until the rotor bursts. Keep it permanently coupled to its load by a shaft or gears, never by a belt that can slip off."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Do not choose a motor far larger than needed; lightly loaded induction motors waste power.",
+                  "Do not start and stop more often than the winding can cool.",
+                  "Do not block cooling air or run an open motor in dust, spray or flammable vapour.",
+                  "Remember that horsepower and kilowatt ratings refer to shaft output: input is higher."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "To estimate current for planning, divide shaft power in watts by voltage and by an efficiency of perhaps 0.7 for a small motor; for single-phase alternating motors divide again by a power factor of about 0.7. These figures are rough, and the nameplate or a measurement is always better."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f66_electric_motors_build",
+    "floorId": "floor_66",
+    "subjectId": "f66_electric_motors",
+    "shelf": "Build",
+    "title": "Building and installing a motor from scratch",
+    "description": "Machines that turn electrical power into rotation.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f66_electric_motors_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f66_electric_motors_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "A tested supply from [[Dynamos]] or [[Alternators]] (this floor).",
+                  "Winding skill from [[Coils and Transformers]] (floor 65).",
+                  "Shafts, pulleys and couplings from [[Gears and Shafts]] (floor 40) and [[The Lathe]] (floor 37).",
+                  "A switch, fuse and meters from [[Circuits]] and [[Electrical Measurement]] (floor 64).",
+                  "Safe isolation habits from [[Electrical Safety]] (floor 64)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The most practical first motor is the dynamo you already built, supplied from a low voltage battery. It runs as a direct current motor with no change except for brush position. Once that works, install a salvaged induction motor on a real machine, which covers most workshop needs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work out the load first. A hand-cranked grain mill that one person can turn steadily needs somewhere near a hundred watts; allow generous margin for starting and for a full hopper."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check the supply as carefully as the motor. A small generator may run lamps happily yet collapse when a motor draws its starting current. As a cautious first guide, keep the largest directly started induction motor to a small fraction, perhaps a fifth or less, of the generator rating, and confirm by trial while watching voltage. Soft starting, an unloading valve on a pump or a clutch can reduce the surge."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_electric_motors_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f66_electric_motors_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Run the dynamo as a motor",
+                    "detail": "Connect a low voltage battery through a fuse and switch. If it hums but does not turn, switch off, check brushes, and give the pulley a gentle flick with a stick after reconnecting. Add more coils and segments in your next design to remove dead spots."
+                  },
+                  {
+                    "title": "Set direction and brushes",
+                    "detail": "Reverse either field or armature leads, not both, to change direction. Shift the brushes slightly against rotation until sparking is least."
+                  },
+                  {
+                    "title": "Add a starter",
+                    "detail": "For anything above a few hundred watts, place a stepped resistance in series with the armature. Start with all of it in circuit and remove it over several seconds as speed rises. Connect a shunt field so it receives full voltage first."
+                  },
+                  {
+                    "title": "Choose the drive ratio",
+                    "detail": "Output speed equals motor speed multiplied by the driving pulley diameter divided by the driven pulley diameter. A 75 mm pulley on a 1440 rpm motor driving a 300 mm pulley gives about 360 rpm, less a little belt slip."
+                  },
+                  {
+                    "title": "Mount firmly",
+                    "detail": "Bolt to a rigid base with slotted holes for belt tension. Align pulley faces with a straight edge. A belt should deflect about the width of a finger or two between pulleys under thumb pressure."
+                  },
+                  {
+                    "title": "Wire the circuit",
+                    "detail": "Use an isolating switch within reach of the operator, a fuse or breaker, overload protection set near nameplate current, and an earth wire bonded to the frame."
+                  },
+                  {
+                    "title": "Guard and start",
+                    "detail": "Cover belts and shaft ends. Run unloaded for a minute, listen, check rotation direction, then apply load while measuring current."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Work on mains-voltage motor wiring only when trained, with the supply switched off, locked or tagged, and proven dead with a tester you checked beforehand on a known live source. Capacitors can hold a dangerous charge after switch-off."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_electric_motors_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f66_electric_motors_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "At full load, current should be at or below the nameplate figure and speed close to the plate value. Run for an hour and note frame temperature at intervals; it should level off. A temperature still climbing means overload, poor ventilation or wrong connection."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Likely cause", "Check"],
+                "rows": [
+                  [
+                    "Hums, will not turn",
+                    "Lost phase, failed capacitor, jammed load",
+                    "Switch off, turn shaft by hand, test supply"
+                  ],
+                  [
+                    "Trips on starting",
+                    "Heavy start load or short circuit",
+                    "Unload and retry once, then test insulation"
+                  ],
+                  [
+                    "Runs backwards",
+                    "Phase order or field polarity",
+                    "Swap two phases, or one winding pair"
+                  ],
+                  ["Vibrates", "Misalignment or bent shaft", "Realign and spin the shaft"],
+                  [
+                    "Slow and hot",
+                    "Overload or low voltage",
+                    "Measure voltage at the motor under load"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare electrical input with useful work, for example water lifted per minute through a measured height. The ratio is the efficiency of the whole drive and often reveals that a slack belt or poor pump wastes more than the motor itself."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never try to stop a coasting pulley by hand or throw off a moving belt. Wait for it to stop."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide where the cable will run before mounting the motor. Keep it clear of belts, hot surfaces, standing water and places where carts or tools can crush it. Clamp it where it enters the terminal box so that a pull cannot reach the connections, and seal unused openings against dust and insects."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_electric_motors_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f66_electric_motors_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Motors let each workshop machine have its own drive, placed where the work is best done, in place of the line shafts of [[Powered Mills]]. They run the pumps of [[Water Works]], fans for furnaces, looms, saws and the compressors used in [[Refrigeration]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Small motors also power ringing generators, instruments and clinical equipment. Keeping them alive is the subject of [[Motor Maintenance]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Store a card with each installed motor showing its plate data, drive ratio, fuse size and normal running current. Anyone can then spot trouble by comparing one meter reading with the card."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If protection trips twice, do not keep resetting it or fit a larger fuse. Find the cause first, because a protective device that is defeated turns a minor fault into a fire."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f66_motor_maintenance_understand",
+    "floorId": "floor_66",
+    "subjectId": "f66_motor_maintenance",
+    "shelf": "Understand",
+    "title": "How motor maintenance works",
+    "description": "Routine inspection, testing and repair that keep rotating electrical machines safe and long-lived.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f66_motor_maintenance_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f66_motor_maintenance_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Most motor failures come from a short list: failed bearings, overheated insulation, moisture, dirt, loose connections and worn brushes. Nearly all give warnings before they stop the machine. Maintenance means looking, listening, measuring and recording often enough to catch a change early."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat is the main enemy of insulation. As a widely used rule of thumb, each rise of about ten degrees Celsius above the design temperature roughly halves insulation life; treat the figure as approximate. Dust blankets the cooling surfaces, overload raises current, and frequent starts add heat before the last has escaped."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Preventive work is done on a schedule whether or not anything seems wrong. Condition-based work responds to measured changes such as rising current or falling insulation resistance. A small settlement should do both, using the routine habits that later appear in [[Maintenance Routines]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Maintenance also protects people. A loose earth wire, cracked terminal cover or missing guard may leave the machine running perfectly while waiting to injure someone, so safety items belong on every inspection list."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_motor_maintenance_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f66_motor_maintenance_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Bearing grease: smooth, evenly coloured. Dark, gritty, hard or watery grease must be cleaned out. Do not mix unknown types.",
+                  "Light bearing oil: for sleeve bearings with wicks or oil rings; check level through the plug.",
+                  "Brushes: match size and grade. Harder grades wear slowly but may polish and spark; soft ones wear fast.",
+                  "Insulating varnish and sleeving: for retouching and rejoining leads.",
+                  "Cleaning cloth, soft brush, wooden scraper and glass paper. Avoid wire brushes and metallic emery, which leave conducting particles."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A healthy commutator has an even, smooth brown film. Bright grooves mean abrasion; black burnt bars at regular spacing suggest a faulty coil. A healthy winding is glossy and uniform in colour. Dark, brittle or blistered areas show overheating."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_motor_maintenance_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f66_motor_maintenance_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Over-greasing is as harmful as neglect: churned grease overheats the bearing and is forced into the windings. A rolling bearing housing packed about one third to one half full is typical for hand repacking. Hammering a bearing on by its outer ring dents the track; press or drive evenly on the ring that is the tight fit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Water-soaked windings must be dried before power is applied. Warm them gently, well under about 90 degrees Celsius, for many hours with ventilation, until insulation resistance rises and stays steady. Salt water also requires rinsing with clean fresh water first and may still leave lasting damage."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Open flame, fuel or strong solvent used for cleaning can ignite from a spark or hot part, and vapours can overcome a person in an enclosed space. Clean dry wherever possible, ventilate well and never wash a motor with petrol."
+              },
+              {
+                "kind": "paragraph",
+                "text": "There are limits to field repair. A rotor with cracked bars, a badly bent shaft or a burnt winding without records may be better kept as a source of parts. Rewinding is possible if you copy turns, wire size, coil span and connections exactly before stripping."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f66_motor_maintenance_build",
+    "floorId": "floor_66",
+    "subjectId": "f66_motor_maintenance",
+    "shelf": "Build",
+    "title": "Building a maintenance system from scratch",
+    "description": "Routine inspection, testing and repair that keep rotating electrical machines safe and long-lived.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f66_motor_maintenance_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f66_motor_maintenance_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Operating motors and their data cards from [[Electric Motors]] (this floor).",
+                  "Meters from [[Electrical Measurement]] (floor 64); an insulation resistance tester if one can be salvaged.",
+                  "Pullers, drifts and spanners made with the skills of [[Files and Chisels]] (floor 37) and forging.",
+                  "Straight edges and feeler gauges from [[Gauges and Jigs]] (floor 39).",
+                  "A logbook, following [[Experiment Records]] (floor 32)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Give every machine a number painted on its frame and a page in the book. Record readings when it is new or freshly repaired; without a healthy baseline, later numbers mean little."
+              },
+              {
+                "kind": "table",
+                "columns": ["Interval", "Task"],
+                "rows": [
+                  ["Each use", "Look, listen, smell; check guards and cable"],
+                  ["Weekly", "Wipe down, clear air vents, check belt tension"],
+                  ["Monthly", "Read running current, tighten fixings, inspect brushes"],
+                  ["Yearly", "Insulation test, bearing inspection, full clean, check earth"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Assemble a kit that stays with the book: insulated screwdrivers, correctly sized spanners, a puller, a wooden or soft metal drift, feeler gauges, glass paper, a soft brush, labels, string tags, a padlock if one exists, and a lamp that does not depend on the circuit being serviced. Missing tools are the usual reason people improvise with hammers and bare hands."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree who may isolate and restore power. One simple rule works well: the person doing the work hangs a named tag and keeps the key, and only that person removes it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_motor_maintenance_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f66_motor_maintenance_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Isolate and prove dead",
+                    "detail": "Switch off, disconnect, lock or tag the isolator, discharge capacitors through an insulated resistor, and test every terminal to earth and to each other."
+                  },
+                  {
+                    "title": "Mark before dismantling",
+                    "detail": "Scribe matching marks across end covers and frame, label every lead, and sketch terminal links. Lay parts in order on a clean cloth."
+                  },
+                  {
+                    "title": "Clean",
+                    "detail": "Brush and gently blow out dust while wearing a face cover and eye protection. Wipe oily deposits with a barely damp cloth and allow to dry."
+                  },
+                  {
+                    "title": "Check bearings",
+                    "detail": "Spin each by hand. Roughness, ticking, play or blue heat colour means replacement. Pull it off with a puller acting on the inner ring."
+                  },
+                  {
+                    "title": "Service brushes and commutator",
+                    "detail": "Replace brushes worn to about half length. Check that each slides freely. Dress the commutator with fine glass paper on a shaped block, true it on the lathe if grooved, and undercut insulation to about 0.5 to 1 mm."
+                  },
+                  {
+                    "title": "Test windings",
+                    "detail": "Compare resistance between pairs of terminals; they should agree closely. Measure insulation to frame. At least one megohm is a common minimum for low voltage machines, and healthy dry ones usually read much higher."
+                  },
+                  {
+                    "title": "Reassemble and run",
+                    "detail": "Fit end covers by tightening bolts gradually in a crosswise order, turning the shaft as you go. Run unloaded, then loaded, and log current, temperature and noise."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A rotor is heavy and its surfaces can nick windings. Two people should lift larger rotors, supporting them by the shaft and sliding them out level on packing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Drying and insulation testing deserve patience. Insulation readings change with temperature and humidity, so note both beside every value and compare like with like. A tester that applies a high test voltage can itself shock; keep hands off the terminals during the test and discharge the winding to earth afterwards. Disconnect electronic parts before testing, since the test voltage destroys them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_motor_maintenance_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f66_motor_maintenance_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The shaft should spin freely and coast down evenly. With guards in place, touch one end of a wooden rod to each bearing housing and hold the other near your ear: a healthy bearing gives a soft even hiss, a failing one rumbles or clicks. Compare current with the baseline in the book."
+              },
+              {
+                "kind": "table",
+                "columns": ["Change noticed", "Possible meaning", "Action"],
+                "rows": [
+                  [
+                    "Current creeping up",
+                    "Bearing drag or load fault",
+                    "Uncouple and compare no-load current"
+                  ],
+                  ["Insulation reading falling", "Damp or dirt", "Clean, dry, retest"],
+                  [
+                    "Sparking increased",
+                    "Weak spring, rough bars, bad coil",
+                    "Inspect brush gear and bar resistances"
+                  ],
+                  [
+                    "Hot terminal or discoloured lug",
+                    "Loose joint",
+                    "Isolate, remake and retighten"
+                  ],
+                  [
+                    "New vibration",
+                    "Loose base, worn bearing, imbalance",
+                    "Tighten, check alignment, balance"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the log every season. Repeated faults on one machine usually point to a cause outside the motor, such as a damp location, a misaligned coupling or an operator who overloads it."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never test by touch whether a terminal is live, and never run a motor with the terminal cover off. Refit every cover and earth lead before power returns."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Treat repeated brush dust, oil leaks and fresh scorch marks as findings to write down, even when readings remain normal. A short dated note with the name of the inspector lets the next person judge whether the condition is stable or spreading, and shows when a part should be made or salvaged before it is urgently needed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_motor_maintenance_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f66_motor_maintenance_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A maintenance system makes dependable electricity possible. The same schedule, tags and logbook apply to the generators of [[Hydroelectric Plants]], to switchgear in [[Distribution and Wiring]] and to engines in [[Vehicle Maintenance]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Apprentices trained on this routine learn how machines fail, which is the best preparation for designing better ones. Pair the work with [[Apprenticeship]] so that at least two people can service every essential machine."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a small spares shelf sealed against damp: bearings, brushes, fuses, capacitors, belts and coil wire. Note which machine each fits and restock after every repair."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f66_hydroelectric_plants_understand",
+    "floorId": "floor_66",
+    "subjectId": "f66_hydroelectric_plants",
+    "shelf": "Understand",
+    "title": "How hydroelectric plants work",
+    "description": "Small water-powered stations that turn falling water into dependable electricity.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f66_hydroelectric_plants_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f66_hydroelectric_plants_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Water falling through a height gives up energy. The power available in watts is roughly 9.8 multiplied by the flow in litres per second and by the head in metres. Real small plants deliver perhaps 40 to 60 per cent of this to users after losses in pipe, turbine, drive, generator and wiring. For example, 50 litres per second falling 10 metres holds about 4.9 kilowatts and might give about 2.5 kilowatts of electricity."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Head and flow can substitute for each other. A steep hillside stream with a small flow and a lowland river with a low weir may give the same power, but they need different turbines. High head allows small, fast machines and narrow pipe; low head needs large, slow ones."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Most small schemes are run-of-river: a modest intake diverts part of the stream through a channel and a pressure pipe, called a penstock, to the turbine, then returns the water. No large reservoir is needed, which greatly reduces the danger of dam failure and harm to the river."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_hydroelectric_plants_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f66_hydroelectric_plants_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Head", "Suitable turbine", "Notes"],
+                "rows": [
+                  [
+                    "Under about 5 m",
+                    "Waterwheel or propeller type",
+                    "Wheels are simple; need gearing up"
+                  ],
+                  [
+                    "About 3 to 50 m",
+                    "Crossflow",
+                    "Fabricated from steel strip and plate; tolerates debris"
+                  ],
+                  [
+                    "Above about 20 m",
+                    "Impulse wheel with cups (Pelton type)",
+                    "Small jet, high speed, sand wears nozzle"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "These ranges overlap and are approximate. Penstock pipe must withstand more than the static pressure, which rises by about one atmosphere for every 10 metres of head. Sound pipe has uniform walls, no deep corrosion pits, no cracks, and joints that can be restrained. Plain drain pipe or hollow logs are unfit for high pressure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good sites have a stream that still flows in the dry season, a short steep drop, firm ground for anchors and a turbine house above the highest known flood mark. Silt lines, stranded debris and the memories of older residents show where floods have reached."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_hydroelectric_plants_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f66_hydroelectric_plants_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The commonest error is sizing the plant on wet season flow. Measure through a whole year where possible and design for the flow available most of the time, leaving a good share, often a third or more of dry season flow, in the natural channel for fish, downstream users and the river itself."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Undersized pipe wastes head as friction. Choose a diameter that keeps loss under roughly 10 to 20 per cent of the total head. Another error is closing a valve quickly: the moving column of water stops abruptly and produces a pressure surge, called water hammer, that can burst pipes."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Intakes can trap and drown people, and a failed bank or dam can kill those downstream. Fit screens and fences, never enter an intake while water flows, and never build a high water-retaining wall without experienced engineering design."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A generator needs steady speed. When load drops, the turbine races. Small plants use either a mechanical governor adjusting flow, or a load controller that diverts unused power into water heaters so the generator always sees a nearly constant load."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f66_hydroelectric_plants_build",
+    "floorId": "floor_66",
+    "subjectId": "f66_hydroelectric_plants",
+    "shelf": "Build",
+    "title": "Building a hydroelectric plant from scratch",
+    "description": "Small water-powered stations that turn falling water into dependable electricity.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f66_hydroelectric_plants_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f66_hydroelectric_plants_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Levelling and distance measurement from [[Levelling]] and [[Surveying]] (floor 29).",
+                  "Intake, channel and spillway methods from [[Dams and Millraces]] (floor 40).",
+                  "Pressure and friction knowledge from [[Pressure and Flow]] and [[Pipes and Valves]] (floor 41).",
+                  "Foundations and anchors from [[Concrete and Cement]] (floor 42).",
+                  "A tested generator from [[Alternators]] and drive parts from [[Gears and Shafts]] (floor 40).",
+                  "Agreement on water rights and duties through [[Law and Governance]] (floor 31)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold a meeting with everyone who uses the stream before digging. Agree how much water stays in the channel, who may use the power and who maintains the works."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Stream work in cold or fast water is hazardous. Do not wade where water is above the knees in strong current, work in pairs with a rope on the bank, and watch for rain upstream."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw a plan and a side profile of the whole route using the methods of [[Scale Drawing]]. Mark the intake, channel, forebay, penstock, turbine house, tailrace and power line, with heights at each. Estimate stone, timber, cement, pipe and labour days before starting, and decide how the work will continue through planting and harvest seasons. A scheme abandoned half built can divert floods into fields or homes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_hydroelectric_plants_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f66_hydroelectric_plants_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Measure head",
+                    "detail": "Level in stages from the proposed intake water surface to the turbine position, adding each drop. Repeat in reverse; the two totals should agree within a few per cent."
+                  },
+                  {
+                    "title": "Measure flow",
+                    "detail": "For small streams time the filling of a known container at a spout, five times, and average. For larger ones multiply cross-section area by float speed and by about 0.8. Repeat monthly."
+                  },
+                  {
+                    "title": "Calculate and choose",
+                    "detail": "Compute available power, assume 50 per cent overall at first, and list the loads. Choose turbine type and speed to suit head."
+                  },
+                  {
+                    "title": "Build intake and channel",
+                    "detail": "Place the intake on a stable reach, often the outer side of a gentle bend, with a coarse rack, a sluice gate, a settling basin to drop sand, and a spillway that returns excess safely. Give the channel a gentle even fall, around 1 in 500 to 1 in 1000 for lined earth, adjusted so it neither silts nor scours."
+                  },
+                  {
+                    "title": "Lay the penstock",
+                    "detail": "Start from a forebay tank with a fine screen, keeping the pipe mouth well submerged to avoid sucking air. Anchor at every bend and at the bottom with concrete blocks, support straight runs, and add an air vent just below the top valve."
+                  },
+                  {
+                    "title": "Make and mount the turbine",
+                    "detail": "Fabricate runner and nozzle accurately and balance the runner. For an impulse wheel, jet speed in metres per second is near 4.3 times the square root of head in metres, and cup speed should be a little under half of that."
+                  },
+                  {
+                    "title": "Couple the generator",
+                    "detail": "Set the drive ratio to give correct frequency or charging voltage at working turbine speed. Keep electrics raised, dry and separated from spray by a wall or guard."
+                  },
+                  {
+                    "title": "Commission slowly",
+                    "detail": "Fill the pipe gradually, check every joint, open the turbine valve over at least half a minute (longer for long pipes), adjust the load controller, then connect users one circuit at a time."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Electricity and water together are deadly. Earth the frame, as developed in [[Protection and Earthing]], fit earth leakage protection on user circuits, and keep the turbine house locked against children."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_hydroelectric_plants_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f66_hydroelectric_plants_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Read pressure at the foot of the penstock with the valve shut and again while running. The static reading confirms head; the fall when running is friction loss. Compare electrical output with calculated water power to find overall efficiency."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Power fades over hours",
+                    "Blocked screen or low intake",
+                    "Rake screen, check forebay level"
+                  ],
+                  [
+                    "Surging and gulping",
+                    "Air drawn into pipe",
+                    "Raise forebay level, reduce flow"
+                  ],
+                  [
+                    "Frequency wanders",
+                    "Governor or controller fault",
+                    "Check diversion load and linkage"
+                  ],
+                  ["Rapid nozzle wear", "Sand in water", "Improve settling basin"],
+                  [
+                    "Wet ground along channel",
+                    "Leak that may collapse bank",
+                    "Close sluice and reline"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Walk the whole system daily at first and after every storm. Close the intake before a flood arrives. Log flow, pressure, voltage and hours run so that gradual losses become visible."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Before working on the turbine, close the valve slowly, drain the pipe below the valve, block the runner so it cannot turn, and disconnect and tag the generator."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a posted operating card in the turbine house giving start and stop order, normal gauge readings, the maximum load, whom to call and where the intake gate is. At least two trained people should know every step. Stopping order is the reverse of starting: shed user loads gradually, close the turbine valve slowly while the load controller still holds speed, then open the generator isolator and close the intake if the shutdown is long."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_hydroelectric_plants_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f66_hydroelectric_plants_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A reliable station runs day and night, supplying clinic lighting, refrigeration, workshop motors and radio. It is the first anchor source for the network described in [[Electrical Power]] and [[Distribution and Wiring]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Surplus night power can charge batteries, heat water, pump to a high tank for [[Water Works]] or supply electrochemical processes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The surveying, civil works and community agreements established here form the template for larger and longer-distance schemes, where [[Project Planning]] becomes essential."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

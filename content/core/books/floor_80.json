@@ -1,0 +1,1557 @@
+[
+  {
+    "id": "f80_processor_design_understand",
+    "floorId": "floor_80",
+    "subjectId": "f80_processor_design",
+    "shelf": "Understand",
+    "title": "How processors work",
+    "description": "Combine registers, arithmetic and control logic into a machine that executes instructions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f80_processor_design_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f80_processor_design_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A processor repeats a simple cycle. It fetches an instruction from memory, decodes what the instruction asks, executes it and stores the result, then moves to the next. Billions of such steps per second in a modern chip are built from the same ideas as a hand-clocked model."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The data path holds and transforms numbers. It contains registers, which are small fast stores built from the circuits in [[Memory Circuits]], an arithmetic and logic unit from [[Arithmetic Units]], and shared sets of wires called buses. A program counter holds the address of the next instruction and an instruction register holds the current one."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The control unit raises the right signals in the right order, telling one register to drive the bus and another to load from it. It can be wired from gates or driven by a small table of control words called microcode. A clock paces the changes so that signals settle before being captured, as explained in [[Sequential Circuits]]."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Word width: bits handled at once",
+                  "Address width: how many memory locations can be named",
+                  "Flags: single bits recording results such as zero or carry",
+                  "Reset: forces a known starting state"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Design involves trade-offs. A wider word handles larger numbers in one step but needs more wires and gates. More registers reduce slow memory visits but lengthen instructions. A pipeline starts the next instruction before the last has finished, which raises throughput but creates conflicts when one step needs a result that is not ready. A first machine should do one thing at a time."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_processor_design_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f80_processor_design_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A teaching processor can be built from salvaged logic integrated circuits, usually black rectangular packages with two rows of legs and a printed part number. Relays or discrete transistors also work, more slowly and with much more labour. Datasheets, if saved, give pin functions and voltage limits."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Do not mix logic families without checking voltage and signal levels. Microcontroller boards contain a whole processor, memory and input pins, and can simulate your design while you build. Programmable logic chips may exist in salvage but need their own tools."
+              },
+              {
+                "kind": "table",
+                "columns": ["Block", "Built from", "Test by"],
+                "rows": [
+                  ["Register", "Flip-flops", "Load a pattern and read it"],
+                  ["Program counter", "Counter circuit", "Step and observe"],
+                  ["Arithmetic unit", "Adders and gates", "Check a truth table"],
+                  ["Control", "Gates or stored table", "Observe signals each step"],
+                  ["Clock", "Button or oscillator", "Count clean pulses"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Whatever the parts, keep spares of each type and test them individually before building them into a larger circuit. A small socket with switches and lamps makes a handy chip tester for simple gates."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_processor_design_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f80_processor_design_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Two devices driving one bus at once fight each other, drawing high current and giving nonsense. Floating inputs left unconnected pick up noise. Switch contacts bounce, producing several pulses from one press, so a debouncing circuit is needed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Signals take time to pass through gates. If the clock is faster than the longest path, errors appear that vanish when probing. Start with a manual clock. Loose wires on large boards cause more faults than design does."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A hand-built processor cannot match a salvaged modern one in speed, size or power use. Its value is understanding and the ability to reason about faults. Chip fabrication requires the long industrial chain of [[Integrated Circuit Principles]]."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Short circuits across a supply can burn wires and fingers and start fires. Use a current limited low-voltage supply or a fuse, and disconnect before moving wires."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f80_processor_design_build",
+    "floorId": "floor_80",
+    "subjectId": "f80_processor_design",
+    "shelf": "Build",
+    "title": "Building a four bit teaching processor from scratch",
+    "description": "Combine registers, arithmetic and control logic into a machine that executes instructions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f80_processor_design_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f80_processor_design_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need working knowledge of [[Binary Numbers]], [[Logic Gates]], [[Sequential Circuits]], [[Memory Circuits]] and [[Arithmetic Units]]. Gather a regulated low-voltage supply, commonly 5 V for older logic, breadboards or circuit boards from [[Circuit Boards]], hookup wire, small lamps or light emitting diodes with series resistors, switches and a meter or logic probe from [[Test Instruments]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw everything first. Plan a 4 bit data path, a 4 bit address giving 16 memory locations, one accumulator register, a program counter, an instruction register and two flags."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Labels for every wire and chip",
+                  "A notebook of pin connections",
+                  "Small capacitors, about 0.1 microfarad, beside each chip",
+                  "Antistatic precautions"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan for many sessions spread over weeks. Choose one colour of wire for supply, another for ground, a third for the data bus and others for control. Allow generous space between blocks so that probes and fingers can reach any pin, and build so that each block can be disconnected and tested alone."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_processor_design_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f80_processor_design_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw and simulate",
+                    "detail": "Draw blocks and buses. Walk through three instructions with paper tokens, writing the value of each register after every step. Fix gaps in the design before wiring."
+                  },
+                  {
+                    "title": "Build power rails",
+                    "detail": "Wire supply and ground along the boards. Measure the voltage at the far ends with no chips fitted. It should be within about 5 percent of the chosen value and the correct polarity."
+                  },
+                  {
+                    "title": "Make the clock",
+                    "detail": "Build a debounced push button first, then optionally a slow oscillator of about one pulse per second with a switch between them. Count 50 button presses on a counter; the count must be exactly 50."
+                  },
+                  {
+                    "title": "Add registers",
+                    "detail": "Wire the accumulator with lamps on its outputs. Load all 16 patterns from switches. Confirm the value holds when load is off."
+                  },
+                  {
+                    "title": "Join the arithmetic unit",
+                    "detail": "Connect add and subtract. Test cases including zero, 7 plus 1, 15 plus 1 with carry, and a subtraction giving a negative two's complement result."
+                  },
+                  {
+                    "title": "Add counter and memory",
+                    "detail": "Fit the program counter and 16 words of program storage, using switches or a static memory chip. Step through addresses and read back each word. A simple form uses 8 bit words, 4 for operation and 4 for operand."
+                  },
+                  {
+                    "title": "Wire control",
+                    "detail": "Divide each instruction into numbered time steps. For every step list which outputs are enabled and which registers load. Implement with gates or a diode matrix, and allow only one bus driver at a time."
+                  },
+                  {
+                    "title": "Integrate and run",
+                    "detail": "Reset, load a program that adds two numbers and stores the result, and step one pulse at a time, comparing lamps with the paper trace. Raise clock speed only after repeated correct runs."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Integrated circuits and soldering tools are easily damaged or damaging: hot irons burn and flux fumes irritate. Use a stand, ventilate, and handle chips by their bodies after touching earthed metal while the circuit is unpowered."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_processor_design_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f80_processor_design_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Write test programs that use every instruction with boundary values. Run each ten times and compare all results. Measure supply current and feel for warm chips; unusual heat means a short or bus conflict."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Remedy"],
+                "rows": [
+                  ["Random counts", "Switch bounce or noise", "Debounce and add capacitors"],
+                  ["One bit always wrong", "Broken wire or pin", "Trace that bit"],
+                  ["Works when slow only", "Timing too tight", "Slow clock or shorten path"],
+                  ["Hot chip", "Reversed supply or conflict", "Disconnect at once"],
+                  ["Wrong branch", "Flag captured at wrong step", "Compare control table"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep schematic and control table updated with every change. A second builder should be able to locate a deliberately removed wire from your documents."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the arithmetic unit exhaustively, since 4 bit inputs give only 256 pairs for each operation. Divide the cases among learners, who calculate expected answers by hand first and then set the switches. Record every disagreement with both inputs, as patterns in the failures usually point to a particular bit or carry connection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Observe control signals one time step at a time. For each instruction, place lamps or a probe on every enable and load line and compare them with the control table. Confirm that no two bus enables are active together, including during reset and halt. A fault that appears only between two particular instructions often comes from a signal left active from the earlier one."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Raise clock speed in stages. At each stage run the complete test set for several minutes, then move wires gently and repeat. Note the speed at which the first error occurs and operate at no more than about half of it, which gives a margin for temperature and supply changes. This figure is only a working rule."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When a fault resists explanation, return to the single step clock, write down expected and observed register values after each pulse and find the first pulse at which they differ. The cause lies in what happened during that step. Correct one thing, rerun the earlier tests and write the fault and cure in the notebook."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_processor_design_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f80_processor_design_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A working model makes [[Instruction Sets]] concrete and gives learners a safe machine on which to practise [[Algorithms]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Its step-by-step control logic also helps repair work and the design of [[Industrial Controllers]], while its limits show why salvaged processors deserve careful preservation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finished blocks can become standard teaching modules, lent to schools and rebuilt by apprentices from the drawings. Each rebuild is a test of whether the documents are complete."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f80_instruction_sets_understand",
+    "floorId": "floor_80",
+    "subjectId": "f80_instruction_sets",
+    "shelf": "Understand",
+    "title": "How instruction sets work",
+    "description": "Define and use the agreed operations through which software commands a processor.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f80_instruction_sets_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f80_instruction_sets_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An instruction set is the contract between hardware and software. It lists every operation, the binary pattern that selects it, the registers visible to a programmer and how memory addresses are formed. Two very different circuits that obey the same contract can run the same programs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A machine instruction usually holds an operation code and one or more operands. An operand may be a constant, a register name or a memory address. Basic groups move data, perform arithmetic and logic, and change the order of execution through jumps and calls."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Conditional jumps let a program make decisions and repeat. With loading, storing, subtraction and a conditional jump, a machine with enough memory can in principle compute anything another computer can, though perhaps slowly. Assembly language gives each pattern a short readable name, and an assembler translates it."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Immediate: the value is inside the instruction",
+                  "Direct: the instruction names the address",
+                  "Indirect: a stored value names the address",
+                  "Stack: last item saved is first returned"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Instruction length may be fixed or variable. Fixed lengths make fetching and decoding simple; variable lengths can store programs compactly at the cost of more complex control. Calls to reusable routines require the machine to remember where to return, commonly in a register or on a stack in memory. Interrupts add a further rule about which state is saved."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_instruction_sets_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f80_instruction_sets_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Real processor families are recognised from part numbers, board markings and operating system reports. Programs compiled for one family generally will not run on another without translation. Save reference manuals; they are as valuable as spare chips."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Machine code appears as bytes, often written in hexadecimal, where each digit stands for 4 bits. Assembly listings show address, bytes, name and comment."
+              },
+              {
+                "kind": "table",
+                "columns": ["Code", "Name", "Meaning in teaching machine"],
+                "rows": [
+                  ["0001", "LOAD n", "Copy memory n to accumulator"],
+                  ["0010", "ADD n", "Add memory n"],
+                  ["0011", "SUB n", "Subtract memory n"],
+                  ["0100", "STORE n", "Save accumulator to n"],
+                  ["0101", "JUMP n", "Continue at n"],
+                  ["0110", "JZ n", "Jump if zero flag set"],
+                  ["1111", "HALT", "Stop"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Byte order also matters when a number occupies several bytes. Some machines store the least significant byte at the lowest address and others the most significant. A manual must say which, or data moved between machines will be misread. The same applies to the order of bits drawn in diagrams."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_instruction_sets_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f80_instruction_sets_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Programmers confuse an address with the value stored there. Programs that share one memory with data may overwrite their own instructions. A 4 bit address reaches only 16 locations, which severely restricts programs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Results too large for a word wrap around. Signed and unsigned comparisons use different flags. Unused codes should have defined behaviour, preferably stop, so that faults do not cause surprises."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Changing the contract breaks existing programs. Version the manual, add new codes only in unused space and keep old meanings. Adding many complex instructions makes control logic harder to build and test."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A short teaching set lacks facilities such as indexed access to lists, which tempts programmers to modify instructions while running. This works on some simple machines but makes programs hard to test. Record it as a limitation and consider adding an indirect load in a later revision."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f80_instruction_sets_build",
+    "floorId": "floor_80",
+    "subjectId": "f80_instruction_sets",
+    "shelf": "Build",
+    "title": "Building an instruction set and assembler from scratch",
+    "description": "Define and use the agreed operations through which software commands a processor.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f80_instruction_sets_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f80_instruction_sets_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need the teaching machine or its paper design from [[Processor Design]], hexadecimal practice from [[Binary Numbers]], tables from [[Experiment Records]] and several learners to act as machine and programmer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fix the word size, memory size and visible registers. Use the seven codes shown above for a 4 bit operation and 4 bit address, leaving the rest unused."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A wall chart of codes",
+                  "Sixteen labelled boxes as memory",
+                  "Cards for accumulator, program counter and flags"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before choosing codes, write five tasks the machine should perform, such as adding two readings, counting down or finding the larger of two values. Check that the proposed instructions can express each. A task that cannot be written shows a missing operation more clearly than discussion does."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_instruction_sets_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f80_instruction_sets_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Write exact definitions",
+                    "detail": "For each instruction state what changes, which flags change and what happens to the program counter. Define that arithmetic wraps modulo 16 and that unused codes halt."
+                  },
+                  {
+                    "title": "Act out execution",
+                    "detail": "One person is control, one arithmetic, one memory. Fetch a card, advance the counter, execute and record all state in a trace table."
+                  },
+                  {
+                    "title": "Write a first program",
+                    "detail": "Put values in addresses 14 and 15. Use LOAD 14, ADD 15, STORE 13, HALT. Encode as 00011110, 00101111, 01001101 and 11110000."
+                  },
+                  {
+                    "title": "Write a loop",
+                    "detail": "Count down from 5 by loading a counter, subtracting a stored 1, saving it, jumping out when zero and otherwise jumping back. Trace every pass and confirm that it stops."
+                  },
+                  {
+                    "title": "Multiply by repeated addition",
+                    "detail": "Keep result, count and the constant 1 in data addresses. Check that the whole program and data fit in 16 words; if not, record this limit and use paper memory with a larger address to practise."
+                  },
+                  {
+                    "title": "Hand assemble",
+                    "detail": "Make a first pass assigning addresses to labels, then a second replacing names and labels with bits. Have another person disassemble the bits back to names."
+                  },
+                  {
+                    "title": "Automate if possible",
+                    "detail": "On a salvaged computer, after learning from [[Programming Languages]], write an assembler that reports unknown names, repeated labels and addresses out of range with line numbers. Also write a simulator."
+                  },
+                  {
+                    "title": "Publish the manual",
+                    "detail": "Include encoding, timing, examples, test programs and revision number. Store printed and digital copies."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_instruction_sets_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f80_instruction_sets_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run the same test programs on paper actors, simulator and hardware. Their traces should agree after every instruction. Test each operation at 0 and 15 and a jump to the last address."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Likely cause", "Correction"],
+                "rows": [
+                  ["Program runs into data", "Missing HALT", "Add stop or jump"],
+                  ["Loop never ends", "Counter not stored", "Trace flag and memory"],
+                  [
+                    "Hardware differs from simulator",
+                    "Ambiguous definition or wiring",
+                    "Settle manual, then repair"
+                  ],
+                  ["Label points wrong", "First pass count error", "Recount instruction words"],
+                  ["Unexpected branch", "Flag changed by another operation", "State flag rules"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Give a learner the manual only and ask them to predict the output of an unfamiliar short program. Mistakes show where wording is weak."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check every code, including unused ones. Load each unassigned pattern and confirm that the machine halts as the manual promises. Test the conditional jump both when the zero flag is set and when it is clear, and test which instructions change that flag. Loading a zero value may or may not set it in your design; whichever you choose, write it down and test it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review assembler error messages with deliberately wrong programs. Include a misspelled name, a label used but never defined, a duplicate label, an address of 16 and a program too long for memory. Each should produce a clear line number and reason, with no output file that someone might mistake for a successful build."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a conformance set: small programs with their starting memory, expected final memory and expected number of steps. Store them with the manual. After any change to wiring, simulator or assembler, run the whole set. A program that once passed and now fails identifies exactly the behaviour that changed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Invite a second team to build a simulator from the manual without reading yours. Compare traces. Every disagreement is either an error or an unstated rule, and the manual should be revised so the next team cannot interpret it two ways. Record the revision number inside each tool so that mismatches can be recognised later."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, time the programs by counting clock steps for each instruction and adding them along the path actually taken. Compare the count with the manual and with a single stepped run on hardware. A difference means the timing description or the control wiring is wrong, and either must be corrected before others rely on the figures."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_instruction_sets_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f80_instruction_sets_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A clear instruction set is the first step toward [[Compilers]] and [[Operating Systems]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It teaches precise specification, useful for [[Network Services]], controllers and shared standards. It also helps a repairer recognise whether software and hardware belong together."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Learners who have translated names into bits by hand understand what automated tools do, and can still inspect a program when no working tool is available."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f80_storage_understand",
+    "floorId": "floor_80",
+    "subjectId": "f80_storage",
+    "shelf": "Understand",
+    "title": "How storage works",
+    "description": "Understand the devices that retain data and protect information against loss.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f80_storage_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f80_storage_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Computers use a hierarchy. Registers and cache are tiny and fast. Main memory holds running programs and usually forgets when power is removed. Storage retains data without power but is slower. Larger and cheaper per bit generally means slower."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Magnetic disks record tiny magnetised regions on spinning platters, read by a head flying very close above them. Magnetic tape stores a long track and suits archives, with slow access. Optical discs use marks read by a laser. Flash memory traps electric charge in cells and wears out after repeated erasing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Data are stored in blocks with addresses. Controllers add error detecting and correcting codes. A file system, covered in [[File Systems]], turns blocks into named files. No medium lasts forever, so safety comes from copies that are checked."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Capacity: how much fits",
+                  "Latency: delay before data arrive",
+                  "Throughput: amount moved each second",
+                  "Retention: how long data stay readable"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Capacity is counted in bytes of eight bits. Makers often use powers of one thousand while some software counts in powers of 1024, so the same device may seem to shrink when connected. Usable space is further reduced by file system records."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_storage_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f80_storage_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Spinning disks are heavy metal boxes with a data and power connector and may hum. Solid state drives are silent, flat boards or boxes. Memory cards and flash drives are small and easily lost. Optical discs show a shiny recording surface. Connector shapes help identify the interface, but verify voltage and standard before connecting."
+              },
+              {
+                "kind": "table",
+                "columns": ["Medium", "Strength", "Typical risk"],
+                "rows": [
+                  ["Magnetic disk", "Large and reusable", "Shock and motor wear"],
+                  ["Flash", "Rugged against knocks", "Wear and sudden failure"],
+                  ["Optical", "Easy to separate offline", "Scratches and ageing dye"],
+                  ["Tape", "Good bulk archive", "Needs matching drive"],
+                  ["Printed paper", "Readable without machines", "Low capacity and fire"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Read-only memory chips hold startup instructions that let a machine find its other storage. Losing or corrupting this firmware can disable an otherwise sound computer, so record versions and save maker-supplied recovery files lawfully."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_storage_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f80_storage_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Two copies on one device are not a backup. Mirrored disks copy mistakes immediately. Unplugging during writes can damage files. A backup never restored may be useless."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Deleted data are often recoverable until overwritten, while damaged devices may worsen each time they are powered. Stop writing to a failing drive and copy the most valuable data first. Uncertainty about media lifetime is large, so test regularly and migrate before drives and connectors disappear."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Lithium cells in portable devices can swell, burn or explode if crushed, punctured or charged wrongly. Do not use swollen packs; move them to a non-combustible outdoor holding place without squeezing them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Threats differ in kind. A backup in the next room guards against a failed drive but not a building fire. An always connected copy guards against hardware failure but not mistaken deletion or harmful software. Choose copies that fail for different reasons. Encryption protects private data if a device is taken, yet a lost key makes the data unrecoverable, so key custody needs its own plan as discussed in [[Ciphers]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f80_storage_build",
+    "floorId": "floor_80",
+    "subjectId": "f80_storage",
+    "shelf": "Build",
+    "title": "Building a dependable data store from scratch",
+    "description": "Understand the devices that retain data and protect information against loss.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f80_storage_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f80_storage_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need at least three usable storage devices, a working computer, stable low-voltage or protected power from [[Distribution and Wiring]], a dry cabinet, labels and a written catalogue. Library practice comes from [[Libraries and Archives]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide which information matters most: medical guidance, seed records, plans, maps and this knowledge library. Never erase a salvaged drive until its ownership and contents have been responsibly considered."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A second physical location",
+                  "Drive health tool if available",
+                  "Checksum program or manual comparison method"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide who may add, change and delete material, and who checks backups. Name a deputy. Work out how many days of new records the community could bear to lose and how long it could wait for restoration, since these two answers set the schedule and the number of spare machines."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_storage_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f80_storage_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Inventory devices",
+                    "detail": "Record size, interface, source, condition and unique label. Inspect for bent pins, corrosion, burns or swelling. Quarantine doubtful items."
+                  },
+                  {
+                    "title": "Test spare media",
+                    "detail": "On drives approved for erasure, write known patterns or large test files across the whole capacity, safely remove, reconnect and compare. Counterfeit or failing flash may report more space than it holds."
+                  },
+                  {
+                    "title": "Organise the collection",
+                    "detail": "Use clear folders, dates in year month day order and short names. Include a plain text index describing formats and the software needed to read them."
+                  },
+                  {
+                    "title": "Create checksums",
+                    "detail": "Calculate a digital fingerprint for each file and save the list with the data and separately. A changed fingerprint shows alteration, though it does not by itself say why."
+                  },
+                  {
+                    "title": "Make three copies",
+                    "detail": "Keep the working copy, a local backup on a different device and a third copy offline in another building. Disconnect backup media after verification."
+                  },
+                  {
+                    "title": "Set a schedule",
+                    "detail": "Back up changing records daily or weekly according to how much work could be lost. Retain several earlier versions so that a mistaken change can be reversed."
+                  },
+                  {
+                    "title": "Practise restoration",
+                    "detail": "Restore selected files and then a whole essential set to a spare device. Open them and compare fingerprints. Time the work and note missing software."
+                  },
+                  {
+                    "title": "Review and migrate",
+                    "detail": "Every few months check one copy fully, rotate through others, replace failing devices and record each action. Print the most critical emergency pages."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Opening a hard drive in ordinary air contaminates it, and broken platters or discs can cut. Do not open devices that hold needed data."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_storage_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f80_storage_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A successful system lets a person other than the creator locate and restore a requested file from written instructions. Confirm that the offline copy still works if the computer and main drive are assumed destroyed."
+              },
+              {
+                "kind": "table",
+                "columns": ["Warning", "Meaning", "Action"],
+                "rows": [
+                  [
+                    "Repeated read errors",
+                    "Failing medium or connection",
+                    "Copy priority data once, replace"
+                  ],
+                  [
+                    "Clicking disk",
+                    "Possible mechanical fault",
+                    "Power down and plan limited recovery"
+                  ],
+                  ["Checksum differs", "Alteration or corruption", "Compare other copy"],
+                  ["Full backup device", "Old versions accumulate", "Add tested capacity"],
+                  ["Unknown file format", "Future unreadability", "Export common documented format"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Store media away from heat, damp, dust and strong magnets. Allow cold media to reach room temperature inside a closed bag before use so condensation does not form on electronics."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a backup log with date, source, destination label, number of files, amount copied, errors and the name of the checker. A job that reports success while copying nothing is a known trap, so compare counts and sizes against expectation and open several files chosen at random."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simulate three losses in turn: one file deleted last week, a failed main drive and destruction of the entire building. Use only the materials that would survive each case. Note missing passwords, cables, power adapters or software, and add them to the offsite kit in a secure form."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure the health of each medium over time. Record read errors, unusual noises, slowness and any warnings from diagnostic tools. These tools cannot predict every failure, so a clean report never replaces a second copy. Retire doubtful devices from critical duty even if they still appear to work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rotate responsibility so that at least two people perform a full restoration each year following written steps alone. Revise the instructions where they hesitate. After restoration, compare checksums and make sure the restored computer cannot overwrite the good backup before the result has been verified. Keep at least one copy disconnected throughout the exercise."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect the offsite copy during each exchange. Check labels, packaging, dryness and signs of tampering, and sign the log at both ends. Carry only one backup set at a time so that an accident on the road cannot destroy every recent version together."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_storage_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f80_storage_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Protected storage supports [[Databases]], [[Version Control]] and trustworthy local services."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It is the practical base for [[Backups and Recovery]] and for an [[Offline-First Systems]] library that survives network and device failure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The same catalogue and checksum habits let libraries exchange collections between settlements and detect damage during transport."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the plan whenever the amount or kind of information grows."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f80_input_and_output_understand",
+    "floorId": "floor_80",
+    "subjectId": "f80_input_and_output",
+    "shelf": "Understand",
+    "title": "How input and output work",
+    "description": "Connect people, sensors and machines to computers through safe, testable interfaces.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f80_input_and_output_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f80_input_and_output_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Input devices translate events into numbers: keys, pointing devices, cameras, microphones and sensors. Output devices translate numbers into light, sound, print or movement. Between them sit electrical interfaces, timing rules and device software called drivers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A processor may poll, repeatedly asking whether data are ready, or receive an interrupt, a signal that causes a short handling routine. Direct memory access lets hardware move large blocks without the processor copying every word."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Serial links send bits one after another over few wires; parallel links send several together. Both ends must agree on voltage, speed, framing and error checks. Digital pins read two levels, while an analogue-to-digital converter measures a range in discrete steps."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Resolution: smallest distinguishable step",
+                  "Sample rate: measurements per second",
+                  "Isolation: no direct conductive path between sensitive and hazardous circuits",
+                  "Protocol: agreed message rules"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Output also needs feedback. A command to switch a relay does not prove that a load moved. Important systems measure the result with a separate sensor and notice disagreement. Choose in advance the safe state for loss of power, a broken wire and a stopped program, since these often differ from the state software expects."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_input_and_output_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f80_input_and_output_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Salvaged keyboards, screens, printers, adapters and sensor modules provide interfaces. Read labels for voltage and current. A connector that fits physically may carry incompatible power or signals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Microcontroller boards are useful bridges. A series resistor limits light emitting diode current. A relay module or optical isolator separates control from a load, but its construction and rating must be suitable."
+              },
+              {
+                "kind": "table",
+                "columns": ["Interface", "Signal idea", "Main check"],
+                "rows": [
+                  ["Simple switch", "Open or closed", "Pull resistor and bounce"],
+                  ["Serial", "Bits in frames", "Matching levels and speed"],
+                  ["Analogue", "Varying voltage", "Range and reference"],
+                  ["Display", "Standard video", "Supported resolution"],
+                  ["Motor output", "Power controlled by driver", "Current and flyback protection"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Screens, printers and speakers also have limits of voltage, resolution and consumables. Ink and toner may run out long before mechanisms wear, so plan which records truly need printing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_input_and_output_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f80_input_and_output_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Connecting a motor directly to a computer pin can destroy it. Inductive loads produce voltage spikes when switched, as learned in [[Induction]]. A shared ground may be required for ordinary signals, but isolated systems intentionally avoid it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Long unshielded wires collect noise. Analogue readings drift and need calibration. Drivers may exist only for some systems, so preserve installers and manuals with checksums. Untrusted devices can carry harmful software; do not plug unknown drives into essential machines."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not connect improvised computer interfaces to mains voltage or machinery that can injure. Use certified isolated equipment installed by trained people, independent emergency stops and guards."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sampling too slowly misses changes and can make a fast vibration look like a slow one. Sample at least twice as fast as the highest frequency of interest, and in practice several times faster with suitable filtering. More displayed digits do not make a measurement more accurate than the sensor and reference allow."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f80_input_and_output_build",
+    "floorId": "floor_80",
+    "subjectId": "f80_input_and_output",
+    "shelf": "Build",
+    "title": "Building a low-voltage input and output station from scratch",
+    "description": "Connect people, sensors and machines to computers through safe, testable interfaces.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f80_input_and_output_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f80_input_and_output_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a salvaged computer or microcontroller from the processor work, its manual, a current limited low-voltage supply, switches, light emitting diodes, resistors, a safe temperature sensor, leads and a meter. Knowledge from [[Circuits]] and [[Diodes]] is essential."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the first outputs to small lamps. Back up important data and use a spare machine when testing electrical connections."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Pin diagram and voltage limits",
+                  "Insulating enclosure",
+                  "Labels and strain relief",
+                  "A way to run or load small programs"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write down each signal in a table with pin, direction, voltage range, maximum current, wire colour, meaning and safe default. Have a second person check it against the documentation before power is connected. Check that the total current of all outputs is within the board limit, not only each pin."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_input_and_output_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f80_input_and_output_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Map the connector",
+                    "detail": "Identify power, ground and signal pins from documentation, then confirm voltage with the meter without bridging neighbours. Mark pin one and cover unused pins."
+                  },
+                  {
+                    "title": "Build one output",
+                    "detail": "Connect pin, suitable series resistor and light emitting diode. For a low current indicator, around 1 kilohm is a cautious starting point at common logic voltages. Blink once per second."
+                  },
+                  {
+                    "title": "Add one input",
+                    "detail": "Wire a switch with a pull resistor around 10 kilohms so the input is never floating. Display its state and press it 50 times."
+                  },
+                  {
+                    "title": "Debounce",
+                    "detail": "Require a changed state to remain stable for about 20 milliseconds before accepting it. Measure whether quick intentional presses are still detected."
+                  },
+                  {
+                    "title": "Log data",
+                    "detail": "Record time, raw sensor number and converted value. Keep raw values so a revised calibration can be applied later."
+                  },
+                  {
+                    "title": "Calibrate",
+                    "detail": "Compare temperature readings with a trusted thermometer at several mild temperatures. Protect connections from water in a sealed probe. Plot a calibration as in [[Functions and Graphs]]."
+                  },
+                  {
+                    "title": "Handle faults",
+                    "detail": "Disconnect the sensor deliberately while powered only if the design permits it; otherwise simulate. Software should report invalid or missing data and set outputs to a safe state."
+                  },
+                  {
+                    "title": "Enclose and document",
+                    "detail": "Mount boards on supports, restrain cables, label connectors and archive circuit, code, version, calibration and test results."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_input_and_output_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f80_input_and_output_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run the station for a day with periodic observations. Check heat, memory growth, missed button presses and timestamps. Restart power and confirm that outputs begin safely and logs remain understandable."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Input changes by itself",
+                    "Floating or noisy line",
+                    "Add pull resistor and shorten wire"
+                  ],
+                  ["Lamp always off", "Reversed diode or wrong pin", "Verify polarity and mapping"],
+                  ["Garbled serial text", "Speed or framing mismatch", "Set both ends alike"],
+                  ["Sensor offset", "Calibration or heating", "Compare and correct"],
+                  ["Computer resets", "Power overload or short", "Disconnect external circuit"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask another user to operate it with only the label and instructions. If they cannot tell whether it is measuring or faulty, improve feedback."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test each channel alone and then all together. Toggle outputs in a known walking pattern, one at a time, to reveal wires that are swapped or bridged. For inputs, create each state by hand and confirm that only the expected value changes in the log."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure timing. Record how long passes between a switch closing and the lamp responding, under light and heavy processor load. If logging to storage delays input handling, collect readings in a small buffer and write them in groups, and report an overflow instead of silently losing data."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Probe the limits safely with simulated values in software: below range, above range, no change for a long time and impossibly rapid jumps. The program should mark each as suspect, retain the raw value and show a clear message. A frozen reading that looks normal is especially dangerous because users trust it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After a day of operation, compare calibration points again and inspect connectors and enclosure for warmth or loosening. Cut power during logging on a test system and restart it, then check which records survived. Document the expected loss, and store important totals often enough that it is acceptable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check behaviour when the cable is unplugged at the computer end with the external supply still present, and the reverse, only after confirming in the documentation that neither condition can drive voltage into an unpowered pin. Where this is uncertain, add buffering or series protection, remove both supplies together and write that rule on the enclosure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask a second person to repeat the calibration and compare results. Differences larger than the normal scatter suggest unclear instructions, poor probe placement or an unstable reference. Resolve the cause, record the agreed method and set a date for the next check."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_input_and_output_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f80_input_and_output_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable interfaces connect software to [[Sensors]], [[Actuators]] and later [[Feedback and Control]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "They also make local data entry and printed information practical for clinics, workshops and schools without relying on a distant network."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A station that logs reliably can monitor a seed store, a water level or a cold cabinet, provided that people still make independent checks where failure would cause harm."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a spare board loaded with the same program and test it at intervals, so a failed station can be replaced quickly."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f80_hardware_repair_understand",
+    "floorId": "floor_80",
+    "subjectId": "f80_hardware_repair",
+    "shelf": "Understand",
+    "title": "How hardware repair works",
+    "description": "Diagnose faults methodically, replace parts safely and preserve scarce computing equipment.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f80_hardware_repair_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f80_hardware_repair_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Repair begins with a description of the symptom and the conditions under which it appears. Check power, connections and obvious damage before replacing complex parts. Change one thing at a time and retest, applying [[Scientific Method]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Most computers can be divided into power supply, main board, processor, memory, storage, display, cooling and input devices. Removing optional parts to create a minimum working system can locate faults. Swapping a suspect with a compatible known good part is useful, but may endanger the good part when the fault is a power short."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat, dust, corrosion, mechanical strain, electrical surges and static discharge cause many failures. Preventive cleaning and gentle handling often save more equipment than component soldering."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Observe, hypothesise, test and record",
+                  "Preserve data before invasive work",
+                  "Know when stopping prevents greater damage"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Faults may be hard, present every time, or intermittent, appearing with warmth, movement or particular software. Intermittent faults need careful notes. Software can imitate hardware failure, so testing from a separate known good startup medium helps divide the two."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_hardware_repair_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f80_hardware_repair_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Useful tools include small screwdrivers, plastic levers, labelled trays, a meter, soft brush, isopropyl alcohol where available, thermal compound, antistatic bags and a temperature controlled soldering iron."
+              },
+              {
+                "kind": "table",
+                "columns": ["Evidence", "Possible fault", "Caution"],
+                "rows": [
+                  [
+                    "No lamps or fan",
+                    "Supply, battery or switch",
+                    "Check approved external power first"
+                  ],
+                  ["Beeps or error lamps", "Startup component", "Consult maker's code"],
+                  ["Random restarts", "Heat, power or memory", "Record load and temperature"],
+                  ["White or green crust", "Corrosion", "Disconnect and assess liquid damage"],
+                  ["Swollen capacitor", "Failed part", "Do not keep operating"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compatibility markings include voltage, current, speed grade, form and firmware support. Parts that look identical may differ electrically. Label salvage at the moment of removal with the source machine and test result."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_hardware_repair_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f80_hardware_repair_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Forcing connectors, mixing screws of different length and installing incompatible memory cause new faults. Ordinary household vacuum cleaners can create static or pull small parts. Alcohol must dry fully and is flammable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Modern boards have hidden layers and tiny parts that may require microscope and rework equipment. A repair that cannot meet insulation or battery safety should be retired for parts. Never defeat passwords or locks to access someone else's device or data; obtain lawful authority and respect privacy."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Power supplies, old tube displays, microwave equipment and uninterruptible supplies can retain lethal energy. Do not open them without specialist training. Damaged lithium batteries can ignite violently; do not puncture, pry hard or solder directly to cells."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repair has a cost in time and parts. A community should decide which machines are essential, which may donate parts and which await better skills. Writing this down prevents a good machine being sacrificed to rescue a poorer one."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Honesty about limits belongs to the craft. Tell the owner when a fault is beyond the available tools, when data may already be lost and when a repair is temporary. A temporary repair should carry a visible tag stating its limit and review date, and should never be applied to insulation, protective earthing or damaged batteries."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f80_hardware_repair_build",
+    "floorId": "floor_80",
+    "subjectId": "f80_hardware_repair",
+    "shelf": "Build",
+    "title": "Building a repair bench from scratch",
+    "description": "Diagnose faults methodically, replace parts safely and preserve scarce computing equipment.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f80_hardware_repair_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f80_hardware_repair_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a stable non-metal or protected bench with an earthed antistatic mat connected through a proper resistor, good light, ventilation, fire protection from [[Fire Safety]], tools, a current limited low-voltage supply, test instruments and intake forms. Review [[Electrical Safety]] and [[Welding and Soldering]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set aside secure shelves for waiting, tested, data-bearing and unsafe equipment. Learn on already failed boards before touching essential ones."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Spare screws and compatible cables",
+                  "Camera or sketch paper",
+                  "Known good test parts",
+                  "Backup storage"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set bench rules: no food or drink, no work on powered boards except planned measurements, no metal jewellery, and never alone on anything involving batteries that show damage. Mount an easy to reach switch that cuts bench power. Post emergency instructions where visitors can read them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_hardware_repair_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f80_hardware_repair_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Receive and record",
+                    "detail": "Note owner, symptoms, history, accessories, important data and permission. Inspect swelling, smell, liquid, cracks and exposed wires before powering."
+                  },
+                  {
+                    "title": "Isolate and protect data",
+                    "detail": "Disconnect external power and removable battery. Remove storage if designed for removal and copy it read-only when appropriate. Keep private files confidential."
+                  },
+                  {
+                    "title": "Test externals",
+                    "detail": "Verify outlet through approved equipment, adapter label and output, cable and display. Use the correct voltage, polarity and current capability; never substitute by plug shape alone."
+                  },
+                  {
+                    "title": "Open methodically",
+                    "detail": "Follow the service manual if available. Draw screw positions and place each group in a labelled tray. Disconnect ribbon latches gently, never by pulling the cable."
+                  },
+                  {
+                    "title": "Clean and inspect",
+                    "detail": "Hold fans still while brushing dust. Look under good light for burnt parts, bent pins and broken solder. Remove corrosion only after power is isolated and let cleaner evaporate."
+                  },
+                  {
+                    "title": "Reduce and diagnose",
+                    "detail": "Reseat approved connectors, start minimum configuration and observe codes. Add one part at a time with all power disconnected. Check continuity only on unpowered circuits."
+                  },
+                  {
+                    "title": "Replace and solder",
+                    "detail": "Match part rating, polarity and dimensions. Tack a connection without lingering heat, inspect for bridges and measure that supply rails are not shorted before power."
+                  },
+                  {
+                    "title": "Reassemble and burn in",
+                    "detail": "Restore insulation, shields, thermal contact and screws. Run memory, storage and temperature tests while supervised, increasing load gradually for several hours."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Soldering burns, flux fumes and clipped flying leads injure. Keep the iron in its stand, wear eye protection, ventilate and wash hands after leaded solder."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_hardware_repair_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f80_hardware_repair_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The original symptom must be gone, all functions must work and no new heat, smell or intermittent fault may appear. Gently move external cables within normal use, restart several times and compare diagnostic results."
+              },
+              {
+                "kind": "table",
+                "columns": ["Failure after repair", "Check"],
+                "rows": [
+                  ["No start", "Forgotten power or ribbon connector"],
+                  ["Overheats", "Fan connector and heat sink contact"],
+                  ["Device missing", "Cable seating and driver"],
+                  ["Intermittent contact", "Cracked joint or latch"],
+                  ["Data errors", "Stop use and verify storage and memory"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record cause, evidence, parts, tests and remaining limitations. Return replaced hazardous material to controlled recycling through [[Material Recycling]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Build a fault tree for the most common complaint, such as a machine that shows nothing. First confirm the power source, then adapter, indicator lamps, fan, external display, memory and finally main board. Each branch states the test, the expected result and the next action. Improve the tree after each repair."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure and save normal values on healthy machines: adapter voltage, current at idle where a safe inline meter exists, startup signals and temperatures. These references make an abnormal figure obvious later. Never push probes into dense connectors where a slip could join adjacent pins."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test memory for at least one full pass and preferably longer for essential machines. Check storage with read tests before any write test, which can destroy data. Run processor load while watching temperature, and stop if it approaches the maker's limit or the case becomes alarming to touch."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Have another repairer inspect essential equipment before return. They confirm that screws and shields are present, no loose metal rattles inside, battery and cables are secure and the owner's data remain as agreed. Explain the findings to the owner, list anything untested and ask them to report recurrence with time and circumstances."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review open and repeated repairs each month. A machine returning with the same fault suggests that a cause such as heat, unstable supply or rough handling was missed. Visit the place of use, observe how it is operated and correct the surroundings as well as the part."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep unrepaired items labelled with the tests already made, so nobody repeats them or powers a unit known to be unsafe."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_hardware_repair_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f80_hardware_repair_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Repair stretches the working life of salvaged computing equipment and builds a documented spares collection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It protects the machines needed for [[Algorithms]], later [[Network Services]] and data recovery while teaching judgement about unsafe equipment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Over months the records show which parts fail most often, guiding collection, storage and training. Teach new repairers through [[Apprenticeship]] with supervised work on sacrificial boards before they handle important equipment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Share anonymised fault notes between workshops so that one lesson learned prevents the same loss elsewhere."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

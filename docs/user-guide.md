@@ -28,16 +28,26 @@ Copy-protected (DRM) ebooks and password-protected PDFs cannot be opened. Scanne
 be read but their words cannot be searched. Uninstalling the app or clearing its data removes
 your shelf, so keep your original files.
 
+## The rebuild path
+
+The Tower is ordered for rebuilding civilization from nothing: staying alive and fire at the
+bottom, then water, food, farming, materials, medicine, industry, electricity, computing and
+beyond. Every section has two guides on the path: **Understand**, then **Build**.
+
+- **Rebuild civilization** on the Home Base shows your progress and the next guide.
+- At the end of a guide, **Mark as done**, then **Next**. Nothing is locked: read in any order.
+- Where a guide mentions something taught higher up, it says "covered later, on floor N".
+
 ## The Tower
 
-The Tower has 100 floors, from Primitive Survival at the bottom to Grand Synthesis at the
-top. Tap any floor to enter it. Floors you have visited are marked.
+The Tower has 100 floors. Tap any floor to enter it. Floors you have visited are marked.
 
 ## A floor
 
-Each floor is drawn as a pie chart. Every slice is one subject. Tap a slice, or its name in
-the list under the chart, to open it. **Connected floors** links to floors that share ideas
-with this one. The floor's description is under **About this floor**.
+Each floor is drawn as a pie chart with one slice for each section, four to six of them,
+numbered in reading order. Tap a slice, or its name in the list under the chart, to open it.
+A tick shows a section whose guides are done. **Connected floors** links to floors that share
+ideas with this one. The floor's description is under **About this floor**.
 
 ## A subject and its books
 
@@ -47,8 +57,9 @@ A subject has shelves, and each shelf holds books. Tap a book to read it. Under 
 - **What links here:** subjects whose books name this one.
 - **Related on other floors:** subjects that use similar ideas.
 
-The books are short introductory notes written for the app. They have not had a
-subject-expert review, so check anything important, especially safety and medical points.
+The guides were written by AI for this app and have **not** been checked by experts. Treat
+quantities, structural figures, chemistry and medical points as a starting point, verify them
+before relying on them, and test on a small scale first.
 
 ## Links
 

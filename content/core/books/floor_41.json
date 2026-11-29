@@ -1,0 +1,1582 @@
+[
+  {
+    "id": "f41_pressure_and_flow_understand",
+    "floorId": "floor_41",
+    "subjectId": "f41_pressure_and_flow",
+    "shelf": "Understand",
+    "title": "How pressure and flow work",
+    "description": "How water pushes, how fast it moves, and how to estimate both with simple tools.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f41_pressure_and_flow_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f41_pressure_and_flow_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Water at rest presses equally in all directions, and the pressure depends only on the depth below the free surface, not on the width or shape of the container. Each 10 metres of height adds about 98 kilopascals, close to one atmosphere. This height is called head, and it is the most convenient way to measure pressure with a rope and a level."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Flow rate is the volume passing a point each second. It equals the cross-sectional area of the stream multiplied by the average speed, so where a full pipe narrows the water must speed up. A pipe of twice the diameter has four times the area."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Moving water trades between three forms of energy: height, pressure and speed. Friction against pipe walls and turbulence at bends permanently remove some of this energy, which appears as lost head. Losses rise roughly with the square of speed in turbulent flow, and rise very steeply as the pipe gets narrower."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In open channels the water surface is free, and gravity down the slope balances friction on the wetted bed and sides. A deep, smooth channel runs faster than a wide, shallow, weedy one on the same slope."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A useful check is that flow into a junction equals flow out of it, unless water is being stored or lost there. Applying this balance to a tank, channel or branching main often exposes a leak or a faulty reading before any harder calculation is needed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_pressure_and_flow_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f41_pressure_and_flow_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Most hydraulic work needs only clear observation. Smooth materials such as glazed clay, planed timber and clean metal lose little head. Rough rubble, rusted iron, silt deposits and weed growth lose much more."
+              },
+              {
+                "kind": "table",
+                "columns": ["Surface", "Friction", "Sign of trouble"],
+                "rows": [
+                  ["Glazed clay or new metal pipe", "Low", "Flow drops if joints leak"],
+                  ["Planed timber flume", "Low to moderate", "Slime, warped boards"],
+                  ["Lined masonry channel", "Moderate", "Cracked joints, settled sections"],
+                  ["Earth channel", "High", "Weeds, scour, silt bars"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "For measuring you need a bucket of known volume, a timer from [[Timekeeping]], a marked staff, and a water level or levelling instrument from [[Levelling]]. A clear tube or a series of short glass pieces joined with leather can act as a standpipe showing head."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_pressure_and_flow_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f41_pressure_and_flow_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Beginners often think a bigger tank gives more pressure. It gives more stored volume, but only height raises pressure. Another error is to compute flow from the surface speed alone; the average speed in a channel is lower, commonly taken as about 0.8 of the float speed, though this factor is uncertain and varies with shape and roughness."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Suction cannot lift water more than about 10 metres even with a perfect pump, and practical hand pumps manage about 6 to 7 metres at low altitude. Sudden closing of a valve on a long full pipe stops a heavy moving column and creates a violent pressure surge called water hammer. Simple formulas give estimates only, so build with margin and test the real system."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Readings taken on one day describe only that day. A spring may halve between seasons, and a stream may rise many times over within hours of heavy rain upstream."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f41_pressure_and_flow_build",
+    "floorId": "floor_41",
+    "subjectId": "f41_pressure_and_flow",
+    "shelf": "Build",
+    "title": "Building a flow and pressure measuring kit",
+    "description": "How water pushes, how fast it moves, and how to estimate both with simple tools.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f41_pressure_and_flow_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f41_pressure_and_flow_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Gather the following items, each from earlier work."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Bucket or tub of known capacity, calibrated using [[Length and Volume Standards]]",
+                  "Water clock, pendulum or timepiece from [[Timekeeping]]",
+                  "Levelling instrument and graduated staff from [[Levelling]]",
+                  "Measuring cord and rods from [[Measurement]]",
+                  "Sheet metal and soldering tools from [[Sheet Metal]] and [[Welding and Soldering]]",
+                  "Arithmetic for ratios from [[Fractions and Ratios]]",
+                  "Corks or short sticks for floats, and a notebook ruled for readings"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a stream, spring or tank outlet that you can reach safely. Plan to repeat every measurement at least three times."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never wade in water that is above the knee, fast, cold or cloudy. Work with a partner who stays on the bank with a rope."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A worked example helps before starting. A tub that fills to 40 litres in 80 seconds gives 0.5 litres per second, or 1.8 cubic metres per hour. A tank surface 15 metres above a tap gives about 147 kilopascals when nothing is flowing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_pressure_and_flow_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f41_pressure_and_flow_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Calibrate the vessel",
+                    "detail": "Pour measured litres into the bucket one at a time and scratch a mark at each 5 litres. A 20 to 50 litre tub suits springs; a smaller jar suits trickles. Check the marks by emptying and refilling."
+                  },
+                  {
+                    "title": "Time a small flow",
+                    "detail": "Direct the whole spring through a spout into the tub and time how long it takes to reach a mark. Choose a mark that needs at least 20 seconds so reaction error matters little. Divide litres by seconds and average three runs; readings should agree within about a tenth."
+                  },
+                  {
+                    "title": "Make a weir plate",
+                    "detail": "Cut a V notch with a right angle into a flat sheet metal plate, bevelling the downstream edge so the water springs clear. Set the plate level and watertight across a small channel with clay around the edges. Leaks under the plate give readings that are too low."
+                  },
+                  {
+                    "title": "Calibrate the notch",
+                    "detail": "Drive a stake upstream, at least four times the greatest water depth from the plate, with its top level with the bottom of the V. Measure water depth above the stake, then catch and time the outflow. Repeat at five depths and draw a curve of flow against depth; expect flow to climb much faster than depth."
+                  },
+                  {
+                    "title": "Gauge a larger stream by float",
+                    "detail": "Mark 10 metres along a straight, even reach. Time a half-submerged float over it five times. Measure depth at equal intervals across the channel, add the strip areas, multiply by mean speed, then multiply by about 0.8."
+                  },
+                  {
+                    "title": "Measure available head",
+                    "detail": "Level in short stages from the source water surface down to the proposed outlet, adding the drops. Close the loop by levelling back; a mismatch of more than a few centimetres per 100 metres means you should repeat the work."
+                  },
+                  {
+                    "title": "Find friction loss by trial",
+                    "detail": "Connect a trial length of your actual pipe, at least 20 metres, to a tank held at a known height. Time the outflow at three different heights. Fit standpipes near each end if you can, and note the difference in their levels at each flow."
+                  },
+                  {
+                    "title": "Record and tabulate",
+                    "detail": "Write source, date, weather, depth and flow together. Repeat in the driest and wettest seasons, because a design must meet dry season supply and survive floods."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_pressure_and_flow_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f41_pressure_and_flow_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test the notch curve against a bucket measurement at a depth you did not use for calibration. Agreement within a tenth is good for field work. Check the standpipes by stopping the flow: both should then show the same level as the supply tank."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Notch readings jump about",
+                    "Turbulent approach",
+                    "Add a stilling pool or a screen of stones"
+                  ],
+                  [
+                    "Water clings to plate",
+                    "Edge too blunt or flow too small",
+                    "Sharpen the bevel, use a bucket"
+                  ],
+                  ["Standpipe never settles", "Air in the tube", "Flush from below"],
+                  [
+                    "Delivered flow far below estimate",
+                    "Air lock or blockage",
+                    "Vent high points and flush low points"
+                  ]
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Pipes and tanks under high head store dangerous force. Test with a few metres of head first, stand to one side of plugs, and tie down end caps before filling."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For open channels, repeat the float and weir measurements side by side on the same stream. Write down the ratio between them, which becomes your local correction factor. If standpipe losses seem to fall as flow rises, suspect swapped readings or trapped air. Mark gauging stakes permanently and inspect weir edges for dents or rust before every session, since a rounded edge quietly changes the calibration."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Flood water carries logs and stones. Remove portable weir plates before storms and never take readings from an undercut bank."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_pressure_and_flow_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f41_pressure_and_flow_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "With measured head and flow you can size supply mains in [[Water Works]], choose bores and joints in [[Pipes and Valves]], and match a lifting machine to its duty in [[Pumps]]. The same ideas set the slopes in [[Sewer Design]] and improve the channels and wheels first built under [[Dams and Millraces]]. Keep your tables in the archive so later builders inherit several years of flow records."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f41_water_works_understand",
+    "floorId": "floor_41",
+    "subjectId": "f41_water_works",
+    "shelf": "Understand",
+    "title": "How a water works functions",
+    "description": "Planning a protected supply from source to tap, including settling, filtering, storage and disinfection.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f41_water_works_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f41_water_works_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A water works takes water from a source, protects it from contamination, removes suspended matter and organisms, stores enough to ride through peaks and dry spells, and delivers it under pressure. Safety comes from several barriers in a row, because any single one will sometimes fail."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The first barrier is a clean catchment, as described in [[Drinking Water Protection]]. Next, settling lets sand and silt fall out in still water. Filtration through sand removes finer particles. Disinfection kills most remaining organisms. Covered storage and pipes kept under pressure stop dirt getting back in."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A slow sand filter works mainly through a living skin that forms on the sand surface over days to weeks. It needs gentle, steady flow, commonly 0.1 to 0.2 metres of water depth passing per hour, and the sand must stay submerged. Chemical dirt, salts and many dissolved poisons pass straight through."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Demand varies through the day. Planning figures of 20 to 50 litres per person per day cover basic domestic use with public taps; piped houses use much more. Treat these as starting estimates and measure real use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Contact time matters for disinfection. Chlorine needs to remain in clear water for at least about half an hour before use, longer when cold, and a faint lasting residue is the sign that demand has been met. Without a test method for that residue, treat dosing as uncertain."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_water_works_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f41_water_works_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good filter sand is hard, sharp or rounded quartz grains mostly between about 0.15 and 0.35 millimetres, with very little clay or organic matter. Rub wet sand between your fingers: it should not stain them brown. Shake a sample in a clear jar and the water should clear quickly with only a thin film of fines on top."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gravel for the underdrain should be washed and graded in layers, coarse at the bottom and fine at the top. Tanks may be of fired brick or stone laid in lime mortar with a water-resisting render, or concrete once [[Concrete and Cement]] is available. Avoid lead for any part touching drinking water, and avoid tar or pitch linings."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Water that tastes bitter, salty or metallic, or that comes from near mine workings, tanneries or dye works, may carry dissolved poisons that settling, filtering and boiling do not remove. Choose another source."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_water_works_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f41_water_works_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Builders often start with the pipes and forget source flow in the dry season. Others let filters run dry, which kills the biological skin, or push water through too fast to catch up with demand. Cloudy water shields germs from disinfectants, so clarify first."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clear water is not proof of safe water. Without laboratory culture methods you can only judge risk through inspection, illness records and indicator tests introduced later under [[Food and Water Microbiology]]. Until then, advise households to boil or disinfect drinking water whenever the system is new, repaired, flooded or linked to sickness."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, a works is an institution as much as a structure. Without a named caretaker, spare sand and an agreed share of labour, it decays within a few seasons."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f41_water_works_build",
+    "floorId": "floor_41",
+    "subjectId": "f41_water_works",
+    "shelf": "Build",
+    "title": "Building a small gravity water works",
+    "description": "Planning a protected supply from source to tap, including settling, filtering, storage and disinfection.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f41_water_works_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f41_water_works_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a source that sits above the settlement, ideally a spring."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Flow and head records from [[Pressure and Flow]]",
+                  "Survey and level plan from [[Surveying]] and [[Scale Drawing]]",
+                  "Bricks from [[Bricks and Tiles]] and lime mortar from [[Mortar and Plaster]]",
+                  "Pipes of fired clay, bored timber or iron, joined as in [[Pipes and Valves]]",
+                  "Washed sand and gravel, shovels, sieves and washing troughs",
+                  "Disinfection methods from [[Water Disinfection]]",
+                  "A work rota agreed under [[Public Works Administration]]"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimate daily demand, then compare with the lowest dry season flow. Allow for growth and leaks, and aim for the source to give comfortably more than peak daily use."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Excavations and tank interiors can collapse or hold bad air. Shore trenches as taught in [[Digging and Shoring]], never enter a closed tank alone, ventilate it well, and keep a watcher outside who does not follow a collapsed worker in."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For example, 200 people at 40 litres each need 8 cubic metres daily. Spread evenly over 24 hours this is about 0.33 cubic metres per hour, requiring at least 3.3 square metres of filter running, so build two units of that size or larger. Half to one day of storage is 4 to 8 cubic metres."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_water_works_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f41_water_works_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Protect the source",
+                    "detail": "Fence a wide area uphill, ban latrines and animals, and dig a cut-off ditch to carry surface runoff around it. Build a covered spring box that collects water from below ground level, with a locked lid raised above flood height and a screened overflow."
+                  },
+                  {
+                    "title": "Lay the raw water main",
+                    "detail": "Run pipe to the works on a steady fall, avoiding high loops that trap air. Put a washout at each low point and a vent at each high point. Bury it at least 0.6 metres deep, deeper under cart tracks or where the ground freezes."
+                  },
+                  {
+                    "title": "Build the settling tank",
+                    "detail": "Make a long narrow tank, about three to four times as long as wide and 1.5 to 2 metres deep, holding several hours of flow. Baffle the inlet so water spreads gently across the width. Slope the floor toward a drain for silt removal."
+                  },
+                  {
+                    "title": "Build two slow sand filters",
+                    "detail": "Size the total area as hourly flow divided by 0.1 metre per hour, so 1 cubic metre per hour needs about 10 square metres. Build at least two units so one can work while the other is cleaned. Lay underdrains, then about 0.3 metres of graded gravel, then 0.8 to 1 metre of washed sand."
+                  },
+                  {
+                    "title": "Ripen the filters",
+                    "detail": "Fill slowly from below to drive out air, then run at low rate with the water about 1 metre above the sand. Discard or recirculate the output for two to three weeks, longer in cold weather. Success shows as a thin slimy film and consistently clear water."
+                  },
+                  {
+                    "title": "Build covered storage",
+                    "detail": "Provide about half to one day of demand in a roofed tank at a height giving 10 metres or more of head to most taps. Fit screened vents, an overflow that cannot siphon dirt back, a drain and separate inlet and outlet at opposite ends."
+                  },
+                  {
+                    "title": "Disinfect and flush",
+                    "detail": "Scrub all surfaces, fill with strongly disinfected water prepared according to a tested chlorine supply if you have one, leave it overnight, drain to a safe soakaway and flush. If no chlorine exists, flush repeatedly and keep households boiling water."
+                  },
+                  {
+                    "title": "Run and record",
+                    "detail": "Assign a caretaker to log flow, clarity, cleaning dates and repairs. When a filter slows noticeably, drain it just below the surface, skim 1 to 2 centimetres of sand, and restart gently. Top up when the sand bed has fallen to about 0.6 metres."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Chlorine compounds give off harmful gas, especially if mixed with acids or stored hot. Keep them dry, cool, labelled and ventilated, and have only trained people prepare solutions."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_water_works_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f41_water_works_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Hold a clear bottle of filtered water against white paper beside a bottle of boiled, settled water; it should look as clear, with no smell. Watch the storage level through a full day to confirm the tank refills overnight. Close all taps and observe whether the level still falls, which reveals leaks."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Action"],
+                "rows": [
+                  [
+                    "Cloudy output",
+                    "Filter too fast or cracked bed",
+                    "Reduce rate, level and ripen sand"
+                  ],
+                  [
+                    "Rapid clogging",
+                    "Poor settling or algae",
+                    "Improve settling and shade the tank"
+                  ],
+                  [
+                    "Smell in storage",
+                    "Stagnant water or dirt entry",
+                    "Inspect cover, drain and clean"
+                  ],
+                  [
+                    "Sickness cluster",
+                    "Contamination somewhere",
+                    "Announce boiling, inspect every barrier"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test one barrier at a time. Compare clarity at the source, after settling and after each filter, and write the results in the same book as flows. A sudden change at a spring box after rain suggests surface water is getting in, so inspect the cut-off ditch and seal. Review the log monthly with the people responsible for health and public works, and agree in advance who may order boiling or close the supply."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_water_works_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f41_water_works_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A protected supply cuts the illness discussed in [[Disease Transmission]] and frees many hours once spent carrying water. It supports bathing, laundry, fire fighting and workshops, and makes flushed drainage in [[Sewer Design]] practical. Where gravity cannot serve, [[Pumps]] raise water to the storage tank, and better control comes with [[Pipes and Valves]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f41_water_works_foundations",
+    "floorId": "floor_41",
+    "subjectId": "f41_water_works",
+    "shelf": "Foundations",
+    "title": "Water Works: Foundations",
+    "description": "An introduction to how water is collected, moved and stored for towns and farms. It explains gravity flow, aqueducts and the reasons water must be kept clean.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f41_water_works_foundations_c1",
+        "title": "Moving Water by Gravity",
+        "pages": [
+          {
+            "id": "f41_water_works_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Water flows downhill, so many old water systems used gravity alone. A channel or pipe must keep falling steadily from the source to the place of use. Even a slight, continuous slope can carry water a long distance.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Source: a spring, well, river or reservoir",
+                  "Conduit: a channel, pipe or aqueduct that carries the water",
+                  "Settling tank: a basin where particles sink out",
+                  "Distribution: pipes, fountains and taps for users"
+                ]
+              },
+              {
+                "kind": "historical-note",
+                "text": "Aqueducts in many ancient cities carried water in stone channels over valleys, with a gentle slope maintained over many kilometres."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keeping the slope correct over long distances was a major surveying task. Small errors could cause the flow to stop or to back up.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_water_works_foundations_c2",
+        "title": "Why Water Needs Treatment",
+        "pages": [
+          {
+            "id": "f41_water_works_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Water from a river or well can carry soil, plant matter and microorganisms. Settling lets heavy particles fall out, and filtering through sand or gravel removes more of what remains.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Disinfection is needed to make water safe to drink. Boiling is the simplest method for households, and treatment plants use chlorine or other agents in controlled amounts.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Water from unknown rivers, ponds or wells may carry disease-causing organisms. Boil it for at least one minute at a full rolling boil, or use a tested treatment method, before drinking."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clean water supplies are a major reason that cities grew larger and healthier. Their history shows that engineering and public health work closely together.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f41_water_works_practice",
+    "floorId": "floor_41",
+    "subjectId": "f41_water_works",
+    "shelf": "Practice",
+    "title": "Water Works: Practice",
+    "description": "Practical method for checking a small water system's flow, storage and cleanliness. It emphasises simple tests and record keeping.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f41_water_works_practice_c1",
+        "title": "Estimating Flow and Storage",
+        "pages": [
+          {
+            "id": "f41_water_works_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Flow can be estimated by timing how long a known volume takes to fill a container. Dividing the volume by the time gives a rate, such as litres per minute.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose a container",
+                    "detail": "Use a bucket with a marked volume."
+                  },
+                  {
+                    "title": "Time the fill",
+                    "detail": "Start a stopwatch as the outlet is opened and stop it when the volume is reached."
+                  },
+                  {
+                    "title": "Repeat the test",
+                    "detail": "Take at least three readings and average them."
+                  },
+                  {
+                    "title": "Compare to demand",
+                    "detail": "Check whether the rate meets the expected daily use."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Storage must cover demand during dry periods or repairs. Planners usually allow several days of supply, adjusted to local conditions.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_water_works_practice_c2",
+        "title": "Simple Quality Checks",
+        "pages": [
+          {
+            "id": "f41_water_works_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Note colour, smell and cloudiness",
+                  "Record the time since the last rainfall or flood",
+                  "Check that covers and screens on storage tanks are intact",
+                  "Keep a log of any illness reported by users"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cloudy water usually means particles are present, and those particles can shield microorganisms from disinfection. Clear water is not automatically safe, so testing matters.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not mix chlorine or other disinfectants with other chemicals, and store them out of reach of children. Follow the label dose and wear gloves and eye protection when handling them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f41_pipes_and_valves_understand",
+    "floorId": "floor_41",
+    "subjectId": "f41_pipes_and_valves",
+    "shelf": "Understand",
+    "title": "How pipes and valves work",
+    "description": "Making, joining, laying and controlling pipes so that water goes where intended without leaking.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f41_pipes_and_valves_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f41_pipes_and_valves_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A pipe holds pressure through tension in its wall. For a given pressure, the stress rises with diameter and falls with wall thickness, so wide mains need thicker walls than narrow branches. A round section carries this load evenly and gives the most flow area for its material."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Joints are the weak points. A good joint holds pressure, tolerates a little ground movement and can be remade. Common types are socket and spigot packed with fibre and a sealer, flanges bolted around a gasket, and threaded fittings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Valves control flow by placing an obstacle against a seat. A plug valve rotates a tapered core with a hole through it. A screw-down or globe valve presses a washer onto a seat and can throttle flow. A gate valve slides a plate across the pipe and loses little head when open. A check valve lets water pass one way only, and a float valve shuts a tank inlet as the level rises."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The stress in a thin pipe wall is roughly the pressure multiplied by the radius and divided by the wall thickness. At 20 metres head, about 200 kilopascals, a pipe of 50 millimetre radius with 10 millimetre walls carries about 1 megapascal in steady use. Surges, soil loads and flaws can multiply the real stress several times, so keep a generous margin."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_pipes_and_valves_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f41_pipes_and_valves_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Material", "Good for", "Watch for"],
+                "rows": [
+                  [
+                    "Fired clay",
+                    "Gravity drains and low pressure",
+                    "Cracks; a sound pipe rings when tapped"
+                  ],
+                  ["Bored timber", "Low pressure mains kept wet", "Rot where it dries and wets"],
+                  ["Cast iron", "Buried mains", "Brittle, hidden blow holes"],
+                  ["Wrought iron or steel", "Higher pressure", "Rust, weak seams"],
+                  ["Copper", "Small house branches", "Cost, soft walls dent"],
+                  ["Bronze or brass", "Valve bodies and seats", "Porous castings"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tap a casting with a small hammer: a clear ring suggests soundness, while a dull note suggests a crack. Leather, flax or hemp and tallow serve as washers and packing; rubber is far better once available under [[Rubber and Plastics Basics]]."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Lead pipes and lead-sealed joints were widely used. Lead can poison drinking water slowly, especially soft or acidic water, so do not use it for new supply work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Bored logs are made from straight trunks, drilled from both ends with long augers and joined by tapered ends or iron collars. Elm and some conifers have been favoured, but durability depends on local timber and soil."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_pipes_and_valves_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f41_pipes_and_valves_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Laying pipe on lumps or loose fill lets it sag and crack. Leaving air at high points throttles flow. Closing a valve quickly on a long main causes water hammer that can burst joints well away from the valve. Mixing different metals in wet contact speeds corrosion of one of them, as explained further in [[Corrosion and Protection]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hand-made pipe varies in strength, so every length should be proof tested above working pressure before burial. Even then, buried joints may leak after ground settlement, and records of their position are essential."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Frost is another limit. Water expands as it freezes and can split strong iron, so bury below frost depth and drain exposed runs in winter."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f41_pipes_and_valves_build",
+    "floorId": "floor_41",
+    "subjectId": "f41_pipes_and_valves",
+    "shelf": "Build",
+    "title": "Building pipes, joints and a screw-down valve",
+    "description": "Making, joining, laying and controlling pipes so that water goes where intended without leaking.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f41_pipes_and_valves_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f41_pipes_and_valves_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Decide working head first, using [[Pressure and Flow]]."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Clay pipes from [[Pottery and Kilns]], or iron pipe cast as in [[Cast Iron]] and [[Sand Casting]]",
+                  "Bronze for valve parts from [[Bronze Alloys]] and [[Casting]]",
+                  "Lathe and thread cutting from [[The Lathe]] and [[Screw Threads]]",
+                  "Soldering equipment from [[Welding and Soldering]]",
+                  "Leather washers from [[Leather Tanning]]",
+                  "Gauges from [[Gauges and Jigs]] so that fittings match across the town"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree on a few standard bores, for example 20, 40 and 80 millimetres, and keep master gauges for each."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Molten metal reacts violently with moisture. Dry moulds and tools completely, wear leather protection and a face shield, and keep onlookers well back during casting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw each fitting once to full scale with [[Scale Drawing]], with the main dimensions marked, so the founder, turner and pipe layer work to the same sizes. Make a few spare washers, spindles and joint rings at the same time."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_pipes_and_valves_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f41_pipes_and_valves_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Test every pipe",
+                    "detail": "Plug one end, fill with water, expel air and raise pressure to at least one and a half times working head using a tall standpipe or hand pump. Hold for 30 minutes. Reject lengths that weep, crack or sound dull."
+                  },
+                  {
+                    "title": "Prepare the trench",
+                    "detail": "Dig to depth with a straight, graded floor and remove sharp stones. Bed the pipe on 100 millimetres of sand or sieved soil, scooping hollows for sockets so the barrel rests along its whole length."
+                  },
+                  {
+                    "title": "Make socket joints",
+                    "detail": "Centre the spigot in the socket with a small gap. Ram a ring of clean fibre to about half the depth, then fill the rest with stiff clay, lime or cement mortar suited to the pipe. Let mortar cure damp for several days before pressure."
+                  },
+                  {
+                    "title": "Cast the valve body",
+                    "detail": "Mould a straight body with an internal wall holding a horizontal seat, so water flows up through the opening. Allow extra metal for machining. Inspect for holes and reject spongy castings."
+                  },
+                  {
+                    "title": "Machine seat and spindle",
+                    "detail": "Face the seat flat on the lathe. Turn a spindle with a coarse thread so it opens fully in several turns. Cut the matching thread in the bonnet and check smooth movement along the full travel."
+                  },
+                  {
+                    "title": "Fit washer and gland",
+                    "detail": "Fix a firm leather washer to a disc on the spindle end. Around the spindle, pack greased fibre held by a gland nut, tightened only enough to stop drips; too tight makes the handle bind."
+                  },
+                  {
+                    "title": "Test the assembled valve",
+                    "detail": "Close it by hand without tools and apply test pressure on the inlet. No water should appear at the outlet or spindle over 10 minutes. Lap seat and disc with fine abrasive if it passes water."
+                  },
+                  {
+                    "title": "Fill the line slowly",
+                    "detail": "Open the supply a fraction, vent each high point until water runs without spitting, and flush from washouts. Inspect joints while the trench is still open, then backfill in thin tamped layers and mark the route on a plan."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Proof testing is safest with water because it stores little energy compared with compressed air. Never pressure test these pipes with air or steam."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_pipes_and_valves_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f41_pipes_and_valves_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "With outlets closed, the line should hold pressure; a falling standpipe level shows leakage. Walk the route for damp patches or unusually lush growth. Operate every valve a few times each season so it does not seize."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Cause", "Fix"],
+                "rows": [
+                  ["Spindle drips", "Dry or loose packing", "Repack or nip up the gland"],
+                  ["Valve will not seal", "Grit or worn washer", "Flush, replace washer"],
+                  ["Banging pipe", "Water hammer or air", "Close slowly, add air chamber, vent"],
+                  ["Low flow at end", "Blockage or air pocket", "Flush and vent in sections"]
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Isolate and drain a section before opening any fitting. A cap under pressure can fly off with great force."
+              },
+              {
+                "kind": "paragraph",
+                "text": "To locate a hidden leak, close valves section by section and watch which closure stops the standpipe falling. On a quiet night, hold a wooden rod between the buried pipe or valve and your ear; a steady hiss suggests escaping water. This method takes practice and is not conclusive. Keep a valve register that lists location, size, direction of closing, number of turns, washer size and the date last operated. Make all valves close in the same direction so that anyone can use them correctly in an emergency."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_pipes_and_valves_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f41_pipes_and_valves_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable pipework completes the network in [[Water Works]] and provides barrels and valves for [[Pumps]]. The habit of testing and standard sizing is essential for [[Boilers]] and [[Boiler Safety]], where pressure is far more dangerous. Drainage pipes and traps feed directly into [[Sewer Design]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good records of bores, joints and test heads also let a later builder judge which designs lasted. Collect broken parts, examine where and why they failed, and change the pattern or the laying practice accordingly. Share the master gauges with neighbouring settlements so that spare pipes and valves can be traded."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f41_pumps_understand",
+    "floorId": "floor_41",
+    "subjectId": "f41_pumps",
+    "shelf": "Understand",
+    "title": "How pumps work",
+    "description": "Building and maintaining lifting machines that move water uphill using hand, animal, wheel or wind power.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f41_pumps_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f41_pumps_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A pump adds energy to water. In a suction pump, raising a piston lowers pressure below it, and the atmosphere pushes water up the pipe. Because the atmosphere does the pushing, practical suction lift is limited to about 6 to 7 metres near sea level and less at altitude. A force pump or a deep well pump places the working cylinder low down and pushes water up, so it can raise water much higher if rods and pipes are strong enough."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Piston pumps move a fixed volume each stroke: area of the bore times stroke length, less leakage. Chain pumps drag discs up a tube. Centrifugal pumps fling water outward with a spinning impeller; they need speed and must be filled with water before starting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Power needed equals the weight of water lifted each second times the height, including friction head. Lifting 1 litre per second through 10 metres needs about 100 watts of useful power. With losses the input may be twice that. A healthy adult can sustain roughly 50 to 75 watts for long periods, so plan shifts accordingly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A larger bore lifts more per stroke but needs proportionally more force. The load on the piston is the weight of a water column as wide as the bore and as high as the total lift. For a 90 millimetre bore and 10 metres lift this is about 64 kilograms of force, before friction and rod weight."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_pumps_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f41_pumps_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Barrels need a smooth, round, constant bore. Bored hardwood, glazed ceramic, rolled copper or machined iron or bronze all work. Slide a close-fitting gauge disc along the bore and feel for tight and loose spots."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pistons are sealed with a leather cup that spreads against the wall on the lifting stroke. Choose supple, even, vegetable-tanned leather without thin patches. Flap valves of leather weighted with metal or hardwood are easy to make; ball valves of dense, smooth material cope better with some grit. Rods should be straight-grained timber or iron, and bearings greased or lined with bronze."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a small stock of cups, flaps, pins and rod couplings in a dry place, labelled by pump. Parts made to a shared gauge can be exchanged between wells in an emergency."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_pumps_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f41_pumps_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Putting a suction pump too far above the water is the most frequent error; it works in the wet season and fails in the dry one. Air leaks on the suction side ruin performance even when no water drips out. Dried leather cups need soaking and priming."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sand destroys seals quickly, so set the intake above the bottom with a strainer. Forcing a pump against a closed valve can break rods or burst the delivery pipe. A pump cannot give more water than the source supplies, and drawing a well down too hard may pull in dirty or salty water."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hand-made pumps also need parts that a local worker can reach and replace. An efficient design that cannot be dismantled without lifting the whole column will soon be abandoned."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f41_pumps_build",
+    "floorId": "floor_41",
+    "subjectId": "f41_pumps",
+    "shelf": "Build",
+    "title": "Building a lift-and-force piston pump",
+    "description": "Building and maintaining lifting machines that move water uphill using hand, animal, wheel or wind power.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f41_pumps_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f41_pumps_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Measure lift and required flow with [[Pressure and Flow]]."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Barrel of 75 to 100 millimetres bore, made on [[The Lathe]] or cast as in [[Sand Casting]]",
+                  "Pipe and fittings from [[Pipes and Valves]]",
+                  "Leather from [[Leather Tanning]]",
+                  "Lever, crank and linkage ideas from [[Levers and Pulleys]]",
+                  "Iron rods and pins from [[Blacksmith Tools]] and [[Forging]]",
+                  "Well or sump built as in [[Wells]]",
+                  "Wheel or windmill drive from [[Waterwheels]] or [[Windmills]], if more than hand power is wanted"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A 90 millimetre bore with 200 millimetre stroke sweeps about 1.3 litres. At 30 strokes per minute and some leakage, expect about 30 litres per minute, which suits only a modest lift by one person; narrow the bore for deeper wells."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never enter a well or pit without testing and ventilating, a harness and a surface team. Gas gives no reliable warning, and engines or fires must never run inside or beside the shaft."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work out the load before choosing the lever. At 64 kilograms piston load and a five to one lever, the handle needs about 13 to 17 kilograms of force including friction, which one adult can work in short shifts. Reduce the bore if the force is higher than this. Prepare two spare leather cups and flaps, and a lifting clamp for the rod."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_pumps_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f41_pumps_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare the barrel",
+                    "detail": "Bore and smooth it until the gauge disc slides evenly end to end. Add about 100 millimetres beyond the stroke at each end. Round the entry edge so the cup is not cut."
+                  },
+                  {
+                    "title": "Make the foot valve",
+                    "detail": "Fit a seat at the barrel base with a leather flap, backed by a weighted plate, that opens upward. Check that it holds a column of water for 10 minutes with little loss."
+                  },
+                  {
+                    "title": "Make the piston",
+                    "detail": "Turn a disc with openings through it and a second flap on top. Clamp a leather cup, soaked and formed over a wooden mould, so its lip faces upward and fits snugly. It should move with firm hand pressure."
+                  },
+                  {
+                    "title": "Arrange the force outlet",
+                    "detail": "Close the top of the barrel with a packed gland around the rod and take the outlet from just below it. Add a delivery check valve if the rising pipe is long. An upright closed chamber on the delivery side traps air and smooths the flow."
+                  },
+                  {
+                    "title": "Mount the drive",
+                    "detail": "Use a lever with the long arm about five times the short arm, or a crank. Guide the rod straight with a sliding block. Fit stops so the piston cannot strike either valve, and guard all pinch points."
+                  },
+                  {
+                    "title": "Install",
+                    "detail": "Set a strainer 0.3 metres or more above the well floor. Keep the barrel within 5 metres of the lowest water level, or submerge it. Seal the wellhead with a raised slab sloping away to a drain."
+                  },
+                  {
+                    "title": "Prime and run",
+                    "detail": "Pour clean water on the piston to swell the leather. Pump slowly until flow is steady, then count strokes needed to fill a 20 litre vessel and compare with the swept volume."
+                  },
+                  {
+                    "title": "Maintain",
+                    "detail": "Each month check bolts, grease pivots and note strokes per vessel. Replace cups when that count rises by about a quarter. Disinfect all parts before lowering them into drinking water."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Long pump rods are heavy and can drop suddenly. Clamp the rod securely at the wellhead before undoing any joint and keep fingers clear of couplings."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_pumps_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f41_pumps_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Delivery of 70 to 90 percent of swept volume is good for a hand-made pump. After resting an hour, water should appear within a few strokes."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Remedy"],
+                "rows": [
+                  ["Handle moves freely, no water", "Dry cup or low water", "Prime, measure depth"],
+                  ["Water drains back", "Foot valve leaking", "Clean or replace flap"],
+                  ["Spurting with air", "Suction leak", "Reseal joints"],
+                  ["Very hard stroke", "Blocked outlet or tight cup", "Stop and clear it"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test delivery at the start of each season and compare it with the first record. Listen at the barrel: a sharp knock suggests a loose joint or the piston striking a valve, while hissing suggests air entry. To separate valve faults, stop with the handle raised and watch. A steadily sinking water column in the delivery pipe points to the delivery or piston valve, while loss of prime points to the foot valve. Check wooden rods for rot and iron pins for wear whenever the piston is withdrawn."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_pumps_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f41_pumps_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Pumps fill the storage tanks of [[Water Works]], drain mines and foundations, and move flows that gravity cannot in [[Sewer Design]]. Piston, cylinder and valve skills lead directly to [[Steam Engines]] and later [[Fuel Systems]]. A pump with a good log also teaches the routine care formalised in [[Maintenance Routines]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A settlement with several pumps should standardise bore and cup size, train at least two people for each installation, and keep one complete spare piston ready. Hand operation should remain possible even after a wheel or windmill drive is fitted, so that water is still available during calm weather, drought or repairs. Record hours worked and water delivered to guide the choice of the next drive."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f41_sewer_design_understand",
+    "floorId": "floor_41",
+    "subjectId": "f41_sewer_design",
+    "shelf": "Understand",
+    "title": "How sewers work",
+    "description": "Carrying wastewater and storm water away safely and treating it before it returns to the land or river.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f41_sewer_design_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f41_sewer_design_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A sewer is an underground channel that uses gravity to carry wastewater away before it can contaminate water, food or hands. It must keep solids moving. This requires a self-cleansing speed, commonly taken as about 0.6 to 0.75 metres per second at least once each day."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Speed depends on slope, pipe size, smoothness and depth of flow. An oversized pipe carrying a trickle lets solids settle. A rough rule for small drains is a fall of about 1 in 40 for a 100 millimetre pipe and 1 in 60 for a 150 millimetre pipe. These are guide values and should be checked by flushing trials."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Separate systems carry foul water and rain in different channels. Combined systems are cheaper to dig but overflow with sewage in storms. Water traps, bends that stay full, block foul air from entering houses, and vent pipes stop the traps being sucked empty."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sewers only move the problem. Treatment must follow: screening, settling, then biological breakdown in ponds, wetlands or filter beds, with land application managed carefully."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Design flow is mostly the water supplied to buildings, arriving in morning and evening peaks that may be several times the daily average, plus any ground water leaking in. Size channels for the peak, but check that the ordinary daily flow still reaches self-cleansing speed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_sewer_design_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f41_sewer_design_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Use hard-fired, preferably salt-glazed or well vitrified clay pipes that ring when struck and absorb little water. Larger channels can be egg-shaped brickwork, narrow at the bottom, which keeps low flows deep and fast. Joints need to be watertight both ways: leaking out pollutes wells, and leaking in overloads treatment. Puddled clay around joints, cement mortar and smooth rendered channels in access chambers are all suitable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Where water supply is too small for flushing, well-built latrines from [[Latrines and Waste]] remain the better choice."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Sewers collect gases that can suffocate, poison or explode, sometimes with no smell. Entry needs forced ventilation, no flames, a harness, at least two people above, and training. Do not attempt rescue by climbing in unprotected."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ground matters as much as pipe. Sandy soil lets leaks travel far, cracked rock carries contamination quickly to springs, and swelling clay moves enough to break rigid joints. Record soil type along the trench."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_sewer_design_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f41_sewer_design_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Frequent errors are flat spots, sharp bends without access, drains laid uphill of wells, joining roof water to foul drains, and building without an agreed outfall. Dumping into the nearest river shifts disease downstream. Grease, rags, sand and workshop chemicals block pipes or poison treatment. Pond treatment reduces germs but does not make water safe to drink, and crops eaten raw should not receive it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Workshops using acids, metals or tars must keep that waste out of the sewer and handle it separately. Households also need to be told plainly what must never go down a drain."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f41_sewer_design_build",
+    "floorId": "floor_41",
+    "subjectId": "f41_sewer_design",
+    "shelf": "Build",
+    "title": "Building a small sewer with pond treatment",
+    "description": "Carrying wastewater and storm water away safely and treating it before it returns to the land or river.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f41_sewer_design_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f41_sewer_design_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A sewer needs reliable water to flush it, so complete [[Water Works]] first."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Contour survey from [[Surveying]] and [[Levelling]]",
+                  "Glazed pipes and bricks from [[Glazes]] and [[Bricks and Tiles]]",
+                  "Joint methods from [[Pipes and Valves]]",
+                  "Trench support from [[Digging and Shoring]]",
+                  "Hygiene rules from [[Sanitation]]",
+                  "Agreed duties and funding through [[Public Works Administration]]",
+                  "An outfall and treatment site downhill, downwind and well away from wells, at least 30 metres and preferably far more, above flood level"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Walk the route in wet weather and note springs, soft ground and runoff paths."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A trench deeper than about 1.2 metres can bury and kill a worker in seconds. Shore it, keep spoil and carts well back from the edge, provide ladders and never work alone."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count the households to be connected and estimate daily water use from the supply records. A fall of 1 in 60 means 1 metre of drop in 60 metres of run, so a 180 metre drain needs 3 metres of fall in total. If the land cannot provide that, shorten the route, choose another outfall or keep dry latrines."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_sewer_design_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f41_sewer_design_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Plan the layout",
+                    "detail": "Draw straight runs between access chambers, placing one at each change of direction, slope or size and at intervals of about 40 metres or less. Follow natural fall and keep outside private foundations where possible."
+                  },
+                  {
+                    "title": "Calculate levels",
+                    "detail": "Starting from the outfall, assign an invert level, the inside bottom, to every chamber. Check that the first house connection has enough fall and at least 0.6 metres of cover, more under roads."
+                  },
+                  {
+                    "title": "Set sight rails",
+                    "detail": "At each end of a run fix horizontal boards at equal heights above the planned invert. A boning rod of that length, sighted between them, shows whether each pipe lies true."
+                  },
+                  {
+                    "title": "Lay from the downstream end",
+                    "detail": "Work uphill with sockets facing upstream. Bed each pipe firmly, joint it, and wipe the inside clear of mortar. Pull a tight-fitting wad through as you go."
+                  },
+                  {
+                    "title": "Build access chambers",
+                    "detail": "Lay a smooth half-round channel with sloped benching on both sides, brick walls rendered inside, and a heavy close-fitting cover. Size them so work can mostly be done from above with rods."
+                  },
+                  {
+                    "title": "Test before backfill",
+                    "detail": "Plug the lower end and fill to a head of about 1 to 1.5 metres at the upper end. After soaking, the level should barely fall in 30 minutes. Remake any weeping joint, then backfill in tamped layers."
+                  },
+                  {
+                    "title": "Fit traps and vents",
+                    "detail": "Give every inlet a water seal of about 50 millimetres or more. Run a vent from the head of each drain above roof height, away from windows, with a coarse mesh cap."
+                  },
+                  {
+                    "title": "Build treatment",
+                    "detail": "Screen out rags and settle grit in a small chamber that can be cleaned from outside. Lead flow to a series of at least three sealed, fenced ponds. As an uncertain starting point in warm climates, allow roughly 20 to 30 days total retention; colder places need considerably more. Seek soil and climate evidence before fixing the size."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Screenings and sludge carry disease. Use dedicated tools, gloves and boots, wash afterwards, and bury or compost them for a long period away from food crops."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Begin treatment ponds before connecting houses, so that no raw sewage is ever released while construction continues."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_sewer_design_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f41_sewer_design_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Pour a bucket with coloured, harmless dye or chopped straw at the top and time its arrival at each chamber. It should arrive steadily with nothing left behind. Inspect chambers weekly at first, and test nearby wells' risk by watching illness records and dye appearance."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Action"],
+                "rows": [
+                  ["Solids left in channel", "Flat or low flow", "Flush, relay the length"],
+                  ["Foul smell indoors", "Empty trap or poor vent", "Refill, add vent"],
+                  ["Backing up", "Blockage", "Rod from the downstream chamber"],
+                  ["Black, stinking first pond", "Overload", "Enlarge or add a pond"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a plan showing every chamber, invert level and connection. After heavy rain, compare flow at the outfall with dry weather flow; a large rise means roof water or ground water is entering. Check pond banks for burrows and seepage, remove floating scum and weeds from edges, and keep children and animals out. Desludge the first pond when solids occupy roughly a third of its depth, handling the material as hazardous."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f41_sewer_design_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f41_sewer_design_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Drainage protects the health gains described in [[Germ Theory]] and [[Epidemics]], and allows denser building. The trench, level and chamber methods carry into [[Roads and Bridges]] drainage and [[Building Services]]. Treatment ponds introduce ideas developed in [[Nutrient Cycles]] and [[Pollution Control]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A working scheme also needs lasting rules. Decide who may connect, who pays or works for upkeep, how blockages are reported and how workshop waste is handled. Train a small crew to rod drains from the surface, check ventilation and recognise early signs of pond overload. Review the system whenever population or water use rises noticeably, before overflow forces the decision."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]
