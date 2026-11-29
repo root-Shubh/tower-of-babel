@@ -38,6 +38,9 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 - A redesigned Home Base: an illustrated study with a view of the Tower, progress totals, and
   an adventure log of your path, searches and latest notes, each one tap from reopening.
   Search keeps its results when you return to it (SVTOB-85).
+- Your own bookshelf in the Home Base: add EPUB, PDF, text, Markdown and HTML files. They are
+  stored on the device, read in the app with your place remembered, found by search, and can
+  carry notes (SVTOB-91).
 
 ### Fixed
 

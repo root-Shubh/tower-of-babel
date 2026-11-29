@@ -1,4 +1,5 @@
 import type { ContentPack } from "../content/schema";
+import type { OwnMeta } from "../shelf/types";
 import type { Location } from "./navigation";
 
 export interface Place {
@@ -13,8 +14,22 @@ export interface Place {
  * Turns "floor:<id>", "subject:<id>" or "book:<id>" into a screen to open. Returns null for
  * anything the library no longer holds, so an old log entry or link never opens a blank page.
  */
-export function resolvePlace(pack: ContentPack, place: string): Place | null {
+export function resolvePlace(
+  pack: ContentPack,
+  place: string,
+  own: readonly OwnMeta[] = [],
+): Place | null {
   const [kind, id] = place.split(":", 2);
+  if (kind === "own") {
+    const book = own.find((b) => b.id === id);
+    return book
+      ? {
+          location: { screen: "own", bookId: book.id },
+          label: book.title,
+          detail: "Your bookshelf",
+        }
+      : null;
+  }
   const floorDetail = (floorId: string) => {
     const floor = pack.floors.find((f) => f.id === floorId);
     return floor ? `Floor ${floor.number}` : null;

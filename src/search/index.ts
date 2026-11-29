@@ -9,7 +9,14 @@ import type { ContentPack } from "../content/schema";
  * a snippet for each hit. It is built once from the content pack and kept in memory.
  */
 
-export type HitKind = "floor" | "subject" | "book";
+export type HitKind = "floor" | "subject" | "book" | "own";
+
+/** One of the explorer's own books, offered to search alongside the library. */
+export interface OwnText {
+  id: string;
+  title: string;
+  text: string;
+}
 
 export interface Doc {
   kind: HitKind;
@@ -57,8 +64,8 @@ export function tokenize(text: string): string[] {
     .filter((t) => t.length > 1);
 }
 
-export function buildIndex(pack: ContentPack): Index {
-  const docs: Doc[] = [];
+export function buildIndex(pack: ContentPack, own: readonly OwnText[] = []): Index {
+  const docs: Doc[] = own.map((b) => makeDoc("own", b.id, b.title, "", b.text));
 
   for (const floor of pack.floors) {
     const text = [floor.era, floor.context, floor.description].join(" ");
@@ -204,7 +211,7 @@ export function search(index: Index, query: string, limit = 50): SearchResult {
       return { doc, score, snippet: snippetFor(doc.text, tokens) };
     });
 
-  const facets: Record<HitKind, number> = { floor: 0, subject: 0, book: 0 };
+  const facets: Record<HitKind, number> = { floor: 0, subject: 0, book: 0, own: 0 };
   for (const hit of ranked) facets[hit.doc.kind] += 1;
   return { hits: ranked.slice(0, limit), facets };
 }
