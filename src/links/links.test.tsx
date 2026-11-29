@@ -10,21 +10,31 @@ const pack = loadCorePack();
 const graph = buildLinkGraph(pack);
 
 describe("linkText", () => {
-  it("links a subject name once, as a whole word", () => {
-    const parts = graph.linkText("Chemistry came first; later chemistry spread.", new Set());
-    const links = parts.filter((p) => p.target);
-    expect(links).toHaveLength(1);
-    expect(parts.map((p) => p.text).join("")).toBe("Chemistry came first; later chemistry spread.");
+  it("links an authored [[name]] once and removes the brackets", () => {
+    const parts = graph.linkText("See [[Chemistry]], then [[chemistry]] again.", new Set());
+    expect(parts.filter((p) => p.target)).toHaveLength(1);
+    expect(parts.map((p) => p.text).join("")).toBe("See Chemistry, then chemistry again.");
   });
 
-  it("does not link inside a longer word", () => {
-    expect(graph.linkText("Chemistryish", new Set()).some((p) => p.target)).toBe(false);
+  it("links a name of several words found in plain prose", () => {
+    const parts = graph.linkText("Study seed cultivation first.", new Set());
+    expect(parts.find((p) => p.target)?.text).toBe("seed cultivation");
+  });
+
+  it("does not link a one-word name used as an ordinary word", () => {
+    expect(graph.linkText("The signals showed water.", new Set()).some((p) => p.target)).toBe(
+      false,
+    );
+  });
+
+  it("shows an unknown [[name]] as plain text", () => {
+    expect(graph.linkText("[[No Such Thing]]", new Set())).toEqual([{ text: "No Such Thing" }]);
   });
 
   it("does not link a place already used", () => {
-    const first = graph.linkText("Chemistry", new Set());
+    const first = graph.linkText("[[Chemistry]]", new Set());
     const used = new Set([first.find((p) => p.target)!.target!]);
-    expect(graph.linkText("Chemistry", used).some((p) => p.target)).toBe(false);
+    expect(graph.linkText("[[Chemistry]]", used).some((p) => p.target)).toBe(false);
   });
 });
 
