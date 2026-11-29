@@ -12,6 +12,9 @@ import { floorsInOrder, loadCorePack, subjectsOnFloor } from "../content/library
 import { HomeBase } from "../homebase/HomeBase";
 import { addNote, deleteNote, editNote, loadNotes, type Note, saveNotes } from "../notes/notes";
 import { NotesPanel } from "../notes/NotesPanel";
+import { appendEntry, loadLog, type LogEntry, saveLog } from "../log/adventureLog";
+import { buildIndex, type Hit } from "../search";
+import { SearchView } from "../search/SearchView";
 import { loadVisitedFloors, saveVisitedFloors } from "../progress/visitedFloors";
 import { FloorView } from "../tower/FloorView";
 import { BookView } from "../tower/BookView";
@@ -32,6 +35,15 @@ export function App() {
   const [state, dispatch] = useReducer(navigationReducer, undefined, initialNavigation);
   const [visited, setVisited] = useState(loadVisitedFloors);
   const [notes, setNotes] = useState<Note[]>(loadNotes);
+  const [, setLog] = useState<LogEntry[]>(loadLog);
+  const index = useMemo(() => buildIndex(pack), [pack]);
+  const record = useCallback((entry: LogEntry) => {
+    setLog((prev) => {
+      const next = appendEntry(prev, entry);
+      saveLog(next);
+      return next;
+    });
+  }, []);
   const updateNotes = useCallback((next: Note[]) => {
     setNotes(next);
     saveNotes(next);
@@ -48,6 +60,12 @@ export function App() {
   const enterFloor = useCallback(
     (floorId: string) => {
       navigate({ type: "push", location: { screen: "floor", floorId } });
+      record({
+        type: "visit",
+        place: "floor:" + floorId,
+        label: floorTitle(floors, floorId),
+        at: new Date().toISOString(),
+      });
       setVisited((prev) => {
         if (prev.has(floorId)) return prev;
         const next = new Set(prev).add(floorId);
@@ -55,7 +73,7 @@ export function App() {
         return next;
       });
     },
-    [navigate],
+    [navigate, record, floors],
   );
 
   const openBook = useCallback(
@@ -71,8 +89,43 @@ export function App() {
           bookId,
         },
       });
+      const book = pack.books.find((b) => b.id === bookId);
+      record({
+        type: "visit",
+        place: "book:" + bookId,
+        label: book?.title ?? bookId,
+        at: new Date().toISOString(),
+      });
     },
-    [navigate, state],
+    [navigate, state, record, pack],
+  );
+
+  const openHit = useCallback(
+    (hit: Hit) => {
+      const doc = hit.doc;
+      const at = new Date().toISOString();
+      if (doc.kind === "floor") {
+        enterFloor(doc.id);
+      } else if (doc.kind === "subject") {
+        navigate({
+          type: "push",
+          location: { screen: "subject", floorId: doc.floorId, subjectId: doc.id },
+        });
+        record({ type: "visit", place: "subject:" + doc.id, label: doc.title, at });
+      } else {
+        navigate({
+          type: "push",
+          location: {
+            screen: "book",
+            floorId: doc.floorId,
+            subjectId: doc.subjectId ?? "",
+            bookId: doc.id,
+          },
+        });
+        record({ type: "visit", place: "book:" + doc.id, label: doc.title, at });
+      }
+    },
+    [enterFloor, navigate, record],
   );
 
   const openSubject = useCallback(
@@ -83,8 +136,15 @@ export function App() {
         type: "push",
         location: { screen: "subject", floorId: current.floorId, subjectId },
       });
+      const subject = pack.subjects.find((s) => s.id === subjectId);
+      record({
+        type: "visit",
+        place: "subject:" + subjectId,
+        label: subject?.title ?? subjectId,
+        at: new Date().toISOString(),
+      });
     },
-    [navigate, state],
+    [navigate, state, record, pack],
   );
 
   useLayoutEffect(() => {
@@ -111,6 +171,16 @@ export function App() {
   let screen: React.ReactNode;
   if (location.screen === "home") {
     screen = <HomeBase onEnterTower={() => navigate({ type: "switch", environment: "tower" })} />;
+  } else if (location.screen === "search") {
+    screen = (
+      <SearchView
+        index={index}
+        onSearched={(query, hits) =>
+          record({ type: "search", query, hits, at: new Date().toISOString() })
+        }
+        onOpen={openHit}
+      />
+    );
   } else if (location.screen === "book") {
     const floor = floors.find((f) => f.id === location.floorId);
     const subject = floor
@@ -174,6 +244,13 @@ export function App() {
 
   return (
     <div className="app" data-environment={state.active}>
+      <button
+        type="button"
+        className="search-button"
+        onClick={() => navigate({ type: "push", location: { screen: "search" } })}
+      >
+        Search
+      </button>
       <main className="app__main" ref={mainRef}>
         {screen}
         {noteTarget ? (
@@ -193,4 +270,8 @@ export function App() {
       />
     </div>
   );
+}
+
+function floorTitle(floors: Array<{ id: string; title: string }>, floorId: string): string {
+  return floors.find((f) => f.id === floorId)?.title ?? floorId;
 }

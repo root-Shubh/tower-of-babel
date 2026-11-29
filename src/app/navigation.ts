@@ -16,7 +16,8 @@ export type Location =
   | { screen: "tower" }
   | { screen: "floor"; floorId: string }
   | { screen: "subject"; floorId: string; subjectId: string }
-  | { screen: "book"; floorId: string; subjectId: string; bookId: string };
+  | { screen: "book"; floorId: string; subjectId: string; bookId: string }
+  | { screen: "search" };
 
 export interface Entry {
   location: Location;
@@ -67,8 +68,9 @@ export function currentEntry(state: NavigationState): Entry {
   return top;
 }
 
+/** Search belongs to the Home Base, so it can be opened from either environment. */
 function environmentOf(location: Location): Environment {
-  return location.screen === "home" ? "home" : "tower";
+  return location.screen === "home" || location.screen === "search" ? "home" : "tower";
 }
 
 function sameLocation(a: Location, b: Location): boolean {
