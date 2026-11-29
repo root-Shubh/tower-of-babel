@@ -58,6 +58,7 @@ function validPack() {
         floorId: "floor_01",
         subjectId: "fire",
         topicIds: ["fire_combustion"],
+        shelf: "Foundations",
         title: "Fire and Combustion",
         description: "How fire works and how to make it safely.",
         editorial: { authors: ["Tower of Babel editors"] },

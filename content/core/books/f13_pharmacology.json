@@ -1,0 +1,187 @@
+[
+  {
+    "id": "f13_pharmacology_foundations",
+    "floorId": "floor_13",
+    "subjectId": "f13_pharmacology",
+    "shelf": "Foundations",
+    "title": "Pharmacology: Foundations",
+    "description": "How drugs act on the body, why dose matters, and the general principles of medicine safety.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f13_pharmacology_foundations_c1",
+        "title": "How Drugs Act",
+        "pages": [
+          {
+            "id": "f13_pharmacology_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A drug is a chemical that changes how the body functions. Many drugs work by binding to receptors, which are proteins on or inside cells.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The effect of a drug depends on how it is absorbed, distributed, metabolised and eliminated. Together these steps are often summarised as pharmacokinetics.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Absorption: how a drug enters the bloodstream.",
+                  "Distribution: where it travels in the body.",
+                  "Elimination: how it leaves, mostly via the liver and kidneys."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "This is general education only. Never change, start or stop any medicine without advice from a qualified clinician."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f13_pharmacology_foundations_c2",
+        "title": "Dose and Safety",
+        "pages": [
+          {
+            "id": "f13_pharmacology_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The dose is the amount of a drug given, and the therapeutic window is the range that helps without causing serious harm. Doses that are too small may do nothing, and doses that are too large can be toxic.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Paracelsus is often quoted as saying that the dose makes the poison, an idea that remains central to toxicology."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clinical trials test drugs in stages to check safety and effect before wide use. Adverse effects are recorded and monitored even after approval.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Overdose of common medicines, including painkillers, can be fatal. Keep medicines out of reach of children and seek emergency help at once if poisoning is suspected."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f13_pharmacology_practice",
+    "floorId": "floor_13",
+    "subjectId": "f13_pharmacology",
+    "shelf": "Practice",
+    "title": "Pharmacology: Practice",
+    "description": "Explains how trials, dose calculation concepts and safety reporting are used to judge medicines.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "intermediate",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f13_pharmacology_practice_c1",
+        "title": "Testing a Medicine",
+        "pages": [
+          {
+            "id": "f13_pharmacology_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Modern trials often compare a new treatment with a placebo or an existing treatment. Random allocation and blinding reduce bias in the results.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Researchers judge a result by its size and its uncertainty, not by a single outcome. Confidence intervals show the range within which the true effect likely lies.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Define the question and outcome.",
+                  "Randomise and blind the participants.",
+                  "Analyse results against the planned method."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Pharmacology studies involve real people and strict ethical approval. Never test substances on yourself or others outside a regulated trial."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f13_pharmacology_practice_c2",
+        "title": "Interactions and Reporting",
+        "pages": [
+          {
+            "id": "f13_pharmacology_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A drug interaction occurs when one substance changes the effect of another. Alcohol, some foods and other medicines can all alter how a drug behaves.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Adverse reactions are reported to national monitoring agencies so that rare problems can be spotted across large populations. Such surveillance often catches effects that trials were too small to reveal.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Read the label",
+                    "detail": "Check the dose, timing and listed warnings."
+                  },
+                  {
+                    "title": "Tell a clinician about all medicines",
+                    "detail": "Include herbal products and supplements."
+                  },
+                  {
+                    "title": "Report unexpected effects",
+                    "detail": "Share them with a pharmacist or the relevant authority."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Mixing sedatives, alcohol or opioids can slow breathing dangerously. Seek urgent medical help if someone becomes drowsy and hard to wake."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

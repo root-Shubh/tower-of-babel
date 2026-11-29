@@ -15,7 +15,8 @@ export type Location =
   | { screen: "home" }
   | { screen: "tower" }
   | { screen: "floor"; floorId: string }
-  | { screen: "subject"; floorId: string; subjectId: string };
+  | { screen: "subject"; floorId: string; subjectId: string }
+  | { screen: "book"; floorId: string; subjectId: string; bookId: string };
 
 export interface Entry {
   location: Location;

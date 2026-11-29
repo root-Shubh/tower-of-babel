@@ -1,0 +1,177 @@
+[
+  {
+    "id": "f11_machine_tools_foundations",
+    "floorId": "floor_11",
+    "subjectId": "f11_machine_tools",
+    "shelf": "Foundations",
+    "title": "Machine Tools: Foundations",
+    "description": "The main families of machine tools, how they remove material, and the safety rules that apply to every shop.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f11_machine_tools_foundations_c1",
+        "title": "What Machine Tools Do",
+        "pages": [
+          {
+            "id": "f11_machine_tools_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Machine tools are powered devices that shape metal, wood or plastic by cutting, drilling, grinding or pressing. They make parts that are more consistent than hand work can usually achieve.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "A lathe rotates the workpiece against a cutting tool.",
+                  "A milling machine moves a rotating cutter across a fixed workpiece.",
+                  "A drill press makes holes at a controlled depth and angle.",
+                  "A grinder uses an abrasive wheel to finish surfaces."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Rotating spindles, chucks and cutters can catch loose clothing, hair and gloves and cause severe injury. Wear eye protection, tie back long hair, and never wear gloves near a rotating part."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f11_machine_tools_foundations_c2",
+        "title": "Cutting and Shaping Principles",
+        "pages": [
+          {
+            "id": "f11_machine_tools_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cutting speed, feed rate and depth of cut together determine how fast material is removed and how much heat builds up. Choosing them depends on the material, the tool and the finish required.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sharp tools cut more cleanly and need less force, which reduces the risk of a slip or a tool breaking. Dull tools tend to rub and heat the work instead.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "In the eighteenth century, improved boring machines produced more accurate cylinders for steam engines. Their precision helped make interchangeable parts a practical goal."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f11_machine_tools_practice",
+    "floorId": "floor_11",
+    "subjectId": "f11_machine_tools",
+    "shelf": "Practice",
+    "title": "Machine Tools: Practice",
+    "description": "Safe setup habits and simple measurement checks for work on a machine tool.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f11_machine_tools_practice_c1",
+        "title": "Safe Setup",
+        "pages": [
+          {
+            "id": "f11_machine_tools_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Most machine accidents happen during setup or when someone is in a hurry. A short, fixed routine before each job prevents many of them.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Remove chuck keys",
+                    "detail": "Check that no key or loose wrench is left in the chuck."
+                  },
+                  {
+                    "title": "Secure the workpiece",
+                    "detail": "Clamp it firmly so it cannot move or be thrown."
+                  },
+                  {
+                    "title": "Check guards",
+                    "detail": "Make sure guards and covers are in place before starting."
+                  },
+                  {
+                    "title": "Stop before adjusting",
+                    "detail": "Switch off and wait for full stop before measuring or clearing chips."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never reach toward a moving cutter or spindle to clear swarf, and never leave a machine running unattended. Use a brush or hook only after the machine has fully stopped."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f11_machine_tools_practice_c2",
+        "title": "Measuring Results",
+        "pages": [
+          {
+            "id": "f11_machine_tools_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Measuring a part during work confirms that dimensions stay within tolerance. A tolerance is the permitted range of variation around a nominal size.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Clean the part before measuring.",
+                  "Use the same instrument each time for a given dimension.",
+                  "Record the reading and compare it with the drawing."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Temperature changes can alter both the part and the measuring tools, so measurements taken after a long run may differ from those taken when cool. Allowing the work to settle is a reasonable habit.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Freshly cut metal edges and chips are sharp and hot. Handle them with gloves or tongs and dispose of swarf in the designated container."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

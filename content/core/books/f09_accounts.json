@@ -1,0 +1,183 @@
+[
+  {
+    "id": "f09_accounts_foundations",
+    "floorId": "floor_09",
+    "subjectId": "f09_accounts",
+    "shelf": "Foundations",
+    "title": "Accounting: Foundations",
+    "description": "An introduction to recording money in and out, the basic statements and the double-entry idea. It explains what each record is for and how they connect.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f09_accounts_foundations_c1",
+        "title": "Recording Transactions",
+        "pages": [
+          {
+            "id": "f09_accounts_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Accounting is the practice of recording financial transactions in an orderly way. Each record shows what happened, when, how much and who was involved.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Date of the transaction",
+                  "Description",
+                  "Amount",
+                  "Account affected",
+                  "Supporting document such as a receipt or invoice"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clear records make it possible to check balances, plan spending and answer questions later. Without them, errors and disputes are much harder to resolve.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early written accounts were kept on clay tablets and papyrus, recording grain, labour and taxes in simple tables."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_accounts_foundations_c2",
+        "title": "Double Entry and Statements",
+        "pages": [
+          {
+            "id": "f09_accounts_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Double-entry bookkeeping records every transaction in two places, so that the total of debits equals the total of credits. This makes many errors visible.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Income statement: earnings and costs over a period",
+                  "Balance sheet: what is owned and owed at one moment",
+                  "Cash record: money actually received and paid"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The double-entry method was systematised by merchants in medieval Italian cities, and it remains the foundation of modern accounting.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Keep financial records secure, because they contain personal and bank details. Store backups safely and do not share passwords or account numbers publicly."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f09_accounts_practice",
+    "floorId": "floor_09",
+    "subjectId": "f09_accounts",
+    "shelf": "Practice",
+    "title": "Accounting: Practice",
+    "description": "Practice in reconciling a cash record against a bank statement and checking a small set of books. It builds a routine for finding and fixing errors.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f09_accounts_practice_c1",
+        "title": "Reconciling Cash",
+        "pages": [
+          {
+            "id": "f09_accounts_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Match the opening balance",
+                    "detail": "Confirm the starting figure agrees with the last reconciled period."
+                  },
+                  {
+                    "title": "Tick matching items",
+                    "detail": "Mark each entry that appears in both the record and the statement."
+                  },
+                  {
+                    "title": "List the differences",
+                    "detail": "Note items such as cheques not yet cleared or bank charges not yet recorded."
+                  },
+                  {
+                    "title": "Correct and confirm",
+                    "detail": "Post missing entries and check that the adjusted balances agree."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A reconciliation that does not balance usually means one item was recorded twice, omitted, or entered with the wrong amount. Transposed digits are a common cause.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_accounts_practice_c2",
+        "title": "Checking a Small Set of Books",
+        "pages": [
+          {
+            "id": "f09_accounts_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Confirm that every entry has a date and a description",
+                  "Check totals by adding each column twice",
+                  "Compare large payments with their supporting documents",
+                  "Review any balance that has not changed for months"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A simple trial balance lists all account balances to confirm that debits equal credits. It does not prove every entry is correct, but it catches many mistakes.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Separating the person who records payments from the person who approves them reduces the chance of fraud. Small organisations may find this hard, so they should review the records regularly.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

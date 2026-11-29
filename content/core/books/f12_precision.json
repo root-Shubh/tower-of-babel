@@ -1,0 +1,176 @@
+[
+  {
+    "id": "f12_precision_foundations",
+    "floorId": "floor_12",
+    "subjectId": "f12_precision",
+    "shelf": "Foundations",
+    "title": "Precision Measurement: Foundations",
+    "description": "The difference between accuracy and precision, the history of standard units, and why every measurement carries uncertainty.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f12_precision_foundations_c1",
+        "title": "Accuracy and Precision",
+        "pages": [
+          {
+            "id": "f12_precision_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Accuracy describes how close a measurement is to the true value. Precision describes how closely repeated measurements agree with one another.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "A set of readings can be precise but inaccurate if the instrument is off.",
+                  "A set can be accurate on average but imprecise if readings scatter widely.",
+                  "Resolution is the smallest change an instrument can display."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every measurement carries some uncertainty from the instrument, the method and the observer. Reporting that uncertainty honestly is part of good practice.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f12_precision_foundations_c2",
+        "title": "Standard Units",
+        "pages": [
+          {
+            "id": "f12_precision_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The International System of Units defines base quantities such as length, mass and time. Modern definitions rely on fixed physical constants rather than physical objects.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The metre was first defined in 1793 as one ten-millionth of the distance from the North Pole to the Equator along a meridian through Paris. Later definitions became more reproducible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Calibration compares an instrument with a reference standard traceable to national measurement institutes. Regular calibration keeps measurements consistent between laboratories.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Older thermometers and some gauges contained mercury, which is toxic if broken. Use modern instruments where possible and follow local rules for disposal of any mercury-containing device."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f12_precision_practice",
+    "floorId": "floor_12",
+    "subjectId": "f12_precision",
+    "shelf": "Practice",
+    "title": "Precision Measurement: Practice",
+    "description": "Hands-on use of a micrometer and a method for finding and reducing error in measurements.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f12_precision_practice_c1",
+        "title": "Using a Micrometer",
+        "pages": [
+          {
+            "id": "f12_precision_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A micrometer measures small lengths by advancing a precisely threaded screw. Readings are taken from a sleeve scale and a rotating thimble.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Clean the faces",
+                    "detail": "Wipe the anvil and spindle so no dust or oil remains."
+                  },
+                  {
+                    "title": "Close and zero",
+                    "detail": "Check that the zero reading is correct before measuring."
+                  },
+                  {
+                    "title": "Use the ratchet",
+                    "detail": "Turn the ratchet stop gently until it clicks for a consistent force."
+                  },
+                  {
+                    "title": "Read and record",
+                    "detail": "Note the reading to the instrument's resolution."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Micrometer edges and workpiece burrs are sharp. Never force the screw closed, which can damage the instrument and cut a finger if the part slips."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f12_precision_practice_c2",
+        "title": "Error and Calibration",
+        "pages": [
+          {
+            "id": "f12_precision_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Systematic errors push every reading in the same direction, while random errors scatter readings around the true value. Each type needs a different remedy.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Check zero before each session.",
+                  "Repeat readings and report the average and spread.",
+                  "Compare against a calibrated gauge block at intervals."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Thermal expansion, parallax when reading scales, and operator technique can all contribute to error. Writing down the conditions helps identify which factor is responsible.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

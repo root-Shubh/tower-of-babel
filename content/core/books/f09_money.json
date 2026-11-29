@@ -1,0 +1,177 @@
+[
+  {
+    "id": "f09_money_foundations",
+    "floorId": "floor_09",
+    "subjectId": "f09_money",
+    "shelf": "Foundations",
+    "title": "Money and Credit: Foundations",
+    "description": "An introduction to what money does, how credit works and why interest matters. It explains the basic ideas without assuming any financial background.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f09_money_foundations_c1",
+        "title": "Functions of Money",
+        "pages": [
+          {
+            "id": "f09_money_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Money serves three main purposes: it is a medium of exchange, a unit of account and a store of value. It makes trade easier than barter, where goods are swapped directly.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Medium of exchange: accepted in payment",
+                  "Unit of account: used to price goods and debts",
+                  "Store of value: keeps its worth over time"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Many societies have used commodities such as shells, grain, salt or metal as money. Modern money is mostly issued by central banks and commercial banks in the form of notes and deposits.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Some early currencies were tied to the value of a commodity, but governments often changed their weight or purity, which led to disputes and inflation."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_money_foundations_c2",
+        "title": "Credit and Interest",
+        "pages": [
+          {
+            "id": "f09_money_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Credit is a promise to pay later, usually in exchange for money now. The lender expects repayment with interest, which is the price of borrowing.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simple interest is calculated only on the original amount, while compound interest also earns interest on past interest. Compounding makes savings grow faster and debts grow faster too.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Economists disagree about how credit affects growth and stability. Some see it as essential for investment, while others warn that excessive borrowing can cause crises.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "High-interest loans and borrowing to repay other debts can quickly become unaffordable. Compare the total cost of any credit before agreeing to it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f09_money_practice",
+    "floorId": "floor_09",
+    "subjectId": "f09_money",
+    "shelf": "Practice",
+    "title": "Money and Credit: Practice",
+    "description": "Worked methods for calculating interest and comparing credit offers. It helps a reader turn a loan or savings statement into a clear total cost.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f09_money_practice_c1",
+        "title": "Calculating Interest",
+        "pages": [
+          {
+            "id": "f09_money_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Note the principal",
+                    "detail": "The amount borrowed or saved at the start."
+                  },
+                  {
+                    "title": "Note the rate and period",
+                    "detail": "Convert the annual rate to the period used, such as monthly."
+                  },
+                  {
+                    "title": "Apply the formula",
+                    "detail": "For compound growth, multiply the principal by one plus the rate for each period."
+                  },
+                  {
+                    "title": "Compare totals",
+                    "detail": "Add the interest to the principal to see the full amount due or earned."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "For example, a sum of 1000 at 5 percent compounded yearly becomes 1050 after one year and about 1102.50 after two years. The second year earns interest on the first year's interest.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_money_practice_c2",
+        "title": "Comparing Credit Offers",
+        "pages": [
+          {
+            "id": "f09_money_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Total the amount repaid over the full term",
+                  "Include all fees and charges",
+                  "Compare the annual percentage rate where it is given",
+                  "Check the penalty for paying early or late"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A low monthly payment can hide a long term and a high total cost. The cheapest option is often the one with the shortest term that you can comfortably afford.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not sign any credit agreement you have not read in full, and be wary of offers that pressure you to decide quickly. Seek independent advice for large debts."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

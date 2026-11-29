@@ -1,0 +1,204 @@
+[
+  {
+    "id": "f17_biotech_foundations",
+    "floorId": "floor_17",
+    "subjectId": "f17_biotech",
+    "shelf": "Foundations",
+    "title": "Biotechnology: Foundations",
+    "description": "How living cells and biological processes are used to make foods, medicines and tools, and the rules that guard their use.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f17_biotech_foundations_c1",
+        "title": "Using Living Systems",
+        "pages": [
+          {
+            "id": "f17_biotech_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Biotechnology uses living organisms or their parts to make useful products. Brewing and baking are old examples, using yeast to produce alcohol and carbon dioxide.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Modern methods include recombinant DNA, which moves a gene from one organism into another, and cell culture, which grows cells outside the body.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Fermentation for food and fuel",
+                  "Enzymes for detergents and food processing",
+                  "Cell lines for testing medicines"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Microorganisms used in laboratories can cause infections, and some are dangerous. Work with them only in facilities that provide the containment their risk level requires."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Many enzymes used in industry come from microorganisms, because these organisms are easy to grow in large vessels. Their products are often more efficient than chemical catalysts."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_biotech_foundations_c2",
+        "title": "Oversight and Safety",
+        "pages": [
+          {
+            "id": "f17_biotech_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Biotechnology is regulated because living products can spread and change in ways that chemicals do not. Rules cover containment, labelling and testing.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Scientists assess risk before an experiment, asking what the organism could do, how it could spread and how it would be stopped.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "In the mid-1970s, early genetic engineering experiments prompted public debate and voluntary guidelines, and this helped shape later safety rules."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Public trust depends on clear information about what a product is and how it was tested. Good communication is part of responsible biotechnology."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Many biotechnology products are tested in stages, from small laboratory studies to larger trials. Each stage answers different questions about safety and performance."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f17_biotech_practice",
+    "floorId": "floor_17",
+    "subjectId": "f17_biotech",
+    "shelf": "Practice",
+    "title": "Biotechnology: Practice",
+    "description": "Safe laboratory technique, careful record keeping and the reasoning behind controls in biotechnology experiments.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f17_biotech_practice_c1",
+        "title": "Good Laboratory Practice",
+        "pages": [
+          {
+            "id": "f17_biotech_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Plan the protocol",
+                    "detail": "Write each step, its reagents and its expected result before you start."
+                  },
+                  {
+                    "title": "Label everything",
+                    "detail": "Include the name, date, concentration and hazard."
+                  },
+                  {
+                    "title": "Keep a clean bench",
+                    "detail": "Wipe surfaces before and after work."
+                  },
+                  {
+                    "title": "Record deviations",
+                    "detail": "Note anything that differed from the plan."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Flammable solvents such as ethanol can ignite easily. Keep them away from open flames and sparks, and store them in approved cabinets."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A tidy bench reduces both contamination and accidents. Put away tools as soon as you finish with them, and never leave open containers unattended."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep your notebook entries complete enough that another person could repeat the work. A short note on why each step was chosen is as useful as the steps themselves."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use the same units throughout a calculation and check that concentrations and volumes have been converted correctly. Good technique is a habit built from many small, consistent choices in the laboratory."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_biotech_practice_c2",
+        "title": "Interpreting Results",
+        "pages": [
+          {
+            "id": "f17_biotech_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A result is only meaningful when controls are included. A positive control shows the method works, and a negative control shows it does not produce false signals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Replicates, meaning repeated runs of the same test, show how much variation exists. Reporting the spread of results matters as much as reporting the average."
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Set up controls",
+                  "Run replicates",
+                  "Compare with the expected range",
+                  "Report limits and errors"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A result that looks surprising should be checked before it is celebrated. Repeat the experiment, review the controls and look for simple explanations first. Checking your work at each stage saves time later, when problems are harder to trace."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]
