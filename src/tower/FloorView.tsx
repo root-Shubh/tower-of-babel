@@ -1,17 +1,20 @@
-import type { Floor } from "../content/schema";
+import type { Floor, Subject } from "../content/schema";
 import { Facade } from "./Facade";
+import { FloorPie } from "./FloorPie";
 
 interface Props {
   floor: Floor;
   totalFloors: number;
+  subjects: Subject[];
   onBack: () => void;
+  onOpenSubject: (subjectId: string) => void;
 }
 
 /**
- * Entering a floor. Shows the floor's identity and context; subjects, books, topic counts,
- * progress and recent discoveries are added by SVTOB-20 and SVTOB-21 as content arrives.
+ * Entering a floor (SVTOB-81). The floor is shown as a pie chart of its subjects, not as
+ * a page of text: each slice opens its own subject, with shelves of books (SVTOB-82).
  */
-export function FloorView({ floor, totalFloors, onBack }: Props) {
+export function FloorView({ floor, totalFloors, subjects, onBack, onOpenSubject }: Props) {
   return (
     <article className="floor" aria-labelledby="floor-title">
       <div className="floor__banner">
@@ -27,13 +30,16 @@ export function FloorView({ floor, totalFloors, onBack }: Props) {
         <h1 id="floor-title" className="floor__title">
           {floor.title}
         </h1>
-        <p className="floor__context">{floor.context}</p>
-        <h2 className="floor__heading">On this floor</h2>
-        <p>{floor.description}</p>
-        <p className="floor__note">
-          Subjects and books for this floor are being written. The library shows what it holds and
-          never claims more.
-        </p>
+        {subjects.length > 0 ? (
+          <FloorPie subjects={subjects} onOpenSubject={onOpenSubject} />
+        ) : (
+          <p className="floor__note">No subjects are on this floor yet.</p>
+        )}
+        <details className="floor__context-details">
+          <summary>About this floor</summary>
+          <p className="floor__context">{floor.context}</p>
+          <p>{floor.description}</p>
+        </details>
       </div>
     </article>
   );

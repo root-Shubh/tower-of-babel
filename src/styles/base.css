@@ -300,3 +300,123 @@ button {
     transition: filter 160ms ease-out;
   }
 }
+
+/* Floor as a pie chart of subjects (SVTOB-81) */
+.pie {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: center;
+  margin-block: var(--space-4);
+}
+
+.pie__chart {
+  width: min(100%, 320px);
+  height: auto;
+  overflow: visible;
+}
+
+.pie__slice {
+  cursor: pointer;
+  outline: none;
+}
+
+.pie__slice:focus-visible .pie__wedge {
+  stroke: var(--color-accent);
+  stroke-width: 4;
+}
+
+.pie__wedge {
+  stroke: var(--color-surface);
+  stroke-width: 2;
+  transition: filter 160ms ease-out;
+}
+
+.pie__slice:hover .pie__wedge {
+  filter: brightness(1.08);
+}
+
+.pie__wedge--0 {
+  fill: #8a6d3b;
+}
+.pie__wedge--1 {
+  fill: #4f7a5a;
+}
+.pie__wedge--2 {
+  fill: #3d6b8c;
+}
+.pie__wedge--3 {
+  fill: #9c4f4f;
+}
+.pie__wedge--4 {
+  fill: #6b5b8f;
+}
+.pie__wedge--5 {
+  fill: #7a7a3d;
+}
+
+.pie__label {
+  fill: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.pie__legend {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  display: grid;
+  gap: var(--space-2);
+}
+
+.pie__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  color: inherit;
+  text-align: left;
+  font: inherit;
+}
+
+.pie__swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  flex: none;
+}
+
+.pie__swatch.pie__wedge--0 {
+  background: #8a6d3b;
+}
+.pie__swatch.pie__wedge--1 {
+  background: #4f7a5a;
+}
+.pie__swatch.pie__wedge--2 {
+  background: #3d6b8c;
+}
+.pie__swatch.pie__wedge--3 {
+  background: #9c4f4f;
+}
+.pie__swatch.pie__wedge--4 {
+  background: #6b5b8f;
+}
+.pie__swatch.pie__wedge--5 {
+  background: #7a7a3d;
+}
+
+.floor__context-details {
+  margin-top: var(--space-4);
+}
+
+.floor__context-details summary {
+  cursor: pointer;
+  color: var(--color-accent);
+  font-weight: 600;
+}
