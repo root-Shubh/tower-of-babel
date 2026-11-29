@@ -8,13 +8,22 @@ interface Props {
   subjects: Subject[];
   onBack: () => void;
   onOpenSubject: (subjectId: string) => void;
+  /** Links to connected floors (SVTOB-80). */
+  children?: React.ReactNode;
 }
 
 /**
  * Entering a floor (SVTOB-81). The floor is shown as a pie chart of its subjects, not as
  * a page of text: each slice opens its own subject, with shelves of books (SVTOB-82).
  */
-export function FloorView({ floor, totalFloors, subjects, onBack, onOpenSubject }: Props) {
+export function FloorView({
+  floor,
+  totalFloors,
+  subjects,
+  onBack,
+  onOpenSubject,
+  children,
+}: Props) {
   return (
     <article className="floor" aria-labelledby="floor-title">
       <div className="floor__banner">
@@ -35,6 +44,7 @@ export function FloorView({ floor, totalFloors, subjects, onBack, onOpenSubject 
         ) : (
           <p className="floor__note">No subjects are on this floor yet.</p>
         )}
+        {children}
         <details className="floor__context-details">
           <summary>About this floor</summary>
           <p className="floor__context">{floor.context}</p>

@@ -1,15 +1,40 @@
+import { useMemo } from "react";
 import type { Block, Book } from "../content/schema";
+import { type LinkGraph, ownPlaces, type Part } from "../links/graph";
 
 interface Props {
   book: Book;
+  graph: LinkGraph;
   onBack: () => void;
+  onOpen: (place: string) => void;
 }
+
+/** Linked text for each paragraph and list item, keyed by its position in the book. */
+type Linked = Map<string, Part[]>;
 
 /**
  * The book reader (SVTOB-82). Shows the book's chapters in order, each page's blocks as
  * readable text, and the licence and authorship on the last section.
  */
-export function BookView({ book, onBack }: Props) {
+export function BookView({ book, graph, onBack, onOpen }: Props) {
+  // Only the first mention of each place in a book becomes a link, as in a wiki.
+  const linked = useMemo(() => {
+    const result: Linked = new Map();
+    const used = ownPlaces({ id: book.subjectId, floorId: book.floorId });
+    for (const chapter of book.chapters) {
+      for (const page of chapter.pages) {
+        page.blocks.forEach((block, i) => {
+          const texts =
+            block.kind === "paragraph" ? [block.text] : block.kind === "list" ? block.items : [];
+          texts.forEach((text, j) => {
+            result.set(`${page.id}:${i}:${j}`, graph.linkText(text, used));
+          });
+        });
+      }
+    }
+    return result;
+  }, [book, graph]);
+
   return (
     <article className="book" aria-labelledby="book-title">
       <button type="button" className="text-action" onClick={onBack}>
@@ -31,7 +56,13 @@ export function BookView({ book, onBack }: Props) {
           {chapter.pages.map((page) => (
             <div key={page.id} className="book__page">
               {page.blocks.map((block, i) => (
-                <BlockView key={i} block={block} />
+                <BlockView
+                  key={i}
+                  block={block}
+                  text={(j) => (
+                    <LinkedText parts={linked.get(`${page.id}:${i}:${j}`) ?? []} onOpen={onOpen} />
+                  )}
+                />
               ))}
             </div>
           ))}
@@ -49,18 +80,34 @@ export function BookView({ book, onBack }: Props) {
   );
 }
 
-function BlockView({ block }: { block: Block }) {
+function LinkedText({ parts, onOpen }: { parts: Part[]; onOpen: (place: string) => void }) {
+  return (
+    <>
+      {parts.map((part, i) =>
+        part.target ? (
+          <button key={i} type="button" className="wiki-link" onClick={() => onOpen(part.target!)}>
+            {part.text}
+          </button>
+        ) : (
+          part.text
+        ),
+      )}
+    </>
+  );
+}
+
+function BlockView({ block, text }: { block: Block; text: (item: number) => React.ReactNode }) {
   switch (block.kind) {
     case "heading":
       return <h3 className="book__heading">{block.text}</h3>;
     case "paragraph":
-      return <p className="book__para">{block.text}</p>;
+      return <p className="book__para">{text(0)}</p>;
     case "list": {
       const Tag = block.ordered ? "ol" : "ul";
       return (
         <Tag className="book__list">
-          {block.items.map((item, i) => (
-            <li key={i}>{item}</li>
+          {block.items.map((_, i) => (
+            <li key={i}>{text(i)}</li>
           ))}
         </Tag>
       );

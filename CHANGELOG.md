@@ -32,6 +32,9 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 - Search: find floors, subjects and books by word, including partial words and words with one
   typo. Results are ranked, can be narrowed by kind, and show a snippet. Searches are recorded
   in the adventure log (SVTOB-79).
+- A web of knowledge: names of other subjects and floors are links inside books. Each subject
+  lists what it mentions, what links to it and related subjects on other floors, and each floor
+  lists its connected floors (SVTOB-80).
 
 ### Fixed
 

@@ -14,6 +14,11 @@ import { addNote, deleteNote, editNote, loadNotes, type Note, saveNotes } from "
 import { NotesPanel } from "../notes/NotesPanel";
 import { appendEntry, loadLog, type LogEntry, saveLog } from "../log/adventureLog";
 import { buildIndex, type Hit } from "../search";
+import { connectedFloors } from "../links/connections";
+import { buildLinkGraph, type LinkGraph } from "../links/graph";
+import { PlaceLinks } from "../links/PlaceLinks";
+import type { ContentPack } from "../content/schema";
+import { resolvePlace } from "./places";
 import { SearchView } from "../search/SearchView";
 import { loadVisitedFloors, saveVisitedFloors } from "../progress/visitedFloors";
 import { FloorView } from "../tower/FloorView";
@@ -36,7 +41,9 @@ export function App() {
   const [visited, setVisited] = useState(loadVisitedFloors);
   const [notes, setNotes] = useState<Note[]>(loadNotes);
   const [, setLog] = useState<LogEntry[]>(loadLog);
-  const index = useMemo(() => buildIndex(pack), [pack]);
+  // Both are built on first use, so they do not slow the app's launch.
+  const index = useMemo(() => once(() => buildIndex(pack)), [pack]);
+  const graph = useMemo(() => once(() => buildLinkGraph(pack)), [pack]);
   const record = useCallback((entry: LogEntry) => {
     setLog((prev) => {
       const next = appendEntry(prev, entry);
@@ -57,15 +64,15 @@ export function App() {
     dispatch(action);
   }, []);
 
-  const enterFloor = useCallback(
-    (floorId: string) => {
-      navigate({ type: "push", location: { screen: "floor", floorId } });
-      record({
-        type: "visit",
-        place: "floor:" + floorId,
-        label: floorTitle(floors, floorId),
-        at: new Date().toISOString(),
-      });
+  // Every way of opening a place goes through here, so each one is logged.
+  const open = useCallback(
+    (placeId: string) => {
+      const place = resolvePlace(pack, placeId);
+      if (!place) return;
+      navigate({ type: "push", location: place.location });
+      record({ type: "visit", place: placeId, label: place.label, at: new Date().toISOString() });
+      if (place.location.screen !== "floor") return;
+      const floorId = place.location.floorId;
       setVisited((prev) => {
         if (prev.has(floorId)) return prev;
         const next = new Set(prev).add(floorId);
@@ -73,79 +80,11 @@ export function App() {
         return next;
       });
     },
-    [navigate, record, floors],
+    [navigate, record, pack],
   );
-
-  const openBook = useCallback(
-    (bookId: string) => {
-      const current = currentEntry(state).location;
-      if (current.screen !== "subject") return;
-      navigate({
-        type: "push",
-        location: {
-          screen: "book",
-          floorId: current.floorId,
-          subjectId: current.subjectId,
-          bookId,
-        },
-      });
-      const book = pack.books.find((b) => b.id === bookId);
-      record({
-        type: "visit",
-        place: "book:" + bookId,
-        label: book?.title ?? bookId,
-        at: new Date().toISOString(),
-      });
-    },
-    [navigate, state, record, pack],
-  );
-
-  const openHit = useCallback(
-    (hit: Hit) => {
-      const doc = hit.doc;
-      const at = new Date().toISOString();
-      if (doc.kind === "floor") {
-        enterFloor(doc.id);
-      } else if (doc.kind === "subject") {
-        navigate({
-          type: "push",
-          location: { screen: "subject", floorId: doc.floorId, subjectId: doc.id },
-        });
-        record({ type: "visit", place: "subject:" + doc.id, label: doc.title, at });
-      } else {
-        navigate({
-          type: "push",
-          location: {
-            screen: "book",
-            floorId: doc.floorId,
-            subjectId: doc.subjectId ?? "",
-            bookId: doc.id,
-          },
-        });
-        record({ type: "visit", place: "book:" + doc.id, label: doc.title, at });
-      }
-    },
-    [enterFloor, navigate, record],
-  );
-
-  const openSubject = useCallback(
-    (subjectId: string) => {
-      const current = currentEntry(state).location;
-      if (current.screen !== "floor") return;
-      navigate({
-        type: "push",
-        location: { screen: "subject", floorId: current.floorId, subjectId },
-      });
-      const subject = pack.subjects.find((s) => s.id === subjectId);
-      record({
-        type: "visit",
-        place: "subject:" + subjectId,
-        label: subject?.title ?? subjectId,
-        at: new Date().toISOString(),
-      });
-    },
-    [navigate, state, record, pack],
-  );
+  const enterFloor = useCallback((floorId: string) => open("floor:" + floorId), [open]);
+  const openSubject = useCallback((subjectId: string) => open("subject:" + subjectId), [open]);
+  const openBook = useCallback((bookId: string) => open("book:" + bookId), [open]);
 
   useLayoutEffect(() => {
     if (mainRef.current) mainRef.current.scrollTop = entry.scrollTop;
@@ -174,11 +113,11 @@ export function App() {
   } else if (location.screen === "search") {
     screen = (
       <SearchView
-        index={index}
+        index={index()}
         onSearched={(query, hits) =>
           record({ type: "search", query, hits, at: new Date().toISOString() })
         }
-        onOpen={openHit}
+        onOpen={(hit: Hit) => open(hit.doc.kind + ":" + hit.doc.id)}
       />
     );
   } else if (location.screen === "book") {
@@ -189,33 +128,34 @@ export function App() {
     const book = pack.books.find((b) => b.id === location.bookId);
     screen =
       floor && subject && book ? (
-        <BookView book={book} onBack={() => navigate({ type: "back" })} />
+        <BookView
+          key={book.id}
+          book={book}
+          graph={graph()}
+          onBack={() => navigate({ type: "back" })}
+          onOpen={open}
+        />
       ) : (
         <TowerView floors={floors} visited={visited} onEnterFloor={enterFloor} />
       );
   } else if (location.screen === "floor" || location.screen === "subject") {
     const floor = floors.find((f) => f.id === location.floorId);
     const subjects = floor ? subjectsOnFloor(pack, floor.id) : [];
+    const subject =
+      location.screen === "subject" ? subjects.find((s) => s.id === location.subjectId) : undefined;
     if (!floor) {
       screen = <TowerView floors={floors} visited={visited} onEnterFloor={enterFloor} />;
-    } else if (location.screen === "subject") {
-      const subject = subjects.find((s) => s.id === location.subjectId);
-      screen = subject ? (
+    } else if (subject) {
+      screen = (
         <SubjectView
           floor={floor}
           subject={subject}
           books={pack.books.filter((b) => b.subjectId === subject.id)}
           onBack={() => navigate({ type: "back" })}
           onOpenBook={openBook}
-        />
-      ) : (
-        <FloorView
-          floor={floor}
-          totalFloors={floors.length}
-          subjects={subjects}
-          onBack={() => navigate({ type: "back" })}
-          onOpenSubject={openSubject}
-        />
+        >
+          <SubjectLinks pack={pack} graph={graph()} subjectId={subject.id} onOpen={open} />
+        </SubjectView>
       );
     } else {
       screen = (
@@ -225,7 +165,14 @@ export function App() {
           subjects={subjects}
           onBack={() => navigate({ type: "back" })}
           onOpenSubject={openSubject}
-        />
+        >
+          <PlaceLinks
+            title="Connected floors"
+            pack={pack}
+            places={connectedFloors(pack, graph(), floor.id).map((id) => "floor:" + id)}
+            onOpen={open}
+          />
+        </FloorView>
       );
     }
   } else {
@@ -255,6 +202,7 @@ export function App() {
         {screen}
         {noteTarget ? (
           <NotesPanel
+            key={noteTarget.kind + noteTarget.id}
             kind={noteTarget.kind}
             targetId={noteTarget.id}
             notes={notes}
@@ -272,6 +220,40 @@ export function App() {
   );
 }
 
-function floorTitle(floors: Array<{ id: string; title: string }>, floorId: string): string {
-  return floors.find((f) => f.id === floorId)?.title ?? floorId;
+function SubjectLinks(props: {
+  pack: ContentPack;
+  graph: LinkGraph;
+  subjectId: string;
+  onOpen: (place: string) => void;
+}) {
+  const { pack, graph, subjectId, onOpen } = props;
+  const asPlace = (id: string) => "subject:" + id;
+  return (
+    <>
+      <PlaceLinks
+        title="Mentioned here"
+        pack={pack}
+        places={graph.outgoing(subjectId)}
+        onOpen={onOpen}
+      />
+      <PlaceLinks
+        title="What links here"
+        pack={pack}
+        places={graph.backlinks(asPlace(subjectId)).map(asPlace)}
+        onOpen={onOpen}
+      />
+      <PlaceLinks
+        title="Related on other floors"
+        pack={pack}
+        places={graph.related(subjectId).map(asPlace)}
+        onOpen={onOpen}
+      />
+    </>
+  );
+}
+
+/** Builds a value the first time it is asked for, then reuses it. */
+function once<T>(build: () => T): () => T {
+  let value: { built: T } | undefined;
+  return () => (value ??= { built: build() }).built;
 }

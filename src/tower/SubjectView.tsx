@@ -7,13 +7,15 @@ interface Props {
   books: Book[];
   onBack: () => void;
   onOpenBook: (bookId: string) => void;
+  /** Links to other places, shown under the shelves (SVTOB-80). */
+  children?: React.ReactNode;
 }
 
 /**
  * One subject of a floor (SVTOB-82). Its books stand on shelves; each shelf holds several
  * books, and tapping a book opens it in the reader.
  */
-export function SubjectView({ floor, subject, books, onBack, onOpenBook }: Props) {
+export function SubjectView({ floor, subject, books, onBack, onOpenBook, children }: Props) {
   const shelves = shelvesOf(books);
   return (
     <article className="subject" aria-labelledby="subject-title">
@@ -49,6 +51,7 @@ export function SubjectView({ floor, subject, books, onBack, onOpenBook }: Props
           </section>
         ))
       )}
+      {children}
     </article>
   );
 }
