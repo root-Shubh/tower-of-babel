@@ -849,3 +849,50 @@ button {
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 3;
 }
+
+/* Wiki links and connections (SVTOB-80, added by SVTOB-87) */
+.wiki-link {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.links {
+  margin-block: var(--space-4);
+}
+
+.links__title {
+  font-size: 1rem;
+  margin: 0 0 var(--space-2);
+}
+
+.links__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.links__item {
+  display: grid;
+  min-height: 44px;
+  padding: var(--space-1) var(--space-3);
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  background: var(--color-surface);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius);
+}
+
+.links__detail {
+  font-size: 0.75rem;
+  opacity: 0.7;
+}

@@ -43,3 +43,5 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 - Subject, reader, search and notes screens have side margins, and titles no longer sit under
   the Search button (SVTOB-86).
+- Connected floors, related subjects and links inside books are styled as cards and underlined
+  links instead of plain buttons (SVTOB-87).
