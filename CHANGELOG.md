@@ -8,6 +8,8 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ### Added
 
+- Seventeen openly licensed illustrations from Wikimedia Commons in the guides, shipped with
+  the app and credited (SVTOB-105).
 - Zoom buttons and pinch in your books, enlargeable pictures and diagrams, highlights, auto
   scroll, screen shading, margins, justified text and time left in a chapter (SVTOB-104).
 - Thirteen open libraries searched from the app, alone or together, for books and research
