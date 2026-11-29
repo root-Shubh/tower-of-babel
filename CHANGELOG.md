@@ -6,6 +6,12 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Sort and filter your bookshelf: automatic shelves by file type, progress, author or source,
+  several sort orders and filters, undo, and one tap back to your own arrangement, which is
+  never changed (SVTOB-101).
+
 ### Security
 
 - Downloaded books are checked before they are added: secure addresses and redirects, the

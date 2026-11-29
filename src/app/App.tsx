@@ -24,6 +24,7 @@ import { loadLayout, saveLayout, type ShelfLayout } from "../shelf/layout";
 import { OwnReader } from "../shelf/OwnReader";
 import { doneSections, guidePath, loadDone, neighbours, saveDone } from "../progress/path";
 import { useShelf } from "../shelf/useShelf";
+import { useShelfView } from "../shelf/view";
 import { loadSaved, storeSaved, toggleSaved } from "../progress/saved";
 import { OnlineLibrary } from "../online/OnlineLibrary";
 import { useDownloads } from "../online/useDownloads";
@@ -73,6 +74,7 @@ export function App() {
   }, []);
   const shelf = useShelf();
   const downloads = useDownloads(shelf.add);
+  const shelfView = useShelfView();
   const { books: ownBooks, texts: ownTexts, loadTexts } = shelf;
   const [layout, setLayout] = useState(loadLayout);
   const changeLayout = useCallback((change: (layout: ShelfLayout) => ShelfLayout) => {
@@ -198,6 +200,7 @@ export function App() {
         onOpen={open}
         onBack={() => navigate({ type: "back" })}
         downloads={downloads.jobs}
+        shelfView={shelfView}
         onFindOnline={() => navigate({ type: "push", location: { screen: "online" } })}
       />
     );
