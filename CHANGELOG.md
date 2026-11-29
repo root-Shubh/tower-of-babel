@@ -8,6 +8,8 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ### Added
 
+- Labelled diagrams in twelve building guides, including the water filter, latrine, well,
+  kilns, shelter, fire and splint (SVTOB-97).
 - 25 floors on survival, health, hazardous crafts, energy and thin technical subjects were
   checked by AI, corrected and enlarged, with more hazard warnings, worked examples,
   troubleshooting and self-check questions. Not checked by human experts (SVTOB-95).

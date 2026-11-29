@@ -1513,3 +1513,123 @@ button {
 .topbar__era {
   flex-grow: 1.4;
 }
+
+/* Diagrams in guides (SVTOB-97). The drawing keeps its own paper in both themes. */
+.diagram {
+  margin: var(--space-3) 0;
+  padding: var(--space-3) var(--space-2);
+  background: #f7f1e1;
+  color: #2b2218;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+}
+
+.diagram__title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.diagram__art {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-block: var(--space-2);
+}
+
+.diagram__caption {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.diagram__label {
+  fill: #1d160d;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: #f7f1e1;
+  stroke-width: 2.5px;
+  stroke-linejoin: round;
+}
+
+.diagram__head {
+  fill: #2b2218;
+}
+
+.tone {
+  stroke: #2b2218;
+  stroke-width: 1;
+}
+
+.tone--ink {
+  fill: #2b2218;
+}
+
+.tone--none {
+  fill: none;
+}
+
+.tone--air {
+  fill: #f7f1e1;
+}
+
+.tone--soil {
+  fill: #b98f63;
+}
+
+.tone--sand {
+  fill: #ead29b;
+}
+
+.tone--stone {
+  fill: #b9b6ac;
+}
+
+.tone--wood {
+  fill: #a9713f;
+}
+
+.tone--plant {
+  fill: #8fae6b;
+}
+
+.tone--water {
+  fill: #8fc3e0;
+}
+
+.tone--fire {
+  fill: #ee8a3a;
+}
+
+.tone--charcoal {
+  fill: #6a635b;
+}
+
+.tone--cloth {
+  fill: #d9cdb4;
+}
+
+.diagram__line {
+  fill: none;
+  stroke: #2b2218;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.diagram__line--water {
+  stroke: #2f7fae;
+}
+
+.diagram__line--wood {
+  stroke: #7d4f27;
+}
+
+.diagram__line--fire {
+  stroke: #c8481c;
+}
+
+.diagram__line--dashed {
+  stroke-dasharray: 5 4;
+}

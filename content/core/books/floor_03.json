@@ -180,6 +180,130 @@
             "type": "text",
             "blocks": [
               {
+                "kind": "diagram",
+                "title": "Laying a small fire",
+                "caption": "Light the tinder through the doorway, on the side the wind comes from.",
+                "height": 190,
+                "shapes": [
+                  {
+                    "shape": "rect",
+                    "x": 0,
+                    "y": 150,
+                    "w": 320,
+                    "h": 40,
+                    "tone": "soil"
+                  },
+                  {
+                    "shape": "circle",
+                    "x": 70,
+                    "y": 148,
+                    "r": 9,
+                    "tone": "stone"
+                  },
+                  {
+                    "shape": "circle",
+                    "x": 210,
+                    "y": 148,
+                    "r": 9,
+                    "tone": "stone"
+                  },
+                  {
+                    "shape": "area",
+                    "points": [112, 150, 168, 150, 156, 126, 124, 126],
+                    "tone": "sand"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [92, 150, 138, 74],
+                    "tone": "wood",
+                    "width": 4
+                  },
+                  {
+                    "shape": "line",
+                    "points": [108, 150, 144, 72],
+                    "tone": "wood",
+                    "width": 4
+                  },
+                  {
+                    "shape": "line",
+                    "points": [188, 150, 142, 74],
+                    "tone": "wood",
+                    "width": 4
+                  },
+                  {
+                    "shape": "line",
+                    "points": [172, 150, 136, 72],
+                    "tone": "wood",
+                    "width": 4
+                  },
+                  {
+                    "shape": "area",
+                    "points": [132, 140, 140, 112, 150, 140],
+                    "tone": "fire"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [20, 124, 96, 134],
+                    "tone": "water",
+                    "width": 2,
+                    "arrow": true
+                  },
+                  {
+                    "shape": "label",
+                    "x": 20,
+                    "y": 112,
+                    "text": "Wind",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [152, 90, 210, 73],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 214,
+                    "y": 76,
+                    "text": "Cone of kindling",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [156, 134, 210, 117],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 214,
+                    "y": 120,
+                    "text": "Tinder",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [218, 146, 228, 139],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 232,
+                    "y": 142,
+                    "text": "Dry stone ring",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 140,
+                    "y": 172,
+                    "text": "Bare soil, cleared",
+                    "anchor": "middle"
+                  }
+                ]
+              },
+              {
                 "kind": "steps",
                 "steps": [
                   {
