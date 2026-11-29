@@ -1,0 +1,182 @@
+[
+  {
+    "id": "f14_electromagnetism_foundations",
+    "floorId": "floor_14",
+    "subjectId": "f14_electromagnetism",
+    "shelf": "Foundations",
+    "title": "Electromagnetism: Foundations",
+    "description": "The basic link between electric current and magnetism, and how it is used in motors and coils.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f14_electromagnetism_foundations_c1",
+        "title": "Current and Field",
+        "pages": [
+          {
+            "id": "f14_electromagnetism_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An electric current flowing through a wire produces a magnetic field around it. The field forms closed circles centred on the wire.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "In 1820, Hans Christian Orsted noticed a compass needle deflect near a current-carrying wire, the first clear link between electricity and magnetism."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Winding a wire into a coil strengthens the field inside it. Adding an iron core strengthens it further, producing an electromagnet that can be switched on and off.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Coils and wires carrying current can overheat. Do not leave a current running through a coil unattended."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f14_electromagnetism_foundations_c2",
+        "title": "Induction",
+        "pages": [
+          {
+            "id": "f14_electromagnetism_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Electromagnetic induction produces a voltage when a conductor moves through a changing magnetic field. Michael Faraday demonstrated this principle in the 1830s.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "A stronger field gives a larger voltage.",
+                  "Faster movement gives a larger voltage.",
+                  "More turns in the coil give a larger voltage."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Generators and transformers both rely on induction. Lenz's law states that the induced current opposes the change that produced it.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Strong magnets can crush fingers and damage electronics. Keep them away from pacemakers and storage media."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f14_electromagnetism_practice",
+    "floorId": "floor_14",
+    "subjectId": "f14_electromagnetism",
+    "shelf": "Practice",
+    "title": "Electromagnetism: Practice",
+    "description": "Explores building a simple electromagnet and measuring how its strength changes with current and turns.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "intermediate",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f14_electromagnetism_practice_c1",
+        "title": "Building an Electromagnet",
+        "pages": [
+          {
+            "id": "f14_electromagnetism_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A simple electromagnet needs an insulated wire, an iron nail or bolt as the core, and a low-voltage supply. Winding the wire evenly around the core makes the field more uniform.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Wind the coil",
+                    "detail": "Make neat layers of insulated wire around the core."
+                  },
+                  {
+                    "title": "Connect a low-voltage cell",
+                    "detail": "Use a small battery pack, not mains power."
+                  },
+                  {
+                    "title": "Test with small items",
+                    "detail": "Count paperclips held to see how strength changes."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Batteries can overheat or leak if shorted. Never connect the terminals directly with bare wire."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f14_electromagnetism_practice_c2",
+        "title": "Measuring the Effect",
+        "pages": [
+          {
+            "id": "f14_electromagnetism_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Field strength generally rises with the current and with the number of turns in the coil. Keeping other variables fixed makes it possible to see each effect separately.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recording results in a table helps reveal patterns. Repeating each measurement reduces the influence of small mistakes.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Vary the current with a variable resistor.",
+                  "Count the objects held at each setting.",
+                  "Plot the count against current."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Mains electricity can kill. Never build circuits from household sockets, and keep wet hands away from any powered apparatus."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

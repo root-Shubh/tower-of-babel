@@ -219,7 +219,10 @@ export const Book = z.object({
   id: Id,
   floorId: Id,
   subjectId: Id,
-  topicIds: z.array(Id).min(1),
+  /** Topics this book documents. Empty until topics are written (SVTOB-46 onward). */
+  topicIds: z.array(Id).default([]),
+  /** The shelf in the subject this book stands on. Books on one shelf are grouped together. */
+  shelf: Text,
   title: Text,
   description: Text,
   /** Media id of the cover illustration. */

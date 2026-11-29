@@ -2,7 +2,13 @@ import corePack from "../../content/core/pack.json";
 import coreFloors from "../../content/core/floors.json";
 import coreSubjects from "../../content/core/subjects.json";
 import { migrateContentPack } from "./migrate";
-import type { ContentPack, Floor, Subject } from "./schema";
+import type { Book, ContentPack, Floor, Subject } from "./schema";
+
+/** Each subject's books live in one file, so authors can work on subjects separately. */
+const bookFiles = import.meta.glob<Book[]>("../../content/core/books/*.json", {
+  eager: true,
+  import: "default",
+});
 
 /**
  * The core library, bundled with the app so it works offline from first launch.
@@ -12,7 +18,12 @@ import type { ContentPack, Floor, Subject } from "./schema";
  * them independently; they are assembled and validated here.
  */
 export function loadCorePack(): ContentPack {
-  return migrateContentPack({ ...corePack, floors: coreFloors, subjects: coreSubjects });
+  return migrateContentPack({
+    ...corePack,
+    floors: coreFloors,
+    subjects: coreSubjects,
+    books: Object.values(bookFiles).flat(),
+  });
 }
 
 /** Floors in Tower order, lowest first. */

@@ -1,0 +1,168 @@
+[
+  {
+    "id": "f06_number_foundations",
+    "floorId": "floor_06",
+    "subjectId": "f06_number",
+    "shelf": "Foundations",
+    "title": "Number Systems: Foundations",
+    "description": "How early counting worked, how place value changed arithmetic, and why merchants and builders relied on both.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f06_number_foundations_c1",
+        "title": "Counting Systems",
+        "pages": [
+          {
+            "id": "f06_number_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The earliest counting used tally marks, with one notch or stroke for each item. Larger groups were often marked in fives or tens to make them easier to read.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Tally strokes for single items",
+                  "Groups of five marked by a crossing stroke",
+                  "Counting by hand, using fingers and joints",
+                  "Counting boards with pebbles in columns"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Counting systems grew with trade, since merchants needed to track larger quantities than a village ever did.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f06_number_foundations_c2",
+        "title": "Place Value",
+        "pages": [
+          {
+            "id": "f06_number_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Place value means that a digit's worth depends on its position. The same symbol means ten in the tens column and one in the units column.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Mesopotamian scribes used a base-sixty system, which still survives in how we divide hours into minutes and seconds."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A positional system made multiplication and division far simpler, which is why builders and accountants valued it.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f06_number_practice",
+    "floorId": "floor_06",
+    "subjectId": "f06_number",
+    "shelf": "Practice",
+    "title": "Number Systems: Practice",
+    "description": "Converting between number bases and working through the calculations that trade and construction required.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "intermediate",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f06_number_practice_c1",
+        "title": "Converting Bases",
+        "pages": [
+          {
+            "id": "f06_number_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A number in base ten is a sum of powers of ten. Converting to another base uses the same idea with a different base.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose the base",
+                    "detail": "For example, base five uses the digits zero to four."
+                  },
+                  {
+                    "title": "Divide repeatedly",
+                    "detail": "Divide the number by the base and record each remainder."
+                  },
+                  {
+                    "title": "Read backwards",
+                    "detail": "Write the remainders from last to first."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Checking a conversion by converting back to the original base catches most errors.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f06_number_practice_c2",
+        "title": "Calculating for Trade",
+        "pages": [
+          {
+            "id": "f06_number_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Traders used multiplication to find totals and division to share costs fairly. Estimating an answer first helped catch slips in the working.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Write down the quantity and unit price",
+                  "Multiply to find the total",
+                  "Estimate roughly to check the answer",
+                  "Record the result on a clear ledger line"
+                ]
+              },
+              {
+                "kind": "historical-note",
+                "text": "Calculating boards with counters were used in many regions before written arithmetic became widespread."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

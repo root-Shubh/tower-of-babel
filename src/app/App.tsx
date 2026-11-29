@@ -12,6 +12,7 @@ import { floorsInOrder, loadCorePack, subjectsOnFloor } from "../content/library
 import { HomeBase } from "../homebase/HomeBase";
 import { loadVisitedFloors, saveVisitedFloors } from "../progress/visitedFloors";
 import { FloorView } from "../tower/FloorView";
+import { BookView } from "../tower/BookView";
 import { SubjectView } from "../tower/SubjectView";
 import { TowerView } from "../tower/TowerView";
 import { EnvironmentSwitch } from "./EnvironmentSwitch";
@@ -50,6 +51,23 @@ export function App() {
     [navigate],
   );
 
+  const openBook = useCallback(
+    (bookId: string) => {
+      const current = currentEntry(state).location;
+      if (current.screen !== "subject") return;
+      navigate({
+        type: "push",
+        location: {
+          screen: "book",
+          floorId: current.floorId,
+          subjectId: current.subjectId,
+          bookId,
+        },
+      });
+    },
+    [navigate, state],
+  );
+
   const openSubject = useCallback(
     (subjectId: string) => {
       const current = currentEntry(state).location;
@@ -86,6 +104,18 @@ export function App() {
   let screen: React.ReactNode;
   if (location.screen === "home") {
     screen = <HomeBase onEnterTower={() => navigate({ type: "switch", environment: "tower" })} />;
+  } else if (location.screen === "book") {
+    const floor = floors.find((f) => f.id === location.floorId);
+    const subject = floor
+      ? subjectsOnFloor(pack, floor.id).find((s) => s.id === location.subjectId)
+      : undefined;
+    const book = pack.books.find((b) => b.id === location.bookId);
+    screen =
+      floor && subject && book ? (
+        <BookView book={book} onBack={() => navigate({ type: "back" })} />
+      ) : (
+        <TowerView floors={floors} visited={visited} onEnterFloor={enterFloor} />
+      );
   } else if (location.screen === "floor" || location.screen === "subject") {
     const floor = floors.find((f) => f.id === location.floorId);
     const subjects = floor ? subjectsOnFloor(pack, floor.id) : [];
@@ -94,7 +124,13 @@ export function App() {
     } else if (location.screen === "subject") {
       const subject = subjects.find((s) => s.id === location.subjectId);
       screen = subject ? (
-        <SubjectView floor={floor} subject={subject} onBack={() => navigate({ type: "back" })} />
+        <SubjectView
+          floor={floor}
+          subject={subject}
+          books={pack.books.filter((b) => b.subjectId === subject.id)}
+          onBack={() => navigate({ type: "back" })}
+          onOpenBook={openBook}
+        />
       ) : (
         <FloorView
           floor={floor}

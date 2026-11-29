@@ -1,0 +1,186 @@
+[
+  {
+    "id": "f17_genetics_foundations",
+    "floorId": "floor_17",
+    "subjectId": "f17_genetics",
+    "shelf": "Foundations",
+    "title": "Genetics: Foundations",
+    "description": "How traits pass from parents to offspring through DNA and genes, and the basic rules that describe inheritance.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f17_genetics_foundations_c1",
+        "title": "DNA and Genes",
+        "pages": [
+          {
+            "id": "f17_genetics_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "DNA is a long molecule built from four bases, usually written A, C, G and T. The order of these bases carries information that cells read in order to build proteins.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A gene is a stretch of DNA that codes for a product, often a protein. Genes make up only a small part of the human genome, and much of the rest helps control when genes are active.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Chromosomes carry many genes",
+                  "Each person inherits one copy of each chromosome from each parent",
+                  "Alleles are different versions of the same gene"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Most cells in a body contain the same DNA, but they use different parts of it. This is why a liver cell and a nerve cell behave so differently despite sharing one genome."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_genetics_foundations_c2",
+        "title": "Patterns of Inheritance",
+        "pages": [
+          {
+            "id": "f17_genetics_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Gregor Mendel studied pea plants in the 1850s and 1860s and described how traits separate in predictable ratios. His work was rediscovered around 1900 and later explained by the behaviour of chromosomes.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A dominant allele shows its trait when only one copy is present, while a recessive allele shows only when two copies are present. Many traits involve several genes and the environment, so they do not follow simple ratios.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A Punnett square lists the possible allele combinations from two parents, giving the expected chance of each outcome in their offspring."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inheritance is not the only influence on a trait. Diet, climate and experience can also shape how genes are expressed during a lifetime."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f17_genetics_practice",
+    "floorId": "floor_17",
+    "subjectId": "f17_genetics",
+    "shelf": "Practice",
+    "title": "Genetics: Practice",
+    "description": "Working through simple crosses and probability, and reading genetic results with care rather than jumping to conclusions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f17_genetics_practice_c1",
+        "title": "Working a Monohybrid Cross",
+        "pages": [
+          {
+            "id": "f17_genetics_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Define the alleles",
+                    "detail": "Use a capital letter for the dominant allele and a lowercase letter for the recessive one."
+                  },
+                  {
+                    "title": "Write each parent's genotype",
+                    "detail": "List the two alleles each parent carries."
+                  },
+                  {
+                    "title": "Fill the square",
+                    "detail": "Pair each allele from one parent with each allele from the other."
+                  },
+                  {
+                    "title": "Count the ratio",
+                    "detail": "Read the combinations and simplify the result."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A cross between two parents who each carry one dominant and one recessive allele gives about three dominant-trait offspring for every recessive one, a 3:1 ratio. Small numbers of offspring can differ from this ratio by chance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before using a square, check that the parents' genotypes are correct. A mistake at the start carries through every later step of the working."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When results do not match the expected ratio, first check the sample size and the method. Only then consider whether the genetics model itself needs revising."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_genetics_practice_c2",
+        "title": "Reading Results Carefully",
+        "pages": [
+          {
+            "id": "f17_genetics_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Probability in genetics applies to each birth separately, so an earlier outcome does not change the next one. This is a common source of mistakes in everyday reasoning.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Scientists check claims by repeating experiments and comparing results with expected ratios. Statistical tests show whether a difference is likely to be real.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early breeders chose animals and plants by appearance without knowing the underlying genes, which sometimes spread harmful traits through a population."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A single family or a single experiment is rarely enough to establish a rule. Larger samples and independent repeats give more confidence in a pattern."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

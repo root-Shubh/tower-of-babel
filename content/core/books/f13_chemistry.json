@@ -1,0 +1,187 @@
+[
+  {
+    "id": "f13_chemistry_foundations",
+    "floorId": "floor_13",
+    "subjectId": "f13_chemistry",
+    "shelf": "Foundations",
+    "title": "Chemistry: Foundations",
+    "description": "An introduction to elements, compounds and the basic reactions that join and separate them.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f13_chemistry_foundations_c1",
+        "title": "Elements and Compounds",
+        "pages": [
+          {
+            "id": "f13_chemistry_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An element is a substance made only of one kind of atom. Every known element is listed on the periodic table, which arranges them by atomic number.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A compound forms when two or more elements are chemically bonded in fixed proportions. Water, made of hydrogen and oxygen, is the everyday example.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Atoms keep their identity in a mixture.",
+                  "Compounds have properties unlike their parts.",
+                  "Compounds can be split only by chemical means."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Many elements and compounds are toxic or corrosive. Never taste, smell deeply or mix unknown substances."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f13_chemistry_foundations_c2",
+        "title": "Reactions and Conservation",
+        "pages": [
+          {
+            "id": "f13_chemistry_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A chemical reaction rearranges atoms into new substances. The atoms themselves are not created or destroyed, so the total mass before and after a reaction is equal.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Chemists write equations to show which substances react and what they produce. Balancing an equation means counting each kind of atom on both sides.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Write the unbalanced formulas",
+                    "detail": "List each reactant and product."
+                  },
+                  {
+                    "title": "Count atoms on each side",
+                    "detail": "Note how many of each element appear."
+                  },
+                  {
+                    "title": "Adjust coefficients",
+                    "detail": "Change the whole-number multipliers until the counts match."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Reactions can release heat, gas or sudden pressure. Work only with proper supervision and protective equipment."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f13_chemistry_practice",
+    "floorId": "floor_13",
+    "subjectId": "f13_chemistry",
+    "shelf": "Practice",
+    "title": "Chemistry: Practice",
+    "description": "Applies the core ideas of bonding, solutions and acids to careful, supervised laboratory thinking.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "intermediate",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f13_chemistry_practice_c1",
+        "title": "Solutions and Concentration",
+        "pages": [
+          {
+            "id": "f13_chemistry_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A solution is a uniform mixture in which one substance, the solute, dissolves in another, the solvent. Concentration describes how much solute is present in a given volume.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Molarity expresses concentration as moles of solute per litre of solution. Diluting a solution lowers its molarity while keeping the amount of solute constant.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Measure the solute by mass.",
+                  "Dissolve it in part of the solvent.",
+                  "Top up to the final volume."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Always add acid to water, never water to acid, because the mixing releases heat."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f13_chemistry_practice_c2",
+        "title": "Acids and Bases",
+        "pages": [
+          {
+            "id": "f13_chemistry_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Acids release hydrogen ions in water, while bases accept them. The pH scale measures acidity, with values below seven acidic and values above seven basic.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Neutralisation occurs when an acid and a base combine to form water and a salt. The reaction is often exothermic, so the mixture can become warm.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early chemists such as Robert Boyle studied indicators made from plant extracts to tell acids from bases."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Strong acids and bases cause severe burns and eye damage. Wear goggles and gloves and rinse spills with plenty of water at once."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

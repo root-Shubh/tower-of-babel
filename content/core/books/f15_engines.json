@@ -1,0 +1,174 @@
+[
+  {
+    "id": "f15_engines_foundations",
+    "floorId": "floor_15",
+    "subjectId": "f15_engines",
+    "shelf": "Foundations",
+    "title": "Combustion Engines: Foundations",
+    "description": "The four-stroke cycle, how fuel burns inside an engine, and the basic parts that turn heat into motion.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f15_engines_foundations_c1",
+        "title": "The Four-Stroke Cycle",
+        "pages": [
+          {
+            "id": "f15_engines_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A four-stroke engine repeats four steps: intake, compression, combustion and exhaust. Each piston stroke moves the crankshaft a half turn.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Intake draws a fuel and air mixture into the cylinder.",
+                  "Compression squeezes the mixture.",
+                  "Combustion ignites it and pushes the piston down.",
+                  "Exhaust expels the burnt gases."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Nikolaus Otto built a practical four-stroke engine in 1876, and the cycle still bears his name. Most road vehicles use variations of this design.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Fuel and engine exhaust are hazardous. Never run an engine in an enclosed space, because exhaust carbon monoxide can kill quickly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f15_engines_foundations_c2",
+        "title": "Fuel and Ignition",
+        "pages": [
+          {
+            "id": "f15_engines_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Petrol engines ignite a compressed mixture with a spark, while diesel engines compress air until it is hot enough to ignite injected fuel. Each design suits different loads and efficiency goals.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The air-fuel ratio strongly affects how cleanly the engine burns. Too little air leaves unburnt fuel and soot, while too much lowers power.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Petrol vapour ignites easily and can explode. Never refuel an engine near flames or sparks, and keep fuel in approved containers."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f15_engines_practice",
+    "floorId": "floor_15",
+    "subjectId": "f15_engines",
+    "shelf": "Practice",
+    "title": "Combustion Engines: Practice",
+    "description": "Covers routine checks, reading simple engine symptoms and the safe handling of tools and fluids.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f15_engines_practice_c1",
+        "title": "Routine Checks",
+        "pages": [
+          {
+            "id": "f15_engines_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Regular checks of oil, coolant and air filters keep an engine running within its design limits. Logging readings over time makes gradual changes easier to notice.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Park on level ground",
+                    "detail": "Let the engine cool before checking fluids."
+                  },
+                  {
+                    "title": "Check the oil level",
+                    "detail": "Use the dipstick and note its colour."
+                  },
+                  {
+                    "title": "Inspect hoses and belts",
+                    "detail": "Look for cracks, swelling or looseness."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Hot coolant and hot exhaust parts cause serious burns. Wait until the engine is cool before opening any cap."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f15_engines_practice_c2",
+        "title": "Reading Symptoms",
+        "pages": [
+          {
+            "id": "f15_engines_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Rough idling can point to a fouled spark plug, a vacuum leak or a poor fuel mixture. Smoke colour helps narrow the cause, since blue smoke often suggests oil burning and black smoke suggests rich mixture.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Note when the problem occurs.",
+                  "Check for warning lights.",
+                  "Compare readings with the service manual."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never work under a vehicle supported only by a jack. Use axle stands on firm ground, and disconnect the battery before electrical work."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

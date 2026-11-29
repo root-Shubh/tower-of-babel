@@ -1,0 +1,199 @@
+[
+  {
+    "id": "f18_space_foundations",
+    "floorId": "floor_18",
+    "subjectId": "f18_space",
+    "shelf": "Foundations",
+    "title": "Space Exploration: Foundations",
+    "description": "How spacecraft reach orbit, why space is hazardous to people, and how missions are planned and tracked.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f18_space_foundations_c1",
+        "title": "Getting to Orbit",
+        "pages": [
+          {
+            "id": "f18_space_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Staying in low orbit needs a speed of roughly 28,000 kilometres per hour, so that the fall toward Earth matches the curve of the planet.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rockets carry their own oxidiser and burn propellant to push the vehicle upward, following Newton's third law. Staging drops empty sections to save mass.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Thrust must exceed weight at launch",
+                  "Orbital speed keeps a craft falling around the planet",
+                  "Atmosphere slows and heats the vehicle on return"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Rocket propellants are toxic or flammable, and launch vehicles store great energy. Only trained crews should handle them, and hobby rockets need permits and safe distances."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Launch sites are chosen near the equator, where the spinning Earth gives a small speed boost. They are also positioned so that spent stages fall safely into uninhabited areas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f18_space_foundations_c2",
+        "title": "Living in Space",
+        "pages": [
+          {
+            "id": "f18_space_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Space has no breathable air, extreme temperature swings and radiation that can damage cells. Spacecraft provide pressure, shielding and life support.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Microgravity weakens bones and muscles over time, so astronauts exercise every day. Fluids also shift toward the head, which can change vision for some people.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mission planners use simulation and redundant systems so that a single failure does not end the mission."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ground controllers track a spacecraft's position, health and data links at all times. Teams work in shifts so that someone is always watching the systems."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Space agencies share data, standards and lessons learned, because each mission benefits from earlier experience. Many modern satellites rely on techniques first tested decades ago."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f18_space_practice",
+    "floorId": "floor_18",
+    "subjectId": "f18_space",
+    "shelf": "Practice",
+    "title": "Space Exploration: Practice",
+    "description": "Practical reasoning about orbits, mission planning and the trade-offs between robotic and crewed missions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f18_space_practice_c1",
+        "title": "Reading an Orbit",
+        "pages": [
+          {
+            "id": "f18_space_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An orbit describes the path one body follows around another. Its shape depends on speed and distance, and a circular orbit is a special case."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Note the altitude",
+                    "detail": "Altitude is height above the surface."
+                  },
+                  {
+                    "title": "Estimate the period",
+                    "detail": "Higher orbits take longer to complete one circuit."
+                  },
+                  {
+                    "title": "Check the inclination",
+                    "detail": "Inclination describes the tilt of the orbit relative to the equator."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Satellites in low orbit pass overhead several times a day, which suits communications and imaging."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Orbit calculations assume simplified forces, so real paths need regular correction. Small thruster burns keep a spacecraft on course over long missions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before any mission, teams rehearse critical procedures on the ground. Practice reveals gaps in instructions and helps crews respond calmly to unexpected events. Mission teams review each stage of a plan before committing to it, looking for weak points."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f18_space_practice_c2",
+        "title": "Robots and People",
+        "pages": [
+          {
+            "id": "f18_space_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Robotic probes are cheaper, can survive long journeys and can work where people cannot easily go. Crewed missions allow adaptable decisions but need far more life support."
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Define the mission goal",
+                  "Choose a robotic or crewed approach",
+                  "Plan power, communication and data",
+                  "Test every critical system"
+                ]
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early space programmes often flew animals before people, to test survival in flight."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every mission has limits on power, mass and money. Planners weigh these limits against the science or service the mission is meant to deliver. Clear procedures help people act quickly and safely when conditions change suddenly."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

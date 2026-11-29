@@ -1,0 +1,177 @@
+[
+  {
+    "id": "f14_radio_foundations",
+    "floorId": "floor_14",
+    "subjectId": "f14_radio",
+    "shelf": "Foundations",
+    "title": "Radio: Foundations",
+    "description": "How radio waves carry signals through the air, and the receivers that pick them out.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f14_radio_foundations_c1",
+        "title": "Waves and Signals",
+        "pages": [
+          {
+            "id": "f14_radio_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Radio waves are electromagnetic waves, like light but with longer wavelengths. An oscillating current in an antenna sends them outward.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A signal is carried by changing the wave's amplitude or frequency. These methods are called amplitude modulation and frequency modulation.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Lower frequencies travel farther around hills.",
+                  "Higher frequencies carry more information.",
+                  "Walls and water absorb many radio waves."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "High-power transmitters can heat tissue at close range. Stay well back from marked antenna areas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f14_radio_foundations_c2",
+        "title": "Receiving a Signal",
+        "pages": [
+          {
+            "id": "f14_radio_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "historical-note",
+                "text": "Guglielmo Marconi's transatlantic transmission in 1901 showed that radio could span great distances, though the physics behind it was still being explained."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A receiver tunes to one frequency by selecting it from many. It then demodulates the signal to recover the original sound or data.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Early crystal sets needed no battery, drawing their power from the received wave itself. They could only produce quiet sound and needed careful tuning.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Antennas placed near overhead power lines can cause serious electric shock. Install them well away from power conductors."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f14_radio_practice",
+    "floorId": "floor_14",
+    "subjectId": "f14_radio",
+    "shelf": "Practice",
+    "title": "Radio: Practice",
+    "description": "Explores tuning, antenna length and the habits of safe, legal listening and transmitting.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "intermediate",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f14_radio_practice_c1",
+        "title": "Tuning and Antennas",
+        "pages": [
+          {
+            "id": "f14_radio_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A tuned circuit resonates at a frequency set by its inductance and capacitance. Matching the antenna length to the wavelength improves how much signal it captures.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A half-wave dipole is about half the wavelength long at its design frequency. Length, height and surroundings all change how it performs in practice.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose a frequency",
+                    "detail": "Pick a band you are allowed to listen to."
+                  },
+                  {
+                    "title": "Calculate the wavelength",
+                    "detail": "Divide the speed of light by the frequency."
+                  },
+                  {
+                    "title": "Cut the elements",
+                    "detail": "Use about half the wavelength for each side of the dipole."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f14_radio_practice_c2",
+        "title": "Rules and Safety",
+        "pages": [
+          {
+            "id": "f14_radio_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Radio spectrum is shared, so most countries license transmitters and assign bands to particular uses. Listening is usually permitted, while transmitting often requires a licence.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Check local regulations before transmitting.",
+                  "Keep transmitter power to the lowest useful level.",
+                  "Never interfere with emergency bands."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never erect an antenna, mast or guy wire where it could touch power lines. Contact with a live line can be fatal."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

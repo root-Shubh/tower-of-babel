@@ -1,0 +1,189 @@
+[
+  {
+    "id": "f16_computation_foundations",
+    "floorId": "floor_16",
+    "subjectId": "f16_computation",
+    "shelf": "Foundations",
+    "title": "Computation Theory: Foundations",
+    "description": "The core ideas behind what computers can compute, how procedures are described, and why some questions cannot be solved by any algorithm.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f16_computation_foundations_c1",
+        "title": "What a Computation Is",
+        "pages": [
+          {
+            "id": "f16_computation_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A computation is a step-by-step procedure that turns an input into an output using a fixed set of rules. Each step must be clear enough to follow without guessing what comes next.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "In the twentieth century, mathematicians gave several equivalent models of this idea, including the Turing machine and the lambda calculus. Because these models agree on what can be computed, they are used as a reliable picture of mechanical procedure.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "An input written in a finite alphabet",
+                  "A finite set of rules",
+                  "A stated output or halting condition"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Thinking about procedures in this way also clarifies what a program is. A program is simply a written description of a computation that a machine can follow."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f16_computation_foundations_c2",
+        "title": "Algorithms and Limits",
+        "pages": [
+          {
+            "id": "f16_computation_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An algorithm is a computation that always finishes on every valid input. Sorting a list of numbers is a classic example, and it can be done in many ways with different speeds.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some problems are undecidable, meaning no algorithm can answer them for every possible input. The halting problem, which asks whether a given program will eventually stop, is the standard example and was shown undecidable by Alan Turing in 1936.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Knowing that a problem has no general solution does not stop us from solving particular cases. Engineers often use time limits, approximations or special-case checks instead.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Students often confuse a problem being hard with it being impossible. Hard problems have solutions that may take a very long time, while undecidable problems have no general solution at all."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f16_computation_practice",
+    "floorId": "floor_16",
+    "subjectId": "f16_computation",
+    "shelf": "Practice",
+    "title": "Computation Theory: Practice",
+    "description": "Hands-on reasoning about efficiency and growth rates, with clear steps for estimating how long a simple algorithm will take.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f16_computation_practice_c1",
+        "title": "Counting Steps",
+        "pages": [
+          {
+            "id": "f16_computation_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Analysing an algorithm means estimating how its work grows as the input size n grows. We usually count basic operations rather than measure seconds, because seconds depend on the machine.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Name the input size",
+                    "detail": "Decide what n measures, such as the length of a list."
+                  },
+                  {
+                    "title": "Count the loop work",
+                    "detail": "Multiply the work per pass by the number of passes."
+                  },
+                  {
+                    "title": "Keep the dominant term",
+                    "detail": "Drop constants and smaller terms to get the growth rate."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A loop that scans a list once does about n comparisons, while two nested loops over the same list do about n squared. Doubling the input roughly doubles the first case and quadruples the second."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practice with small examples helps build intuition. Count the work for a list of five items and then for fifty, and notice how the numbers change."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f16_computation_practice_c2",
+        "title": "Comparing Growth",
+        "pages": [
+          {
+            "id": "f16_computation_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Big O notation gives an upper bound on growth, written with terms such as O(log n), O(n) and O(n log n). It hides constant factors, so it is most useful for comparing methods at large sizes.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Constant time: the work does not depend on n",
+                  "Logarithmic: the work shrinks by half each step",
+                  "Linear: the work grows in step with n",
+                  "Quadratic: the work grows with n squared"
+                ]
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early programmers often judged methods by timing them on one machine, which told them little about how other machines would behave."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A good analysis states its assumptions clearly, such as the model of operations being counted. Without those assumptions, the comparison of two methods has no firm meaning."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

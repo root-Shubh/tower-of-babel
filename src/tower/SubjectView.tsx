@@ -1,16 +1,20 @@
-import type { Floor, Subject } from "../content/schema";
+import type { Book, Floor, Subject } from "../content/schema";
+import { shelvesOf } from "./shelves";
 
 interface Props {
   floor: Floor;
   subject: Subject;
+  books: Book[];
   onBack: () => void;
+  onOpenBook: (bookId: string) => void;
 }
 
 /**
- * One subject of a floor (SVTOB-81). The shelves of books arrive with SVTOB-82; until then
- * the page says plainly that the shelves are empty rather than inventing content.
+ * One subject of a floor (SVTOB-82). Its books stand on shelves; each shelf holds several
+ * books, and tapping a book opens it in the reader.
  */
-export function SubjectView({ floor, subject, onBack }: Props) {
+export function SubjectView({ floor, subject, books, onBack, onOpenBook }: Props) {
+  const shelves = shelvesOf(books);
   return (
     <article className="subject" aria-labelledby="subject-title">
       <button type="button" className="text-action" onClick={onBack}>
@@ -23,8 +27,28 @@ export function SubjectView({ floor, subject, onBack }: Props) {
         {subject.title}
       </h1>
       <p className="floor__context">{subject.description}</p>
-      <h2 className="floor__heading">Shelves</h2>
-      <p className="floor__note">No books are on these shelves yet.</p>
+
+      {shelves.length === 0 ? (
+        <p className="floor__note">No books are on these shelves yet.</p>
+      ) : (
+        shelves.map((shelf) => (
+          <section key={shelf.name} className="shelf" aria-label={`Shelf: ${shelf.name}`}>
+            <h2 className="shelf__name">{shelf.name}</h2>
+            <ul className="shelf__books">
+              {shelf.books.map((book) => (
+                <li key={book.id}>
+                  <button type="button" className="book-spine" onClick={() => onOpenBook(book.id)}>
+                    <span className="book-spine__title">{book.title}</span>
+                    <span className="book-spine__meta">
+                      {book.readingMinutes} min · {book.difficulty}
+                    </span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))
+      )}
     </article>
   );
 }

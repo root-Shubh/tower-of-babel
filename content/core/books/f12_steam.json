@@ -1,0 +1,183 @@
+[
+  {
+    "id": "f12_steam_foundations",
+    "floorId": "floor_12",
+    "subjectId": "f12_steam",
+    "shelf": "Foundations",
+    "title": "Steam Power: Foundations",
+    "description": "How heating water produces energy for engines, the main parts of a steam system, and the history of safety lessons learned.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f12_steam_foundations_c1",
+        "title": "Heat Into Motion",
+        "pages": [
+          {
+            "id": "f12_steam_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Steam power converts heat energy into mechanical motion. Water heated in a boiler turns to steam, which expands greatly and pushes a piston or turns a turbine.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "At atmospheric pressure, one volume of water becomes roughly 1,600 volumes of steam. This expansion is what drives the engine.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "The boiler holds water and produces steam.",
+                  "Gauges show pressure and water level.",
+                  "Safety valves release steam if pressure rises too high.",
+                  "The engine converts steam pressure into motion."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Boilers under pressure can cause severe burns and explosions if they fail. Never open, tamper with or bypass a safety valve, and leave any fault to trained inspectors."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f12_steam_foundations_c2",
+        "title": "Engines and Efficiency",
+        "pages": [
+          {
+            "id": "f12_steam_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Thomas Newcomen built an atmospheric engine in 1712 that used steam to create a vacuum under a piston. James Watt's separate condenser, patented in 1769, greatly reduced wasted heat.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early high-pressure boilers caused many fatal accidents in the nineteenth century. Safety valves, pressure gauges and periodic inspection were developed in response."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Efficiency in a steam system depends on how much heat is lost in the boiler, the pipes and the exhaust. Good insulation and regular maintenance reduce these losses.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f12_steam_practice",
+    "floorId": "floor_12",
+    "subjectId": "f12_steam",
+    "shelf": "Practice",
+    "title": "Steam Power: Practice",
+    "description": "Routine inspection habits and an explanation of where energy is lost in a steam system.",
+    "editorial": { "authors": ["Tower of Babel editorial team"], "revised": "2026-11-29" },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f12_steam_practice_c1",
+        "title": "Inspection and Safety",
+        "pages": [
+          {
+            "id": "f12_steam_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Routine inspection is the main defence against steam accidents. Checks should be made on a fixed schedule and recorded in writing.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Read the gauges",
+                    "detail": "Confirm pressure and water level are within the marked range."
+                  },
+                  {
+                    "title": "Test the valves",
+                    "detail": "Follow the manufacturer's procedure for any test lever or valve check."
+                  },
+                  {
+                    "title": "Look for leaks",
+                    "detail": "Check joints, seals and pipe supports for drips or hissing."
+                  },
+                  {
+                    "title": "Report faults",
+                    "detail": "Tag faulty equipment and inform a qualified engineer."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never run a steam system with a faulty gauge or valve, and never add water to a hot boiler without following the trained procedure. Sudden contact with steam or hot water can scald severely."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f12_steam_practice_c2",
+        "title": "Understanding Losses",
+        "pages": [
+          {
+            "id": "f12_steam_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Energy losses in a steam plant happen at the furnace, in the pipework, at traps and at the exhaust. Measuring fuel use over time shows whether losses are growing.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Uninsulated pipes release heat into the room.",
+                  "Leaking steam traps waste both steam and fuel.",
+                  "Scale on heating surfaces slows heat transfer.",
+                  "Poor combustion wastes fuel and produces soot."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Improvements are usually judged by comparing fuel consumption before and after a change over several months. Single readings can reflect weather rather than the change itself.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Hot pipes, valve bodies and flues can cause burns even when they no longer look like steam sources. Wear insulated gloves and allow equipment to cool before touching it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]
