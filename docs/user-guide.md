@@ -22,7 +22,8 @@ The log keeps the latest 500 entries on this device.
 - In any guide, **Save for later** puts it under **Saved for later** on the Home Base.
 - **A−** and **A+** change the size of the words in guides and in your own books. PDF pages
   have their own enlargement.
-- In the Tower, **Jump to** takes you straight to an era.
+- **Search** is in the bar at the top of every screen. On the Tower, **Jump to era** beside
+  it takes you straight to an era.
 
 ## Your bookshelf
 

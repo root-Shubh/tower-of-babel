@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import { floorsInOrder, loadCorePack } from "../content/library";
 import { URGENT } from "../homebase/UrgentHelp";
 import { loadSaved, toggleSaved } from "../progress/saved";
@@ -89,5 +89,18 @@ describe("era jumps", () => {
     fireEvent.change(screen.getByLabelText("Jump to"), { target: { value: target } });
     expect(seen).toEqual(["storey-" + target]);
     delete (Element.prototype as { scrollIntoView?: unknown }).scrollIntoView;
+  });
+});
+
+// Regression for SVTOB-96: search and the era jump floated over the Tower and clashed.
+describe("the top bar", () => {
+  it("holds search on every screen, and the era jump on the Tower", () => {
+    render(<App />);
+    const bar = () => screen.getByRole("navigation", { name: "Top bar" });
+    expect(within(bar()).getByRole("button", { name: "Search the library" })).toBeInTheDocument();
+    expect(screen.queryByLabelText("Jump to")).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Enter the Tower" }));
+    expect(within(bar()).getByLabelText("Jump to")).toBeInTheDocument();
+    expect(within(bar()).getByRole("button", { name: "Search" })).toBeInTheDocument();
   });
 });

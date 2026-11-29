@@ -31,7 +31,9 @@ import { FloorView } from "../tower/FloorView";
 import { BookView } from "../tower/BookView";
 import { SubjectView } from "../tower/SubjectView";
 import { TowerView } from "../tower/TowerView";
+import { EraJump } from "../tower/EraJump";
 import { EnvironmentSwitch } from "./EnvironmentSwitch";
+import { TopBar } from "./TopBar";
 import {
   currentEntry,
   initialNavigation,
@@ -305,13 +307,11 @@ export function App() {
 
   return (
     <div className="app" data-environment={state.active}>
-      <button
-        type="button"
-        className="search-button"
-        onClick={() => navigate({ type: "push", location: { screen: "search" } })}
-      >
-        Search
-      </button>
+      {location.screen === "search" ? null : (
+        <TopBar onSearch={() => navigate({ type: "push", location: { screen: "search" } })}>
+          {location.screen === "tower" ? <EraJump floors={floors} /> : null}
+        </TopBar>
+      )}
       <main className="app__main" ref={mainRef}>
         {screen}
         {noteTarget ? (
