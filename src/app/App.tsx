@@ -220,6 +220,17 @@ export function App() {
         book={book}
         onBack={() => navigate({ type: "back" })}
         onPosition={(position) => shelf.setPosition(book.id, position)}
+        notes={
+          <NotesPanel
+            key={book.id}
+            kind="own"
+            targetId={book.id}
+            notes={notes}
+            onAdd={(body) => updateNotes(addNote(notes, { kind: "own", id: book.id }, body))}
+            onEdit={(id, body) => updateNotes(editNote(notes, id, body))}
+            onDelete={(id) => updateNotes(deleteNote(notes, id))}
+          />
+        }
       />
     ) : (
       <p className="floor__note">
@@ -317,9 +328,7 @@ export function App() {
         ? { kind: "subject" as const, id: location.subjectId }
         : location.screen === "book"
           ? { kind: "book" as const, id: location.bookId }
-          : location.screen === "own"
-            ? { kind: "own" as const, id: location.bookId }
-            : null;
+          : null;
 
   return (
     <div className="app" data-environment={state.active}>

@@ -11,13 +11,15 @@ export function Progress({ job }: { job: Job }) {
         ? "Checking the file…"
         : job.phase === "adding"
           ? "Putting it on your shelf…"
-          : job.total
-            ? `Downloading ${megabytes(job.received)} of ${megabytes(job.total)} MB`
-            : `Downloading ${megabytes(job.received)} MB`;
+          : job.received === 0
+            ? "Connecting to the library…"
+            : job.total
+              ? `Downloading ${megabytes(job.received)} of ${megabytes(job.total)} MB · ${Math.min(100, Math.round((job.received / job.total) * 100))}%`
+              : `Downloading ${megabytes(job.received)} MB`;
   return (
     <div className="download" role="status">
       <span>{words}</span>
-      {job.phase === "fetching" && job.total ? (
+      {job.phase === "fetching" && job.total && job.received > 0 ? (
         <progress className="stats__bar" max={job.total} value={job.received} />
       ) : (
         <progress className="stats__bar" />

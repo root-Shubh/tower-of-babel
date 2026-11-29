@@ -35,8 +35,7 @@ and never sent anywhere.
 Every book and document stands on the shelf as a spine. Its colour shows the file type, and a
 ribbon marks one you have started.
 
-- Tap a spine to read it. **Previous**, **Next** and the chapter or page list move through it,
-  and the app remembers your place. PDF pages can be enlarged.
+- Tap a spine to read it. See **Reading your books** below.
 - **Add shelf** makes a shelf with your own name. On each shelf, **Add genre** adds as many
   genres as you like.
 - **+ Add** beside a genre puts new files straight into it. Other new files go to **Unsorted**.
@@ -53,6 +52,21 @@ ribbon marks one you have started.
 Copy-protected (DRM) ebooks and password-protected PDFs cannot be opened. Scanned PDFs can
 be read but their words cannot be searched. Uninstalling the app or clearing its data removes
 your shelf, so keep your original files.
+
+## Reading your books
+
+Your books open full screen and remember where you stopped.
+
+- **Turn the page:** tap the right or left side, or swipe. **Previous** and **Next** move a
+  whole chapter or page. Drag the slider to move anywhere in the book.
+- **Just the page:** tap the middle to hide the controls, and again to bring them back.
+- **Contents** lists chapters, or a PDF's own contents with a page number box.
+- **Search** finds words in the open book and takes you to them. Scanned PDFs have no
+  searchable words.
+- **☆** bookmarks the place; **Bookmarks** takes you back.
+- **Appearance:** light, sepia or dark, text size, lettering and line spacing. For a PDF,
+  pinch with two fingers or choose a page size.
+- **Notes** keeps your notes on the book.
 
 ## Find books online
 
