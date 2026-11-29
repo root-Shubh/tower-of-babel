@@ -8,6 +8,9 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ### Added
 
+- Find books online: search public-domain books on the Internet Archive or browse an OPDS
+  catalogue, and download them to your bookshelf. The app now asks for the internet
+  permission, used only on that screen (SVTOB-98).
 - Labelled diagrams in twelve building guides, including the water filter, latrine, well,
   kilns, shelter, fire and splint (SVTOB-97).
 - 25 floors on survival, health, hazardous crafts, energy and thin technical subjects were

@@ -19,6 +19,7 @@ const UNSTYLED = new Set([
   "book__page",
   "book__timeline",
   "floor",
+  "online",
   "pie__item-title",
 ]);
 

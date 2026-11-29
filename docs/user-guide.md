@@ -1,6 +1,7 @@
 # User guide
 
-The Tower of Babel is an offline knowledge archive. Nothing is downloaded at run time.
+The Tower of Babel is an offline knowledge archive. It uses the internet only when you
+search or download on the **Find books online** screen.
 
 ## Home Base
 
@@ -48,6 +49,20 @@ ribbon marks one you have started.
 Copy-protected (DRM) ebooks and password-protected PDFs cannot be opened. Scanned PDFs can
 be read but their words cannot be searched. Uninstalling the app or clearing its data removes
 your shelf, so keep your original files.
+
+## Find books online
+
+On your bookshelf, tap **Find books online**.
+
+- **Internet Archive:** search, tap **Show files**, then **Get EPUB** or **Get PDF**. Only
+  books published before 1930 are listed. Their advice on health, chemicals and safety may be
+  wrong or dangerous, and EPUBs made from scans often contain reading errors.
+- **Other catalogues:** paste the address of an OPDS catalogue, from a library or your own
+  book server. Only secure (https) addresses and free EPUB and PDF files work.
+
+A downloaded book appears under **Unsorted** and works offline. Files over 60 MB are refused.
+The library you use sees your search words, the books you fetch and your internet address.
+Copyright rules differ between countries: check that you may keep a book where you live.
 
 ## The rebuild path
 

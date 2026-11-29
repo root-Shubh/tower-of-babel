@@ -3,7 +3,7 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-// Offline is non-negotiable (spec section 13): app source and the page shell must not
+// Offline first (spec section 13): app source and the page shell must not
 // reference remote resources or call network APIs. Licence and attribution URLs belong in
 // content metadata, which is shown as text and never loaded as a resource.
 const root = fileURLToPath(new URL("..", import.meta.url));
@@ -17,7 +17,12 @@ function listFiles(path: string): string[] {
   return readdirSync(full).flatMap((name: string) => listFiles(join(path, name)));
 }
 
-const sources = scanned.flatMap(listFiles).filter((file) => !/\.test\.tsx?$/.test(file));
+// The one exception (SVTOB-98): the online library, which the explorer opens on purpose.
+const online = /^src[\\/]online[\\/]/;
+
+const sources = scanned
+  .flatMap(listFiles)
+  .filter((file) => !/\.test\.tsx?$/.test(file) && !online.test(file));
 
 describe("offline guarantee", () => {
   it("finds source files to scan", () => {
@@ -36,11 +41,20 @@ describe("offline guarantee", () => {
   });
 });
 
-describe("Android manifest", () => {
-  it("does not request network permissions", () => {
-    const manifest = readFileSync(join(root, "android/app/src/main/AndroidManifest.xml"), "utf8");
-    expect(manifest).not.toMatch(
-      /uses-permission[^>]+android\.permission\.(INTERNET|ACCESS_NETWORK_STATE)/,
+describe("network doorway", () => {
+  it("lets only the online library use the device's network client", () => {
+    const users = sources.filter((file) =>
+      /CapacitorHttp|online\/net["']/.test(readFileSync(join(root, file), "utf8")),
     );
+    expect(users).toEqual([]);
+  });
+});
+
+describe("Android manifest", () => {
+  it("asks for the internet and nothing more about the network", () => {
+    const manifest = readFileSync(join(root, "android/app/src/main/AndroidManifest.xml"), "utf8");
+    const permissions = [...manifest.matchAll(/uses-permission[^>]+android\.permission\.(\w+)/g)];
+    expect(permissions.map((p) => p[1])).toEqual(["INTERNET"]);
+    expect(manifest).not.toContain("usesCleartextTraffic");
   });
 });

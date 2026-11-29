@@ -25,6 +25,7 @@ import { OwnReader } from "../shelf/OwnReader";
 import { doneSections, guidePath, loadDone, neighbours, saveDone } from "../progress/path";
 import { useShelf } from "../shelf/useShelf";
 import { loadSaved, storeSaved, toggleSaved } from "../progress/saved";
+import { OnlineLibrary } from "../online/OnlineLibrary";
 import { SearchView } from "../search/SearchView";
 import { loadVisitedFloors, saveVisitedFloors } from "../progress/visitedFloors";
 import { FloorView } from "../tower/FloorView";
@@ -194,8 +195,11 @@ export function App() {
         onLayout={changeLayout}
         onOpen={open}
         onBack={() => navigate({ type: "back" })}
+        onFindOnline={() => navigate({ type: "push", location: { screen: "online" } })}
       />
     );
+  } else if (location.screen === "online") {
+    screen = <OnlineLibrary onAdd={shelf.add} onBack={() => navigate({ type: "back" })} />;
   } else if (location.screen === "own") {
     const book = ownBooks.find((b) => b.id === location.bookId);
     screen = book ? (
