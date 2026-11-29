@@ -1,5 +1,6 @@
 import { useMemo } from "react";
 import type { Block, Book } from "../content/schema";
+import { Diagram } from "./Diagram";
 import { blockTexts, type LinkGraph, ownPlaces, type Part } from "../links/graph";
 import { TextSize, useTextSize } from "../reader/textSize";
 
@@ -151,6 +152,8 @@ function LinkedText({ parts, onOpen }: { parts: Part[]; onOpen: (place: string) 
 
 function BlockView({ block, text }: { block: Block; text: (item: number) => React.ReactNode }) {
   switch (block.kind) {
+    case "diagram":
+      return <Diagram block={block} />;
     case "heading":
       return <h3 className="book__heading">{block.text}</h3>;
     case "paragraph":

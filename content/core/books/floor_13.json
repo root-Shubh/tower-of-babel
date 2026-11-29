@@ -1209,6 +1209,196 @@
             "type": "text",
             "blocks": [
               {
+                "kind": "diagram",
+                "title": "Finished hand-dug well, in section",
+                "caption": "Line as you dig. Never leave more than a knee-high band of wall unsupported.",
+                "height": 250,
+                "shapes": [
+                  {
+                    "shape": "rect",
+                    "x": 0,
+                    "y": 70,
+                    "w": 320,
+                    "h": 180,
+                    "tone": "soil"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 0,
+                    "y": 200,
+                    "w": 320,
+                    "h": 50,
+                    "tone": "water"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 110,
+                    "y": 70,
+                    "w": 60,
+                    "h": 170,
+                    "tone": "air"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 110,
+                    "y": 205,
+                    "w": 60,
+                    "h": 35,
+                    "tone": "water"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 110,
+                    "y": 228,
+                    "w": 60,
+                    "h": 12,
+                    "tone": "stone"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 100,
+                    "y": 38,
+                    "w": 10,
+                    "h": 202,
+                    "tone": "stone"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 170,
+                    "y": 38,
+                    "w": 10,
+                    "h": 202,
+                    "tone": "stone"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 96,
+                    "y": 30,
+                    "w": 88,
+                    "h": 8,
+                    "tone": "wood",
+                    "round": 3
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 82,
+                    "y": 70,
+                    "w": 18,
+                    "h": 40,
+                    "tone": "plant"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 180,
+                    "y": 70,
+                    "w": 18,
+                    "h": 40,
+                    "tone": "plant"
+                  },
+                  {
+                    "shape": "area",
+                    "points": [40, 70, 100, 62, 100, 70],
+                    "tone": "stone"
+                  },
+                  {
+                    "shape": "area",
+                    "points": [180, 62, 240, 70, 180, 70],
+                    "tone": "stone"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [178, 33, 210, 17],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 214,
+                    "y": 20,
+                    "text": "Tight cover",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [180, 48, 210, 51],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 214,
+                    "y": 54,
+                    "text": "Wall 60 cm or more",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [192, 92, 210, 89],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 214,
+                    "y": 92,
+                    "text": "Puddled clay seal",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [178, 150, 210, 147],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 214,
+                    "y": 150,
+                    "text": "Lining",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [158, 218, 210, 219],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 214,
+                    "y": 222,
+                    "text": "Water layer",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [160, 235, 210, 241],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 214,
+                    "y": 244,
+                    "text": "Gravel floor",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 6,
+                    "y": 54,
+                    "text": "Apron, 1 m",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [34, 58, 60, 66],
+                    "tone": "ink",
+                    "width": 0.8
+                  }
+                ]
+              },
+              {
                 "kind": "steps",
                 "steps": [
                   {
@@ -1986,6 +2176,158 @@
             "id": "f13_rain_harvesting_build_c2_p1",
             "type": "text",
             "blocks": [
+              {
+                "kind": "diagram",
+                "title": "Catching rain from a roof",
+                "caption": "Let the first dirty water run to the garden before filling the tank.",
+                "height": 220,
+                "shapes": [
+                  {
+                    "shape": "rect",
+                    "x": 0,
+                    "y": 192,
+                    "w": 320,
+                    "h": 28,
+                    "tone": "soil"
+                  },
+                  {
+                    "shape": "area",
+                    "points": [10, 74, 80, 32, 150, 74],
+                    "tone": "wood"
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 24,
+                    "y": 74,
+                    "w": 112,
+                    "h": 118,
+                    "tone": "cloth"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [10, 78, 190, 88],
+                    "tone": "water",
+                    "width": 5
+                  },
+                  {
+                    "shape": "line",
+                    "points": [188, 88, 188, 108],
+                    "tone": "water",
+                    "width": 5,
+                    "arrow": true
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 178,
+                    "y": 108,
+                    "w": 22,
+                    "h": 8,
+                    "tone": "stone"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [188, 116, 210, 130],
+                    "tone": "water",
+                    "width": 3
+                  },
+                  {
+                    "shape": "line",
+                    "points": [178, 118, 160, 168],
+                    "tone": "water",
+                    "width": 2,
+                    "arrow": true,
+                    "dashed": true
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 196,
+                    "y": 130,
+                    "w": 66,
+                    "h": 52,
+                    "tone": "water",
+                    "round": 5
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 192,
+                    "y": 122,
+                    "w": 74,
+                    "h": 8,
+                    "tone": "wood",
+                    "round": 3
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 200,
+                    "y": 182,
+                    "w": 58,
+                    "h": 10,
+                    "tone": "stone"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [262, 140, 286, 140, 286, 186],
+                    "tone": "water",
+                    "width": 2,
+                    "arrow": true
+                  },
+                  {
+                    "shape": "label",
+                    "x": 80,
+                    "y": 22,
+                    "text": "Roof",
+                    "anchor": "middle"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 150,
+                    "y": 62,
+                    "text": "Gutter, 1 in 100 fall",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "line",
+                    "points": [202, 112, 228, 101],
+                    "tone": "ink",
+                    "width": 0.8
+                  },
+                  {
+                    "shape": "label",
+                    "x": 232,
+                    "y": 104,
+                    "text": "Leaf screen",
+                    "anchor": "start"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 150,
+                    "y": 184,
+                    "text": "First flush",
+                    "anchor": "middle"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 229,
+                    "y": 160,
+                    "text": "Covered tank",
+                    "anchor": "middle"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 314,
+                    "y": 208,
+                    "text": "Overflow away",
+                    "anchor": "end"
+                  },
+                  {
+                    "shape": "label",
+                    "x": 206,
+                    "y": 208,
+                    "text": "Firm stand",
+                    "anchor": "middle"
+                  }
+                ]
+              },
               {
                 "kind": "steps",
                 "steps": [

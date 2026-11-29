@@ -8,6 +8,36 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ### Added
 
+- Thirteen open libraries searched from the app, alone or together, for books and research
+  papers, and links to twenty-seven more that open in the browser (SVTOB-103).
+- A full-screen reader for your books: tap or swipe to turn pages, a slider to jump,
+  contents, search, bookmarks, light, sepia and dark colours, lettering, spacing and PDF
+  pinch zoom (SVTOB-102).
+- The download bar now moves in smaller steps and shows a percentage (SVTOB-102).
+- Sort and filter your bookshelf: automatic shelves by file type, progress, author or source,
+  several sort orders and filters, undo, and one tap back to your own arrangement, which is
+  never changed (SVTOB-101).
+
+### Security
+
+- Downloaded books are checked before they are added: secure addresses and redirects, the
+  Internet Archive's file fingerprint, real file type, and no scripts or attachments in PDFs.
+  Searches leave out the Archive's open upload collections, and every result and downloaded
+  book shows its source (SVTOB-100).
+
+### Fixed
+
+- Larger books from an online library failed without a message, because the phone ran out of
+  memory. They now arrive in pieces, with progress, one tap adds them to the bookshelf, and
+  the download goes on if you leave the screen (SVTOB-99).
+
+### Added
+
+- Find books online: search public-domain books on the Internet Archive or browse an OPDS
+  catalogue, and download them to your bookshelf. The app now asks for the internet
+  permission, used only on that screen (SVTOB-98).
+- Labelled diagrams in twelve building guides, including the water filter, latrine, well,
+  kilns, shelter, fire and splint (SVTOB-97).
 - 25 floors on survival, health, hazardous crafts, energy and thin technical subjects were
   checked by AI, corrected and enlarged, with more hazard warnings, worked examples,
   troubleshooting and self-check questions. Not checked by human experts (SVTOB-95).

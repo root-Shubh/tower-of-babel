@@ -24,7 +24,10 @@ import { loadLayout, saveLayout, type ShelfLayout } from "../shelf/layout";
 import { OwnReader } from "../shelf/OwnReader";
 import { doneSections, guidePath, loadDone, neighbours, saveDone } from "../progress/path";
 import { useShelf } from "../shelf/useShelf";
+import { useShelfView } from "../shelf/view";
 import { loadSaved, storeSaved, toggleSaved } from "../progress/saved";
+import { OnlineLibrary } from "../online/OnlineLibrary";
+import { useDownloads } from "../online/useDownloads";
 import { SearchView } from "../search/SearchView";
 import { loadVisitedFloors, saveVisitedFloors } from "../progress/visitedFloors";
 import { FloorView } from "../tower/FloorView";
@@ -70,6 +73,8 @@ export function App() {
     });
   }, []);
   const shelf = useShelf();
+  const downloads = useDownloads(shelf.add);
+  const shelfView = useShelfView();
   const { books: ownBooks, texts: ownTexts, loadTexts } = shelf;
   const [layout, setLayout] = useState(loadLayout);
   const changeLayout = useCallback((change: (layout: ShelfLayout) => ShelfLayout) => {
@@ -194,6 +199,17 @@ export function App() {
         onLayout={changeLayout}
         onOpen={open}
         onBack={() => navigate({ type: "back" })}
+        downloads={downloads.jobs}
+        shelfView={shelfView}
+        onFindOnline={() => navigate({ type: "push", location: { screen: "online" } })}
+      />
+    );
+  } else if (location.screen === "online") {
+    screen = (
+      <OnlineLibrary
+        downloads={downloads}
+        onOpen={open}
+        onBack={() => navigate({ type: "back" })}
       />
     );
   } else if (location.screen === "own") {
@@ -204,6 +220,17 @@ export function App() {
         book={book}
         onBack={() => navigate({ type: "back" })}
         onPosition={(position) => shelf.setPosition(book.id, position)}
+        notes={
+          <NotesPanel
+            key={book.id}
+            kind="own"
+            targetId={book.id}
+            notes={notes}
+            onAdd={(body) => updateNotes(addNote(notes, { kind: "own", id: book.id }, body))}
+            onEdit={(id, body) => updateNotes(editNote(notes, id, body))}
+            onDelete={(id) => updateNotes(deleteNote(notes, id))}
+          />
+        }
       />
     ) : (
       <p className="floor__note">
@@ -301,9 +328,7 @@ export function App() {
         ? { kind: "subject" as const, id: location.subjectId }
         : location.screen === "book"
           ? { kind: "book" as const, id: location.bookId }
-          : location.screen === "own"
-            ? { kind: "own" as const, id: location.bookId }
-            : null;
+          : null;
 
   return (
     <div className="app" data-environment={state.active}>

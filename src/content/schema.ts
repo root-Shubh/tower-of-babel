@@ -149,9 +149,66 @@ export const PageType = z.enum([
 ]);
 export type PageType = z.infer<typeof PageType>;
 
+/** Colours a drawing may use. Each follows the app's theme (SVTOB-97). */
+export const Tone = z.enum([
+  "ink",
+  "none",
+  "air",
+  "soil",
+  "sand",
+  "stone",
+  "wood",
+  "plant",
+  "water",
+  "fire",
+  "charcoal",
+  "cloth",
+]);
+
+const Unit = z.number().min(0).max(400);
+const Points = z.array(Unit).min(4);
+
+/** The parts of a drawing, on a canvas 320 units wide. */
+export const Shape = z.discriminatedUnion("shape", [
+  z.object({
+    shape: z.literal("rect"),
+    x: Unit,
+    y: Unit,
+    w: Unit,
+    h: Unit,
+    tone: Tone,
+    round: Unit.optional(),
+  }),
+  z.object({ shape: z.literal("circle"), x: Unit, y: Unit, r: Unit, tone: Tone }),
+  z.object({ shape: z.literal("area"), points: Points, tone: Tone }),
+  z.object({
+    shape: z.literal("line"),
+    points: Points,
+    tone: Tone.default("ink"),
+    width: z.number().positive().max(12).default(1.5),
+    arrow: z.boolean().optional(),
+    dashed: z.boolean().optional(),
+  }),
+  z.object({
+    shape: z.literal("label"),
+    x: Unit,
+    y: Unit,
+    text: Text,
+    anchor: z.enum(["start", "middle", "end"]).default("start"),
+  }),
+]);
+export type Shape = z.infer<typeof Shape>;
+
 /** Building blocks of a page. Rendering per block type is done by the reader (SVTOB-25). */
 export const Block = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("heading"), text: Text }),
+  z.object({
+    kind: z.literal("diagram"),
+    title: Text,
+    caption: Text.optional(),
+    height: z.number().int().min(60).max(400),
+    shapes: z.array(Shape).min(1),
+  }),
   z.object({
     kind: z.literal("paragraph"),
     text: Text,
@@ -190,6 +247,7 @@ export const Block = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("reference"), topicId: Id, text: z.string().optional() }),
 ]);
 export type Block = z.infer<typeof Block>;
+export type DiagramBlock = Extract<Block, { kind: "diagram" }>;
 
 export const Page = z.object({
   id: Id,

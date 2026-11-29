@@ -19,6 +19,7 @@ export type Location =
   | { screen: "book"; floorId: string; subjectId: string; bookId: string }
   | { screen: "search" }
   | { screen: "bookshelf" }
+  | { screen: "online" }
   | { screen: "own"; bookId: string };
 
 export interface Entry {
@@ -73,7 +74,7 @@ export function currentEntry(state: NavigationState): Entry {
 /** Search, your bookshelf and your own books belong to the Home Base, and open from either environment. */
 function environmentOf(location: Location): Environment {
   const { screen } = location;
-  const home = ["home", "search", "bookshelf", "own"];
+  const home = ["home", "search", "bookshelf", "online", "own"];
   return home.includes(screen) ? "home" : "tower";
 }
 

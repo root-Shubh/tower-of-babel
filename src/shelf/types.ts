@@ -34,6 +34,8 @@ export interface OwnMeta {
   fileName: string;
   size: number;
   addedAt: string;
+  /** The online library it came from, for a downloaded book. */
+  source?: string;
   /** Number of chapters, or pages for a PDF. */
   length: number;
   /** Chapter or page last read, from 0. */

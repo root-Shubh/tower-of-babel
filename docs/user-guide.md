@@ -1,6 +1,7 @@
 # User guide
 
-The Tower of Babel is an offline knowledge archive. Nothing is downloaded at run time.
+The Tower of Babel is an offline knowledge archive. It uses the internet only when you
+search or download on the **Find books online** screen.
 
 ## Home Base
 
@@ -34,8 +35,7 @@ and never sent anywhere.
 Every book and document stands on the shelf as a spine. Its colour shows the file type, and a
 ribbon marks one you have started.
 
-- Tap a spine to read it. **Previous**, **Next** and the chapter or page list move through it,
-  and the app remembers your place. PDF pages can be enlarged.
+- Tap a spine to read it. See **Reading your books** below.
 - **Add shelf** makes a shelf with your own name. On each shelf, **Add genre** adds as many
   genres as you like.
 - **+ Add** beside a genre puts new files straight into it. Other new files go to **Unsorted**.
@@ -43,11 +43,65 @@ ribbon marks one you have started.
   deletes the app's copy; your original file is untouched.
 - While arranging you can also rename or remove shelves and genres. Their books go back to
   **Unsorted**.
+- **Sort and filter** arranges the shelf automatically by file type, reading progress, author
+  or where a book came from, sorts by title, author, date, progress or size, and filters by
+  type, progress or words. **Undo** steps back, and **Back to my shelves** restores your own
+  arrangement, which sorting never changes.
 - Search finds words inside your books, and each book has its own notes.
 
 Copy-protected (DRM) ebooks and password-protected PDFs cannot be opened. Scanned PDFs can
 be read but their words cannot be searched. Uninstalling the app or clearing its data removes
 your shelf, so keep your original files.
+
+## Reading your books
+
+Your books open full screen and remember where you stopped.
+
+- **Turn the page:** tap the right or left side, or swipe. **Previous** and **Next** move a
+  whole chapter or page. Drag the slider to move anywhere in the book.
+- **Just the page:** tap the middle to hide the controls, and again to bring them back.
+- **Contents** lists chapters, or a PDF's own contents with a page number box.
+- **Search** finds words in the open book and takes you to them. Scanned PDFs have no
+  searchable words.
+- **☆** bookmarks the place; **Bookmarks** takes you back.
+- **Appearance:** light, sepia or dark, text size, lettering and line spacing. For a PDF,
+  pinch with two fingers or choose a page size.
+- **Notes** keeps your notes on the book.
+
+## Find books online
+
+On your bookshelf, tap **Find books online**.
+
+- **Free libraries:** choose all book libraries, all research libraries, everything, or one,
+  then search and tap **Add to bookshelf**. Books: Internet Archive, Open Library, Wikisource,
+  Standard Ebooks (newest releases only), Wikibooks and Wikipedia (one page as a PDF).
+  Research: Europe PMC, PLOS, arXiv, HAL, Zenodo, OpenAlex and DOAJ. Each reports how it
+  answered; some are slow or limit how often they can be asked.
+- **In your browser:** other libraries that need a key or an email address, refuse apps or
+  offer no files open in your browser. Add what you save there from the bookshelf.
+- **Adding a book:** The app picks the smaller of
+  the EPUB and PDF, shows its progress, and offers **Read** when it is there. You can leave
+  the screen while it downloads. Only books published before 1930 are listed. Their advice on health, chemicals and safety may be
+  wrong or dangerous, and EPUBs made from scans often contain reading errors.
+- **Other catalogues:** paste the address of an OPDS catalogue, from a library or your own
+  book server. Only secure (https) addresses and free EPUB and PDF files work.
+
+Every result shows where it comes from: the Internet Archive collection (often the library
+that scanned it), or your catalogue's name and server. Downloaded books keep that label.
+
+Before a book is added the app checks that:
+
+- it came over a secure connection;
+- an Internet Archive file matches the fingerprint the Archive publishes;
+- it really is an EPUB or PDF, and a PDF has no scripts or attached files.
+
+A file that fails is thrown away. Nothing inside a book is run. These checks are **not** a
+virus scan, and nobody checks what a book says. Add only catalogues you trust. Uploads
+that anyone can post to the Archive's open collections are left out of searches.
+
+A downloaded book appears under **Unsorted** and works offline. Files over 60 MB are refused.
+The library you use sees your search words, the books you fetch and your internet address.
+Copyright rules differ between countries: check that you may keep a book where you live.
 
 ## The rebuild path
 
@@ -58,6 +112,12 @@ beyond. Every section has two guides on the path: **Understand**, then **Build**
 - **Rebuild civilization** on the Home Base shows your progress and the next guide.
 - At the end of a guide, **Mark as done**, then **Next**. Nothing is locked: read in any order.
 - Where a guide mentions something taught higher up, it says "covered later, on floor N".
+
+## Diagrams
+
+Twelve of the building guides open their steps with a labelled drawing, among them the water
+filter, pit latrine, well, kilns and splint. A drawing shows the arrangement, not exact
+scale: follow the written measurements.
 
 ## The Tower
 

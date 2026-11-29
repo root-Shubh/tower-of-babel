@@ -5,6 +5,8 @@ const config: CapacitorConfig = {
   appId: "com.towerofbabel",
   appName: "Tower of Babel",
   webDir: "dist",
+  // Logging would copy every search and downloaded book into the device's log.
+  loggingBehavior: "none",
   android: {
     allowMixedContent: false,
   },
