@@ -11,7 +11,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f84_ciphers_understand_c1",
@@ -100,6 +100,52 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f84_ciphers_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f84_ciphers_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "One-time pad example. Using A as 01 to Z as 26, the word HELP is 08 05 12 16. Take the pad digits 47 91 03 68. Add digit by digit and discard each carry to get 45 96 15 74. The receiver subtracts the same pad, adding ten where needed, and recovers 08 05 12 16. With a different pad the same ciphertext could stand for any other four letters, which is why a truly random, unused pad reveals nothing but the length."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why reuse is fatal. If two messages use the same pad digits, subtracting one ciphertext from the other cancels the pad. What remains depends only on the two messages, and guesses about common words can then uncover both."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Key counting. A letter shift has only 25 useful keys, so all can be tried by hand in minutes. A very large number of keys is necessary but not enough: letter substitution has an enormous number and still falls to letter counting."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and answers",
+                "columns": ["Question", "Short answer"],
+                "rows": [
+                  ["What should stay secret if the method is known?", "The key"],
+                  [
+                    "Does encryption alone show who sent a message?",
+                    "No, that needs authentication"
+                  ],
+                  ["What is 1010 combined with key 0110 by exclusive OR?", "1100"],
+                  [
+                    "Is a very complicated home-made cipher safe?",
+                    "There is no good reason to believe so without wide expert study"
+                  ],
+                  [
+                    "What can an observer still learn?",
+                    "Who sent it, when, to whom and roughly how long it was"
+                  ],
+                  ["What happens if the only key is lost?", "The data is usually unrecoverable"]
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -121,7 +167,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f84_ciphers_build_c1",
@@ -172,7 +218,7 @@
                   },
                   {
                     "title": "Produce two copies only",
-                    "detail": "Number every page, write sender and receiver, hand one copy over in person and never photograph or retype it."
+                    "detail": "Number every page, write sender and receiver, hand one copy over in person and never photograph or retype it. Use a separate pad for each direction, so that two people never encipher with the same page."
                   },
                   {
                     "title": "Encipher by hand",
@@ -241,6 +287,80 @@
                 "kind": "warning",
                 "level": "caution",
                 "text": "Do not let encryption block emergency care or the community's own continuity. Plan authorised recovery before encrypting any essential record."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A one-time pad hides content but does not detect tampering. Someone who guesses part of a message can change those digits without the key. Confirm orders about money, medicine or safety by a second trusted route."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_ciphers_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f84_ciphers_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Random digit check. Roll and record 100 pad digits. Each digit should turn up about ten times, but uneven counts such as six or fifteen occur by chance. A digit that almost never appears, or a rule that people bend when a roll looks too regular, points to a fault. Counting cannot prove randomness; follow the written rule and never choose digits from memory or by tapping keys."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pad budget. Each letter uses two digits. A message of 150 letters uses 300 digits. A page of 50 groups of five holds 250, so that message needs two pages. If a station sends two such messages a day and starts each on a fresh page, a month needs about 120 pages in that direction. Prepare them before they run short, and shorten messages in place of reusing pages."
+              },
+              {
+                "kind": "table",
+                "caption": "Troubleshooting",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Whole message unreadable",
+                    "Wrong pad, page or start group",
+                    "Check the page and group numbers"
+                  ],
+                  [
+                    "Readable then garbled",
+                    "Digit skipped or doubled",
+                    "Recount groups from the last good word"
+                  ],
+                  [
+                    "Single wrong letter",
+                    "Arithmetic slip or copying error",
+                    "Redo that pair; have a second person check"
+                  ],
+                  [
+                    "Library refuses a file",
+                    "Wrong key, damage or tampering",
+                    "Keep the file, try a verified copy, investigate"
+                  ],
+                  [
+                    "Pad page missing or seen",
+                    "Custody failure",
+                    "Treat as exposed, stop using that pad and tell the partner by a trusted route"
+                  ],
+                  [
+                    "Old archive will not open",
+                    "Software or settings lost",
+                    "Restore the preserved program and recorded version"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Resending safely. If the receiver asks for a repeat, encipher it on fresh pad pages. Never send a corrected or reworded text on pages already used. Do not put the plain message and its ciphertext together on any sheet that survives, and destroy worksheets with the used page."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without ideal materials. With no die, draw numbered tokens from a bag, returning each token and mixing well before the next draw. Make tokens identical to the touch. With no trusted software and too little pad material, send sealed written messages by a known carrier and record the seal number separately."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check the whole routine with practice traffic. Two people who did not make the pad should send and receive five messages using only the written rules. Count errors, confirm that used pages were destroyed and compare the next page number held at each end. Fix the instructions before any real use."
               }
             ]
           }
@@ -282,7 +402,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f84_public_key_cryptography_understand_c1",
@@ -363,6 +483,42 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f84_public_key_cryptography_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f84_public_key_cryptography_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Signing with the toy numbers. Keep modulus 55, public exponent 3 and private exponent 27. To sign the value 2, raise it to the power 27 and take the remainder, giving 18. Anyone checks by raising 18 to the power 3, which is 5,832, and taking the remainder on division by 55, which is 2. A match accepts the signature. Real systems sign a hash with special padding, never a bare number like this."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Toy key agreement. Two people publicly choose 23 and 5. One picks secret 6 and sends the remainder of 5 to the power 6, which is 8. The other picks secret 15 and sends 19. The first raises 19 to the power 6 and the second raises 8 to the power 15. Both get remainder 2 on division by 23. These numbers are far too small, and an impostor in the middle could run a separate exchange with each side unless the messages are authenticated."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and answers",
+                "columns": ["Question", "Short answer"],
+                "rows": [
+                  ["Which key checks a signature?", "The public key of the signer"],
+                  ["Which key opens a message encrypted to you?", "Your private key"],
+                  ["Why use a symmetric cipher as well?", "It is much faster for bulk data"],
+                  ["Does a certificate keep a key secret?", "No, it links a public key to a name"],
+                  [
+                    "What if a private key is copied?",
+                    "Revoke it, replace it and warn those who rely on it"
+                  ],
+                  ["Is a valid signature proof that a statement is true?", "No"]
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -384,7 +540,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 2,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f84_public_key_cryptography_build_c1",
@@ -507,6 +663,84 @@
         ]
       },
       {
+        "id": "f84_public_key_cryptography_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f84_public_key_cryptography_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Worked check. For message 7, first 7 cubed is 343. Six times 55 is 330, so the remainder is 13. To raise 13 to the power 27, square repeatedly and reduce each time: 13 squared gives remainder 4, the fourth power gives 16, the eighth power 36 and the sixteenth power 31. Since 27 is 16 plus 8 plus 2 plus 1, multiply 31, 36, 4 and 13, reducing after each step: 16, then 9, then 7. The message returns."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fingerprint check. One person reads the full fingerprint aloud from the owner’s own record while another follows the copy to be trusted. Checking only the first and last few characters is not enough. Swap roles and repeat if either loses their place."
+              },
+              {
+                "kind": "table",
+                "caption": "Further troubleshooting",
+                "columns": ["Failure", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Signature fails after transfer",
+                    "File altered in copying or conversion",
+                    "Copy the exact bytes again and compare fingerprints"
+                  ],
+                  [
+                    "Two keys for one person",
+                    "Renewal not recorded",
+                    "Confirm in person and revoke the unused key"
+                  ],
+                  [
+                    "Passphrase forgotten",
+                    "Rare use or no recovery plan",
+                    "Use the sealed recovery copy, or revoke and reissue"
+                  ],
+                  [
+                    "Users click past warnings",
+                    "Frequent false alarms",
+                    "Fix clocks and certificates; never teach bypassing"
+                  ],
+                  [
+                    "Envelope seal broken",
+                    "Possible copy of key",
+                    "Treat as exposed, investigate and replace"
+                  ],
+                  [
+                    "Library self-test fails",
+                    "Damaged copy or wrong system",
+                    "Do not use it; restore a verified copy"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rehearse a loss. Pretend the registrar key is stolen. Time how long it takes to announce the revocation by every route, create a new key on the clean machine, confirm its fingerprint publicly and reissue statements. Note any site that still accepts the old key and fix how lists reach it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dates matter. An old signature may still need checking after its key expires or is revoked. Keep a signed register of when keys were valid, and have important records witnessed in a dated public book, because a stolen key can sign a document that claims any date."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without ideal materials. If there is no trusted library, do not substitute the hand arithmetic. Use witnessed paper signatures, numbered seals and carriers known to both ends, and compare notices read aloud against a posted copy. These methods are slower but their limits are easy to understand."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Generate and use the most important key away from the network, and check any storage medium carried to that machine. An isolated computer can still be infected or watched, so limit who touches it and log each use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a one page verification card beside each station: which program to open, how to choose the file and its signature, what an accepted result looks like, how to check the signer’s role, expiry and revocation, and whom to tell when anything fails. The safe action on doubt is to wait and ask, with a stated exception for emergencies that uses another trusted route."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f84_public_key_cryptography_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -542,7 +776,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 9,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f84_public_key_cryptography_foundations_c1",
@@ -568,7 +802,7 @@
                 "items": [
                   "Key exchange lets two parties agree a secret over an open channel.",
                   "Encryption protects the content of messages.",
-                  "Digital signatures show who created a message."
+                  "Digital signatures show that the holder of a particular private key signed a message."
                 ]
               },
               {
@@ -629,7 +863,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 10,
+    "readingMinutes": 2,
     "chapters": [
       {
         "id": "f84_public_key_cryptography_practice_c1",
@@ -661,7 +895,7 @@
               },
               {
                 "kind": "paragraph",
-                "text": "A simple idea to explore is the difference between encrypting a message and signing it. Encryption hides content from others, while a signature proves who created the content. Mixing up these purposes is a common source of confusion."
+                "text": "A simple idea to explore is the difference between encrypting a message and signing it. Encryption hides content from others, while a signature shows that the holder of a particular private key signed it and that it has not changed since. It does not by itself prove who wrote it, and it is only as trustworthy as the check linking the key to a person and the care taken of that key. Mixing up these purposes is a common source of confusion."
               }
             ]
           }
@@ -722,7 +956,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f84_authentication_understand_c1",
@@ -807,6 +1041,59 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f84_authentication_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f84_authentication_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Strength example. Five words picked by dice from a list of 7,776 give about 28 million million million possibilities. At 1,000 guesses a second, trying half would take hundreds of millions of years. If stolen records used a fast method allowing ten thousand million guesses a second, half could be tried in some decades or much sooner with more machines. This is why slow salted hashing matters. A phrase chosen by habit has far fewer real possibilities."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Online guessing example. A four digit number has 10,000 possibilities. With no delay a program may try all of them quickly. With one try a minute after several failures, the search takes days and leaves a record someone can notice."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and answers",
+                "columns": ["Question", "Short answer"],
+                "rows": [
+                  [
+                    "A user shows a name badge. Identification or authentication?",
+                    "Mainly a claim of identity; weak evidence unless the badge is checked"
+                  ],
+                  ["Are two passwords two factors?", "No, both are something known"],
+                  [
+                    "What does a salt do?",
+                    "Makes equal passphrases store differently and defeats precomputed tables"
+                  ],
+                  ["Does a salt rescue a very weak passphrase?", "No"],
+                  [
+                    "Why separate administrator accounts?",
+                    "Everyday mistakes and attacks then have less power"
+                  ],
+                  [
+                    "A caller urgently asks for a code. What now?",
+                    "Refuse and verify through a known route"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Authentication works when the right people get in without sharing secrets, wrong attempts are slowed and seen, departed members lose access, and every sensitive action can be traced to one person."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Think about the whole path. A strong passphrase is of little use if a reset is granted to anyone who asks, or if the unlocked screen is left in a public room. Look for the easiest way in and improve that first."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -828,7 +1115,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 2,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f84_authentication_build_c1",
@@ -950,6 +1237,87 @@
         ]
       },
       {
+        "id": "f84_authentication_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f84_authentication_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Access table example. A storekeeper may view and add stock entries and may request a correction. A supervisor may view and approve corrections. An administrator may create accounts but does not approve stock. Test that a storekeeper cannot approve their own request, even by entering the address of the approval screen directly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hashing speed example. If one check takes half a second, a person logging in hardly notices, but each guess against the live server costs that time. A thief with copied records may use faster machines, so weak passphrases remain at risk. Raise the work setting as hardware improves, and confirm that many logins at once do not stall the server."
+              },
+              {
+                "kind": "table",
+                "caption": "Further troubleshooting",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Correct passphrase rejected",
+                    "Keyboard layout or capital lock",
+                    "Check input settings, then reset in person"
+                  ],
+                  [
+                    "One-time code refused",
+                    "Wrong list position or device clock",
+                    "Resynchronise using the written procedure"
+                  ],
+                  [
+                    "Many failures on one account",
+                    "Guessing or a stale saved password",
+                    "Review the log and contact the owner"
+                  ],
+                  [
+                    "Key device lost",
+                    "Loss or theft",
+                    "Disable it at once and issue a replacement"
+                  ],
+                  [
+                    "Only one administrator",
+                    "No succession plan",
+                    "Appoint a second and seal emergency access"
+                  ],
+                  [
+                    "Logs missing or editable",
+                    "Poor storage design",
+                    "Send copies where ordinary administrators cannot alter them"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the recovery path as an attacker might. Ask a trusted tester, with written permission, to request a reset by message while posing as a colleague. Staff should insist on the in-person check. Treat a failure as a fault in the procedure, not an occasion to shame anyone."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Emergency access. Keep the sealed envelope where authorised staff can reach it at night. Record its seal number. After any opening, note who, when and why, change the secret inside, reseal it and review the actions taken."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without ideal materials. With no key devices, use printed one-time lists and cross off each code. With no software that enforces roles, keep sensitive records on a separate machine in a locked room with a signed visit book. With a shared screen, require each person to log out before the next begins and place the screen where passers-by cannot read it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the paper register current: account, owner, role, date issued, second factor, date removed and approver. Compare it with the system list at each review."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Departure drill. Pick a test account, declare that its owner has left, and follow the removal steps. Then try the old passphrase, key device, saved session and any shared codes. Anything that still works shows a gap in the checklist."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Shared secrets. Some old equipment allows only one passphrase. List who knows it, keep it sealed with a use log, change it whenever one of them leaves and limit physical access to the machine. Record this as a known weakness with a date to replace it."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f84_authentication_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -985,7 +1353,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f84_backups_and_recovery_understand_c1",
@@ -1069,6 +1437,60 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f84_backups_and_recovery_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f84_backups_and_recovery_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Restore example. A full copy of 40 gigabytes is made on Sunday and about 1 gigabyte changes each day. Failure strikes on Friday morning. With incrementals you need Sunday and four daily sets, 44 gigabytes in five parts, and one bad part breaks the chain from that day. With differentials, if different files change each day, you need Sunday and Thursday’s set of about 4 gigabytes, only two parts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Loss window example. If copies are made each night at midnight and a disk fails at five in the afternoon, up to 17 hours of work is lost. If that is too much, copy more often or keep a paper or log record that can be entered again."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hidden damage example. Corruption starts on the first of the month and is noticed on the twentieth. Seven daily copies all contain it. A weekly or monthly copy from before the first is needed, and later changes must be rebuilt."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and answers",
+                "columns": ["Question", "Short answer"],
+                "rows": [
+                  [
+                    "Is a second disk that mirrors the first a backup?",
+                    "No, deletions copy across"
+                  ],
+                  [
+                    "Why keep one copy off site?",
+                    "Fire, flood or theft may destroy everything in one place"
+                  ],
+                  ["Why keep one copy disconnected?", "Faults and intruders cannot reach it"],
+                  ["The job says success. Proven?", "No, restore and compare"],
+                  [
+                    "What else besides data must be saved?",
+                    "Software, settings, keys and instructions"
+                  ],
+                  ["Does a backup protect privacy?", "No, it needs locks and often encryption"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Backups are working when someone else can restore a chosen item and a whole service within the agreed time, using only the stored copies and written steps."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start with the question of what would hurt most to lose, and protect that first."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1090,7 +1512,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 2,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f84_backups_and_recovery_build_c1",
@@ -1213,6 +1635,75 @@
         ]
       },
       {
+        "id": "f84_backups_and_recovery_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f84_backups_and_recovery_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Time example. A set of 200 gigabytes moving at 40 megabytes a second takes about 5,000 seconds, or nearly an hour and a half. Reading it back to verify takes about as long again. Many small files and old media are often much slower, so measure and do not rely on figures printed on a device."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rotation example. With three weekly drives, A, B and C, write A in week one, B in week two and C in week three, then A again. The newest completed set goes off site. The drive being overwritten is never the only good recent copy, and all three are never in one room at once. Add monthly sets that are kept longer."
+              },
+              {
+                "kind": "table",
+                "caption": "Further troubleshooting",
+                "columns": ["Problem", "Action"],
+                "rows": [
+                  [
+                    "Fingerprints differ for a file that was open",
+                    "Stop writing or export it, then copy again"
+                  ],
+                  [
+                    "Target full",
+                    "Add media or revise retention on paper; do not delete the last good generation"
+                  ],
+                  ["Media not recognised", "Stop, do not format it, try the spare reader"],
+                  [
+                    "Restored program will not start",
+                    "Check versions, settings and keys listed in the inventory"
+                  ],
+                  ["Log book has gaps", "Name a deputy and check entries weekly"],
+                  [
+                    "Suspected intrusion",
+                    "Disconnect, keep older sets offline and restore onto a clean machine"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protect the originals. Restore from a backup with write protection where the device offers it, and onto empty storage. If the only copy is failing, make one careful image of it first if you have the tools and skill, then work on the image. Repeated attempts on a dying disk can destroy what remains."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Runbook test. A useful step says what to connect, what to type or select, what you should then see and what to do if you do not. Include who may declare a disaster, where keys are held and how people work on paper while service is down. Enter the paper records afterwards and check totals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without ideal materials. With only two storage sets, alternate them, keep one away and print the most vital lists. With no fingerprint tool, compare file counts and sizes and open a sample of files, recording that this is a weaker check. With no spare machine, practise restoring into an empty folder, and note that a full rebuild remains untested."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Label every set with its number, date, type and the sets it depends on. A drive that nobody can identify is likely to be overwritten at the worst moment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record each exercise: date, who restored, which set, what was restored, time taken, whether fingerprints matched and what blocked progress. Give every problem an owner and a date. Repeat the failed part after the repair, because an untested fix is only a hope. Compare the measured time with the target and either improve the method or openly agree a new target."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Care of media. Store drives and discs dry, cool, upright or as their makers advise, away from strong magnets, in labelled protective cases. Let cold equipment reach room temperature before use so that moisture does not condense inside."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f84_backups_and_recovery_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -1248,7 +1739,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f84_digital_ethics_understand_c1",
@@ -1330,6 +1821,66 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f84_digital_ethics_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f84_digital_ethics_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Small group example. A report says that among people over eighty in one street, one has a certain illness. If neighbours know only two people there are that old, the report nearly names the patient. Combine streets or age groups, or withhold the figure. Some bodies hide counts below about five, but this is a convention, not a guarantee. A hidden number can still be worked out by subtracting the other figures from a published total."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Purpose example. A water office collects household size to plan supply. A leader later asks for it to find people avoiding labour duty. This is a new purpose. It needs open decision, a lawful basis and a chance for those affected to object, and it may rightly be refused. People who fear such reuse will stop answering truthfully."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Automatic rule example. A program refuses extra rations to anyone whose address is blank. Travellers and people made homeless by flood are then refused every time. A named person must be able to see why, correct the record and grant the ration."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and answers",
+                "columns": ["Question", "Short answer"],
+                "rows": [
+                  [
+                    "What does minimisation ask?",
+                    "Collect and keep only what the stated use needs"
+                  ],
+                  [
+                    "Is consent free if refusing means losing food?",
+                    "No; other safeguards are needed"
+                  ],
+                  [
+                    "Is a list without names always anonymous?",
+                    "No, other details may identify people"
+                  ],
+                  [
+                    "Who answers for a wrong automatic decision?",
+                    "A named person or body, never just the machine"
+                  ],
+                  [
+                    "What should follow a mistake that exposed records?",
+                    "Contain it, inform those affected, repair and learn"
+                  ],
+                  ["Why set a retention limit?", "Old data keeps its risk after its use has gone"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A practical test: could you explain this use to the person it concerns, face to face, and would they have a real way to question it?"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Revisit the answer when circumstances or the people affected change."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1351,7 +1902,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 2,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f84_digital_ethics_build_c1",
@@ -1463,6 +2014,77 @@
                 "kind": "warning",
                 "level": "caution",
                 "text": "Registers listing beliefs, ancestry, health or political views can enable persecution. Avoid creating them unless a clear protective need exists, keep them minimal, and plan lawful destruction. Never help anyone secretly monitor others."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_digital_ethics_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f84_digital_ethics_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Assessment example. Someone proposes a gate list recording who enters the grain store at night. The purpose is to find theft. List the readers, how long entries stay, and who could misuse them, for instance to follow one person. A less intrusive choice may be two keyholders and a signed book. If the list is adopted, limit it to the store, delete entries after a stated period unless a case is open, and review after three months whether it helped."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparison example. Of 60 requests from the upper village, 6 are refused, which is 10 in 100. Of 20 from the camp, 6 are refused, or 30 in 100. The gap deserves a careful look. Small numbers vary by chance and the two groups may ask for different things. Check reasons case by case, ask the people affected, and correct unfair rules."
+              },
+              {
+                "kind": "table",
+                "caption": "Handling hard cases",
+                "columns": ["Situation", "First response"],
+                "rows": [
+                  [
+                    "Leader demands a list of critics",
+                    "Refuse informal release, record the request and refer it to independent review"
+                  ],
+                  [
+                    "Relative asks about a patient",
+                    "Share only with the patient’s permission or under an agreed emergency rule"
+                  ],
+                  [
+                    "Staff member looked up a neighbour",
+                    "Preserve the log, hear them, protect the person viewed and act fairly"
+                  ],
+                  [
+                    "Record is disputed",
+                    "Mark it as disputed, check evidence and record the decision"
+                  ],
+                  [
+                    "Data sent to the wrong person",
+                    "Ask for return or destruction, assess harm and tell those affected"
+                  ],
+                  [
+                    "Urgent danger to life",
+                    "Share what is needed to protect, then record and review it"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review group practice. Include someone who understands the system, someone who uses the service and someone with no stake in the decision. Members step aside when their own family or interests are involved. Write the decision, reasons, dissent, conditions and review date, leaving out private details that publication does not need."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Common failures. If reviews approve everything, ask when a proposal was last changed or stopped. If the register is out of date, walk through each workplace and look for notebooks, memory cards and copied files. If people fear complaining, offer more than one route, including a trusted person outside the office, and protect them from retaliation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without ideal materials. The whole practice works on paper: a bound register, locked boxes, a visit book and public meetings. With no way to log who read a record, keep fewer sensitive records, store them in one locked place and require a signature for each removal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Closing a collection. When a use ends, decide in the open what must be kept for law or history, who may see it and what is destroyed. Destroy copies too, including backups as their cycle allows, and record that it was done."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start small if the work seems too large. Take the collection that could cause the most harm, complete its register entry, remove unneeded fields, publish its notice and agree its readers. Then move to the next."
               }
             ]
           }

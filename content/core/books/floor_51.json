@@ -11,7 +11,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f51_microbes_understand_c1",
@@ -107,6 +107,58 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f51_microbes_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f51_microbes_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Worked example of doubling: start with 100 bacteria in warm food and suppose they double every 30 minutes. After one hour there are 400, after three hours 6400, and after five hours about 100000. Real growth often starts slowly and later levels off, but the lesson holds: a few hours in warm food can turn a small number into a dangerous one. Cooling the food lengthens the doubling time."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and short answers",
+                "columns": ["Question", "Answer"],
+                "rows": [
+                  [
+                    "Which main group is not made of cells?",
+                    "Viruses. They multiply only inside living cells."
+                  ],
+                  [
+                    "Does clear water prove there are no microbes?",
+                    "No. Dangerous numbers can be present in clear water."
+                  ],
+                  [
+                    "Why are spores a problem?",
+                    "They survive drying and boiling and can start growing later."
+                  ],
+                  ["Can a light microscope show viruses?", "No. They are far too small."]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f51_microbes_understand_c5",
+        "title": "Using this knowledge",
+        "pages": [
+          {
+            "id": "f51_microbes_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Remember that finding a microbe somewhere does not show that it caused an illness there. That needs the comparisons described under germ theory."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -150,6 +202,11 @@
                 "kind": "warning",
                 "level": "danger",
                 "text": "Do not grow or collect microbes from sick people, faeces, wounds, sewage, dead animals or spoiled meat, and do not incubate swabs to see what appears. Growing an unknown culture can multiply a dangerous organism to enormous numbers. This guide deliberately gives no culturing method."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Keep any jar containing mould closed, never sniff it, and discard it unopened. Where blood fluke disease (schistosomiasis) occurs, do not wade in or put hands in natural fresh water. Have samples collected with a long-handled dipper and treat splashes seriously."
               },
               {
                 "kind": "warning",
@@ -290,7 +347,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 9,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f51_microbes_foundations_c1",
@@ -375,7 +432,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 10,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f51_microbes_practice_c1",
@@ -461,7 +518,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f51_germ_theory_understand_c1",
@@ -567,6 +624,57 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f51_germ_theory_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f51_germ_theory_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Worked example: at a feast 40 people ate a stew and 16 fell ill, which is 40 in every 100. Another 20 people did not eat it and 1 fell ill, which is 5 in every 100. Stew eaters were about eight times as likely to be ill. This points strongly to the stew, though the single case among the others shows that another route or a mistake of memory is possible."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and short answers",
+                "columns": ["Question", "Answer"],
+                "rows": [
+                  [
+                    "Name the six links of the chain.",
+                    "Agent, reservoir, way out, way of travel, way in and susceptible host."
+                  ],
+                  [
+                    "Why compare ill and well people?",
+                    "To see whether an exposure is really more common among the ill."
+                  ],
+                  [
+                    "Why do silent carriers matter?",
+                    "They spread an agent although they feel well."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f51_germ_theory_understand_c5",
+        "title": "Using this knowledge",
+        "pages": [
+          {
+            "id": "f51_germ_theory_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A weak or missing pattern is also a result. It may mean that the case definition mixes two illnesses, that people remember poorly or that the true source has not yet been asked about. Widen the questions before concluding anything."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -588,7 +696,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f51_germ_theory_build_c1",
@@ -706,6 +814,36 @@
         ]
       },
       {
+        "id": "f51_germ_theory_build_c5",
+        "title": "Worked comparison",
+        "pages": [
+          {
+            "id": "f51_germ_theory_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Fill in a small table for each suspected source. Count ill people who used it and who did not, then well people in the same way. Suppose 18 of 20 ill people and 5 of 20 well people used the east well. That is 90 in every 100 against 25 in every 100. Now check the market meal: 11 of 20 ill and 10 of 20 well people ate it. The shares are almost equal, so the meal is a weak suspect."
+              },
+              {
+                "kind": "table",
+                "caption": "Example comparison",
+                "columns": ["Exposure", "Ill people exposed", "Well people exposed", "Reading"],
+                "rows": [
+                  ["East well", "18 of 20", "5 of 20", "Strong clue"],
+                  ["Market meal", "11 of 20", "10 of 20", "Weak clue"],
+                  ["Shared cups", "7 of 20", "6 of 20", "Weak clue"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before closing the case, ask whether the well users also share something else, such as the same lane, trade or gathering. If so, compare within that group."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f51_germ_theory_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -741,7 +879,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f51_sterilisation_understand_c1",
@@ -757,7 +895,7 @@
               },
               {
                 "kind": "paragraph",
-                "text": "Heat is the most dependable tool. It damages the proteins that cells need. Moist heat works much faster than dry heat because water carries heat into material. Boiling at about 100 degrees Celsius kills ordinary bacteria, viruses and protozoa within minutes, but some bacterial spores survive hours of it. Steam under pressure reaches about 121 degrees Celsius at roughly one atmosphere above surrounding pressure, and for that reason can destroy spores in a practical time."
+                "text": "Heat is the most dependable tool. It damages the proteins that cells need. Moist heat works much faster than dry heat because water carries heat into material. Boiling at about 100 degrees Celsius kills ordinary bacteria, viruses and protozoa within minutes, but some bacterial spores survive hours of it. Pure steam under pressure reaches about 121 degrees Celsius at roughly 100 kilopascals above sea-level air pressure, and for that reason can destroy spores in a practical time. At altitude the gauge pressure must be higher to reach the same temperature. Many kitchen pressure cookers run at lower pressure and do not reach it."
               },
               {
                 "kind": "paragraph",
@@ -851,6 +989,35 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f51_sterilisation_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f51_sterilisation_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The three levels of treatment can be matched to risk. An item that cuts or enters the body needs sterilisation. An item that touches the lining of the mouth or birth passage needs at least strong disinfection, such as thorough boiling. An item that touches only healthy skin needs cleaning and sometimes disinfection."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and short answers",
+                "columns": ["Question", "Answer"],
+                "rows": [
+                  ["Why clean before heating?", "Dirt shields microbes from heat."],
+                  [
+                    "Why is moist heat faster than dry heat?",
+                    "Water carries heat into material and microbes much better than dry air."
+                  ],
+                  ["Is a boiled instrument sterile?", "No. Some spores survive boiling."]
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -872,7 +1039,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f51_sterilisation_build_c1",
@@ -923,19 +1090,19 @@
                   },
                   {
                     "title": "Boil",
-                    "detail": "Close the lid, bring to a rolling boil and then start timing 20 minutes. Add 5 minutes or more for high altitude or heavy loads. If the boil stops or an item is added, start again."
+                    "detail": "Close the lid, bring to a rolling boil and then start timing 20 minutes. Add 5 minutes or more for high altitude or heavy loads. Boiling disinfects but does not reliably sterilise, so use boiled items promptly and do not label or store them as sterile. If the boil stops or an item is added, start again."
                   },
                   {
                     "title": "Or steam under pressure",
-                    "detail": "Follow the salvaged vessel's instructions. In general, add the specified water, raise packs above it, let a steady jet of steam vent for about 10 minutes to expel air, apply the weight, and time 30 minutes from full pressure for wrapped packs. Let pressure fall by itself before opening."
+                    "detail": "Follow the salvaged vessel's instructions. In general, wrap packs loosely in two layers of cloth before loading, add the specified water, raise packs above it, let a steady jet of steam vent for about 10 minutes to expel air, apply the weight, and time 30 minutes from full pressure for wrapped packs. The vessel must reach about 121 degrees Celsius, which needs about 100 kilopascals on the gauge at sea level and more at altitude. Let pressure fall by itself before opening."
                   },
                   {
                     "title": "Remove cleanly",
-                    "detail": "Boil the tongs with the load, leaving their handles accessible. Lift items onto a freshly sterilised cloth without touching the working ends."
+                    "detail": "Process the tongs with the load or boil them separately, keeping their handles accessible. Lift items onto a freshly sterilised cloth without touching the working ends."
                   },
                   {
-                    "title": "Dry and wrap",
-                    "detail": "Let steamed packs dry where they will not be touched. Wrapped dry packs use two layers of cloth tied closed. Write the date on an outer tag."
+                    "title": "Dry and label",
+                    "detail": "Let steamed packs dry where they will not be touched. Never wrap an item after processing and call it sterile. Keep the wrapping closed until use and write the date on an outer tag."
                   },
                   {
                     "title": "Store and rotate",
@@ -986,6 +1153,26 @@
         ]
       },
       {
+        "id": "f51_sterilisation_build_c5",
+        "title": "Planning loads",
+        "pages": [
+          {
+            "id": "f51_sterilisation_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Work backwards from the time the instruments are needed. A steam load may need 15 minutes to heat, 10 minutes to vent air, 30 minutes under pressure, 20 minutes to lose pressure and an hour to dry. That is 135 minutes, before cleaning is counted. Time your own equipment and post the figures. In an emergency such as a birth, keep a spare processed set ready rather than shortening any stage."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If a steam pack comes out wet, check that it was not packed too tight, that cloth did not touch the water and that it had time to dry before handling. Reprocess it."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f51_sterilisation_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -1021,7 +1208,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f51_antisepsis_and_hygiene_understand_c1",
@@ -1064,7 +1251,7 @@
                 "items": [
                   "Soap: any well-made, fully cured soap that does not sting strongly.",
                   "Running water: a tippy tap, jug poured by a helper, or a vessel with a stopper.",
-                  "Alcohol: distilled from ferments; its strength must be measured by density at a known temperature, which is only approximate with homemade tools.",
+                  "Alcohol: distilled by trained workers from ferments, free of methanol and other harmful fractions. Its strength is measured by density at a known temperature, which is only approximate with homemade tools.",
                   "Chlorine solutions: salvaged bleach or chlorine powder with a readable stated strength. Strength falls with age, heat and light.",
                   "Salt water: about 9 grams of clean salt per litre of boiled water gives a solution close to body saltiness for gentle rinsing.",
                   "Cloths and barriers: clean aprons, masks of layered woven cloth, intact gloves."
@@ -1107,6 +1294,58 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f51_antisepsis_and_hygiene_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f51_antisepsis_and_hygiene_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Choose the method by the task. Visibly dirty hands, and hands after the latrine or after caring for someone with diarrhoea, need soap and water. Alcohol rub of suitable strength is quick for hands that look clean. Rub it over every surface until dry, usually about 20 to 30 seconds. Wounds need flushing with clean water, not strong chemicals."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and short answers",
+                "columns": ["Question", "Answer"],
+                "rows": [
+                  [
+                    "What is the difference between antisepsis and asepsis?",
+                    "Antisepsis reduces microbes on living tissue. Asepsis keeps them from reaching a clean site."
+                  ],
+                  [
+                    "Do gloves replace handwashing?",
+                    "No. Wash before putting them on and after removing them."
+                  ],
+                  ["Why not put ash or dung in a wound?", "They add microbes and damage tissue."],
+                  [
+                    "What signs need skilled care?",
+                    "Spreading redness, heat, pus, fever or red streaks."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f51_antisepsis_and_hygiene_understand_c5",
+        "title": "Using this knowledge",
+        "pages": [
+          {
+            "id": "f51_antisepsis_and_hygiene_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "To judge whether a routine works, watch what people really do at the busiest and most tiring times, such as at night or during a birth. If water is far away or soap is missing, fix that before blaming the carer. Record wound infections over several months, since one good or bad week proves little."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1128,7 +1367,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f51_antisepsis_and_hygiene_build_c1",
@@ -1201,6 +1440,11 @@
               },
               {
                 "kind": "warning",
+                "level": "danger",
+                "text": "For any animal or human bite or scratch, wash with soap and running water for at least 15 minutes and seek urgent care because of rabies and infection. Dirty or deep wounds also need a check of tetanus protection."
+              },
+              {
+                "kind": "warning",
                 "level": "caution",
                 "text": "Smoke from burning mixed waste, especially salvaged plastic, is harmful. Burn only in a ventilated, controlled pit away from homes, or bury safely."
               },
@@ -1242,6 +1486,26 @@
         ]
       },
       {
+        "id": "f51_antisepsis_and_hygiene_build_c5",
+        "title": "Worked supply estimate",
+        "pages": [
+          {
+            "id": "f51_antisepsis_and_hygiene_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Measure how much water one thorough handwash uses with your vessel. If it is about half a litre and a carer washes 20 times in a shift, that carer uses 10 litres for hands alone. Three carers on each of two shifts need about 60 litres a day, before linen, floors and drinking water are added. Fill containers at the start of each shift and keep a reserve."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count soap the same way. Weigh a bar, use it for a week and weigh it again. Multiply the weekly loss by the weeks of reserve wanted. If the supply falls short, increase soap making early and do not water down soap or skip washing."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f51_antisepsis_and_hygiene_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -1277,7 +1541,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 9,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f51_antisepsis_and_hygiene_foundations_c1",
@@ -1367,7 +1631,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 10,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f51_antisepsis_and_hygiene_practice_c1",
@@ -1458,7 +1722,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f51_food_and_water_microbiology_understand_c1",
@@ -1556,6 +1820,58 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f51_food_and_water_microbiology_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f51_food_and_water_microbiology_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Worked example: a pot of beans is cooked in the morning and left beside the hearth until evening. Boiling killed growing bacteria but not all spores. During hours of warmth the survivors multiplied, and some may have made toxin. Boiling again kills many cells but may leave the toxin. Prevention would have been to eat it soon, keep it steaming hot or cool it quickly in shallow dishes."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and short answers",
+                "columns": ["Question", "Answer"],
+                "rows": [
+                  [
+                    "Why is a small amount of faecal pollution serious?",
+                    "Some organisms infect in very small numbers."
+                  ],
+                  ["Does cold kill microbes?", "Seldom. It mainly slows growth."],
+                  [
+                    "Why filter cloudy water before chlorine?",
+                    "Particles shield microbes and use up chlorine."
+                  ],
+                  [
+                    "What does an indicator organism show?",
+                    "That faecal contamination has reached the water."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f51_food_and_water_microbiology_understand_c5",
+        "title": "Using this knowledge",
+        "pages": [
+          {
+            "id": "f51_food_and_water_microbiology_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "When illness follows a meal or a water source, record who was exposed and keep the suspect item away from everyone while you investigate."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1577,7 +1893,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f51_food_and_water_microbiology_build_c1",
@@ -1684,12 +2000,57 @@
                   "Slime in jars: scrub, scald and dry them on a fixed day.",
                   "Continuing diarrhoea: boil all drinking water and look for food, hand and fly routes.",
                   "Failed ferments with pink, black or fuzzy growth or putrid smell: discard.",
-                  "Fuel shortage: improve the stove, filter well and consider clear-bottle sunlight treatment from salvage, accepting its limits."
+                  "Fuel shortage: improve the stove, filter well and consider sunlight treatment: clear water in clean clear plastic drink bottles of 2 litres or less, laid in full sun for at least 6 hours, or 2 days in cloudy weather. It does not remove chemicals."
                 ]
               },
               {
                 "kind": "paragraph",
                 "text": "Draw a simple scorecard for each source with the inspection questions down one side and months across the top. A pattern of faults after rains points to drainage; faults near the bucket point to handling. Compare household illness records with the scorecard, remembering that a few cases cannot prove a cause. Once a season, review the whole path with someone who did not design it, since familiar faults become invisible. Check storage jars for cracks, loose lids and signs of rats or insects, and replace porous or damaged vessels used for treated water."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f51_food_and_water_microbiology_build_c5",
+        "title": "Reading the scorecard",
+        "pages": [
+          {
+            "id": "f51_food_and_water_microbiology_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Suppose a well is inspected with ten yes or no questions, and each yes marks a fault. In March it has 2 faults, in April after rains 6, and in May after drainage work 3. The rise shows that rain opens a path, probably through the apron or drain. The next job is the remaining 3 faults, starting with those closest to the water. A score of zero lowers risk but does not prove the water safe."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Treat the water of any source with several faults, and keep treating it after repairs until illness records and inspections stay good through a wet season."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Which fault is nearest the water",
+                  "Who will repair it and by what date",
+                  "What households should drink until then"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f51_food_and_water_microbiology_build_c6",
+        "title": "Using this knowledge",
+        "pages": [
+          {
+            "id": "f51_food_and_water_microbiology_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Share the scorecard openly with households, explain what each fault means and thank those who report new ones early."
               }
             ]
           }
