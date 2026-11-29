@@ -1,0 +1,1388 @@
+[
+  {
+    "id": "f40_waterwheels_understand",
+    "floorId": "floor_40",
+    "subjectId": "f40_waterwheels",
+    "shelf": "Understand",
+    "title": "How waterwheels work",
+    "description": "How to measure a stream and build a wheel that turns its fall into rotation.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f40_waterwheels_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f40_waterwheels_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Water gives up energy by falling or by slowing down. The available power depends on how much water flows each second and the height it falls, called the head. A handy formula is power in watts equals about 9.8 multiplied by flow in litres per second multiplied by head in metres. A stream giving 100 litres per second over a fall of 3 metres carries about 2.9 kilowatts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A wheel captures only part of this. Wooden overshot wheels, filled from above and turned mainly by the weight of water, may deliver roughly 60 percent or more when well made. Breastshot wheels, fed near axle height inside a close curved channel, are intermediate. Undershot wheels, pushed by the current beneath, often deliver only 20 to 35 percent. These are approximate ranges, and rough first builds do worse."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Speed and force trade against each other. Large wheels turn slowly with great torque. An overshot wheel works well when its rim moves at around 1 to 2 metres per second, somewhat slower than the water entering the buckets. An undershot wheel does best with the paddles moving at less than half the water speed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The head also decides the wheel type. With a drop greater than about 2 metres and a modest flow, an overshot wheel is usually best. With a broad river and little fall, an undershot wheel is simpler, although it wastes much of the energy. Breastshot wheels suit heads between these cases but need a closely fitted curved channel that takes skill to build."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_waterwheels_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f40_waterwheels_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Choose durable timber such as oak, elm, larch or locally proven rot resistant species, recognised using [[Felling Trees]] knowledge. Wood that stays always wet or always dry lasts longest, while the part that alternates decays first. Season frame members as in [[Seasoning Timber]], though buckets may be fitted slightly green so that they swell tight."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The axle is a straight sound log or squared beam, with iron or bronze journals fixed at each end. Bearings may be hardwood blocks soaked in tallow, hard stone or bronze, cooled by a drip of water."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A good site shows a reliable dry season flow, firm banks, a natural drop and room to return water to the stream. Flood marks, such as drift debris in branches and stained rock, show how high the water can rise."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_waterwheels_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f40_waterwheels_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Builders often judge a site in the wet season and find the stream nearly empty later. Others set the wheel so low that tail water drags on it, wasting power. Unbalanced wheels run jerkily and strain joints."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ice, floating logs and floods can destroy a wheel in minutes. A site with large flows and no way to shut off water is beyond safe beginner work. A waterwheel yields modest power, usually a few kilowatts, which is still equal to many people working continuously."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Maintenance is part of the design. Plan from the start how a bucket will be replaced, how the axle will be lifted and where the miller will stand to grease bearings. A wheel that cannot be repaired safely will either be neglected or tempt someone to take risks. Keep spare boards and pegs cut from the same timber, drying under cover."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f40_waterwheels_build",
+    "floorId": "floor_40",
+    "subjectId": "f40_waterwheels",
+    "shelf": "Build",
+    "title": "Building an overshot waterwheel from scratch",
+    "description": "How to measure a stream and build a wheel that turns its fall into rotation.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f40_waterwheels_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f40_waterwheels_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Gather resources and secure agreement from everyone who uses the stream."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Surveying and fall measurement from [[Levelling]] and [[Surveying]] on floor 29.",
+                  "Timber joinery from [[Sawing and Joinery]] on floor 8 and framing from [[Timber Framing]] on floor 19.",
+                  "Iron bands, bolts and journals from floors 35 to 39.",
+                  "Stone footings using [[Walls]] and lime mortar from floor 20.",
+                  "A channel and gate, planned with [[Dams and Millraces]] on this floor.",
+                  "A bucket of known volume, a counted pendulum and a float.",
+                  "A water rights agreement made through [[Councils and Voting]]."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Rotating wheels crush people and moving water sweeps them under. Fence the wheel pit, close and lock the sluice and chock the wheel before anyone goes near it, and never work alone beside the race."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make a scale model before cutting large timber. A wheel about 50 centimetres across, run from a watering jug, shows whether the bucket angle fills and empties well and teaches the order of assembly. Keep the model as a pattern for apprentices."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_waterwheels_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f40_waterwheels_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Measure the flow",
+                    "detail": "For a small stream, build a temporary spout and time how long it takes to fill a barrel of known volume, repeating five times. For a larger one, time a float over 10 metres, multiply speed by cross sectional area and then by about 0.8. Measure through several seasons and design for a flow that is available most of the year."
+                  },
+                  {
+                    "title": "Measure the head",
+                    "detail": "Level from the intake water surface to the tail water surface. Allow about 20 to 30 centimetres for the channel slope and entry to the wheel, and some clearance below."
+                  },
+                  {
+                    "title": "Size the wheel",
+                    "detail": "For an overshot wheel the diameter is a little less than the head, for example 2.5 metres for a 3 metre fall. Choose a width so that buckets are no more than about one third to one half full at design flow."
+                  },
+                  {
+                    "title": "Set out the frame",
+                    "detail": "Draw one segment full size on a level floor. Cut rim pieces as overlapping curved segments in two layers and join them with wooden pegs and iron bolts. Make two identical rims."
+                  },
+                  {
+                    "title": "Make arms and axle",
+                    "detail": "Shape the axle at least 30 centimetres across for a wheel of this size. Fit six or eight arms by clasping them around the axle or mortising them, avoiding deep cuts that weaken it. Band the ends with iron."
+                  },
+                  {
+                    "title": "Fit buckets",
+                    "detail": "Set angled boards between the rims, with a floor board inside, spacing them about 25 to 35 centimetres apart around the rim. Leave a small air gap or drain hole so water enters freely and drains fully."
+                  },
+                  {
+                    "title": "Set bearings",
+                    "detail": "Lay stone piers, bed bearing blocks level and aligned using a stretched line and water level, and leave a means of wedging them for later adjustment. Raise the wheel with tackle, nobody beneath it."
+                  },
+                  {
+                    "title": "Balance",
+                    "detail": "Turn the wheel by hand and let it stop. If the same point always settles low, add wooden blocks opposite until it rests anywhere."
+                  },
+                  {
+                    "title": "Admit water slowly",
+                    "detail": "Open the gate a little, watch bearings and joints for ten minutes, then increase. Adjust the spout so water enters just past the top, in the direction of rotation."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_waterwheels_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f40_waterwheels_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The wheel should turn evenly without knocking and the bearings should stay cool to the touch when stopped. Count turns per minute and multiply by the circumference to find rim speed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimate output with a rope brake only after guarding: hang a known weight on a rope wound over a drum and time its rise. Useful power equals about 9.8 times the mass in kilograms times the height in metres, divided by seconds. Compare it with the water power."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Splashing and empty buckets mean a poor spout angle or excess speed.",
+                  "Water thrown out early calls for deeper or more closed buckets.",
+                  "Hot bearings need alignment, lubrication or a drip.",
+                  "Rubbing in the tail water means raise the wheel or deepen the outlet.",
+                  "Loose joints should be wedged promptly before wear spreads."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record rim speed, flow, gate position and useful output on several days. Then change one thing only, such as the spout position or the number of turns allowed by the load, and measure again, following [[Scientific Method]]. A wheel loaded so that it runs somewhat slower than its free speed usually gives more useful work, up to a point where it begins to stall or spill."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set a routine inspection. Each day look for debris on the grating and listen for new noises. Each week, with water shut off and the wheel chocked, check pegs, bolts, buckets, journals and piers. Each season, examine the axle for soft or dark timber by probing with an awl. Replace decayed members before they fail under load."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In freezing weather, either keep a protected wheel turning with care or shut the water off and drain the buckets, because ice loads are uneven and severe. Never break ice from a wheel while water can still reach it. During floods close the intake early and open the bypass."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_waterwheels_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f40_waterwheels_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Rotation from a wheel drives [[Powered Mills]], furnace bellows, forge hammers and pumps for [[Water Works]]. It is also the direct ancestor of [[Micro Hydro]] and [[Hydroelectric Plants]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A working wheel also becomes a measuring instrument for the valley, since its seasonal output shows how reliable the stream is before larger works are proposed."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f40_dams_and_millraces_understand",
+    "floorId": "floor_40",
+    "subjectId": "f40_dams_and_millraces",
+    "shelf": "Understand",
+    "title": "How dams and channels work",
+    "description": "How to divert and store water safely and deliver it to a wheel.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f40_dams_and_millraces_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f40_dams_and_millraces_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Water presses harder the deeper it is. At a depth of one metre the pressure is about 10 kilopascals, or one tonne of force on each square metre, and it rises in proportion with depth. The total push on a wall grows with the square of its height, so doubling the height gives about four times the force. This single fact explains why small dams can be managed and larger ones demand real engineering."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A weir is a low barrier that raises the level so that water can enter a side channel, while surplus flows over it. A storage dam holds a pond. A millrace, also called a leat, carries water on a gentle slope to the wheel, gaining head relative to the falling stream bed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Water fails barriers in three main ways: by overtopping and eroding them, by seeping through or underneath until soil washes out, and by pushing them over or sliding them. A spillway, a watertight core and a broad base answer these."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Water inside soil weakens it. A bank that is strong when dry may slump when saturated, or when a pond is emptied suddenly while the soil remains wet. Raise and lower water levels slowly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_dams_and_millraces_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f40_dams_and_millraces_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good core material is clay that can be rolled into a thin thread without breaking and holds water in a test pit. Learn it from [[Finding Clay]]. Outer fill should be mixed gravel, sand and earth that drains and packs firmly. Avoid topsoil, roots, peat, frozen ground and logs, which rot and leave passages."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rock for facing should be hard, angular and heavy. Round pebbles roll. A sound foundation is firm clay or solid rock. Springs, quicksand, deep gravel, fissured limestone and slumped ground are warnings to move."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Seepage is read by colour. A little clear water at the toe may be tolerable and should be watched, while cloudy water carries soil and signals danger."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_dams_and_millraces_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f40_dams_and_millraces_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The commonest error is a spillway too small for storm flow. Others are poorly compacted fill, pipes through the bank without collars, trees on the embankment and burrowing animals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "This guidance covers only low structures, roughly no taller than a person, holding small volumes, with no homes or paths below them. Anything larger can kill people downstream and needs design methods from [[Loads and Stresses]] and [[Hydrology]], independent checking and community consent. Neighbours upstream and downstream, and fish, are affected even by a small weir."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Silt is a long term limit. A pond catches sediment and gradually fills, reducing storage and burying the intake. A bottom outlet, a side intake that draws clear water and planting on bare slopes upstream, as taught in [[Erosion Control]], all lengthen its life. Plan who will clear silt and where it will be spread."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f40_dams_and_millraces_build",
+    "floorId": "floor_40",
+    "subjectId": "f40_dams_and_millraces",
+    "shelf": "Build",
+    "title": "Building a low weir and millrace from scratch",
+    "description": "How to divert and store water safely and deliver it to a wheel.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f40_dams_and_millraces_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f40_dams_and_millraces_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Settle these matters before moving any earth."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A site survey with [[Levelling]] and a map from [[Mapping the Area]].",
+                  "Agreement of affected households through [[Law and Governance]].",
+                  "Digging tools, hand barrows and rammers, with methods from [[Drainage]] and [[Soil and Irrigation]].",
+                  "Stone, clay and gravel stockpiled above flood level.",
+                  "Timber for gates, from floor 8, and iron fittings.",
+                  "Flood evidence recorded under [[Weather Observation]] (covered later, on floor 43) habits or the accounts of older residents.",
+                  "A work season of low water."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Dam failure releases a sudden flood. Never place a pond above dwellings, never raise a barrier without a spillway, and evacuate the area below if you see slumping, cracking, boiling springs, muddy seepage or water near the crest."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mark the whole design on the ground with stakes and cord and walk it with the affected households. Show the highest water level with pegs so that everyone can see which fields and paths will be wet. Changes agreed at this stage are far cheaper than disputes later."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_dams_and_millraces_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f40_dams_and_millraces_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Estimate flood flow",
+                    "detail": "Measure the stream cross section up to the highest flood marks and estimate speed from the slope and witnesses. Design the spillway to pass clearly more than this, as the estimate is very uncertain."
+                  },
+                  {
+                    "title": "Survey the race",
+                    "detail": "Peg a route from intake to wheel falling gently, about 1 metre in every 1000 to 500, enough to keep water moving without scouring. Check each stretch with the level."
+                  },
+                  {
+                    "title": "Divert water",
+                    "detail": "Dig a temporary bypass or build one half of the weir at a time behind a low barrier of clay and stakes. Work only in dry weather forecasts."
+                  },
+                  {
+                    "title": "Prepare the foundation",
+                    "detail": "Strip turf, roots and loose material to firm ground. Cut a trench along the centre, at least 30 to 50 centimetres deep, and fill it with puddled clay to cut off seepage."
+                  },
+                  {
+                    "title": "Build the weir",
+                    "detail": "For a height up to about 1 metre, lay large stone with a base at least two to three times the height, a clay core or upstream clay face, and a gently sloped downstream face. Set the largest stones where water falls and add an apron of heavy rock below."
+                  },
+                  {
+                    "title": "Form banks and spillway",
+                    "detail": "Compact earth in layers no thicker than 15 centimetres, damp enough to bind. Slope the faces no steeper than about 1 rise in 2 to 3 run. Keep the crest at least 50 centimetres above the spillway lip, and line the spillway with stone."
+                  },
+                  {
+                    "title": "Dig and line the race",
+                    "detail": "Cut a trapezoid channel with sloped sides. Puddle porous stretches with clay trodden in layers. Spread spoil away from the downhill bank edge."
+                  },
+                  {
+                    "title": "Install gates",
+                    "detail": "Fit a boarded sluice in a stone frame at the intake, a second overflow gate near the wheel, and a coarse timber grating to stop debris. Provide a way to close gates from safe footing."
+                  },
+                  {
+                    "title": "Fill slowly",
+                    "detail": "Raise the level over several days while a watcher walks the structure, marking any damp patches with stakes. Lower the water if seepage grows or turns cloudy."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test materials in advance. Dig a small pit, line it with your puddled clay and fill it with water, then measure the drop in level each day for a week, allowing for evaporation by standing a pot of water beside it. A fast loss means the clay needs more working or another source."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_dams_and_millraces_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f40_dams_and_millraces_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The race should deliver the design flow with the gate partly open, without overtopping or visible scour. Measure flow again at the wheel and compare it with the intake to find leaks."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Silt filling the channel suggests too little slope or a badly placed intake, so add a settling bay with its own cleanout gate.",
+                  "Eroding banks indicate excess speed, so line with stone or reduce slope.",
+                  "Settlement of the crest needs refilling and compaction at once.",
+                  "Undercutting below the weir calls for a longer apron."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect weekly and after every storm. Cut woody seedlings, fill burrows, clear the spillway and write down the water level and seepage."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Place marked posts at the crest and toe and check their height and line with the level every season. Movement of even a few centimetres deserves investigation. Collect seepage in a small stone channel at the toe so that its flow can be timed into a jar. A sudden increase, or sand settling in the jar, means lowering the water at once and seeking the cause."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare an emergency plan before it is needed. Name the people who open the sluices, agree a loud signal, mark the route to high ground and store sacks, stone and tools above flood level. Practise the plan once each year. After a large flood, keep people off the structure until water falls and a daylight inspection shows that the foundation and spillway are intact."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Never stop up the spillway to gain extra storage. Even a single board left across it can raise the water over the crest during a night storm."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_dams_and_millraces_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f40_dams_and_millraces_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Controlled water serves [[Waterwheels]], irrigation, fish ponds and fire reserve, and it prepares the way for [[Water Works]] and [[Retaining Structures]]. The upkeep rota is an early lesson in [[Public Works Administration]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Written records of levels, flows and repairs allow later builders to design larger works from evidence, and to refuse them where the ground has proved unsafe."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f40_windmills_understand",
+    "floorId": "floor_40",
+    "subjectId": "f40_windmills",
+    "shelf": "Understand",
+    "title": "How windmills work",
+    "description": "How to capture wind with sails or blades and survive storms.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f40_windmills_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f40_windmills_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Moving air carries power in proportion to the area swept and to the cube of wind speed. As a guide, power in watts is about 0.6 multiplied by swept area in square metres multiplied by speed in metres per second three times over. Doubling the wind gives eight times the power. A rotor of 4 metres diameter sweeps about 12.6 square metres and meets roughly 940 watts in a wind of 5 metres per second."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No rotor can extract all of it, because the air must keep moving away. The theoretical ceiling is about 59 percent. Traditional timber mills and simple home built rotors commonly achieve far less, perhaps 10 to 30 percent, which is an approximate range."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sails work either by drag, being pushed downwind, or by lift, like the sails in [[Sails]], where air flowing past an angled surface pulls it sideways. Lift driven rotors turn faster than the wind at their tips and use less material. Drag rotors turn slowly, start easily and suit pumping."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wind speed rises with height above rough ground, so a modestly taller tower can gain much more power than a larger rotor, although it also increases the load on the structure."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_windmills_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f40_windmills_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Spars need straight grained, knot free, light but tough timber, such as sound conifer or ash. Look along the grain and reject spiral grain, splits and rot. Sail cloth may be tightly woven canvas from [[Looms and Weaving]], removable so that area can be reduced. Thin board slats also work. Towers use heavy braced timber or masonry."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Open ground and low hills give steadier wind. Trees and buildings create turbulence for a long distance downwind, so aim to place the rotor well above obstacles within about a hundred paces. Trees leaning or growing flag like to one side reveal strong prevailing wind."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_windmills_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f40_windmills_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Siting a mill in a sheltered spot is the most common disappointment. The most dangerous error is lacking a way to stop it. Wind force on a rotor also grows steeply in storms, so a mill that cannot shed sail, turn out of the wind or brake will destroy itself."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wind is irregular. Plan work that can wait, such as grinding or pumping into a tank, or keep another source of power. Large tower mills need advanced carpentry and many hands, so begin with a small rotor and gain experience."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fatigue is a quiet limit. Each turn and gust bends spars, bolts and pivots, and after many thousands of cycles a small crack may spread. Rounded corners, generous joints and regular inspection delay failure. Noise that changes, a new wobble or powdery wood dust beneath a joint should be investigated at once."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Neighbours matter too. Agree a position where falling parts, noise and moving shadows cannot trouble homes, paths or grazing animals."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f40_windmills_build",
+    "floorId": "floor_40",
+    "subjectId": "f40_windmills",
+    "shelf": "Build",
+    "title": "Building a small sail windmill from scratch",
+    "description": "How to capture wind with sails or blades and survive storms.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f40_windmills_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f40_windmills_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Prepare these first."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Wind observations over at least one season, using methods from [[Recording Observations]].",
+                  "Sound spars and tower timber from floor 8 and joinery from [[Timber Framing]].",
+                  "Cloth, cord and knots from [[Knots and Lashing]] and sewing from [[Sewing and Patterns]].",
+                  "Iron shaft, bearings and bolts from floors 35 to 39.",
+                  "Rope, pulleys and a gin pole from [[Ropes and Cranes]].",
+                  "A brake design and a pump or other light load."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Spinning sails strike with lethal force and towers can topple during raising. Keep an exclusion circle wider than the tower height, never raise in gusty weather, and tie and brake the rotor before anyone climbs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the sail plan on a model about one metre across, mounted on a free running spindle. Try several sail angles in the same breeze, count turns in one minute and note which starts most easily. Then lift a small weight on a thread to compare useful work. The model cannot predict full size power exactly, but it reveals poor choices cheaply."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_windmills_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f40_windmills_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Record the wind",
+                    "detail": "Fly a cloth ribbon and a hinged board gauge at the proposed height. Note strength and direction three times daily and choose the best of several sites."
+                  },
+                  {
+                    "title": "Plan the size",
+                    "detail": "Start with a rotor of 3 to 4 metres diameter with six to eight cloth sails on a horizontal shaft. Calculate expected power at your common wind speed and compare it with the work needed."
+                  },
+                  {
+                    "title": "Build the tower",
+                    "detail": "Set four legs splayed to a base width of at least one third of the height, braced diagonally on every face. Anchor to buried timbers or heavy stone footings. Height should keep the sail tips well above head level, at least 3 metres."
+                  },
+                  {
+                    "title": "Make the head",
+                    "detail": "Mount the shaft in two bearings on a short beam that turns on a greased pivot. Fit a tail vane or a long tail pole. Provide stops so that twisted ropes and drive rods cannot wind up."
+                  },
+                  {
+                    "title": "Make hub and spars",
+                    "detail": "Join spars into a strong hub with overlapping plates and through bolts. Lengths must match within about a centimetre. Add stay cords between spar tips."
+                  },
+                  {
+                    "title": "Fit sails",
+                    "detail": "Attach triangular or narrow cloth sails so that they sit at an angle to the plane of rotation, around 20 to 40 degrees on small slow rotors, and adjust by trial. Make all alike and equally tight."
+                  },
+                  {
+                    "title": "Balance",
+                    "detail": "Free the shaft and let the rotor settle. Add small weights opposite the heavy spar until it stops at random positions."
+                  },
+                  {
+                    "title": "Fit brake and furling",
+                    "detail": "Wrap a wooden or leather lined band around a drum on the shaft, worked by a rope from the ground. Provide a tail that can be swung to turn the rotor edge on, and make sails easy to tie up."
+                  },
+                  {
+                    "title": "Raise and trial",
+                    "detail": "In a light breeze, pivot the tower up with a gin pole and guide ropes, or lift the head onto a standing tower. Connect no load at first, release the brake gently, and watch from outside the circle for shake or contact."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Match the load to the rotor. A piston pump from [[Simple Pumps and Lifting]] needs a crank on the shaft, a vertical rod guided down the tower and a swivel that lets the head turn without twisting the rod. Choose a short stroke first so that the mill can start in light wind, then lengthen it by moving the crank pin if there is power to spare."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_windmills_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f40_windmills_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A sound mill faces the wind by itself, starts in a gentle breeze and runs without heavy vibration. Time the work it performs, such as litres pumped in ten minutes, and record wind strength."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Failure to start suggests sail angle, friction or excess load.",
+                  "Violent shaking means imbalance or loose joints, so brake at once.",
+                  "Hunting from side to side needs a larger or longer tail.",
+                  "Torn cloth indicates flapping, so tension and reinforce corners."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Furl before storms and at night when nobody is watching. Inspect bolts, spars, pivot and brake each week."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practise the shutdown before the first storm. Two people should be able to turn the rotor out of the wind, apply the brake and tie the sails within a few minutes, from the ground wherever possible. Write the order of actions on a board at the tower. Agree the signs that trigger it, such as large branches swaying, whistling in wires or ropes, or dark clouds building quickly, as read from [[Weather Observation]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Climbing needs its own rules. Use a ladder fixed to the tower, tie a safety line around the body to a sound member, carry tools in a bag and keep helpers out from under the work. Do not climb with a free rotor, in rain, in thunder or alone. Lower the head for major repairs when possible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After storms, check anchors for lifting, tighten diagonal braces and replace frayed ropes. Store spare sails dry so that they do not rot, and log the hours of useful running."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_windmills_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f40_windmills_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Wind drives pumps for [[Drainage]] and irrigation, grinds grain and charges later stores of energy. Experience with blades supports [[Wind Turbines]] and [[Aerodynamics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Two or three seasons of records will show whether a second or larger mill is justified."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f40_gears_and_shafts_understand",
+    "floorId": "floor_40",
+    "subjectId": "f40_gears_and_shafts",
+    "shelf": "Understand",
+    "title": "How gears and shafts work",
+    "description": "How to transmit rotation, change its speed and turn it through angles.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f40_gears_and_shafts_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f40_gears_and_shafts_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A shaft carries torque, the twisting effect, from one place to another. Gears are toothed wheels that pass rotation between shafts without slipping. The speed ratio equals the ratio of tooth numbers. If a wheel of 60 teeth drives a pinion of 15 teeth, the pinion turns four times for each turn of the wheel, with roughly a quarter of the torque, less friction losses."
+              },
+              {
+                "kind": "paragraph",
+                "text": "This follows from conservation of energy as used with [[Levers and Pulleys]]: power is torque multiplied by rotation speed, and gearing cannot create it. Meshing teeth must share the same spacing along the pitch circle, an imaginary circle on which the wheels appear to roll together."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Face gears, with pegs standing out from a wheel, drive a lantern pinion of rods held between two discs and turn rotation through a right angle. Belts and pulleys can do similar work while allowing slip, which gives some protection against jams."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wood moves with moisture, mostly across the grain, so cogs fitted green loosen later."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Direction matters as well. Two meshing wheels on parallel shafts turn in opposite directions, and an extra idler wheel between them restores the direction without changing the overall ratio. Check the rotation each machine needs before fixing positions, because a saw crank may accept either way while dressed millstones will not."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_gears_and_shafts_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f40_gears_and_shafts_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Traditional gear teeth are of hard, tough, close grained wood such as hornbeam, apple, beech or similar proven timber, seasoned thoroughly. Each cog is separate, so that one broken tooth can be replaced. Lantern staves are similar. Pairing wood with iron runs quietly. Cast iron wheels come from [[Sand Casting]] and last long but are brittle under shock."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Shafts must be straight, with no cracks across the grain. A shaft is far stiffer and stronger in twist as diameter rises, roughly with the cube of diameter for strength, so a small increase matters greatly. Journals are the smooth parts running in bearings. Grease from tallow, or oil, reduces wear."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Long shafts made in sections need couplings that hold them in line, such as bolted square sockets, with a bearing close to each joint. Even slight misalignment bends the shaft once in every turn and slowly loosens the coupling."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_gears_and_shafts_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f40_gears_and_shafts_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Uneven tooth spacing causes knocking and breakage. Meshing too deeply binds, while too shallow loads only the tips. Shafts supported far from their gears bend and shift the mesh. Using tooth counts that divide evenly makes the same teeth meet repeatedly; adding one extra tooth, called a hunting tooth, spreads wear."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each gear stage loses power, perhaps several percent in well made metal gears and much more in rough dry wooden ones, an approximate figure. Large step ups in one stage are harsh, so keep one pair to about five to one or less."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Shock is more damaging than steady load. A sudden jam transmits the stored energy of a heavy wheel into a single tooth. Deliberately include one weak, cheap and easy to replace element, such as a wooden shear peg or a slipping belt, so that it gives way before a shaft or casting breaks."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f40_gears_and_shafts_build",
+    "floorId": "floor_40",
+    "subjectId": "f40_gears_and_shafts",
+    "shelf": "Build",
+    "title": "Building a face gear and lantern pinion from scratch",
+    "description": "How to transmit rotation, change its speed and turn it through angles.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f40_gears_and_shafts_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f40_gears_and_shafts_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Gather the following."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Geometry for circles and equal division from [[Geometry]] and drawing from [[Scale Drawing]].",
+                  "Seasoned hardwood, saws, augers and chisels from floors 8 and 37.",
+                  "Iron bands, journals and wedges from [[Forging]] and floor 38.",
+                  "Gauges from [[Gauges and Jigs]] on floor 39.",
+                  "A level floor, dividers or trammel, and a solid test frame.",
+                  "Tallow and a record of the speed needed by the load."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Gear meshes crush fingers and shafts wrap clothing. Box in every gear and shaft within reach, tie back hair, and never grease or adjust while the power source can move."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Try the arrangement with two small card or board wheels pinned to a table, using the same tooth numbers. This confirms direction, ratio and spacing before good timber is cut. Calculate the speed at each shaft and write it on the drawing, using [[Fractions and Ratios]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_gears_and_shafts_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f40_gears_and_shafts_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose the ratio",
+                    "detail": "Count the wheel turns per minute and decide the speed required. For example, a waterwheel at 10 turns driving a machine at 60 needs six to one, which can be two stages or one gear stage plus a belt."
+                  },
+                  {
+                    "title": "Set tooth spacing",
+                    "detail": "Choose a pitch of about 6 to 10 centimetres for mill sized wooden work. Pitch circle circumference equals teeth multiplied by pitch, so 48 teeth at 8 centimetres gives 384 centimetres and a diameter near 122 centimetres."
+                  },
+                  {
+                    "title": "Lay out full size",
+                    "detail": "Draw both pitch circles, step off tooth centres with dividers and adjust until the last step closes exactly. Mark centre lines through each position."
+                  },
+                  {
+                    "title": "Build the wheel",
+                    "detail": "Make a thick rim of overlapping segments, mounted on clasp arms around the shaft. Check that it runs flat and round against a fixed pointer."
+                  },
+                  {
+                    "title": "Bore and fit cogs",
+                    "detail": "Chop square mortises on the marked centres using a jig. Shape cogs from one template, leaving a long tail secured by a peg behind the rim. Drive them in firmly."
+                  },
+                  {
+                    "title": "Make the lantern",
+                    "detail": "Bore two discs together so that holes match. Insert round staves, with diameter a little under half the pitch, and band the discs with iron."
+                  },
+                  {
+                    "title": "Trim the teeth",
+                    "detail": "Rotate slowly by hand with chalk on the staves. Round the cog tips and shave shiny contact spots until motion is even. Leave a small clearance of a few millimetres between each tooth and the next stave."
+                  },
+                  {
+                    "title": "Mount the shafts",
+                    "detail": "Set bearings so that shaft axes meet at right angles and lie in one plane. Wedge them for adjustment and add stops against end movement."
+                  },
+                  {
+                    "title": "Run in",
+                    "detail": "Lubricate, turn by hand for many revolutions, then run at low power for an hour, stopping to inspect and ease high spots."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Season cog blanks beside the work for as long as possible, ideally many months, and cut them with the grain running along the length of the tooth. Oiling or soaking finished cogs in warm tallow reduces wear, though warm fat must never be heated over an open flame without watching, since it can catch fire."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_gears_and_shafts_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f40_gears_and_shafts_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mark one tooth and one stave and count turns to confirm the ratio. Listen for a regular soft rumble; a periodic knock locates a bad tooth or eccentric wheel. Touch bearings only after stopping."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Polished marks at tips only mean shallow mesh.",
+                  "Binding once per turn shows a wheel or shaft out of round.",
+                  "Broken cogs suggest shock loads, poor grain or one tooth standing proud.",
+                  "Shaft twist or sag needs a larger shaft or closer bearing."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep spare cogs and staves already shaped and stored dry beside the mill."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check runout carefully. Fix a pointer close to the rim and turn the wheel once, noting the gap at each quarter turn. Adjust arm wedges until the variation is only a few millimetres. Repeat the check on the face of the wheel to find wobble."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After the first week under load, reopen the guard with the source locked off. Tighten wedges that have settled, replace any cracked stave and look for fresh wood dust that shows where parts are rubbing. Mark each cog with a number so that repeated breakage at one position can be noticed and traced to a bent shaft or a high mortise."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Apply a thin coat of grease at intervals set by experience. Too much collects grit and flour into a grinding paste, while too little leaves dry squeaking surfaces that heat up. Clean old grease away before adding new."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_gears_and_shafts_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f40_gears_and_shafts_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Gearing connects wheels and sails to millstones, saws and hoists. It supports clocks in [[Timekeeping]] style mechanisms, then [[Mechanisms]], [[Gearboxes]] and many later machines."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The full size drawing and the cog template should be stored in the mill loft, ready for the next repair."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach a second person to cut and fit a replacement cog before the first failure happens."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f40_powered_mills_understand",
+    "floorId": "floor_40",
+    "subjectId": "f40_powered_mills",
+    "shelf": "Understand",
+    "title": "How powered mills work",
+    "description": "How to connect wind or water power to grinding, sawing, hammering and blowing.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f40_powered_mills_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f40_powered_mills_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A mill is a power source, a transmission and a working machine matched to one another. Rotation can grind directly between stones. A crank turns rotation into back and forth motion for saws, pumps and bellows. A cam, a projecting peg on a shaft, lifts a hammer and releases it to fall. A flywheel stores energy and smooths uneven loads."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The load must suit the power available. If too heavy, the wheel stalls or runs inefficiently. If too light, it races and may damage itself. The miller regulates water or sail area, feed rate and engagement. Every mill needs a way to disconnect the machine and to stop the source."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Millstones do not simply crush. Grooves cut into their faces move grain outward and shear it, while the flat areas between them rub it into meal. The gap between stones sets fineness and the stones should not touch when empty."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spindle bearings carry both weight and side force, so they need hard surfaces, clean grease and a way to inspect them without lifting the stones."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Matching can be estimated in advance. Measure the force needed to turn a machine by hand with a weighted cord on a drum, multiply by the speed of the cord, and compare the result with the power your wheel or sails can deliver, allowing generous losses for gearing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_powered_mills_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f40_powered_mills_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Millstones need hard stone with a naturally rough surface that stays sharp, such as coarse gritstone or porous volcanic rock. Soft or crumbling stone puts grit into food and wears teeth. Rub two samples together and check how much sand they shed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Saw blades come from tested steel. Trip hammer heads and anvils need heavy iron. Belts of leather from [[Leather Tanning]] grip better with the correct tension and occasional dressing. Building floors and frames must resist vibration, so keep machine posts separate from the walls where possible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hot smells, scorched flour and changed sound are early warnings of friction."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Millstones wear steadily and must be redressed when output slows, meal grows warm or the furrows become shallow. Soft stone sheds grit that damages teeth, so inspect meal regularly. Timber machine frames loosen under vibration and need their wedges tightened. A mill cannot make poor or damp grain safe to eat, and mouldy grain should never be ground into food."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_powered_mills_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f40_powered_mills_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Running stones dry makes heat and sparks. Fine flour or wood dust suspended in air can ignite and explode, so mills need cleanliness, ventilation and no open flame. Overdriving a saw breaks teeth, and unguarded cams or cranks injure bystanders. Wet grain clogs stones and spoils meal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "One source rarely drives several heavy machines at once. Schedule their work. Seasonal low water or calm weather calls for stored flour and sawn timber in reserve."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A mill is also a social institution. Disputes can arise over turns, fees, shortages and water. Clear measures, written receipts and a published order of service protect both miller and customers, using the habits of [[Weights and Balances]]. Treat claims about fine yields or very high output with caution until your own weighing confirms them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f40_powered_mills_build",
+    "floorId": "floor_40",
+    "subjectId": "f40_powered_mills",
+    "shelf": "Build",
+    "title": "Building a water powered grain mill from scratch",
+    "description": "How to connect wind or water power to grinding, sawing, hammering and blowing.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f40_powered_mills_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f40_powered_mills_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need these."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A proven [[Waterwheels]] installation or wind rotor with a brake.",
+                  "Gearing from [[Gears and Shafts]] on this floor.",
+                  "A pair of dressed millstones made with [[Dressing Stone]] and knowledge from [[Threshing and Milling]].",
+                  "A raised, dry mill floor from floor 19, with hoppers and chutes of boards.",
+                  "Iron spindle, thrust bearing and adjustment wedges.",
+                  "Clean dry grain, sieves and storage from [[Food Storage]].",
+                  "Fire sand and buckets, and no lamps near dust."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Grain and wood dust can explode and spinning stones can burst. Ban flames and smoking, sweep damp daily, bind the runner stone with iron hoops, enclose it in a wooden case and never run a cracked stone."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lay out the floor so that grain moves downward by its own weight where possible, from a loft to the hopper, stones, spout and meal bin. Leave space around the stone case to lift the runner with a small crane and tackle. Provide two exits, good daylight and a lever within reach of the operator that stops the drive."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_powered_mills_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f40_powered_mills_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Plan the drive",
+                    "detail": "Stones near 1 metre across often turn around 80 to 120 times a minute, an approximate figure to refine. Choose gearing from the measured wheel speed, and begin slower."
+                  },
+                  {
+                    "title": "Dress the stones",
+                    "detail": "Make each face flat against a stained straight edge, with a very slight hollow near the centre of one. Cut shallow furrows running at an angle from centre to rim in the same pattern on both, so that they cross in use."
+                  },
+                  {
+                    "title": "Fix the bed stone",
+                    "detail": "Level it carefully on strong beams and wedge it solidly. Seal the central hole around the spindle with a wooden bush packed with leather."
+                  },
+                  {
+                    "title": "Hang the runner",
+                    "detail": "Fit an iron crossbar in the eye resting on the spindle top, so the upper stone can settle level. Balance it by setting small weights in cavities until it hangs flat."
+                  },
+                  {
+                    "title": "Add height adjustment",
+                    "detail": "Rest the lower end of the spindle on a beam that can be raised by a wedge or screw, giving fine control of the gap."
+                  },
+                  {
+                    "title": "Enclose and feed",
+                    "detail": "Build a case around the stones with a spout. Hang a hopper over the eye, with a sloping shoe shaken by the spindle to feed grain steadily. A cord can signal when the hopper is nearly empty."
+                  },
+                  {
+                    "title": "Run in with waste bran",
+                    "detail": "Start slowly, gap wide, and feed bran or spoiled grain to clean away grit. Discard this output away from food stores."
+                  },
+                  {
+                    "title": "Mill good grain",
+                    "detail": "Close the gap gradually while feeding. Meal should come out warm but not hot. Never let the stones run empty; separate them and stop the drive."
+                  },
+                  {
+                    "title": "Extend carefully",
+                    "detail": "Add a sack hoist, sieve, or separate shafts for a saw or trip hammer, each with its own disengaging device and guard."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dressing and lifting stones is heavy work. Use rollers, wedges and the tackle of [[Ropes and Cranes]], keep blocks under the stone as it moves and never place fingers between the faces. Wear eye protection when pecking furrows, and damp the work to limit stone dust."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_powered_mills_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f40_powered_mills_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Rub meal between fingers and sift it. It should be even, free of scorched smell and almost free of grit. Weigh grain in and meal out, since a large loss shows leaks."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Hot meal means too tight a gap, too fast a speed or dull furrows.",
+                  "Coarse meal calls for a closer gap or fresh dressing.",
+                  "Uneven wear means the runner is out of balance or the bed is not level.",
+                  "Stalling indicates too much feed or too little water."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a mill book of grain received, flour returned, repairs and dressing dates, and agree the miller's fee openly using [[Accounting]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Do a full stop test before routine work. With stones running empty only for a brief moment at a safe gap, pull the stopping lever or close the gate, and time how long it takes for all motion to cease. Everyone who works in the mill should know this and be able to do it alone."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clean on a schedule. At the end of each day sweep with damp cloths, empty spouts, check for warm bearings by hand after motion has stopped, and look for rodent signs following [[Pest Control]]. Each week open the stone case, remove caked meal and inspect the iron hoops and the stone faces for cracks. Tap the runner and listen for a dull note."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep fire precautions visible: sand buckets, water barrels outside the dust area, clear paths and a rule that hot work such as forging happens elsewhere. If bearings smoke, stop the drive, leave the dust undisturbed and cool the part before touching it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f40_powered_mills_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f40_powered_mills_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Powered mills free many hours of grinding and sawing, supply bellows for larger furnaces, drive spinning and paper beating, and become the centre of trade. They prepare for [[Factory Layout]], [[Textile Mills]] and [[Worker Safety]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fees from milling can pay for upkeep of the weir, race and wheel, so agree a share in advance and publish the accounts."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

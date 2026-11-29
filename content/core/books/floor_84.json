@@ -1,0 +1,1495 @@
+[
+  {
+    "id": "f84_ciphers_understand",
+    "floorId": "floor_84",
+    "subjectId": "f84_ciphers",
+    "shelf": "Understand",
+    "title": "How ciphers work",
+    "description": "Transforming messages with a secret key so that only intended readers can understand them, and knowing which methods deserve trust.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f84_ciphers_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f84_ciphers_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A cipher changes readable plaintext into ciphertext using a method and a key. The holder of the key reverses it. A sound design assumes the opponent knows the method completely, so that secrecy rests only on the key. Methods that depend on staying hidden fail as soon as a manual or program is seen."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Security has several goals that need different tools. Confidentiality keeps content unread. Integrity detects alteration. Authenticity shows who produced a message. Encryption alone does not guarantee the last two: an attacker may be able to change ciphertext without reading it. Modern authenticated encryption provides confidentiality and detects tampering together."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A symmetric cipher uses the same secret key at both ends. A stream cipher combines data with a generated sequence of key bits; a block cipher transforms fixed-size blocks and needs a mode of operation to handle longer data safely."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_ciphers_understand_c2",
+        "title": "Families and how to recognise their strength",
+        "pages": [
+          {
+            "id": "f84_ciphers_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Method", "Idea", "Trust today"],
+                "rows": [
+                  ["Letter shift", "move each letter", "none, teaching only"],
+                  ["Letter substitution", "swap the alphabet", "none"],
+                  ["Repeating keyword", "several shifts in turn", "none"],
+                  [
+                    "One-time pad",
+                    "random key as long as message",
+                    "unbreakable if every rule is kept"
+                  ],
+                  [
+                    "Published block cipher with authentication",
+                    "many mixing rounds",
+                    "good when correctly used"
+                  ],
+                  ["Home-made scheme", "untested mixing", "none"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simple ciphers fail because patterns of the language, such as common letters and words, show through. The exclusive-or operation from [[Logic Gates]] is central to digital ciphers: applying the same key bit twice returns the original bit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A one-time pad needs key material that is truly random, as long as all the traffic, shared in advance, kept secret and destroyed after one use. Breaking any single condition destroys its guarantee. Widely studied block ciphers such as AES have been examined by many experts for years; that scrutiny, not complicated appearance, is the reason to trust them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_ciphers_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f84_ciphers_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Most failures come from use, not mathematics: reusing a key stream, predictable random numbers, short or guessable passwords turned directly into keys, keys stored beside the data, and encryption without tamper detection. A block cipher applied to each block independently leaks repeated patterns."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Encryption does not hide that a message was sent, when, by whom or how long it was. It does not protect data on a computer already under someone else's control, or after the recipient reads it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lost keys usually mean lost data permanently. Radio rules in many places restrict encrypted transmission on certain bands, so follow [[Transmitters and Licensing]]. Whether any particular algorithm remains safe far into the future is uncertain; keep archives open to replacing it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f84_ciphers_build",
+    "floorId": "floor_84",
+    "subjectId": "f84_ciphers",
+    "shelf": "Build",
+    "title": "Building ciphers from scratch",
+    "description": "Transforming messages with a secret key so that only intended readers can understand them, and knowing which methods deserve trust.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f84_ciphers_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f84_ciphers_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need binary numbers from [[Binary Numbers]], probability from [[Probability]], programming and testing from floor 81, and files from [[File Systems]]. Written message habits come from [[Signal Codes]]. Gather dice, paper, two stamped notebooks and any preserved cryptographic software with its documentation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write down what you are protecting, from whom, for how long and what happens if the key is lost. A weekly stock report and a medical file need different care."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For real protection, use an established, documented library or tool preserved from before. The hand exercises below teach the ideas and must not guard sensitive data except for a correctly run one-time pad."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_ciphers_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f84_ciphers_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Practise a shift cipher",
+                    "detail": "Encode a short sentence by moving letters three places. Observe that word lengths and repeated letters remain visible, and note this as the reason it is unsafe."
+                  },
+                  {
+                    "title": "Learn exclusive-or",
+                    "detail": "Combine the bits 1011 0010 with key 0110 1100 to get 1101 1110, then apply the key again and recover the original."
+                  },
+                  {
+                    "title": "Make random pad digits",
+                    "detail": "Roll a fair ten-sided die, or use two ordinary dice with a written rejection rule: number the 36 ordered outcomes, map the first 30 evenly to digits 0 to 9 and reroll the other 6. Write groups of five."
+                  },
+                  {
+                    "title": "Produce two copies only",
+                    "detail": "Number every page, write sender and receiver, hand one copy over in person and never photograph or retype it."
+                  },
+                  {
+                    "title": "Encipher by hand",
+                    "detail": "Convert letters to two digits from a table, such as 01 to 26, then add each pad digit and discard any carry. The receiver subtracts, adding ten where needed."
+                  },
+                  {
+                    "title": "Destroy used pages",
+                    "detail": "Burn or shred them immediately after use. Mark the next unused page number at the start of each message without ever reusing one."
+                  },
+                  {
+                    "title": "Select software encryption",
+                    "detail": "Prefer authenticated encryption from a preserved library. Record algorithm, version and settings with each protected file, but never the key."
+                  },
+                  {
+                    "title": "Derive keys from passphrases",
+                    "detail": "Use a deliberately slow, salted derivation function provided by that library, not a plain hash."
+                  },
+                  {
+                    "title": "Manage keys",
+                    "detail": "Keep a sealed recovery copy with a named custodian in another building. Set a date to review and replace keys."
+                  },
+                  {
+                    "title": "Test recovery",
+                    "detail": "On a second machine, using only written instructions and the stored key, decrypt a sample file."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_ciphers_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f84_ciphers_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Encrypt known sample messages, including empty and very long ones, and decrypt them to identical bytes. Compare library output against any published test values in your documentation; a mismatch means do not use it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Change one bit of a protected practice file. Authenticated decryption must refuse it entirely and release no partial content. Try a wrong key and confirm refusal with a plain message."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Same plaintext giving the same ciphertext each time suggests a missing unique starting value.",
+                  "Garbled one-time pad text after a certain point means a skipped or duplicated digit; resynchronise by page and group number, without sending the same message again on the same pad pages.",
+                  "Unreadable archives often mean the software or settings were not preserved."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Audit pad pages and key custody records at fixed intervals. Any missing page is treated as exposed."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never invent your own cipher for real use. A scheme that its author cannot defeat proves nothing. Where no trusted tool exists, protect information physically and send it by a trusted carrier."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not let encryption block emergency care or the community's own continuity. Plan authorised recovery before encrypting any essential record."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_ciphers_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f84_ciphers_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Understanding ciphers leads to [[Public Key Cryptography]], protected [[Network Services]], encrypted copies for [[Backups and Recovery]] and careful policy in [[Digital Ethics]]. It is also a clear lesson in why open review matters, as in [[Scientific Method]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f84_public_key_cryptography_understand",
+    "floorId": "floor_84",
+    "subjectId": "f84_public_key_cryptography",
+    "shelf": "Understand",
+    "title": "How public key cryptography works",
+    "description": "Using matched public and private keys to share secrets and sign messages without first meeting to exchange a secret.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f84_public_key_cryptography_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f84_public_key_cryptography_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Symmetric ciphers leave a hard problem: how to deliver the key. Public key methods use two mathematically related keys. The public key can be published; the private key stays with its owner. They rest on calculations that are easy one way and believed to be extremely hard to reverse without secret information."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Three main uses exist. Encryption to a public key allows only the private key holder to read. A digital signature made with a private key can be checked by anyone with the public key, showing the message is unchanged and came from the key holder. Key agreement lets two parties derive a shared secret over an open channel."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In practice systems are hybrid: public key operations establish or protect a symmetric key, and the faster symmetric cipher carries the data."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_public_key_cryptography_understand_c2",
+        "title": "The pieces and how to recognise them",
+        "pages": [
+          {
+            "id": "f84_public_key_cryptography_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Piece", "Purpose", "Kept secret"],
+                "rows": [
+                  ["Public key", "encrypt to or verify owner", "no"],
+                  ["Private key", "decrypt or sign", "yes"],
+                  ["Hash", "short fingerprint of data", "no"],
+                  ["Signature", "bind data to a key", "no"],
+                  ["Certificate", "statement linking key and name", "no"],
+                  ["Revocation notice", "key no longer trusted", "no"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Well known families include RSA, based on the difficulty of factoring a product of two large primes, and elliptic curve methods, based on a related hard problem. Modular arithmetic underlies both: numbers wrap around after reaching the modulus, like hours on a clock."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A toy illustration of RSA uses primes 5 and 11. Their product is 55 and the helper value is 4 times 10, or 40. Choose public exponent 3. The private exponent 27 works because 3 times 27 is 81, which leaves remainder 1 on division by 40. The message 2 encrypts to 2 cubed, 8, and raising 8 to the power 27 with remainder 55 returns 2. Such tiny numbers offer no protection at all."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_public_key_cryptography_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f84_public_key_cryptography_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The largest practical weakness is trusting the wrong public key. If someone substitutes their own, messages are protected perfectly for the impostor. Confirm a key fingerprint through a separate trusted route, preferably face to face."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Real implementations need large keys, careful padding, strong random numbers and resistance to information leaked through timing. A textbook formula coded directly is unsafe. Use preserved, reviewed libraries."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A signature shows that a private key was used, not that the owner understood or intended it if the device or key was stolen. Recommended key sizes change as methods and machines improve. Sufficiently large quantum computers, if built, would defeat RSA and common elliptic curve schemes; see [[Quantum Algorithms]]. When that may happen is uncertain."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f84_public_key_cryptography_build",
+    "floorId": "floor_84",
+    "subjectId": "f84_public_key_cryptography",
+    "shelf": "Build",
+    "title": "Building a public key system from scratch",
+    "description": "Using matched public and private keys to share secrets and sign messages without first meeting to exchange a secret.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f84_public_key_cryptography_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f84_public_key_cryptography_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need the ideas in [[Ciphers]], arithmetic and primes building on [[Arithmetic]] and [[Algebra]], algorithms and testing from floor 81, protocols from [[Internet Protocols]], and written witness procedures like those in [[Courts and Fairness]]. Gather a preserved cryptographic library with documentation, an air-gapped or carefully limited computer for the most important key, and bound registers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "This floor builds the trust arrangement around a tested library. The arithmetic exercise is for learning only."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide which acts need signatures, such as software releases, council notices or store transfers, and who may sign each."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_public_key_cryptography_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f84_public_key_cryptography_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Work the toy example",
+                    "detail": "Repeat the small calculation by hand, reducing the remainder after each multiplication so numbers stay small. Try messages 3 and 7 and confirm they return."
+                  },
+                  {
+                    "title": "Verify the library",
+                    "detail": "Run its self-tests and published examples. Record version and file fingerprint. Stop if any test fails."
+                  },
+                  {
+                    "title": "Prepare the key machine",
+                    "detail": "Use a known clean installation, disconnected from the network, with a reliable random source supported by the system."
+                  },
+                  {
+                    "title": "Generate keys",
+                    "detail": "Use the library's recommended modern algorithm and size. Protect the private key with a long passphrase."
+                  },
+                  {
+                    "title": "Back up and seal",
+                    "detail": "Place an encrypted copy and recovery instructions in tamper-evident envelopes held by two custodians in different places."
+                  },
+                  {
+                    "title": "Publish the public key",
+                    "detail": "Print its fingerprint in the notice book, read it aloud at a meeting and give copies to each site."
+                  },
+                  {
+                    "title": "Certify others",
+                    "detail": "A named registrar checks identity in person, compares the fingerprint character by character and signs a statement with name, role and expiry date, perhaps one or two years ahead."
+                  },
+                  {
+                    "title": "Sign documents",
+                    "detail": "Sign the exact file. Distribute file and signature together. Verifiers check signature, signer's role and expiry before acting."
+                  },
+                  {
+                    "title": "Protect connections",
+                    "detail": "Configure services to use the library's standard secure channel protocol with community certificates; never disable verification to silence an error."
+                  },
+                  {
+                    "title": "Revoke and renew",
+                    "detail": "Write how to report a lost key, publish a signed revocation list by every route, and rehearse issuing a replacement."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_public_key_cryptography_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f84_public_key_cryptography_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Sign a file and verify it on a second machine. Change one character and confirm that verification fails. Try an expired certificate, a revoked one and an unknown key; each must be rejected visibly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask a user to follow the written verification card without help. If they approve a bad signature, simplify the procedure and teach again."
+              },
+              {
+                "kind": "table",
+                "columns": ["Failure", "Likely cause"],
+                "rows": [
+                  ["Valid file rejected", "altered line endings or wrong key"],
+                  ["All certificates expired", "wrong device clock or missed renewal"],
+                  ["Revoked key still accepted", "list not distributed"],
+                  ["No one can sign", "single custodian absent"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the register yearly: every active key has a living owner, a current role and a tested recovery or replacement path."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never send a private key over the network or let a helper type your passphrase. A copied private key cannot be recalled; revoke it at once and tell everyone who relies on it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_public_key_cryptography_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f84_public_key_cryptography_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Signatures make software updates, notices and records checkable, strengthen [[Authentication]] and protect exchanges in [[Offline-First Systems]]. The registrar's role connects technical trust to [[Institutions and Accountability]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f84_public_key_cryptography_foundations",
+    "floorId": "floor_84",
+    "subjectId": "f84_public_key_cryptography",
+    "shelf": "Foundations",
+    "title": "Public Key Cryptography: Foundations",
+    "description": "The idea of a public key and the mathematics behind it.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f84_public_key_cryptography_foundations_c1",
+        "title": "Public and private keys",
+        "pages": [
+          {
+            "id": "f84_public_key_cryptography_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In public key cryptography, each user has a pair of keys: a public key shared widely and a private key kept secret. Messages encrypted with the public key can only be decrypted with the matching private key.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Whitfield Diffie and Martin Hellman published the idea of public key exchange in 1976, and Rivest, Shamir and Adleman developed a practical scheme soon after.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Key exchange lets two parties agree a secret over an open channel.",
+                  "Encryption protects the content of messages.",
+                  "Digital signatures show who created a message."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Public key cryptography allows strangers to communicate securely without meeting in advance. It underpins secure websites, software updates and digital signatures on documents. Its success depends on careful design and on trust in the systems that manage keys."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_public_key_cryptography_foundations_c2",
+        "title": "Hard problems",
+        "pages": [
+          {
+            "id": "f84_public_key_cryptography_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common schemes rely on problems such as factoring large numbers or computing discrete logarithms, which are believed to be hard for classical computers when the numbers are large enough.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Belief in the hardness of these problems has been tested for decades, and it underpins much of today's secure communication. Public key systems have been deployed in protocols that protect everything from online payments to private messages. Their adoption required agreement on standards, careful software engineering and education for developers. The wide use of these systems is a remarkable achievement of shared engineering."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The security of a scheme depends on the key size, the quality of the implementation and the care taken in managing keys.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Digital certificates link a public key to an identity, such as a website or organisation. Certificate authorities check identities and sign the certificates. Users should understand that trust in a certificate depends on trust in the authority that issued it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f84_public_key_cryptography_practice",
+    "floorId": "floor_84",
+    "subjectId": "f84_public_key_cryptography",
+    "shelf": "Practice",
+    "title": "Public Key Cryptography: Practice",
+    "description": "Understanding how public key systems are used safely in everyday communication.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f84_public_key_cryptography_practice_c1",
+        "title": "Using keys safely",
+        "pages": [
+          {
+            "id": "f84_public_key_cryptography_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Keep private keys secret, use strong and up to date algorithms and check the identity of the other party before trusting a key. Many security failures come from poor key handling rather than from broken mathematics.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Protect private keys with strong access controls.",
+                  "Check certificates and fingerprints before trusting them.",
+                  "Rotate keys when they may have been exposed.",
+                  "Keep software and libraries updated."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good key management is a discipline that needs training and regular review.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A simple idea to explore is the difference between encrypting a message and signing it. Encryption hides content from others, while a signature proves who created the content. Mixing up these purposes is a common source of confusion."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_public_key_cryptography_practice_c2",
+        "title": "Weak practice",
+        "pages": [
+          {
+            "id": "f84_public_key_cryptography_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Weak random number generation, reused keys and outdated algorithms have led to serious breaches in the past. Most failures are caused by implementation mistakes.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not try to break or test encryption on systems you do not own or have explicit permission to test. Unauthorised access to computer systems is illegal in most places."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Several widely used libraries have been found with flaws in their random number handling, reminding developers to rely on well reviewed implementations. Organisations that rely on certificates should monitor expiry dates and revocation lists, since a lapsed or compromised certificate can break services unexpectedly. Simple monitoring tools can provide early warnings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Security reviews by independent experts help find weaknesses before attackers do.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good security practice treats keys as sensitive material. Backups, access limits and clear procedures for revoking compromised keys all matter. Planning for key loss or theft is as important as planning the mathematics."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f84_authentication_understand",
+    "floorId": "floor_84",
+    "subjectId": "f84_authentication",
+    "shelf": "Understand",
+    "title": "How authentication works",
+    "description": "Confirming that a person or device is who it claims to be, and allowing only what it should do.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f84_authentication_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f84_authentication_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Identification states a name. Authentication supplies evidence for it. Authorisation decides what that identity may do. Accounting records what was done. Mixing these up causes faults, such as letting anyone who is recognised do everything."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Evidence comes in three classic kinds: something known, such as a passphrase; something held, such as a card, key device or paper code list; and something about the body, such as a fingerprint. Using two different kinds is much stronger than two of one kind."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The principle of least privilege gives each person and program only the access needed for its job, and removes it when the job ends."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_authentication_understand_c2",
+        "title": "Methods and how to recognise good practice",
+        "pages": [
+          {
+            "id": "f84_authentication_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Method", "Strength", "Weakness"],
+                "rows": [
+                  ["Passphrase", "no equipment", "guessed, reused, observed"],
+                  ["One-time code list", "stolen code expires on use", "list can be taken"],
+                  ["Code device", "changing codes", "needs power and clock or counter"],
+                  ["Key device or card", "hard to guess", "can be lost"],
+                  ["Biometric", "always carried", "cannot be replaced"],
+                  ["Personal recognition", "natural in small groups", "does not work remotely"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A system should store passphrases only as salted results of a deliberately slow derivation function. A salt is a random value unique to each account, so identical passphrases look different and precomputed tables do not help. At login the system repeats the calculation and compares."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Length matters most. Several words chosen at random from a long list, for example by dice, are strong and memorable. A phrase from a song or a family name is not."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Roles group permissions: recorder, storekeeper, clinician, administrator. People gain permissions by being given roles."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_authentication_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f84_authentication_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Shared accounts make it impossible to know who acted. Passwords on notes beside screens, default passwords left unchanged, accounts of departed members and forced frequent changes that push people to weak patterns are common faults. Change a password when there is reason to suspect exposure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Deception defeats strong technology: a caller claiming urgency asks for a code. Staff need permission to refuse and verify. Biometrics produce both false acceptances and false rejections, and their records are especially sensitive."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Software access controls do not protect a machine or disk that someone can carry away; combine them with physical locks and encryption. No method establishes good intentions, so records and oversight remain necessary."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f84_authentication_build",
+    "floorId": "floor_84",
+    "subjectId": "f84_authentication",
+    "shelf": "Build",
+    "title": "Building authentication from scratch",
+    "description": "Confirming that a person or device is who it claims to be, and allowing only what it should do.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f84_authentication_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f84_authentication_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need user accounts and permissions from [[Operating Systems]], records from [[Databases]], the hashing library and key practices from [[Ciphers]] and [[Public Key Cryptography]], and governance from [[Rules and Dispute Settlement]]. You need a paper register, lockable storage and agreement on who appoints administrators."
+              },
+              {
+                "kind": "paragraph",
+                "text": "List systems, data and actions. Mark those that could harm health, money, food supply or equipment if misused."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan for people who cannot read easily, have disabilities or share equipment. A method they cannot use will be bypassed informally."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_authentication_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f84_authentication_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make an access table",
+                    "detail": "Rows are roles, columns are actions such as view, add, correct, approve and administer. Leave cells empty unless a need is stated."
+                  },
+                  {
+                    "title": "Create individual accounts",
+                    "detail": "One per person, issued after identity is confirmed. Separate everyday and administrator accounts."
+                  },
+                  {
+                    "title": "Set passphrase rules",
+                    "detail": "Require at least about 15 characters or five random words, allow longer, reject known common choices and do not require odd symbol patterns."
+                  },
+                  {
+                    "title": "Store safely",
+                    "detail": "Use the library's password hashing function with per-account salt and a work setting that takes a noticeable fraction of a second on your server."
+                  },
+                  {
+                    "title": "Slow repeated failures",
+                    "detail": "Add growing delays after several wrong attempts and log them. Avoid permanent lockout that lets anyone shut out a clinician."
+                  },
+                  {
+                    "title": "Add a second factor",
+                    "detail": "For administrators and sensitive records use a held item such as a key device or sealed one-time code list."
+                  },
+                  {
+                    "title": "Manage sessions",
+                    "detail": "Lock an idle screen after a few minutes where privacy requires, and end sessions at logout."
+                  },
+                  {
+                    "title": "Separate duties",
+                    "detail": "Require one person to request and another to approve large transfers or changes to accounts."
+                  },
+                  {
+                    "title": "Handle recovery",
+                    "detail": "Reset only after in-person verification, issue a temporary secret that must be changed, and record who approved it."
+                  },
+                  {
+                    "title": "Remove access promptly",
+                    "detail": "When roles change, update the same day. Provide sealed emergency access whose opening is reported and reviewed."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_authentication_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f84_authentication_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Using test accounts, try every action for every role and compare results with the access table. A refused action must be refused by the server, not merely hidden on the screen."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect stored account data to confirm that no readable passphrase appears, including in logs. Check that two accounts with the same test passphrase have different stored values."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "People sharing logins: find why individual login is slow or unavailable and repair that.",
+                  "Many reset requests: review passphrase guidance and offer sealed written storage at home.",
+                  "Unknown accounts: disable, investigate and reconcile with the register.",
+                  "Emergency envelope opened without report: treat as an incident."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every few months, each group leader confirms in writing which members still need access."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "In clinics and control rooms, make sure login failure cannot prevent urgent safety actions. Emergency stops and first aid must never depend on a password."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_authentication_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f84_authentication_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable identity and roles protect [[Health Records]] and shared [[Network Services]], support trustworthy [[Version Control]] entries and restrict who may alter settings on [[Industrial Controllers]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f84_backups_and_recovery_understand",
+    "floorId": "floor_84",
+    "subjectId": "f84_backups_and_recovery",
+    "shelf": "Understand",
+    "title": "How backups and recovery work",
+    "description": "Keeping independent copies and practised procedures so that information survives mistakes, failures and disasters.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f84_backups_and_recovery_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f84_backups_and_recovery_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A backup is a separate copy that can restore data after loss. Loss comes from deletion, software faults, worn media, theft, fire, flood, lightning and deliberate damage. A copy is useful only if it is independent of what destroyed the original and can actually be restored."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Two questions set the design. How much recent work may be lost, which fixes how often to copy. How long may service be absent, which fixes how quickly restoration must work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A common guide is at least three copies, on two kinds of storage, with one in another place. Add one copy that is disconnected and cannot be altered by the working system."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_backups_and_recovery_understand_c2",
+        "title": "Types and how to recognise good media",
+        "pages": [
+          {
+            "id": "f84_backups_and_recovery_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Type", "Contains", "Restore needs"],
+                "rows": [
+                  ["Full", "everything", "that copy"],
+                  ["Incremental", "changes since last backup", "full plus every increment"],
+                  ["Differential", "changes since last full", "full plus latest differential"],
+                  ["Snapshot", "state at a moment, often same device", "that device"],
+                  ["Printed export", "essential records as text or codes", "reading and retyping"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Synchronised folders and mirrored disks improve availability but copy deletions and damage promptly, so they are not backups."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep several generations, for example daily copies for a week, weekly for a month or two, and monthly for a year or more. This allows return to a time before a fault that went unnoticed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Paper and ink of good quality can outlast electronic media. For small vital sets, such as water point locations, allergy lists and the instructions to rebuild software, print them. See [[Papermaking]] and [[History and Preservation]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_backups_and_recovery_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f84_backups_and_recovery_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The most frequent surprise is a backup that cannot be read: wrong files selected, job silently failing, media decayed, key lost or no program able to open the format. Only a restore test exposes these."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Copying a database while it is changing may produce an inconsistent set; use its export or pause writing. Storing every copy in one room protects against little. Reusing the only previous copy as the target leaves nothing if the job fails midway."
+              },
+              {
+                "kind": "paragraph",
+                "text": "How long particular salvaged media will last is uncertain and varies widely. Check and refresh. No backup recovers changes made after it was taken, and restoring brings back old faults or intruder changes if they predate the copy."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f84_backups_and_recovery_build",
+    "floorId": "floor_84",
+    "subjectId": "f84_backups_and_recovery",
+    "shelf": "Build",
+    "title": "Building backup and recovery from scratch",
+    "description": "Keeping independent copies and practised procedures so that information survives mistakes, failures and disasters.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f84_backups_and_recovery_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f84_backups_and_recovery_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need files and checksums from [[File Systems]], database logs from [[Databases]], storage hardware from [[Storage]], network copying from [[Network Services]], and emergency planning from [[Disaster Preparedness]] (covered later, on floor 92) when you reach it, or earlier shared planning from [[Project Planning]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather at least three separate storage sets, labels, a log book, a dry cool lockable store in a second building, and a spare machine able to read the media."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interview each service keeper to learn what cannot be recreated."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_backups_and_recovery_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f84_backups_and_recovery_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Inventory",
+                    "detail": "List data, location, owner, size, change rate and consequence of loss. Include software installers, configuration, keys, address plan and printed procedures."
+                  },
+                  {
+                    "title": "Set targets",
+                    "detail": "For each, write acceptable loss, such as one day, and restore time, such as half a day."
+                  },
+                  {
+                    "title": "Choose a schedule",
+                    "detail": "For example a nightly incremental and weekly full copy, with the newest weekly set carried off site."
+                  },
+                  {
+                    "title": "Prepare consistent sources",
+                    "detail": "Export databases or stop writing during the copy."
+                  },
+                  {
+                    "title": "Copy and manifest",
+                    "detail": "Write files to the target and create a list with names, sizes, dates and cryptographic fingerprints."
+                  },
+                  {
+                    "title": "Verify immediately",
+                    "detail": "Read back from the backup media, recalculate fingerprints and compare. Record pass or fail with initials."
+                  },
+                  {
+                    "title": "Disconnect and rotate",
+                    "detail": "Unplug the set, store it, and never connect all generations at once."
+                  },
+                  {
+                    "title": "Encrypt sensitive sets",
+                    "detail": "Use trusted tools and keep keys separately with two custodians, as in [[Ciphers]]."
+                  },
+                  {
+                    "title": "Write the recovery runbook",
+                    "detail": "Ordered steps from bare machine to working service, including which service comes first. Print it."
+                  },
+                  {
+                    "title": "Rehearse",
+                    "detail": "Monthly restore sample files; at least yearly rebuild a whole service on the spare machine from off-site copies."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_backups_and_recovery_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f84_backups_and_recovery_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Pick files at random from different generations, restore them to an empty location and compare fingerprints. For a database, run control totals and rebuild indexes. Time the exercise and compare with the target."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Have someone who did not write the runbook perform the recovery. Mark every point where they needed help and revise."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Action"],
+                "rows": [
+                  ["Backup shrinks suddenly", "investigate before overwriting older sets"],
+                  ["Verification errors", "retire media and repeat"],
+                  ["Restore too slow", "prepare standby disk or reorder steps"],
+                  ["Key unavailable", "repair custody arrangement at once"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "During a real incident, first protect people, then stop further damage, preserve the damaged media, restore onto separate equipment and record what happened."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "After fire or flood, do not power wet or smoke-damaged equipment or handle burnt battery packs casually. Electric shock, re-ignition and toxic fumes are possible; let a competent person assess it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_backups_and_recovery_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f84_backups_and_recovery_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Dependable recovery lets the community safely adopt [[Offline-First Systems]], digital registers and automated control. It preserves the library itself and supports long-term [[Planning the Next Century]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f84_digital_ethics_understand",
+    "floorId": "floor_84",
+    "subjectId": "f84_digital_ethics",
+    "shelf": "Understand",
+    "title": "How digital ethics works",
+    "description": "Agreeing how information and automated systems may be used fairly, with consent, restraint and accountability.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f84_digital_ethics_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f84_digital_ethics_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Digital ethics applies moral reasoning to collecting, using and sharing information. Data about people can affect rations, care, work and reputation. Because copying is easy and memory long, harm can spread widely and be hard to undo."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Useful principles are purpose, collecting only for a stated use; minimisation, no more than needed; consent that is informed and freely given where choice is possible; accuracy with a way to correct; security; limited retention; openness about what exists; and a named person who answers for each system."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Where people cannot realistically refuse, for example a ration register, consent alone is not enough. Public rules, necessity, proportion and independent review must protect them, drawing on [[Rights and Duties]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_digital_ethics_understand_c2",
+        "title": "Situations and how to recognise concerns",
+        "pages": [
+          {
+            "id": "f84_digital_ethics_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Situation", "Question to ask"],
+                "rows": [
+                  ["New register", "what harm if a stranger read it"],
+                  ["Combining records", "could this reveal more than either"],
+                  ["Automatic decision", "who can appeal and how"],
+                  ["Monitoring", "is there a less intrusive way"],
+                  ["Publishing statistics", "can small groups be identified"],
+                  ["Keeping old data", "who still needs it"],
+                  ["Access to knowledge", "who is excluded"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Removing names does not always make data anonymous. In a small village, age, trade and street may identify one person. Report small counts in broader groups or withhold them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A rule encoded in software applies with great consistency, including its mistakes and unfair assumptions. People tend to trust printed output more than it deserves."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_digital_ethics_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f84_digital_ethics_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Frequent failures are collecting information just in case, reusing data for a new purpose without notice, granting access by curiosity or status, hiding errors, and designing for confident users only."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Principles can conflict. Disease reporting protects others but limits privacy; openness about council spending may expose a person receiving aid. State the conflict, choose the least harmful option and set a review date."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Written policy cannot replace character or fair institutions. Technical safeguards fail when those in charge are free to ignore them. Law and custom differ between communities, and reasonable people may disagree; record minority views and reconsider as evidence arrives."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f84_digital_ethics_build",
+    "floorId": "floor_84",
+    "subjectId": "f84_digital_ethics",
+    "shelf": "Build",
+    "title": "Building digital ethics practice from scratch",
+    "description": "Agreeing how information and automated systems may be used fairly, with consent, restraint and accountability.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f84_digital_ethics_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f84_digital_ethics_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need governance from [[Law and Governance]] and [[Councils and Voting]], fair hearing from [[Courts and Fairness]], record practice from [[Health Records]] and [[Databases]], and the protections taught in [[Authentication]] and [[Backups and Recovery]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather a list of every collection of personal information, paper included. Invite people affected, including those least likely to speak at meetings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree that the review group can require changes or stop a use, and name where its decisions are published."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_digital_ethics_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f84_digital_ethics_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make an information register",
+                    "detail": "For each collection write purpose, contents, owner, readers, retention period, copies and sharing."
+                  },
+                  {
+                    "title": "Delete the unnecessary",
+                    "detail": "For every field ask which decision uses it. Stop collecting those with no answer and dispose of old values under an agreed rule."
+                  },
+                  {
+                    "title": "Write a plain notice",
+                    "detail": "One page, read aloud where needed, saying what is held, why, who sees it, how long and how to complain."
+                  },
+                  {
+                    "title": "Assess new uses",
+                    "detail": "Before building, list who benefits, who could be harmed, how likely, how severe, safeguards and alternatives, including not building it."
+                  },
+                  {
+                    "title": "Set access and sharing rules",
+                    "detail": "Tie each to a role. Require written approval for new sharing and log it."
+                  },
+                  {
+                    "title": "Give people rights",
+                    "detail": "Let them see their record, request correction with a dated note, and learn who consulted sensitive entries."
+                  },
+                  {
+                    "title": "Keep humans responsible",
+                    "detail": "For decisions about care, food, liberty or work, a named person reviews the facts, explains the reason and hears an appeal."
+                  },
+                  {
+                    "title": "Plan incidents",
+                    "detail": "Contain, assess, inform affected people honestly and promptly, repair, and publish lessons without blaming those who report in good faith."
+                  },
+                  {
+                    "title": "Teach everyone",
+                    "detail": "Practise short cases such as a relative asking about a patient, or a leader requesting a list of dissenters."
+                  },
+                  {
+                    "title": "Review yearly",
+                    "detail": "Check registers, complaints, access logs and outcomes between groups; revise rules."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_digital_ethics_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f84_digital_ethics_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Select ten records and trace each: was the purpose stated, were readers permitted, is it accurate, and should it still exist. Ask ordinary members to explain what is held about them. Confusion means the notice has failed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Submit a practice correction request and complaint and time the responses. Compare how often different groups are refused, flagged or missing from records, investigating large differences without assuming their cause."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Staff browsing records without need: limit access and address conduct fairly.",
+                  "Nobody complains at all: check whether the route is known and safe.",
+                  "Retention rules ignored: assign dates and a responsible person.",
+                  "A system's reason cannot be explained: do not let it decide about people alone."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Registers listing beliefs, ancestry, health or political views can enable persecution. Avoid creating them unless a clear protective need exists, keep them minimal, and plan lawful destruction. Never help anyone secretly monitor others."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_digital_ethics_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f84_digital_ethics_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "These habits prepare the community for [[AI Safety]], [[Genetic Ethics]] and wider [[Ethics of Technology]]. They also earn the trust without which people give false information or avoid useful services."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

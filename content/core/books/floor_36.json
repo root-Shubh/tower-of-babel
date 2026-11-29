@@ -1,0 +1,1358 @@
+[
+  {
+    "id": "f36_carbon_and_steel_understand",
+    "floorId": "floor_36",
+    "subjectId": "f36_carbon_and_steel",
+    "shelf": "Understand",
+    "title": "How carbon and steel work",
+    "description": "How a small amount of carbon changes iron, and how to put it there and keep track of it.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f36_carbon_and_steel_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f36_carbon_and_steel_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Steel is iron holding a small, controlled amount of carbon, roughly 0.1 to 1.5 percent by weight. Below about 0.1 percent the metal behaves like the soft wrought iron you made in [[Bloomery Smelting]]: tough, easy to forge and weld, but unable to harden much. Above about 2 percent it is cast iron, which melts at a lower temperature and cannot be forged."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When iron is heated past roughly 730 to 900 degrees Celsius, depending on carbon content, its crystal structure changes and can dissolve far more carbon. Cooled slowly, the carbon comes out as fine layers of hard iron carbide inside soft iron. Cooled suddenly in water or oil, the carbon is trapped and the result is a very hard, brittle structure called martensite. This is why [[Heat Treatment]] only works well on steel with enough carbon."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Carbon moves into hot solid iron by diffusion from the surface inward. It is slow: depth grows roughly with the square root of time, so doubling the depth takes about four times as long. Hotter iron absorbs carbon faster, but overheating grows coarse grains that weaken the metal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_carbon_and_steel_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f36_carbon_and_steel_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Metal", "Approximate carbon", "Behaviour", "Typical uses"],
+                "rows": [
+                  [
+                    "Wrought iron",
+                    "under 0.1 percent",
+                    "soft, fibrous, welds easily, does not harden",
+                    "chain, fittings, tool bodies"
+                  ],
+                  [
+                    "Low carbon steel",
+                    "0.1 to 0.3 percent",
+                    "tough, slight hardening",
+                    "rivets, rods, general parts"
+                  ],
+                  [
+                    "Medium carbon steel",
+                    "0.3 to 0.6 percent",
+                    "strong, hardens moderately",
+                    "axles, hammers, springs at the upper end"
+                  ],
+                  [
+                    "High carbon steel",
+                    "0.6 to 1.2 percent",
+                    "hard after quenching, holds an edge",
+                    "chisels, files, cutters, saws"
+                  ],
+                  [
+                    "Cast iron",
+                    "2 to 4 percent",
+                    "melts readily, brittle",
+                    "pots, frames, bearings, anvils faces only with care"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The carbon source is clean hardwood charcoal from [[Charcoal Making]]. Crushed bone or leather charred in a closed pot was also used and acts a little faster, though bone adds phosphorus in small amounts. Judge the result by a file, by a quench test and by the fracture, described under [[Quality Testing]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sulphur and phosphorus are the unwanted partners. Sulphur makes iron crumble when forged at red heat. Phosphorus makes it snap when cold. Both come mainly from ore and fuel, which is one reason charcoal gives cleaner metal than mineral coal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_carbon_and_steel_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f36_carbon_and_steel_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Many workers assume a longer, hotter soak is always better. It is not: surfaces can exceed 1.2 percent carbon and become brittle, with a network of carbide that cracks under hammering. Very high carbon bar should be forged gently at orange to cherry heat, never white."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Carbon also leaves. Every heating in an oxidising fire, with excess air, burns carbon out of the surface, so a thin edge can end up soft after repeated forging. Keep work buried in glowing charcoal away from the air blast and grind off the soft skin before final hardening."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Home-made steel varies from bar to bar and even along one bar. You cannot know the exact carbon content without chemical analysis, so treat all figures here as estimates and test every batch. Keep samples and results in the manner of [[Experiment Records]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f36_carbon_and_steel_build",
+    "floorId": "floor_36",
+    "subjectId": "f36_carbon_and_steel",
+    "shelf": "Build",
+    "title": "Building carbon and steel from scratch",
+    "description": "How a small amount of carbon changes iron, and how to put it there and keep track of it.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f36_carbon_and_steel_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f36_carbon_and_steel_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need wrought iron bars about 10 to 20 mm wide and 4 to 8 mm thick, hammered free of slag, from [[Bloomery Smelting]] and [[Forging]] on floor 35. You need dry hardwood charcoal crushed to pieces of 3 to 8 mm from floor 17, clay and sand for a sealed box from floor 18, and a furnace with bellows from [[Furnaces and Bellows]] on floor 34."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tongs, hammer and anvil come from [[Blacksmith Tools]]. A record book comes from floor 26, and weights from [[Weights and Balances]] on floor 28 so each charge can be repeated."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Charcoal fires give off carbon monoxide, which has no smell and causes headache, confusion, collapse and death. Fire the furnace in the open or under a high open-sided roof, never in a closed room, and never let anyone sleep near it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_carbon_and_steel_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f36_carbon_and_steel_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "This is the cementation method: carbon soaked into solid iron inside a closed container. It is slow but controllable and needs no melting."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make the box",
+                    "detail": "Build a fired clay box or thick lidded pot, mixing about one part clay with one part coarse sand or crushed old pottery. Walls should be 20 to 30 mm thick. Dry it for at least two weeks and fire it before use; cracks let air in and ruin the charge."
+                  },
+                  {
+                    "title": "Prepare the bars",
+                    "detail": "Weigh each bar and stamp or notch an identifying mark. Scrape off loose scale. Thin bars of 5 mm carburise much more evenly than thick ones."
+                  },
+                  {
+                    "title": "Pack the charge",
+                    "detail": "Put 30 mm of crushed charcoal in the bottom, lay bars with at least 15 mm between them and from the walls, and fill each layer with charcoal. Include two short test rods that stick out through a clay-sealed hole so they can be withdrawn."
+                  },
+                  {
+                    "title": "Seal the lid",
+                    "detail": "Lute the joint with clay mixed with chopped straw and let it dry fully near a gentle fire. Wet clay will blow or crack when heated."
+                  },
+                  {
+                    "title": "Heat evenly",
+                    "detail": "Raise the box over several hours to a bright cherry or light orange heat, about 900 to 950 degrees Celsius, judged in a shaded place. Surround it completely with fuel and turn the bellows only as much as needed to hold the colour."
+                  },
+                  {
+                    "title": "Soak",
+                    "detail": "Hold the heat. As a rough and uncertain guide, penetration near 1 mm needs most of a working day, so a 6 mm bar carburised from both faces may need two to four days of tended firing. Pull a test rod after the first day, cool it, break it and look."
+                  },
+                  {
+                    "title": "Cool slowly",
+                    "detail": "Let the whole box cool buried in its fire bed for a day or more. Opening it hot burns the charcoal and strips carbon from the bars."
+                  },
+                  {
+                    "title": "Break and sort",
+                    "detail": "Surfaces are often blistered. Snap one end of each bar over the anvil edge and sort by fracture: fibrous centres mean low carbon, fine even grey grain means medium to high."
+                  },
+                  {
+                    "title": "Homogenise",
+                    "detail": "Forge the blistered bar at orange heat, cut it into lengths, stack them, flux with clean sand and forge weld them, then draw out again. One to three such foldings even out the carbon but burn a little off each time."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "The bars, box and tongs stay hot enough to burn long after they stop glowing. Mark hot items with a chalk line or place them on a designated sand bed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_carbon_and_steel_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f36_carbon_and_steel_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Heat a test strip to just past the point where a magnet salvaged under [[Salvage and Reuse]] no longer sticks, or to an even cherry red, and quench it in water. A file should skate over high carbon steel, bite slightly on medium and cut easily into low carbon."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clamp the hardened strip and tap it: high carbon snaps cleanly with a fine velvety grain. Temper a second strip to a straw colour and it should resist a sharp blow better while still holding an edge."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Centre still soft and fibrous: soak longer or use thinner bar.",
+                  "Surface crumbles when forged: carbon too high or heat too great; forge cooler or fold with low carbon bar.",
+                  "No hardening at all: the box leaked air, charcoal burned away, or the heat was too low.",
+                  "Cracks during quench: use warmer water, brine less strong, or oil, and avoid sharp inside corners."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_carbon_and_steel_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f36_carbon_and_steel_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Sorted steel bar supplies [[Files and Chisels]], [[Saws and Drills]] and [[Springs]]. It is also the charge for [[Crucible Steel]], where uneven blister steel becomes uniform. Cheaper work can use case hardening: a shorter soak of a few hours gives a hard skin over a tough core, useful for pins, bearing surfaces and the tumblers of simple mechanisms."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Label your stock racks by grade, for example with one, two or three notches, so that nobody forges a hammer face from soft iron or a chain from brittle high carbon bar."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f36_crucible_steel_understand",
+    "floorId": "floor_36",
+    "subjectId": "f36_crucible_steel",
+    "shelf": "Understand",
+    "title": "How crucible steel works",
+    "description": "Melting steel in a closed clay vessel to give small, uniform ingots for the best tools.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f36_crucible_steel_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f36_crucible_steel_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Solid-state carburising leaves carbon uneven and traps stringers of slag. Melting the metal completely lets carbon spread evenly and lets slag float to the top. A closed crucible keeps furnace gases and fuel ash away from the charge, so its composition changes little during melting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The difficulty is temperature. Steel with about 1 percent carbon begins to melt near 1350 degrees Celsius and is fully fluid only above roughly 1450 to 1500. This is far hotter than a smithy fire and close to the limit of clay. It needs a deep furnace, strong draught or powerful bellows, dense fuel and a very good refractory, building on [[Furnaces and Bellows]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pouring temperature, quiet cooling and the shape of the mould control the ingot. As metal freezes it shrinks, leaving a pipe, or funnel-shaped hollow, at the top. Gas released during freezing leaves bubbles. The sound lower part is used and the piped top is cut off and remelted."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_crucible_steel_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f36_crucible_steel_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The crucible is everything. It must hold liquid steel without softening, cracking or dissolving. Look for fireclay: often pale grey, buff or white when fired, frequently found under coal seams or as weathered granite clay, as discussed in [[Finding Clay]]. Test small bars in your hottest fire; a good one keeps sharp edges without slumping or glazing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Add temper, which is coarse material that reduces cracking: crushed fired fireclay, clean quartz sand, charred rice husk or powdered graphite where a deposit exists. Graphite is soft, dark, greasy and marks paper; a mix containing it resists thermal shock far better."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The charge is chosen steel from [[Carbon and Steel]], or mixtures of high and low carbon scrap, and sometimes wrought iron with a measured pinch of charcoal. Clean glass fragments or dry sand make a slag cover. Salvaged unknown alloys may contain zinc coatings or other metals that fume, so leave plated, painted or galvanised scrap out."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_crucible_steel_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f36_crucible_steel_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The usual failure is a furnace that is hot but not hot enough: the charge sinters into a spongy lump. The second is a crucible that fails and dumps its metal into the fire. Damp crucibles burst, and rapid heating or cooling cracks them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Expect small batches of 1 to 5 kg. Fuel use is heavy, commonly many times the weight of metal, and many first attempts fail. This is difficult work even for experienced founders, and a community without good refractory clay may be better served by cementation and careful folding. All temperatures here are approximate, and visual judgement at white heat is unreliable."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Some historical shops had workers straddle furnace openings to lift crucibles by hand, protected only by wet sacking. Burns and heat collapse were common. Do not copy this; use long two-person or levered tongs and a furnace you can reach from beside."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f36_crucible_steel_build",
+    "floorId": "floor_36",
+    "subjectId": "f36_crucible_steel",
+    "shelf": "Build",
+    "title": "Building crucible steel from scratch",
+    "description": "Melting steel in a closed clay vessel to give small, uniform ingots for the best tools.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f36_crucible_steel_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f36_crucible_steel_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need refractory clay and fired grog from floor 18, charcoal from floor 17 in large quantity (set aside at least 40 kg for a first trial; the true need is uncertain and depends on the furnace), bellows or a tall chimney from floor 34, steel stock from floor 36 [[Carbon and Steel]], long iron tongs from floor 35, and levers from [[Levers and Pulleys]] on floor 24."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protective clothing means a thick leather apron, long leather gauntlets, leather footwear with gaiters over the openings from [[Footwear]], and a face shield. Salvaged tinted furnace glass is far better than naked eyes; ordinary sunglasses are not rated for this."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Molten steel meeting water flashes it to steam and throws metal metres away. The floor must be bone dry sand, the furnace site roofed against rain, and every tool, mould and scrap piece warmed before use. Children and spectators stay well outside the area."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_crucible_steel_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f36_crucible_steel_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make crucibles",
+                    "detail": "Knead about 5 parts fireclay with 3 to 4 parts grog and sand, adding graphite if you have it. Form cups about 100 mm across and 180 mm tall with walls 15 to 20 mm and a thicker base, plus close-fitting lids. Make at least six."
+                  },
+                  {
+                    "title": "Dry and prefire",
+                    "detail": "Dry slowly for two to four weeks. Heat gradually to red heat and cool inside the kiln. Reject any that ring dull when tapped or show cracks."
+                  },
+                  {
+                    "title": "Build the furnace",
+                    "detail": "Make a round shaft of firebrick about 300 mm inside diameter and 600 mm deep, sunk partly into dry ground, with two or more air inlets below a brick stand and either double bellows or a chimney several metres high. Line it with refractory clay."
+                  },
+                  {
+                    "title": "Charge the crucible",
+                    "detail": "Pack 1 to 2 kg of clean steel pieces loosely so they cannot wedge and crack the wall as they expand. Add a spoonful of broken glass, set the lid and seal all but a tiny vent with clay."
+                  },
+                  {
+                    "title": "Preheat",
+                    "detail": "Stand the crucible on its brick, fill round it with charcoal and bring the fire up over at least an hour without blast."
+                  },
+                  {
+                    "title": "Melt",
+                    "detail": "Apply full draught and keep the crucible covered with fuel. The shaft interior should reach a dazzling white. Allow two to four hours. Lift the lid briefly with a long rod to check; liquid metal looks like a still, mirror-like pool."
+                  },
+                  {
+                    "title": "Settle and skim",
+                    "detail": "Hold a few minutes after melting so gas escapes. Drag off slag with a preheated rod."
+                  },
+                  {
+                    "title": "Pour or freeze",
+                    "detail": "Either let the crucible cool slowly in the furnace, then break it away, or lift it with tongs and pour steadily into a warmed upright iron or clay mould coated with soot. Pour from beside, never toward your feet."
+                  },
+                  {
+                    "title": "Anneal and crop",
+                    "detail": "Bury the hot ingot in ash to cool over a day. Cut off the piped top third as judged by the hollow, then forge gently at red to orange heat with light blows at first."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Looking into a white-hot furnace for long periods can injure eyes. Glance briefly through protective glass, and rotate workers to prevent heat exhaustion, with drinking water at hand and away from the metal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan the firing as a full working day with a rested crew. Cut and weigh all fuel into baskets beforehand, so the furnace is never left to sink while someone splits charcoal, and note the time each basket goes in. Lumps about the size of a walnut to an egg pack densely while still passing air."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_crucible_steel_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f36_crucible_steel_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A good ingot rings clearly, breaks with a uniform grain across its whole section and has few bubbles. Forge a thin strip, harden it and compare file hardness at both ends; they should match, unlike blister steel."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Charge only slumped together: not hot enough; improve draught, use denser charcoal in even pieces, raise the chimney or add a second bellows.",
+                  "Crucible collapsed or glazed through: clay too impure; add grog or graphite, or seek a better deposit.",
+                  "Ingot full of holes: poured too hot or boiled; hold longer under a tight lid before pouring.",
+                  "Ingot cracks in forging: carbon too high, sulphur present, or forged too hot or too cold."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record charge weight, fuel weight, time and result for every melt as in [[Scientific Method]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare the first sound ingot against your best cemented bar using the same file, spark and bend tests. If it is no more uniform, the extra fuel has bought nothing and the process needs work before it replaces cementation."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_crucible_steel_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f36_crucible_steel_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Uniform steel gives dependable cutting tools for [[The Lathe]] and [[Files and Chisels]], clean wire stock for [[Wire Drawing]], and springs that behave alike for clocks and gauges. Reserve it for work where uniformity matters; use cheaper cemented bar and wrought iron elsewhere. Return spent crucibles to the grog pile, since crushed fired refractory makes the next batch stronger."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f36_sand_casting_understand",
+    "floorId": "floor_36",
+    "subjectId": "f36_sand_casting",
+    "shelf": "Understand",
+    "title": "How sand casting works",
+    "description": "Shaping molten metal in moulds of damp bonded sand formed around a pattern.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f36_sand_casting_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f36_sand_casting_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A pattern, a model of the wanted part, is pressed into damp sand held in a two-part box. The pattern is removed, the halves are closed, and metal is poured into the cavity. Sand survives the heat, lets gases escape through the spaces between grains, and can be reused many times. It extends the open and stone moulds of [[Casting]] to complex three-dimensional shapes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Metal shrinks as it cools. Patterns are therefore made slightly oversize: roughly 1.5 percent for bronze, about 1 percent for grey cast iron and about 2 percent for steel, though values vary with alloy. A casting also needs a reservoir of liquid metal, the riser, to feed thick sections as they freeze."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Metal enters through a pouring cup and sprue, runs along a channel called a runner and enters the cavity at a gate. Air leaves through risers and small vents. Good gating fills the mould quickly and quietly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_sand_casting_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f36_sand_casting_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Moulding sand needs fairly even, fine to medium grains and enough clay to bind them, usually 5 to 10 percent, with about 3 to 6 percent water. Naturally bonded sands from river banks or pits often work. To estimate clay, shake a sample with water in a clear jar and compare the settled sand layer with the finer layer above."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The squeeze test is the main check. Squeeze a handful: it should hold a sharp impression of your fingers, break cleanly in two with square edges, and leave your palm barely damp."
+              },
+              {
+                "kind": "table",
+                "columns": ["Item", "What to look for"],
+                "rows": [
+                  [
+                    "Flask",
+                    "two rigid open frames, cope on top and drag below, with locating pins"
+                  ],
+                  ["Pattern", "smooth, sealed hardwood, no undercuts, tapered sides"],
+                  ["Parting dust", "fine dry wood ash or powdered charcoal"],
+                  ["Facing", "very fine sieved sand, or soot, for a smoother skin"],
+                  ["Cores", "baked sand bound with starch paste or clay, forming holes"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Patterns come from [[Sawing and Joinery]] with a sealed finish from [[Glues and Finishes]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_sand_casting_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f36_sand_casting_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Too much water causes violent steam, blows and porous castings. Too little makes edges crumble into the cavity. Ramming too hard traps gas; ramming too softly lets metal swell the mould or wash sand away."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draft, a taper of about 1 to 3 degrees on vertical faces, is essential for withdrawal. Sharp inside corners crack, so round them. Sudden changes of thickness create hollows and stresses. Sand casting gives rough surfaces and dimensions that may vary by a millimetre or more, so leave extra material where a surface will later be machined or filed."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Dry sand dust, especially quartz, scars the lungs over years. Keep sand damp, shake out outdoors, wet sweep, and wear a close-fitting cloth mask, understanding that cloth gives only limited protection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan every pattern around how it will leave the sand. If a shape cannot be drawn from either half, split the pattern along its widest line or use a core."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f36_sand_casting_build",
+    "floorId": "floor_36",
+    "subjectId": "f36_sand_casting",
+    "shelf": "Build",
+    "title": "Building sand casting from scratch",
+    "description": "Shaping molten metal in moulds of damp bonded sand formed around a pattern.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f36_sand_casting_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f36_sand_casting_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a furnace and bellows from floor 34, charcoal from floor 17, clay from floor 18, joinery timber from floor 8, crucibles from floor 34 or [[Crucible Steel]], and metal: bronze from [[Bronze Alloys]], copper, or remelted [[Cast Iron]]. Begin with bronze, which melts near 950 to 1050 degrees Celsius and is forgiving. Pure copper tends to be porous."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a sieve, a flat ramming board, a rammer shaped like a club, a trowel, a vent wire about 2 mm thick, and tapered wooden sprue pins about 25 mm across."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never pour into a damp mould, onto stone or concrete, or in rain. Trapped moisture can explode and spray metal. Wear leather apron, gauntlets, closed leather footwear and face protection, and keep a clear escape path."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make flasks about 300 by 300 mm with each half 100 mm deep, from sound boards with internal ledges to grip the sand. Fit two wooden or iron pins on opposite sides so the halves can only meet one way. Allow at least 40 mm of sand between the cavity and the frame on every side, and choose a larger flask if the pattern crowds it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Weigh the pattern and estimate the metal needed. Bronze is roughly twelve to fifteen times as heavy as a dry hardwood pattern of the same size, a figure that varies with the wood. Melt at least half as much again to cover the sprue, runner and riser."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_sand_casting_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f36_sand_casting_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Condition the sand",
+                    "detail": "Sieve out lumps and metal beads, sprinkle water, mix and leave covered overnight so clay absorbs it evenly. Repeat the squeeze test before moulding."
+                  },
+                  {
+                    "title": "Make the pattern",
+                    "detail": "Carve it with shrinkage allowance and draft. For a first job make a simple weight, bearing block or disc about 80 mm across and 20 mm thick. Add 2 to 3 mm of stock on faces to be finished."
+                  },
+                  {
+                    "title": "Mould the drag",
+                    "detail": "Place the pattern flat side down on a board inside the inverted lower frame. Dust it, sieve 20 mm of facing sand over it, tuck it with fingers, then fill and ram in layers about 40 mm deep. Strike off level."
+                  },
+                  {
+                    "title": "Mould the cope",
+                    "detail": "Turn the drag over, smooth the parting face and dust it. Fit the upper frame, set sprue and riser pins about 30 mm from the pattern, and ram as before. Pierce vents to within 10 mm of the pattern."
+                  },
+                  {
+                    "title": "Open and draw",
+                    "detail": "Withdraw pins and flare the pouring cup. Lift the cope straight up. Tap the pattern gently through a screwed-in or driven handle and lift it out."
+                  },
+                  {
+                    "title": "Cut channels",
+                    "detail": "In the drag, cut a runner and gate from sprue to cavity and on to the riser. The gate should be smaller than the section it feeds so it breaks off easily. Blow loose grains away with a small bellows."
+                  },
+                  {
+                    "title": "Close and weight",
+                    "detail": "Set cores if any, close on the pins and load the cope with flat weights or clamp it; liquid metal pushes upward with surprising force."
+                  },
+                  {
+                    "title": "Melt and skim",
+                    "detail": "Heat metal until fluid, somewhat above its melting point. Preheat the skimmer and skim dross."
+                  },
+                  {
+                    "title": "Pour",
+                    "detail": "Pour in one steady stream, keeping the cup full, until metal stands in the riser. Pour surplus into a dry warm ingot mould."
+                  },
+                  {
+                    "title": "Shake out",
+                    "detail": "Wait at least 30 minutes for a small bronze part, longer for iron or thick work. Break out, saw or knock off the channels and return sand to the heap."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Bronze containing zinc, and salvaged brass or galvanised scrap, gives off fumes that cause metal fume fever. Review [[Metal Fume Safety]], pour outdoors and keep unknown or leaded alloys out of the pot."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rehearse the pour with an empty cold crucible before lighting the furnace. Agree who lifts, who skims and who watches, set the mould on a level dry sand bed close to the furnace, and clear every trip hazard from the route."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_sand_casting_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f36_sand_casting_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Inspect the casting for complete filling, then tap it: a clear ring suggests soundness, a dull sound may mean a crack. Measure it against the pattern and note actual shrinkage for next time."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Rounded or missing corners: metal too cold or poured too slowly.",
+                  "Gas holes and scabs: sand too wet, rammed too hard or poorly vented.",
+                  "Sandy inclusions: loose sand in the cavity or channels, or weak sand.",
+                  "Sunken spot on a thick part: enlarge the riser and place it by that section.",
+                  "Halves offset: worn or loose locating pins."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Saw one early casting in half through its thickest part to look for hidden hollows. Adjust one thing at a time, such as moisture, gate size or pouring heat, and write down the effect. Keep a moulder's log listing pattern name, sand condition, metal, weight poured and faults found, so that a successful setup can be repeated months later by a different person."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_sand_casting_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f36_sand_casting_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Sand moulds give you stoves, bearing housings, pulleys, gear blanks for [[Gears and Shafts]], lathe beds and heads for [[The Lathe]], and pump bodies for [[Pumps]]. Keep every good pattern dry, labelled and listed. A pattern library lets the community replace a broken part in days without designing it again."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f36_cast_iron_understand",
+    "floorId": "floor_36",
+    "subjectId": "f36_cast_iron",
+    "shelf": "Understand",
+    "title": "How cast iron works",
+    "description": "Melting and pouring high carbon iron for heavy, rigid, shaped parts.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f36_cast_iron_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f36_cast_iron_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Iron containing about 2 to 4 percent carbon melts near 1150 to 1250 degrees Celsius, well below pure iron, and flows well into moulds. It is strong in compression, damps vibration and wears well, but it is weak in tension and shock and breaks without bending. It cannot be forged."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Two main forms matter. In grey iron much of the carbon separates as soft graphite flakes; it machines easily. In white iron the carbon stays locked as carbide; it is extremely hard and brittle. Slow cooling and silicon favour grey iron, while fast cooling, thin sections and low silicon favour white. A deliberately chilled face gives a hard wearing surface on a grey body."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A bloomery makes mostly solid, low carbon iron. Liquid iron from ore needs a taller blast furnace with a long contact between ore and charcoal and a strong continuous blast. That is a large community undertaking. The practical first step is remelting salvaged cast iron or pig iron."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_cast_iron_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f36_cast_iron_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Salvage candidates are old stoves, pot bellied heaters, machine frames, weights and thick pipes, gathered as in [[Salvage and Reuse]]. Cast iron often shows a parting line and a grainy skin, rings less brightly than steel, and chips under a chisel into short crumbs instead of curling shavings."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fracture", "Likely type", "Behaviour"],
+                "rows": [
+                  ["Dark grey, coarse", "grey iron", "files and drills readily"],
+                  ["Silvery white, bright", "white iron", "file skates, very brittle"],
+                  ["Mixed or mottled", "between the two", "hard spots when machining"],
+                  ["Fibrous, bent before breaking", "not cast iron", "steel or wrought iron"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The small melting furnace is a cupola: a vertical shaft in which iron and charcoal are charged in alternate layers, air enters through openings called tuyeres, and metal collects in the bottom. Limestone from [[Quarrying Stone]] acts as flux, making ash and dirt into a runny slag."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_cast_iron_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f36_cast_iron_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Beginners starve the furnace of fuel or blast and freeze the metal in the bottom, or melt too slowly and burn away silicon and carbon, producing hard white iron. Thin castings chill white; keep first designs at least 8 to 10 mm thick."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cast iron cracks under uneven heating, which is also why it is hard to weld. Never use it for chains, hooks, hammers, flywheels spinning fast or any part whose sudden failure would hurt someone, unless generously proportioned and guarded. Flywheels are especially dangerous because hidden flaws can burst them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Charcoal cupola proportions vary widely with furnace design; the figures below are uncertain starting points to be tuned by trial."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Closed hollow objects, wet rust and old containers in scrap can burst in the furnace. Break up and inspect every piece, reject sealed cylinders, springs from vehicles, batteries and anything of unknown purpose that might hold pressure or chemicals, and never break up an item that could be ammunition or a gas vessel."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f36_cast_iron_build",
+    "floorId": "floor_36",
+    "subjectId": "f36_cast_iron",
+    "shelf": "Build",
+    "title": "Building cast iron work from scratch",
+    "description": "Melting and pouring high carbon iron for heavy, rigid, shaped parts.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f36_cast_iron_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f36_cast_iron_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a furnace blast from [[Furnaces and Bellows]] on floor 34, ideally two double-acting bellows worked in relay or a water-driven blower once floor 40 is reached; strong charcoal in 30 to 60 mm lumps from floor 17; firebrick and refractory clay from floor 18; limestone; broken cast iron in fist-sized or smaller pieces; and finished moulds from [[Sand Casting]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Have four or more trained people, a rehearsed pouring route, preheated ladles lined with clay, a deep dry sand bed under the furnace, and heaps of dry sand for emergencies. Leather protective gear is required for all."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Walk through the whole run with cold equipment first. Assign a charger, a blower relief team, a furnace tender who handles tap and slag holes, and two pourers, plus one person whose only job is to watch for danger and call a halt. Lay out all charges and fuel in weighed heaps before lighting, enough for about an hour of melting. Check the forecast using your knowledge of local weather and postpone if rain threatens."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_cast_iron_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f36_cast_iron_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Build the shaft",
+                    "detail": "Raise a cylinder about 300 mm inside diameter and 1.2 to 1.5 m tall in firebrick, bound with iron hoops, on a raised base. Add two tuyeres about 250 mm above the bed, a tap hole at the lowest point and a slag hole just below the tuyeres."
+                  },
+                  {
+                    "title": "Line and dry",
+                    "detail": "Ram a lining of fireclay and sand 40 to 60 mm thick. Dry with small wood fires over several days. A damp lining spalls violently."
+                  },
+                  {
+                    "title": "Break the iron",
+                    "detail": "Wrap large pieces in sacking and strike them with a heavy hammer, wearing eye protection. Weigh charges of about 5 kg."
+                  },
+                  {
+                    "title": "Light the bed",
+                    "detail": "Kindle wood in the bottom with the tap hole open, fill with charcoal to roughly 400 mm above the tuyeres and let it glow evenly for an hour."
+                  },
+                  {
+                    "title": "Charge in layers",
+                    "detail": "Add one iron charge, then charcoal at about one third to one half of its weight, then a handful of crushed limestone. Repeat until the shaft is nearly full. Adjust the ratio from experience."
+                  },
+                  {
+                    "title": "Blow",
+                    "detail": "Start the blast steadily. Drops of iron should appear past the tuyere peepholes within about 15 to 30 minutes. Close the tap hole with a clay plug on an iron rod."
+                  },
+                  {
+                    "title": "Clear slag",
+                    "detail": "Open the slag hole when slag rises toward the tuyeres. Poke tuyeres clear if they darken."
+                  },
+                  {
+                    "title": "Tap",
+                    "detail": "With ladle in place, pierce the plug using a long pointed bar, standing to the side. Fill the ladle, then ram in a fresh clay plug on a stick."
+                  },
+                  {
+                    "title": "Pour",
+                    "detail": "Carry low, pour without pausing, and fill the heaviest moulds while the iron is hottest. Streams should be bright and fluid, throwing sparks."
+                  },
+                  {
+                    "title": "Drop the bed",
+                    "detail": "When finished, stop charging, tap out all metal, then pull the bottom door or breach it with long tools from a distance onto the dry sand. Rake apart and let it cool; quenching it with water near people is dangerous."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "The cupola releases large amounts of carbon monoxide at its top and tuyeres. Operate only outdoors, keep people upwind, and never lean over the mouth to look down the shaft."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a timekeeper noting each charge, the first iron, every tap and every slag run. These notes are how the fuel ratio and blast are improved from one run to the next. Change only one of them at a time."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_cast_iron_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f36_cast_iron_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cast a wedge-shaped test piece 100 mm long, tapering from 25 mm to a thin edge. Cool and break it. White metal reaching far from the thin end means the iron will be too hard; grey nearly to the tip means soft machinable iron."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Sluggish metal: deepen the coke or charcoal bed, use larger lumps, increase blast.",
+                  "White hard castings: charge cleaner grey scrap, add more fuel, cool moulds more slowly.",
+                  "Furnace blocked: blast stopped too long or too little flux; drop the bed and rebuild.",
+                  "Cracked castings: sections change too sharply or were shaken out too early."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Soften slightly hard small parts by holding them at red heat for several hours and cooling in ash; results are uncertain for fully white iron."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Let castings cool in their moulds, ideally overnight for anything thick. Tap each one to listen for cracks, drill or file a corner to judge hardness, and break one sacrificial piece from an early run to examine the grain through its full depth. Mark each casting with the date of the melt, so that faults found later can be traced and the rest of that batch inspected before use."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_cast_iron_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f36_cast_iron_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cast iron provides heavy beds for [[Machine Tools]], reference plates for [[Flat Surfaces]], millstone spindle housings and gear wheels for [[Powered Mills]], stove parts and water pipe. Because it is stable and damps vibration, it is the natural skeleton of precision machinery. Keep broken castings, which remelt well, in a dry covered bin."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f36_quality_testing_understand",
+    "floorId": "floor_36",
+    "subjectId": "f36_quality_testing",
+    "shelf": "Understand",
+    "title": "How quality testing works",
+    "description": "Simple workshop tests that sort metals and catch flaws before parts are put to use.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f36_quality_testing_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f36_quality_testing_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Metal that looks sound may be the wrong grade, badly heat treated or cracked. Testing compares an unknown piece with samples of known behaviour using the same procedure each time. No single simple test is decisive, so combine several and note where they disagree."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tests are either destructive, which break or bend a sample, or non-destructive, which leave the part usable. Destructive tests on a sample from the same bar or the same pour stand in for the whole batch, which works only if the batch really was treated alike. Proof testing loads the finished part somewhat beyond its working load and then inspects it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hardness, strength and toughness are different. Hardness resists scratching and denting. Strength resists being pulled or bent out of shape. Toughness absorbs shock without breaking. Hardening usually raises the first two and lowers the third."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide before testing what result will count as a pass. A limit written down in advance is much harder to bend than an opinion formed while looking at a part someone spent days making."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_quality_testing_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f36_quality_testing_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Assemble a reference set of labelled bars, about 10 mm square and 150 mm long, of wrought iron, low, medium and high carbon steel, and grey cast iron. Keep each in both soft and hardened states where applicable."
+              },
+              {
+                "kind": "table",
+                "columns": ["Spark pattern on a grinding wheel", "Likely metal"],
+                "rows": [
+                  ["Long straw-yellow streaks, few forks", "wrought iron or very low carbon"],
+                  ["Streaks with some forked bursts", "low to medium carbon"],
+                  ["Dense short bursts, many branches, bright", "high carbon"],
+                  ["Short dull orange-red lines, fine bursts near ends", "cast iron"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spark tests need a sandstone or salvaged abrasive wheel, related to [[Grinding and Polishing]], used in dim light. Other tools are a standard file, a hardened centre punch with a fixed drop weight, a magnifier if salvaged, chalk, oil and a scale from [[Weights and Balances]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Store the reference set dry and lightly oiled in a fitted box, away from the working scrap, with a written list inside the lid so that a missing or swapped bar is noticed at once."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_quality_testing_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f36_quality_testing_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Testers often judge from memory instead of comparing side by side. Wheel speed and pressure change spark appearance. Surface skin misleads: a decarburised layer files soft over a hard core, and a case hardened part files hard over a soft one."
+              },
+              {
+                "kind": "paragraph",
+                "text": "These methods cannot give true carbon content or guaranteed strength. Alloy steels from salvage may behave very differently, hardening in air or showing odd sparks. A piece passing every test can still fail from a hidden flaw or from fatigue, the slow growth of cracks under repeated loading. For boilers, lifting gear and bridges, add large safety margins and scheduled reinspection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Where unsure, downgrade the metal to a less critical use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Another trap is testing only the best looking end of a bar. Take samples from both ends, and from the part of an ingot nearest the pipe, because that is where faults gather."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f36_quality_testing_build",
+    "floorId": "floor_36",
+    "subjectId": "f36_quality_testing",
+    "shelf": "Build",
+    "title": "Building a metal testing bench from scratch",
+    "description": "Simple workshop tests that sort metals and catch flaws before parts are put to use.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f36_quality_testing_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f36_quality_testing_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need reference samples from [[Carbon and Steel]] and [[Cast Iron]] on this floor, files and hammer from floor 35, a grinding wheel on an axle from floors 6 and 24, a rigid bench from floor 8, an anvil and vice, standard weights from floor 28, levers from floor 24 for loading tests, and record books from floor 26."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose one person to maintain the standards so tests are performed the same way each time, and train a second as backup through [[Apprenticeship]]."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Grinding wheels can burst and throw fragments. Inspect and tap the wheel before use, turn it at modest speed, stand to one side while it gets going, fit a guard and wear eye protection. Tie back hair and loose sleeves."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make a simple dent test frame: an upright wooden or iron guide tube about 600 mm long, a cylindrical weight that slides freely inside it, a release pin, and a seat that holds the punch square over the anvil. Prepare a bend jig with a fixed rounded edge so every sample bends over the same radius. Rule a card showing angles at 15 degree intervals. Keep chalk, thin oil, rags and a lidded sand bucket for oily waste at the bench."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_quality_testing_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f36_quality_testing_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Set up the bench",
+                    "detail": "Fix a heavy bench in good light with a shaded corner for spark and colour work. Mount the wheel with its rest 2 to 3 mm from the face."
+                  },
+                  {
+                    "title": "Make the reference rack",
+                    "detail": "Stamp or notch each sample, record its history and never use it for anything else."
+                  },
+                  {
+                    "title": "Visual and ring test",
+                    "detail": "Clean the piece. Look for seams, pits and cracks. Hang it from a cord and tap it with a small hammer; compare the note and its duration with a sound twin."
+                  },
+                  {
+                    "title": "Oil and chalk crack test",
+                    "detail": "Soak the part in thin oil for 15 minutes, wipe it thoroughly dry, dust it with chalk and tap it. A dark line bleeding into the chalk marks a crack."
+                  },
+                  {
+                    "title": "File test",
+                    "detail": "With one dedicated file and firm even strokes, rate each piece from 1, cuts freely, to 5, file skates. Test both the surface and below a ground notch."
+                  },
+                  {
+                    "title": "Spark test",
+                    "detail": "Touch lightly, watch against a dark background, and compare immediately with two reference bars."
+                  },
+                  {
+                    "title": "Hardening test",
+                    "detail": "Cut a 50 mm coupon, heat to cherry red or just non-magnetic, quench in water, then file and break it. This is the most useful sorting test for forgeable steel."
+                  },
+                  {
+                    "title": "Bend and fracture test",
+                    "detail": "Nick a sample 2 mm deep, clamp it, cover it with sacking and bend it. Note the angle before breaking and the grain: fibrous, fine, coarse or bright."
+                  },
+                  {
+                    "title": "Dent test",
+                    "detail": "Drop the same weight from the same height, for example 1 kg from 500 mm in a guide tube, onto a hardened round-nosed punch standing on the sample. Measure dent width; narrower means harder."
+                  },
+                  {
+                    "title": "Proof load",
+                    "detail": "For hooks, links and brackets, hang 1.5 to 2 times the intended working load low above a sand bed using a lever, wait ten minutes, unload, and measure for any permanent change."
+                  },
+                  {
+                    "title": "Record and mark",
+                    "detail": "Enter date, source, results and decision. Paint or notch passed parts and cut up rejected ones so they cannot return to service."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A part under test load can break and whip or fall without warning. Keep everyone out of the line of the load, raise weights only a few centimetres and add them with a lever or tackle from the side."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_quality_testing_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f36_quality_testing_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Have a second tester examine five unmarked reference pieces. They should name the grades correctly at least four times in five; if not, refine the procedure or add samples. Check that repeated dent tests on one bar agree within about a tenth."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Dent sizes vary: anvil loose, guide tube binding or surface not flat.",
+                  "All steels look alike on the wheel: wheel glazed; dress it with a harder stone.",
+                  "Crack test shows nothing on a known crack: use thinner oil and soak longer.",
+                  "Parts pass but fail in service: review shock loads, sharp corners and repeated bending."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the records every few months. Link any breakage in use back to its test entry and ask which test might have caught the fault. Add that test, or tighten its limit, and remove steps that never change a decision. Recheck the reference file against the reference bars, because a dulled file will quietly make every metal seem harder than it is, and replace it when it no longer bites medium carbon steel."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f36_quality_testing_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f36_quality_testing_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable sorting lets [[Toolmaking and Workshops]] on the next floor choose the right bar for each tool. The habits of references, repeatable procedure and written results lead directly to [[Precision Measurement]] and [[Quality Control]]. Review failures openly in the workshop; each broken part, labelled and kept with its history, teaches the next worker what warning signs to look for."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

@@ -1,0 +1,1793 @@
+[
+  {
+    "id": "f27_number_systems_understand",
+    "floorId": "floor_27",
+    "subjectId": "f27_number_systems",
+    "shelf": "Understand",
+    "title": "How number systems works",
+    "description": "Adopt a place-value notation with zero and teach it so large quantities can be written and compared at a glance.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f27_number_systems_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f27_number_systems_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A number system names and records quantities. Tallies, as used in [[Tallies and Counting]], need one mark per item, so five hundred sacks need five hundred marks. Grouping systems add signs for five, ten or a hundred, which shortens records but still makes calculation awkward."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In a place-value system a small set of digits is reused, and the position of each digit gives its size. In base ten, 407 means four hundreds, no tens and seven ones. Each place is ten times the one to its right. The sign for zero holds an empty place, and without it 47, 407 and 470 cannot be told apart."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Any base of two or more works. Ten matches the fingers. Twelve divides evenly by 2, 3, 4 and 6, and sixty by many more, which explains their survival in dozens, hours and angles."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A useful system is judged by how easily people can write it, compare quantities in it and calculate with it. It must also resist alteration: a record where a stroke can quietly turn one number into another invites disputes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_number_systems_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f27_number_systems_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "If survivors already use the familiar digits 0 to 9 and they appear on salvaged goods, keep them. Books, rulers, dials and labels then remain readable."
+              },
+              {
+                "kind": "table",
+                "columns": ["Written", "Hundreds", "Tens", "Ones"],
+                "rows": [
+                  ["407", "4", "0", "7"],
+                  ["470", "4", "7", "0"],
+                  ["47", "0", "4", "7"],
+                  ["700", "7", "0", "0"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Physical materials make place value visible: loose pebbles or seeds for ones, tied bundles of ten sticks for tens, and ten bundles tied together for a hundred. A board ruled into columns with counters shows the same idea more abstractly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Large numbers are read in groups of three digits, separated by a small space. Agree on names for thousand and million, and on one mark for the boundary between whole units and parts, then use only that mark. Different traditions use a point or a comma, and confusion between them is dangerous."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Older additive systems, which write a sign for each ten or hundred and repeat it, may appear on salvaged clocks, buildings and books. Teach learners to recognise them, but do not calculate in them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_number_systems_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f27_number_systems_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Learners often write numbers as they are spoken, producing 4007 for four hundred and seven. Building the number with bundles and columns before writing it corrects this."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Digits that look alike cause errors in accounts. Make 1 and 7, 0 and 6, and 3 and 8 clearly different, and require crossed-out corrections rather than overwriting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mixing bases silently is a serious hazard. Minutes count in sixties and dozens in twelves, so always write the unit beside the number."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No finite notation writes every quantity exactly. One third, for example, never ends in base ten, which is one reason to keep [[Fractions and Ratios]] alongside decimals."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A misread digit in a dose, load or food ration can cause real harm. For any such figure, write it, say it aloud and have a second person confirm it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Very young learners may chant numbers far beyond what they understand. Always test with objects."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f27_number_systems_build",
+    "floorId": "floor_27",
+    "subjectId": "f27_number_systems",
+    "shelf": "Build",
+    "title": "Building number systems from scratch",
+    "description": "Adopt a place-value notation with zero and teach it so large quantities can be written and compared at a glance.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f27_number_systems_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f27_number_systems_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Gather simple counting materials and agree who will teach."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A script and chart from [[Writing Systems]] (floor 26)",
+                  "Ink, pens and paper from [[Ink and Pens]] and [[Papermaking]] (floor 26)",
+                  "At least 200 small pebbles or large seeds from [[Salvage and Reuse]] or the fields of [[Staple Crops]] (floor 12)",
+                  "About 200 straight sticks and cord from [[Fibre and Cordage]] (floor 7)",
+                  "Slate or a sand tray, and charcoal from [[Charcoal Making]] (floor 17)",
+                  "Existing tally records from [[Tallies and Counting]] (floor 9)"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan short lessons and mix ages. Adults who trade or store grain often know much already and can help."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree on the written conventions before the first lesson: the digit shapes, the separator between groups, the mark for parts, and how to cancel a wrong figure. Put them on one sheet that every record keeper copies into the front of their ledger."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep lessons short, around 20 to 30 minutes, and tie them to something the learner cares about, such as counting their household's eggs, bricks or seed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_number_systems_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f27_number_systems_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Fix the digits",
+                    "detail": "Choose ten signs including zero. Paint them 10 cm tall on a board with the matching number of dots beside each. Zero has no dots. Have learners trace each until it is written the same way every time."
+                  },
+                  {
+                    "title": "Count objects to ten",
+                    "detail": "Learners lay out pebbles and write the digit. Practise in random order and backwards so they recognise quantity, not a chant."
+                  },
+                  {
+                    "title": "Bundle tens",
+                    "detail": "Give each pair 35 or more sticks. Every ten are tied into a bundle. They state how many bundles and singles, then write the two digits, tens on the left."
+                  },
+                  {
+                    "title": "Meet zero",
+                    "detail": "Show exactly three bundles and no singles and write 30. Contrast it with 3. Repeat with 100, 105 and 150 until learners explain what the zero holds."
+                  },
+                  {
+                    "title": "Draw a place board",
+                    "detail": "Rule columns headed thousands, hundreds, tens and ones, each about 10 cm wide. Learners place counters, read the number aloud and write it. Never allow more than nine counters to rest in a column; trade ten for one in the next column."
+                  },
+                  {
+                    "title": "Dictate and compare",
+                    "detail": "Dictate numbers up to 9999. Learners write them, then order them from smallest to largest by comparing the number of digits first and then digits from the left."
+                  },
+                  {
+                    "title": "Write big numbers",
+                    "detail": "Introduce spacing in groups of three and the thousand and million names. Count a real quantity by estimation, such as seeds in one measured cup multiplied by the number of cups."
+                  },
+                  {
+                    "title": "Add the parts mark",
+                    "detail": "Show a stick cut into ten equal pieces. Write 2.3 for two whole sticks and three pieces using your chosen mark."
+                  },
+                  {
+                    "title": "Convert old records",
+                    "detail": "Rewrite tally records in the new notation. One person converts, a second recounts the tallies, and both initial the entry. Keep the originals."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Learning to count and write to a hundred may take a few weeks of short lessons; fluent use of large numbers takes longer and depends on daily practice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For learners who struggle, return to objects without shame. Building the number by hand, naming each place and only then writing it repairs most confusion."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_number_systems_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f27_number_systems_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Check understanding rather than recitation."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Ask the learner to build 306 from bundles; the empty tens place should be left empty",
+                  "Ask which is larger, 989 or 1002, and why",
+                  "Have one learner dictate stock figures and another write them, then compare",
+                  "Ask for the number one more than 199 and one less than 1000"
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  ["Writes 3006 for 306", "Spoken form copied", "Use the column board"],
+                  ["Drops zeros", "Zero not understood", "Bundle exercises with empty places"],
+                  [
+                    "Reverses 24 and 42",
+                    "Place order unclear",
+                    "Label columns; read left to right"
+                  ],
+                  ["Digits confused", "Poor shapes", "Redraw the master chart and drill"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Audit a page of the store ledger each month. Count the physical items behind a few entries to confirm that written numbers match reality. When they differ, find whether the error was in counting, writing or an unrecorded withdrawal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Give a mixed test after a gap of a week or more, since immediate success can hide weak memory. Include numbers with zeros in the middle and at the end, comparisons between numbers of different lengths, and a reading of figures written by someone else. A learner is ready for record work when they can write twenty dictated numbers without error and explain any one of them with bundles."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach correction etiquette at the same time: draw one line through the wrong figure so it stays legible, write the right one above, and initial it. Never scrape or overwrite. Where a figure matters greatly, write it both in digits and in words."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_number_systems_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f27_number_systems_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Place value makes written [[Arithmetic]] practical and gives [[The Abacus]] its structure. It supports clear labels in [[Measurement]] and trustworthy [[Accounting]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Understanding that the base is a choice prepares learners, many floors later, for [[Binary Numbers]], where only two digits are used. Record your digit chart, separator and number names in the library so that they stay fixed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Number the pages of ledgers and the items in the library with the new notation. This everyday use fixes the habit faster than lessons and exposes unclear conventions early, while they are still cheap to change."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f27_number_systems_foundations",
+    "floorId": "floor_27",
+    "subjectId": "f27_number_systems",
+    "shelf": "Foundations",
+    "title": "Number Systems: Foundations",
+    "description": "How early counting worked, how place value changed arithmetic, and why merchants and builders relied on both.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f27_number_systems_foundations_c1",
+        "title": "Counting Systems",
+        "pages": [
+          {
+            "id": "f27_number_systems_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The earliest counting used tally marks, with one notch or stroke for each item. Larger groups were often marked in fives or tens to make them easier to read.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Tally strokes for single items",
+                  "Groups of five marked by a crossing stroke",
+                  "Counting by hand, using fingers and joints",
+                  "Counting boards with pebbles in columns"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Counting systems grew with trade, since merchants needed to track larger quantities than a village ever did.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_number_systems_foundations_c2",
+        "title": "Place Value",
+        "pages": [
+          {
+            "id": "f27_number_systems_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Place value means that a digit's worth depends on its position. The same symbol means ten in the tens column and one in the units column.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Mesopotamian scribes used a base-sixty system, which still survives in how we divide hours into minutes and seconds."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A positional system made multiplication and division far simpler, which is why builders and accountants valued it.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f27_number_systems_practice",
+    "floorId": "floor_27",
+    "subjectId": "f27_number_systems",
+    "shelf": "Practice",
+    "title": "Number Systems: Practice",
+    "description": "Converting between number bases and working through the calculations that trade and construction required.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f27_number_systems_practice_c1",
+        "title": "Converting Bases",
+        "pages": [
+          {
+            "id": "f27_number_systems_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A number in base ten is a sum of powers of ten. Converting to another base uses the same idea with a different base.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose the base",
+                    "detail": "For example, base five uses the digits zero to four."
+                  },
+                  {
+                    "title": "Divide repeatedly",
+                    "detail": "Divide the number by the base and record each remainder."
+                  },
+                  {
+                    "title": "Read backwards",
+                    "detail": "Write the remainders from last to first."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Checking a conversion by converting back to the original base catches most errors.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_number_systems_practice_c2",
+        "title": "Calculating for Trade",
+        "pages": [
+          {
+            "id": "f27_number_systems_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Traders used multiplication to find totals and division to share costs fairly. Estimating an answer first helped catch slips in the working.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Write down the quantity and unit price",
+                  "Multiply to find the total",
+                  "Estimate roughly to check the answer",
+                  "Record the result on a clear ledger line"
+                ]
+              },
+              {
+                "kind": "historical-note",
+                "text": "Calculating boards with counters were used in many regions before written arithmetic became widespread."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f27_arithmetic_understand",
+    "floorId": "floor_27",
+    "subjectId": "f27_arithmetic",
+    "shelf": "Understand",
+    "title": "How arithmetic works",
+    "description": "Add, subtract, multiply and divide whole numbers by hand, and check every result.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f27_arithmetic_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f27_arithmetic_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Addition joins quantities; subtraction removes one from another or finds the difference. Multiplication counts equal groups, so 6 groups of 14 is 84. Division shares into equal parts or asks how many groups fit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The operations are linked. Subtraction undoes addition, and division undoes multiplication. This gives a free check: if 84 divided by 6 is 14, then 14 times 6 must be 84."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Order may be swapped in addition and multiplication but not in subtraction or division. Multiplication spreads over addition: 6 times 14 equals 6 times 10 plus 6 times 4. All written methods for large numbers rest on this fact together with place value."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When operations are mixed, agree that multiplication and division are done before addition and subtraction, and use brackets to show any other order."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mental arithmetic and written arithmetic serve different purposes. Mental work is fast for estimates; written work leaves a trail that another person can audit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Zero and one behave specially. Adding zero or multiplying by one leaves a number unchanged, while multiplying by zero gives zero. Learners who grasp these rules avoid many slips in long working."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_arithmetic_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f27_arithmetic_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The essential memory tools are the addition pairs up to 10 plus 10 and the multiplication table up to 10 by 10. Everything larger is built from these."
+              },
+              {
+                "kind": "table",
+                "columns": ["Operation", "Check by", "Example"],
+                "rows": [
+                  ["Addition", "Add in reverse order", "38 + 47 = 85"],
+                  ["Subtraction", "Add result to amount removed", "85 - 47 = 38, and 38 + 47 = 85"],
+                  ["Multiplication", "Estimate and divide back", "23 x 14 = 322"],
+                  ["Division", "Multiply and add remainder", "100 / 7 = 14 remainder 2"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pebble arrays show multiplication: 4 rows of 7 contain the same stones as 7 rows of 4, which halves the facts to learn. A square table drawn on a board lets learners see patterns, such as fives ending in 5 or 0."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An estimate is a deliberately rough answer made first. Round 23 times 14 to 20 times 15, about 300, and a result of 3220 is exposed at once."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_arithmetic_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f27_arithmetic_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Most written errors come from columns drifting out of line, forgotten carries and borrowing across a zero. Rule columns lightly and write carried figures small in a fixed place."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Division by zero has no meaning; if a calculation asks for it, the problem was set up wrongly, for example sharing food among no people."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A correct calculation on wrong data is still wrong. Check where each figure came from and whether the units match before adding. Sacks and baskets cannot be summed until converted."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The nines check, comparing digit sums reduced to a single figure, catches many slips cheaply but misses swapped digits, so it is not proof."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "For rations, seed allocations and building quantities, require two people to calculate independently before acting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Learners who follow a written method without meaning can produce absurd answers and not notice. Ask regularly what the digits stand for and what the answer describes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f27_arithmetic_build",
+    "floorId": "floor_27",
+    "subjectId": "f27_arithmetic",
+    "shelf": "Build",
+    "title": "Building arithmetic from scratch",
+    "description": "Add, subtract, multiply and divide whole numbers by hand, and check every result.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f27_arithmetic_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f27_arithmetic_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Collect practice tools and real questions."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Digits and place board from [[Number Systems]] (floor 27)",
+                  "Counters and bundled sticks as used in [[Tallies and Counting]] (floor 9)",
+                  "Slate, charcoal and paper from [[Papermaking]] (floor 26)",
+                  "Store counts from [[Shared Stores]] (floor 11) and harvest figures from [[Harvesting]] (floor 16)"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practise with true quantities. People attend carefully when the answer decides how much grain to hold back."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Assess each learner first with a handful of questions, from counting on, through adding two-figure numbers, to a simple sharing problem. Start each person where errors begin instead of making everyone start at the bottom. Fast learners can help others, which strengthens their own grasp."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_arithmetic_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f27_arithmetic_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Learn number pairs",
+                    "detail": "Drill pairs that make 10, then all sums up to 20, with pebbles first and from memory after. Aim for an answer within a few seconds without finger counting."
+                  },
+                  {
+                    "title": "Column addition",
+                    "detail": "Write numbers so ones sit under ones. Add the right column, write its ones digit, carry the tens. For 368 + 275: 8 + 5 is 13, write 3 carry 1; 6 + 7 + 1 is 14, write 4 carry 1; 3 + 2 + 1 is 6, giving 643."
+                  },
+                  {
+                    "title": "Column subtraction",
+                    "detail": "For 503 - 167, exchange one hundred into ten tens, then one ten into ten ones. 13 - 7 is 6, 9 - 6 is 3, 4 - 1 is 3, giving 336. Check that 336 + 167 is 503."
+                  },
+                  {
+                    "title": "Build the times table",
+                    "detail": "Lay arrays, write each result in the grid, and learn in the order 2, 10, 5, 3, 4, 9, 6, 8, 7. Review old rows daily for a few minutes."
+                  },
+                  {
+                    "title": "Multiply by parts",
+                    "detail": "For 23 x 14, draw a rectangle split into 20 and 3 by 10 and 4. The areas are 200, 80, 30 and 12, totalling 322."
+                  },
+                  {
+                    "title": "Long multiplication",
+                    "detail": "Write the same work in rows: 23 x 4 = 92, 23 x 10 = 230, sum 322. Shift each row one place for each higher digit of the multiplier."
+                  },
+                  {
+                    "title": "Long division",
+                    "detail": "For 952 divided by 7: 7 goes into 9 once, remainder 2; into 25 three times, remainder 4; into 42 six times. The answer is 136. Check 136 x 7 = 952."
+                  },
+                  {
+                    "title": "Interpret remainders",
+                    "detail": "Decide what a remainder means. Carrying 100 sacks in carts of 7 needs 15 trips, but sharing 100 eggs among 7 households gives 14 each with 2 left."
+                  },
+                  {
+                    "title": "Estimate and verify",
+                    "detail": "Before each problem, write a rough answer. Afterwards run the inverse operation and mark the line as checked."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Introduce one method at a time and let it settle for several sessions before the next. Mixing four new procedures in a week usually leaves all of them shaky."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_arithmetic_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f27_arithmetic_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Hold short weekly checks with mixed problems so learners must choose the operation themselves."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Add a long column downward and then upward; totals must agree",
+                  "Multiply in both orders for a sample of problems",
+                  "Rebuild a division from quotient and remainder",
+                  "Ask the learner to explain a carry using bundles"
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Answers off by 10 or 100",
+                    "Columns misaligned or zero omitted",
+                    "Rule columns; estimate first"
+                  ],
+                  ["Frequent small errors", "Weak basic facts", "Short daily drill"],
+                  ["Borrowing fails at zero", "Exchange not understood", "Act it out with bundles"],
+                  ["Wrong operation chosen", "Words not understood", "Draw the situation first"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Timing is useful only after accuracy is reliable. Praise correct checking, including a learner finding their own mistake."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep an error notebook. For each wrong answer, write the problem, the mistake and the correct working. After a few weeks the notebook shows each learner's repeating fault, such as a particular times-table fact or forgotten carry, and practice can target exactly that. Public ridicule of mistakes leads people to hide them, which is far more dangerous in stores and building work than the mistake itself."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For long records, total each page separately, carry the page total forward clearly labelled, and have a second person add the page totals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Include word problems in which some figures are irrelevant, or in which not enough is given to answer. A learner who says what is missing has understood more than one who combines whatever numbers appear. Finally, have learners invent a problem from the day's work, solve it and exchange it with a partner, who checks both the question and the answer."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_arithmetic_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f27_arithmetic_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Sound arithmetic supports [[Fractions and Ratios]], faster work on [[The Abacus]] and real planning in [[Practical Problem Solving]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It is the working basis of [[Accounting]], quantity estimates for [[Walls]] and roofs already being built, and land areas in [[Geometry]]. Much later it extends into [[Algebra]]. Copy the times table and worked examples into a bound arithmetic book."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Appoint those who calculate reliably as checkers for stores and building estimates, and have them train successors. Skill concentrated in one person is as fragile as knowledge held in one memory."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f27_fractions_and_ratios_understand",
+    "floorId": "floor_27",
+    "subjectId": "f27_fractions_and_ratios",
+    "shelf": "Understand",
+    "title": "How fractions and ratios works",
+    "description": "Work with parts, proportions and percentages to divide fairly and scale recipes and plans.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f27_fractions_and_ratios_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f27_fractions_and_ratios_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A fraction names equal parts of a whole. In 3/4 the lower number says the whole is cut into four equal parts and the upper number says three are taken. The same amount can be written many ways: 3/4, 6/8 and 9/12 are equal because top and bottom were multiplied by the same number."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A ratio compares quantities. Mortar mixed 1 to 3 has one part binder for every three parts sand, making four parts altogether, so binder is 1/4 of the dry mix. A rate compares unlike units, such as sacks per field or paces per hour."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A proportion states that two ratios are equal, which lets you find a missing value. Decimals and percentages are fractions with bases of ten and a hundred: 3/4 is 0.75 or 75 per hundred."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ratios stay the same when every part is multiplied by the same number: 2 to 6, 5 to 15 and 1 to 3 describe the same mixture in different batch sizes. This is why a recipe tested small can usually be enlarged."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_fractions_and_ratios_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f27_fractions_and_ratios_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Show fractions with objects that divide cleanly: a knotted cord folded into equal lengths, equal cups of grain, or a rectangle of paper creased into parts."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fraction", "Decimal", "Per hundred"],
+                "rows": [
+                  ["1/2", "0.5", "50"],
+                  ["1/4", "0.25", "25"],
+                  ["1/5", "0.2", "20"],
+                  ["1/8", "0.125", "12.5"],
+                  ["1/3", "0.333 (continues)", "about 33.3"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "To add or subtract fractions, convert to a common lower number: 1/3 + 1/4 becomes 4/12 + 3/12 = 7/12. To multiply, multiply tops and bottoms: 2/3 of 3/5 is 6/15, or 2/5. To divide by a fraction, ask how many of it fit: 3 divided by 1/4 is 12."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In practical work, parts must be measured the same way, all by volume or all by weight, since a cup of lime and a cup of sand do not weigh the same."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mark a straight stick or cord into halves, quarters and eighths by folding the cord and transferring the folds. Thirds and fifths take trial and adjustment: step the guessed length along the cord and correct until it fits exactly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_fractions_and_ratios_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f27_fractions_and_ratios_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Parts must be equal. Cutting a loaf into three unequal pieces does not give thirds. Another frequent mistake is adding tops and bottoms separately, which would claim 1/2 + 1/2 is 2/4."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Confusing part to part with part to whole is costly. A 1 to 3 mix is not one third binder."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A percentage needs a stated base. A rise of 50 per hundred followed by a fall of 50 per hundred leaves 75 of every original 100, not 100."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Scaling has limits. Doubling every ingredient doubles a mortar mix, but cooking times, kiln heating and beam strength do not grow in simple proportion."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never scale medicine, lye or other hazardous mixtures by guesswork. Follow trusted written instructions, have a second person check, and seek skilled help where health is at stake."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rounding early and then multiplying magnifies error, so keep fractions exact until the final step, then round and say which way you rounded and why."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f27_fractions_and_ratios_build",
+    "floorId": "floor_27",
+    "subjectId": "f27_fractions_and_ratios",
+    "shelf": "Build",
+    "title": "Building fractions and ratios from scratch",
+    "description": "Work with parts, proportions and percentages to divide fairly and scale recipes and plans.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f27_fractions_and_ratios_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f27_fractions_and_ratios_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Collect things that can be divided and compared."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Whole number operations from [[Arithmetic]] (floor 27)",
+                  "A cord and several identical cups or baskets from [[Basketry]] and [[Forming Vessels]] (floors 7 and 18)",
+                  "Paper strips from [[Papermaking]] (floor 26)",
+                  "Real recipes from [[Baking and Ovens]] (floor 22) and mixes from [[Mortar and Plaster]] (floor 20)",
+                  "Sand, water and seeds for measuring trials"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use one marked cup throughout a lesson so that every part is the same size."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make sure learners can multiply and divide confidently, because every fraction method relies on both. Prepare a set of level measures: one cup, and containers shown by pouring to hold half and quarter of it. Check them by filling the large cup from the small ones."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_fractions_and_ratios_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f27_fractions_and_ratios_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make a fraction wall",
+                    "detail": "Cut 8 paper strips of equal length. Leave one whole and fold others into 2, 4, 8, 3, 6, 12 and 5 parts. Label each piece and stack the strips."
+                  },
+                  {
+                    "title": "Find equal fractions",
+                    "detail": "Lay edges against one another to find that 1/2, 2/4 and 4/8 match. Then show the rule of multiplying top and bottom by the same number."
+                  },
+                  {
+                    "title": "Simplify",
+                    "detail": "Divide top and bottom by a shared factor until none remains: 18/24 becomes 9/12, then 3/4."
+                  },
+                  {
+                    "title": "Add and subtract",
+                    "detail": "Work 2/3 + 1/6 on the strips, then in writing as 4/6 + 1/6 = 5/6. Estimate whether the result should exceed one before calculating."
+                  },
+                  {
+                    "title": "Take a part of a quantity",
+                    "detail": "For 3/5 of 40 sacks, divide 40 by 5 to get 8, then multiply by 3 to get 24."
+                  },
+                  {
+                    "title": "Mix by ratio",
+                    "detail": "Measure 2 level cups of one dry material and 6 of another. State the ratio as 1 to 3 and the first part as 1/4 of the total."
+                  },
+                  {
+                    "title": "Solve a proportion",
+                    "detail": "If 4 people eat 6 bowls of grain in a day, one eats 6/4 or 1.5 bowls, so 10 people need 15. Write the unit value as a middle line."
+                  },
+                  {
+                    "title": "Divide a share fairly",
+                    "detail": "Split 60 fish in the ratio 1:2:3 for contributions. There are 6 parts, each 10 fish, giving 10, 20 and 30. Confirm they total 60."
+                  },
+                  {
+                    "title": "Use per hundred",
+                    "detail": "Sow 100 seeds on damp cloth, count sprouts and report germination per hundred, as in [[Seed Selection]]. With 80 sprouts, raise the sowing amount by dividing the wanted plants by 0.8."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Always finish by saying the answer in a sentence with its whole: three fifths of the 40 sacks is 24 sacks."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_fractions_and_ratios_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f27_fractions_and_ratios_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Parts of a whole should add back to the whole",
+                  "A scaled recipe should keep the same ratio between any two ingredients",
+                  "Compare a calculated share with a physical sharing of counters",
+                  "Check that multiplying by a fraction below one made the quantity smaller"
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  ["Thinks 1/8 exceeds 1/4", "Judging by the lower number", "Compare strips"],
+                  [
+                    "Adds lower numbers",
+                    "Common parts not understood",
+                    "Redo on the fraction wall"
+                  ],
+                  ["Mix is wrong", "Heaped and level cups mixed", "Strike every cup level"],
+                  [
+                    "Shares do not total",
+                    "Rounding or wrong part count",
+                    "Add all parts; allot the remainder openly"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record each tested mix with ratio, measuring method and result. A later builder can then repeat the good one and avoid the failures."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test mixtures physically as well as on paper. Make two small trial batches of a harmless mix, one correctly scaled and one deliberately changed, and compare them after drying. Learners see that ratio controls behaviour. When shares of goods must be rounded to whole items, show the exact share, the rounded share and who receives the remainder, and record the agreement so it can be reversed or balanced next time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Watch for the word more. Half as much more than 10 is 15, while half of 10 is 5. Rewrite unclear instructions before anyone acts on them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set a final practical test: give a learner a tested ratio, an unfamiliar vessel and a target quantity, and ask for the batch. They should state the number of parts, the size of one part in vessels, and the amount of each ingredient before measuring anything. Check the plan first, then the measuring."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_fractions_and_ratios_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f27_fractions_and_ratios_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Fractions and ratios let you subdivide units in [[Length and Volume Standards]], balance loads in [[Weights and Balances]] and draw to size in [[Scale Drawing]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "They underlie fair exchange rates in [[Exchange]], and later gear ratios in [[Gears and Shafts]] and similar triangles in [[Trigonometry Basics]]. Write the common equivalents on a wall chart where stores are issued."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Convert proven recipes for bread, mortar, ink and soil mixtures into ratios, so that they no longer depend on one particular vessel. Where safety matters, keep the original tested quantities beside the ratio."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The same reasoning compares two options fairly, such as which plot yields more for each unit of seed or which kiln uses less fuel for each hundred bricks."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f27_the_abacus_understand",
+    "floorId": "floor_27",
+    "subjectId": "f27_the_abacus",
+    "shelf": "Understand",
+    "title": "How the abacus works",
+    "description": "Build a bead or counter frame and calculate quickly with it while keeping written records.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f27_the_abacus_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f27_the_abacus_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An abacus holds a number physically in columns, one column for each place. Moving beads changes the number, and the hand performs carrying and borrowing as visible exchanges. It stores the running result while the mind handles single digits."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In a simple ten-bead frame, each rod has ten beads, and ten on one rod are exchanged for one on the next rod to the left. A five-and-one design divides each rod with a bar: four lower beads count one each and one upper bead counts five. Each rod then shows 0 to 9 with very little movement."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A bead counts only when pushed toward the counting side, usually the bar or the left end. A cleared frame, with every bead away, reads zero. The method is exact for whole numbers and for decimals once one rod is chosen as the ones place."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Because each movement is simple and visible, a watcher can follow and challenge the work. That openness is useful when goods are being divided between parties."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The frame can be used with other bases, provided the exchange rule changes to match."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_the_abacus_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f27_the_abacus_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A counting board needs only ruled lines and pebbles, and is the quickest start. A frame lasts longer and travels well."
+              },
+              {
+                "kind": "table",
+                "columns": ["Part", "Material", "Good signs"],
+                "rows": [
+                  ["Frame", "Seasoned hardwood", "Square, no twist"],
+                  ["Rods", "Smooth split bamboo or straight twigs", "Even thickness, no splinters"],
+                  [
+                    "Beads",
+                    "Fired clay, drilled wood or large seeds",
+                    "Equal size, slide freely, stay put"
+                  ],
+                  ["Divider bar", "Thin hardwood", "Drilled to match the frame"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a first frame, use 9 to 13 rods spaced about 2.5 cm apart, with beads about 1.5 cm across. Leave enough free rod, roughly two bead widths, to separate counted beads clearly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Colour or mark every third rod so that thousands boundaries can be found at a glance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Drilled wooden beads are lighter and less brittle than clay but may split along the grain. Rub rods with a little dry wax or fine plant fibre to ease sliding, and avoid oil, which gathers grit."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_the_abacus_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f27_the_abacus_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Beads that slide on their own give silent errors. Rods should grip just enough that a bead stays when the frame is tilted gently."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Beginners often forget to complete an exchange, leaving both the ten and the new bead counted. Teach paired movements as one action."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The abacus keeps no history. If interrupted, the user may lose the place, so write down starting figures and subtotals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Multiplication and division are possible by repeated partial results, but they require a fixed method for where each result is placed and a firm times table."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Small beads and seeds are a choking hazard for young children. Supervise them, or use large beads that cannot be swallowed. Dry seeds may also attract mice and weevils, so inspect and store the frame dry."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An abacus cannot tell whether the right figures were entered, so read entries aloud against the source."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f27_the_abacus_build",
+    "floorId": "floor_27",
+    "subjectId": "f27_the_abacus",
+    "shelf": "Build",
+    "title": "Building the abacus from scratch",
+    "description": "Build a bead or counter frame and calculate quickly with it while keeping written records.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f27_the_abacus_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f27_the_abacus_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Prepare tools and materials."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Number places from [[Number Systems]] and facts from [[Arithmetic]] (floor 27)",
+                  "Seasoned wood from [[Seasoning Timber]] and joints from [[Sawing and Joinery]] (floor 8)",
+                  "A pointed or bow drill from [[Woodworking Basics]] (floor 6)",
+                  "Clay beads made with [[Forming Vessels]] and [[Pottery and Kilns]] (floor 18)",
+                  "Cord from [[Fibre and Cordage]] if rods are replaced by tight cords",
+                  "Abrasive stone from [[Grinding and Polishing]] (floor 6)"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make a few spare beads and rods, since some will crack in firing or drilling."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide who the frames are for. A large frame with beads about 3 cm across suits teaching a group; a small one suits a clerk. Make a counting board first, by ruling columns on a plank, so that learners can start while the clay beads dry and are fired."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_the_abacus_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f27_the_abacus_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make beads",
+                    "detail": "Roll clay balls or short biconical shapes and pierce each with a stick about 1 mm wider than the rod, allowing for shrinkage which commonly runs several percent or more. Dry slowly and fire. Discard cracked ones."
+                  },
+                  {
+                    "title": "Cut the frame",
+                    "detail": "For 11 rods, cut two long pieces about 32 cm and two side pieces to fit your bead layout, roughly 18 cm, from stock about 2 cm square."
+                  },
+                  {
+                    "title": "Drill rod holes",
+                    "detail": "Clamp the two long pieces together with the divider and mark holes 2.5 cm apart. Drill matching holes, stopping partway through the outer pieces. Holes must line up or rods will bind."
+                  },
+                  {
+                    "title": "Thread and assemble",
+                    "detail": "For a five-and-one frame put 4 beads below the bar and 1 above on every rod. Seat rods, join the corners and peg or glue them. Check that diagonals measure equal."
+                  },
+                  {
+                    "title": "Set and read",
+                    "detail": "Choose a ones rod and mark it. Practise clearing, then setting 7 as one upper bead plus two lower. Learners set and read random numbers up to several digits."
+                  },
+                  {
+                    "title": "Direct addition",
+                    "detail": "Add 23 and 45 from the highest place: set 23, add 4 tens (using the five bead and removing one), then 5 ones. Read 68."
+                  },
+                  {
+                    "title": "Carrying",
+                    "detail": "To add 8 to 7: on the ones rod, remove 2, which is ten less than 8, and add 1 on the tens rod. Read 15. Learn the partners that make ten: 1 and 9, 2 and 8, 3 and 7, 4 and 6, 5 and 5."
+                  },
+                  {
+                    "title": "Using five partners",
+                    "detail": "When adding 4 to 3, add the upper bead and remove 1. Learn the pairs 1 and 4, 2 and 3."
+                  },
+                  {
+                    "title": "Subtraction",
+                    "detail": "Reverse the moves. For 15 minus 8, remove 1 ten and add 2 ones, giving 7."
+                  },
+                  {
+                    "title": "Multiply",
+                    "detail": "Work out each partial product mentally, starting with the highest places, and add it onto the correct rods. For 23 x 4 add 8 tens, then 12 ones, to get 92."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Introduce subtraction only after addition with carrying is smooth, since borrowing is the same exchange run backwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_the_abacus_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f27_the_abacus_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Add a number and then subtract it; the frame should return to the start",
+                  "Add 1 to 999 and see the exchanges ripple to 1000",
+                  "Compare ten abacus totals with written column totals",
+                  "Tilt the frame slightly; beads should stay where set"
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  ["Beads stick", "Rough rod or small hole", "Sand rod; ream bead"],
+                  ["Total off by 5", "Upper bead missed", "Say each movement aloud"],
+                  ["Total off by a power of ten", "Wrong rod used", "Mark the ones rod"],
+                  ["Frame loosens", "Green wood or weak joint", "Peg and reglue with dry wood"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practise 10 to 15 minutes a day. Speed comes gradually, and accuracy must come first. Keep a standard set of problems with answers to measure improvement."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use a ladder exercise: clear the frame, add 123456789 once, then keep adding it until it has been added nine times; the frame should read 1111111101. Then subtract the same number nine times and finish at zero. A wrong ending shows a slip somewhere, and repeating in smaller stages finds the habit that caused it. This needs at least ten rods."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect frames monthly for cracked beads, bowed rods and loose joints. A missing bead makes some digits impossible to show, so replace it before further use. Check that every rod still carries the correct count above and below the bar."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Have two operators total the same long list independently, one reading downward and one upward. Agreement is good evidence, and any difference should be traced line by line."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_the_abacus_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f27_the_abacus_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A skilled operator can total ledgers rapidly for [[Accounting]], check store withdrawals and support market clerks working with [[Markets and Prices]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The idea of state held in physical positions with fixed rules for change reappears far higher up in [[Arithmetic Units]]. Train several operators and keep a spare frame with the record keeper."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach apprentice clerks to write each subtotal beside the ledger entry it came from. Combining the speed of the frame with the memory of paper gives work that can be audited long afterwards."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f27_practical_problem_solving_understand",
+    "floorId": "floor_27",
+    "subjectId": "f27_practical_problem_solving",
+    "shelf": "Understand",
+    "title": "How practical problem solving works",
+    "description": "Turn a real need into a clear calculation or test, solve it, check it and record the method.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f27_practical_problem_solving_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f27_practical_problem_solving_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Problem solving is the disciplined move from a vague worry, such as 'will the grain last', to a stated question with known facts, a method and a checked answer. The arithmetic is often the smallest part."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A good approach has four stages: understand what is asked, make a plan, carry it out and look back. Looking back asks whether the answer is reasonable, what could make it wrong and whether the method can be reused."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Several tools recur: drawing the situation, listing knowns and unknowns, working a smaller case, finding a pattern, working backwards from the goal, and bounding the answer between a low and a high estimate."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make assumptions visible. Every calculation about the future rests on some, such as constant daily use or normal weather, and writing them down tells you what to watch."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A model is a simplified picture of the situation, such as a table or sketch. It is useful when it keeps what affects the answer and drops what does not, and it must be revised when reality disagrees."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_practical_problem_solving_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f27_practical_problem_solving_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The materials of a problem are its data. Sort each figure by how it was obtained: counted, measured, remembered or guessed. Counted and measured values deserve more trust, and guesses should be shown as a range."
+              },
+              {
+                "kind": "table",
+                "columns": ["Strategy", "Use when", "Example"],
+                "rows": [
+                  ["Draw it", "Shapes or layouts", "Fitting beds into a plot"],
+                  ["Unit rate", "Scaling needs", "Grain per person per day"],
+                  ["Work backwards", "Fixed deadline", "Sowing date from harvest date"],
+                  ["Smaller case", "Large pattern", "Posts needed for a fence"],
+                  ["Range", "Uncertain data", "Best and worst yield"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Units are a built-in check. Bowls per person per day multiplied by persons and days gives bowls. If the units come out as something else, the method is wrong."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Real answers include margins for spoilage, breakage and delay, stated separately from the calculated minimum so that others can judge them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When a figure is unknown, a small trial often supplies it. Timing one person laying one row of bricks, or measuring one day of fuel use, is better than argument."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_practical_problem_solving_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f27_practical_problem_solving_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common errors include solving the wrong question, using stale counts, forgetting an input such as seed reserved for next year, and giving false precision, such as 183.4 days from a rough guess."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The fence-post trap is typical: a straight fence 20 paces long with posts every 2 paces has 10 gaps but 11 posts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Averages hide shortages. Enough food over a year does not prevent hunger in the weeks before harvest, so check month by month."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some problems involve fairness or values that arithmetic cannot settle. Calculation shows consequences; people still decide through [[Group Decisions]]."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "When failure could injure people, such as a bridge load or roof span, do not rely on calculation alone. Add a wide margin, test gradually with people kept clear, and inspect regularly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Do not keep adjusting inputs until the answer matches what someone hoped for. Record the inputs before calculating."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f27_practical_problem_solving_build",
+    "floorId": "floor_27",
+    "subjectId": "f27_practical_problem_solving",
+    "shelf": "Build",
+    "title": "Building practical problem solving from scratch",
+    "description": "Turn a real need into a clear calculation or test, solve it, check it and record the method.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f27_practical_problem_solving_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f27_practical_problem_solving_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Bring together information and a place to work openly."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Calculation skills from [[Arithmetic]] and [[Fractions and Ratios]] (floor 27)",
+                  "Stock lists from [[Supply Inventory]] (floor 2) and [[Shared Stores]] (floor 11)",
+                  "Calendar from [[Seasons and Calendar]] (floor 9)",
+                  "A large slate or limewashed board, paper and ink, with ink from [[Ink and Pens]] (floor 26)"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Invite the people who do the work. A farmer or potter will notice a missing fact that a calculator would overlook."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a problem that matters but where a mistake can still be corrected, such as planning fuel for a month, before relying on the method for the winter food supply. Name one person to record the working and another to challenge it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set aside the same board or page for open problems, so that anyone with a relevant fact can add it before work begins."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_practical_problem_solving_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f27_practical_problem_solving_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "State the question",
+                    "detail": "Write one sentence with a unit and a date, such as: how many days will the stored grain feed 60 people from today. Have another person restate it in their own words."
+                  },
+                  {
+                    "title": "List facts",
+                    "detail": "For example: 90 sacks, each about 40 level bowls; 15 sacks reserved for seed; daily use measured over a week as 50 bowls."
+                  },
+                  {
+                    "title": "Judge the facts",
+                    "detail": "Mark each as counted or guessed. Recount a few sacks and weigh or measure their content to see how much they differ."
+                  },
+                  {
+                    "title": "Draw and plan",
+                    "detail": "Sketch the flow: stored, minus seed, minus expected loss, divided by daily use. Set a loss allowance as a range, say 5 to 10 per hundred, labelled uncertain until measured."
+                  },
+                  {
+                    "title": "Calculate",
+                    "detail": "Usable stock is 75 sacks, or 3000 bowls. With 10 per hundred loss it is 2700, giving 54 days at 50 bowls a day. With 5 per hundred it is 2850, giving 57 days."
+                  },
+                  {
+                    "title": "Check",
+                    "detail": "Estimate: 3000 divided by 50 is 60 days, so 54 to 57 is sensible. Confirm units and have a second person repeat it independently."
+                  },
+                  {
+                    "title": "Compare options",
+                    "detail": "Work out what a ration of 45 bowls does: 60 to about 63 days. State the health cost and consult [[Balanced Diets]] before cutting food."
+                  },
+                  {
+                    "title": "Decide and assign",
+                    "detail": "Present the result and uncertainties. Record the decision, who will act and the date to review it."
+                  },
+                  {
+                    "title": "Follow up",
+                    "detail": "Each week count the stock, compare with the prediction and revise. Write the cause of any gap."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The same sheet layout, question, facts, plan, working, check and decision, suits building, planting and transport problems."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a second example, suppose a wall needs 12 bricks per row and 15 rows: 180 bricks, and with an allowance of 1 in 10 for breakage, 198, so ask the brickmakers for 200."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_practical_problem_solving_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f27_practical_problem_solving_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Another person can follow your page and reach the same answer without asking you",
+                  "The answer falls within your rough estimate",
+                  "Units cancel to the unit asked for",
+                  "Changing an input in a sensible direction changes the answer in the expected direction"
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Prediction drifts",
+                    "Daily use changed or theft or loss",
+                    "Measure weekly and update"
+                  ],
+                  [
+                    "Two answers differ",
+                    "Different assumptions",
+                    "Compare fact lists line by line"
+                  ],
+                  ["No method found", "Question too large", "Split it or try a small case"],
+                  ["Plan ignored", "People not consulted", "Review with those affected"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep solved problems, including failed ones, in a bound casebook. Note the actual outcome beside the prediction, because this is how estimates improve."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Try extreme cases. If daily use were zero, the stores should last indefinitely, and if the group doubled, the days should halve. A method that fails these tests is wrong. Also ask what single change would most alter the answer, then measure that quantity more carefully. In the grain problem, daily use usually matters more than the exact loss allowance, though this should be confirmed with your own figures."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review each decision on the date you set. State openly whether the prediction held, without assigning blame, and rewrite the method if a missing factor appeared."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a page headed what surprised us. Spoilage, visitors, a broken cart or a late rain belong there, with the size of their effect. After a year this page shows which allowances were too small and which worries never mattered, and the next plan can set its margins from evidence instead of guesswork."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_practical_problem_solving_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f27_practical_problem_solving_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "This habit supports surveying in [[Surveying]], repeatable work in [[Error and Repeatability]] and sound books in [[Accounting]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It leads on to [[Logic and Reasoning]], the [[Scientific Method]] and [[Project Planning]]. Use older casebook entries as teaching exercises, asking learners to find a better method."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Build a short shared list of reliable local rates: food per person, fuel per firing, bricks per worker per day and travel time between places. Date each and renew it, since conditions change."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach the method in pairs, with one learner explaining each step aloud while the other questions it. Explaining exposes gaps that silent working hides, and it spreads the habit of asking how a figure is known."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

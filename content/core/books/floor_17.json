@@ -1,0 +1,1463 @@
+[
+  {
+    "id": "f17_charcoal_making_understand",
+    "floorId": "floor_17",
+    "subjectId": "f17_charcoal_making",
+    "shelf": "Understand",
+    "title": "How charcoal making works",
+    "description": "Turning wood into a hot, clean-burning fuel by heating it with very little air.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f17_charcoal_making_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f17_charcoal_making_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "When wood is heated while starved of air, it first gives off water, then from roughly 250 to 300 C begins to break down, releasing smoke, tar and flammable gases. What remains is mostly carbon. This process is called carbonisation. If air is plentiful, that carbon burns away to ash, so the whole skill lies in letting in just enough air to supply heat."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In a traditional kiln, a small part of the wood load burns to heat the rest. Charcoal weighs far less than the wood it came from. Earth kilns often return only about a tenth to a quarter of the dry wood weight, though results vary widely and your own figure should be measured."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Charcoal burns hotter and with less visible smoke than wood because the water and volatile matter are already gone. With forced air it can reach the temperatures needed for later metal work. It does not burn cleanly in the sense of safety: it gives off large amounts of carbon monoxide."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The process has a stage where it feeds itself. Once the wood passes into active breakdown it releases heat of its own, and a well covered kiln may need very little air to keep going. This is why vents are steadily reduced as the burn advances, and why a large leak at that stage can undo days of work quickly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_charcoal_making_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f17_charcoal_making_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Seasoned wood works best. Dense hardwoods make hard, long-burning charcoal, while softwoods give light charcoal that burns fast. Pieces of similar thickness char at a similar rate. Avoid painted, treated or salvaged timber of unknown history, which can release poisons."
+              },
+              {
+                "kind": "table",
+                "columns": ["Sign", "What it shows"],
+                "rows": [
+                  ["Thick white smoke", "Water driving off"],
+                  ["Yellow-brown, sharp smoke", "Wood breaking down, tars released"],
+                  [
+                    "Thin bluish smoke or clear shimmer",
+                    "That part is finished and starting to burn"
+                  ],
+                  ["Good charcoal", "Black, light, rings clearly, snaps with a shiny face"],
+                  ["Brown ends", "Under-charred wood"],
+                  ["Mostly ash", "Too much air"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Earth for covering should be a loamy soil free of stones, with leaves, turf or straw underneath so soil does not fall into the stack."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test wood for dryness before building. Seasoned billets feel light for their size, show cracks in the end grain and give a clear knock when struck together. Split thick logs so that no piece is much wider than a forearm. Bark may stay on, though loose rotten wood should go to the cooking fire instead."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_charcoal_making_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f17_charcoal_making_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Wet wood wastes much of the load just boiling water. Leaving a gap in the cover lets one area flare and burn to ash. Opening the kiln early is the most dramatic error: charcoal still hot inside bursts into flame on meeting air, sometimes a day or more after the smoke has stopped."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Charcoal consumes forests quickly. Cutting must be matched by regrowth through [[Replanting]] and coppicing, where suitable trees are cut low and allowed to shoot again on a cycle of several years. Plan how much the village truly needs, since wasted charcoal is wasted woodland."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Soil matters too. Pure sand runs through the stack and leaks air, while heavy sticky clay shrinks and splits as it bakes. Mix them if necessary. The patch of scorched ground left by an old kiln can be reused, often with better results because it is already dry, provided no embers or hidden roots remain beneath it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f17_charcoal_making_build",
+    "floorId": "floor_17",
+    "subjectId": "f17_charcoal_making",
+    "shelf": "Build",
+    "title": "Building an earth charcoal kiln from scratch",
+    "description": "Turning wood into a hot, clean-burning fuel by heating it with very little air.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f17_charcoal_making_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f17_charcoal_making_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need seasoned wood from [[Felling Trees]] and [[Seasoning Timber]] on floor 8, cutting tools from floor 6, digging tools from floor 12, water from floor 13 and floor 4, fire skills from floor 3, and a record of times from floor 9."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "About 1 to 2 cubic metres of wood for a first small mound, cut to roughly 50 to 80 cm",
+                  "Leaves or straw, then enough loamy earth to cover 10 to 20 cm deep",
+                  "Kindling and glowing embers",
+                  "Long poles, a rake, a shovel and at least 100 litres of water",
+                  "Sturdy footwear, close-fitting natural fibre clothes and hide gloves",
+                  "Two people who can take turns watching through day and night"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A charcoal kiln produces carbon monoxide, which cannot be seen or smelled. Build only in the open, well away from dwellings, hollows and shelters. Never sleep beside it or downwind. Headache, dizziness, nausea or confusion mean move to fresh air at once and treat collapse as an emergency."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never climb on a burning mound. The surface can hide a hollow of glowing fuel. Patch holes from the side using long handled tools."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare everything before lighting, since a burn cannot be paused while someone fetches earth. Pile spare soil in several heaps around the mound, set water in two places and agree a rota that gives every watcher proper rest in a spot upwind and well away. Tell neighbours which days the kiln will be alight."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_charcoal_making_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f17_charcoal_making_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose the site",
+                    "detail": "Pick level, dry mineral soil. Clear every leaf, root and branch for at least 5 m around. Check wind and distance from woodland and houses, and avoid very windy or dry fire seasons."
+                  },
+                  {
+                    "title": "Set a centre flue",
+                    "detail": "Stand three or four poles in a narrow tube, or leave a central post to be withdrawn, giving a shaft about 15 to 20 cm wide for lighting."
+                  },
+                  {
+                    "title": "Stack the wood",
+                    "detail": "Stand billets close around the centre, thickest near the middle, in one or two tiers forming a dome. Fill gaps with small sticks, since big voids burn to ash."
+                  },
+                  {
+                    "title": "Cover",
+                    "detail": "Apply a hand depth of leaves or turf, then 10 to 20 cm of damp earth. Pat it firm. Leave four to six small vents around the base."
+                  },
+                  {
+                    "title": "Light",
+                    "detail": "Drop embers and dry kindling down the flue. Once the fire has clearly caught, usually within half an hour, cap the top with turf and earth."
+                  },
+                  {
+                    "title": "Steer the burn",
+                    "detail": "Watch smoke at small holes punched near the top. As smoke at one level turns from thick white to thin blue, seal those holes and punch new ones lower. Close base vents on the windward side to even the heat."
+                  },
+                  {
+                    "title": "Repair cracks",
+                    "detail": "Check at least hourly. As the mound shrinks and slumps, cover any glow or crack with damp earth immediately."
+                  },
+                  {
+                    "title": "Seal completely",
+                    "detail": "When thin blue smoke shows near the base all round, often after one to three days for a small kiln, plug every opening."
+                  },
+                  {
+                    "title": "Cool",
+                    "detail": "Leave sealed for at least two days, longer for larger mounds, until the surface is cold to a bare forearm held close and no warm spot remains."
+                  },
+                  {
+                    "title": "Open gradually",
+                    "detail": "Rake out a small section at the cool of dawn with water ready. If anything glows, quench or reseal. Spread charcoal thinly in the open and watch it for a further day before storing."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "! Charcoal can heat itself or hide a live ember. Never carry fresh charcoal indoors or pack it in baskets until it has rested in the open for at least a day. Store it dry, away from living quarters and food."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_charcoal_making_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f17_charcoal_making_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Break several pieces from the centre, edge and base. Good charcoal is black right through, light, and gives a clear sound when two pieces are tapped. It should light with a little air and burn with small blue flames and little smoke."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure wood loaded and charcoal recovered with the same containers, and note kiln size, wood type, weather and hours."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Brown, smoky pieces: sealed too early or heat uneven; return them to the next load",
+                  "Little charcoal and much ash: air leaks or late sealing",
+                  "Fire dies after lighting: wood too wet or flue blocked",
+                  "One side burnt out: wind leak, so build a windbreak of woven hurdles at a safe distance",
+                  "Soft crumbly product: light wood or overheated burn"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "If flames break out during opening, throw earth over the spot first, then water, and rebuild the cover. Do not try to pick out good pieces from a mound that is reheating. Wait another full day. Losing a little time costs far less than losing the whole load or a store building."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare each firing with the last and alter only one factor, such as billet size or cover depth. After several burns the figures will show which wood and which kiln size give the most fuel for the least labour."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_charcoal_making_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f17_charcoal_making_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Charcoal fuels [[Lime Burning]], [[Pottery and Kilns]] and later [[Furnaces and Bellows]], [[Copper Smelting]] and [[Bloomery Smelting]]. Crushed clean charcoal is also useful in [[Water Filtering]], although it does not disinfect water. Smoke and condensate from wood lead into [[Tar and Pitch]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Charcoal also makes a new craft calendar possible: dry season burning, covered storage and planned woodland cutting can be agreed together at village meetings, so fuel is ready before kilns and forges need it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f17_lime_burning_understand",
+    "floorId": "floor_17",
+    "subjectId": "f17_lime_burning",
+    "shelf": "Understand",
+    "title": "How lime burning works",
+    "description": "Roasting limestone or shell to make quicklime, then slaking it into a binder.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f17_lime_burning_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f17_lime_burning_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Limestone, chalk and shells are mostly calcium carbonate. Strong heat, around 900 C held through the whole lump, drives off carbon dioxide and leaves calcium oxide, called quicklime. The stone loses a large part of its weight, a little under half for pure material, while keeping roughly its shape."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Adding water to quicklime produces calcium hydroxide, called slaked lime, with a violent release of heat. Left wet in a pit it becomes a smooth putty. Mixed with sand and exposed to air, it slowly takes carbon dioxide back and turns again to calcium carbonate. This cycle is the basis of lime mortar and plaster."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hardening is slow, taking weeks to months for thick joints, and needs some moisture as well as air. Some limestones containing clay give limes that partly set with water; these behave differently and should be learned by trial."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Calcination depends on carbon dioxide escaping from the middle of each lump. The reaction moves inward from the surface, so doubling the thickness of a stone much more than doubles the difficulty of finishing it. A steady draught helps by carrying the gas away, while a smothered kiln both slows conversion and wastes fuel."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_lime_burning_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f17_lime_burning_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A drop of vinegar or strong sour fruit or ferment liquid on a fresh surface makes carbonate rock fizz, though weak acids may need a crushed sample and a keen ear. Limestone can usually be scratched by a hard stone and often holds fossils. Marine and freshwater shells work well."
+              },
+              {
+                "kind": "table",
+                "columns": ["Material", "Test", "Note"],
+                "rows": [
+                  ["Limestone", "Fizzes with acid, moderately soft", "Choose pale dense pieces"],
+                  ["Chalk", "Soft, white, fizzes", "Dry before burning"],
+                  ["Shell", "Fizzes, thin and quick to burn", "Wash off salt and soil"],
+                  ["Flint or sandstone", "No fizz or only in cement", "May burst or not convert"],
+                  ["Gypsum", "Very soft, no fizz", "A different binder"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Search for stone along stream beds, cliffs and road cuts, and notice where caves, sinkholes or hard water that leaves white crust suggest limestone country. Old building rubble may contain usable mortar or stone, but avoid anything painted, contaminated or of unknown industrial origin. Keep samples labelled by location so that a good source can be found again."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_lime_burning_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f17_lime_burning_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Lumps too large stay unburned at the core. Mixing sizes gives uneven results. Overheating, especially of impure stone, produces dense, sluggish lime. Burned lime left in damp air slakes and then reverts, losing quality, so use it soon."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wet or layered stones can crack violently when heated. Lime burning needs a great deal of fuel, often several times the weight of the lime obtained, so it competes with other uses of wood. Plan burns for useful quantities."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Safety is itself a limit on scale. A small team with little equipment should handle modest batches that can be slaked within a day or two. Large heaps of quicklime are hard to keep dry and dangerous to move. Dolomitic stone, which contains magnesium, fizzes weakly and slakes slowly, and its behaviour is best treated as uncertain until tested."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f17_lime_burning_build",
+    "floorId": "floor_17",
+    "subjectId": "f17_lime_burning",
+    "shelf": "Build",
+    "title": "Building a small lime kiln from scratch",
+    "description": "Roasting limestone or shell to make quicklime, then slaking it into a binder.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f17_lime_burning_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f17_lime_burning_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need charcoal from [[Charcoal Making]] or dry wood from floor 3 and floor 8, tested stone gathered nearby, stone hammers from floor 6, earth and stone for the kiln, water from floor 4 and floor 13, baskets from floor 7 for cold material only, and your safety plan from [[Kiln Safety]]."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A kiln about 60 to 100 cm across inside and 1 to 1.5 m tall, set into a bank if possible",
+                  "Walls of heat tolerant stone or earth, with a draught opening at the base",
+                  "Stone broken to fist size or smaller, about 5 to 8 cm",
+                  "Fuel, roughly two or more times the stone weight, an uncertain starting guess",
+                  "Long wooden or salvaged metal tools, a slaking pit and a plentiful water supply",
+                  "Tight face covering, eye protection, long sleeves, gloves and closed footwear"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Quicklime causes deep burns and can blind. It reacts with sweat and the moisture of eyes. Work upwind, wear eye protection, and never touch it bare handed. For eyes, flush with large amounts of clean water for at least twenty minutes, keep flushing on the way to skilled care. For skin, brush off dry lime first, then flood with water."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "The kiln gives off carbon monoxide and carbon dioxide. Never lean over the top while burning, never enter a kiln or its draw pit when warm or unventilated, and site it outdoors away from homes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a day with settled dry weather, and sort stone into similar sizes in advance. Prepare the slaking pit before firing: dig it about knee deep in firm ground, line it with stone or tight plank, and place a sturdy fence around it. Brief every helper on eye flushing, and keep the flushing water in an open clean vessel that is used for nothing else."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_lime_burning_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f17_lime_burning_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Test the stone",
+                    "detail": "Burn a few pieces in a hot charcoal fire for several hours, cool, and drop one into a little water from arm's length with eyes protected. Strong heating and crumbling show success."
+                  },
+                  {
+                    "title": "Build the kiln",
+                    "detail": "Raise a cylinder with thick walls on dry ground. Line it with earth mixed with straw, leave a base opening about 25 cm wide, and dry it with small fires over several days."
+                  },
+                  {
+                    "title": "Make a grate or arch",
+                    "detail": "Arrange large stones to hold the charge above the draught space. Avoid river stones, which may burst."
+                  },
+                  {
+                    "title": "Load layers",
+                    "detail": "Place kindling, then alternate a layer of fuel about 10 to 15 cm deep with a layer of stone about 10 cm deep. Keep gaps for air. Finish with stone and a loose earth or sherd cap with a central hole."
+                  },
+                  {
+                    "title": "Light from below",
+                    "detail": "Ignite and let the draught carry heat up. Add fuel at the base steadily."
+                  },
+                  {
+                    "title": "Hold the heat",
+                    "detail": "Aim for bright orange glow deep in the charge. Small kilns often need most of a day or longer. Feed from the windward side."
+                  },
+                  {
+                    "title": "Cool",
+                    "detail": "Stop feeding and leave covered until cool enough to approach, at least a day. Keep rain off with a raised roof."
+                  },
+                  {
+                    "title": "Draw and sort",
+                    "detail": "Remove lumps with a long scoop. Burnt pieces are lighter and may show cracks. Set heavy, hard ones aside for reburning."
+                  },
+                  {
+                    "title": "Slake carefully",
+                    "detail": "Fill the pit with water about ankle deep first. Add small amounts of quicklime to water, never a bulk of water onto a heap. Stand back from steam and spatter, and stir with a long hoe."
+                  },
+                  {
+                    "title": "Mature",
+                    "detail": "Sieve out lumps through a coarse screen with a long tool, keep the putty under a few centimetres of water for several weeks or more, and fence and cover the pit."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "! A slaking pit looks like harmless milk but is hot and caustic. Fence it so children and animals cannot fall in, and keep dry quicklime away from straw, wood and roofs, since a leak can heat them enough to start a fire."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_lime_burning_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f17_lime_burning_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good quicklime slakes briskly within minutes, swells and falls to a smooth paste. The putty should feel thick and creamy when handled with gloves. Make a test mix of one part putty to three parts clean sharp sand, press a pat onto stone, keep it shaded and slightly damp, and scratch it weekly."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Hard grey core left unslaked: underburned, so use smaller stone or longer heat",
+                  "Very slow slaking: overburned or impure stone",
+                  "Mortar cracks widely: too much lime or drying too fast",
+                  "Mortar stays crumbly: dirty sand, too little lime or not enough time"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep one sample of putty from each firing in a sealed labelled pot, with a matching mortar pat set aside. Looking at these after one month and again after six shows which stone and firing gave the toughest material. Slow progress is normal, so judge by scratching with the same stick or stone each time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If the kiln walls slump or open wide cracks, abandon feeding, let everything cool and rebuild. A damaged kiln should never be patched while full."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_lime_burning_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f17_lime_burning_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Lime putty is the basis of [[Mortar and Plaster]] for [[Walls]] and [[Arches and Vaults]]. It helps in [[Hide Working]], helps treat maize meal and supports [[Latrines and Waste]] management. Much later it feeds into [[Concrete and Cement]] and [[Glass and Ceramic Chemistry]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Offcuts and weak batches are not wasted. Under-burned cores return to the next firing, and thin lime can serve as limewash after sieving, applied with long brushes and eye protection."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f17_potash_and_lye_understand",
+    "floorId": "floor_17",
+    "subjectId": "f17_potash_and_lye",
+    "shelf": "Understand",
+    "title": "How potash and lye work",
+    "description": "Leaching alkali from wood ash for cleaning, processing and later soap and glass.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f17_potash_and_lye_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f17_potash_and_lye_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Wood ash contains minerals the tree drew from the soil. Some dissolve in water, mainly potassium carbonate with smaller amounts of other salts. The rest, largely calcium compounds and grit, stays behind. Pouring water slowly through ash and collecting it is called leaching, and the brown liquid is ash lye."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Boiling the liquid down leaves a greyish solid called potash. Reacting ash lye with slaked lime gives a much stronger alkali, potassium hydroxide, in solution. That stronger form is far more dangerous and is discussed here only as a principle."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Alkalis feel slippery because they attack the fats and proteins of your skin. The same action makes them useful for cleaning greasy cloth, loosening hair from hides and turning fats into soap."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Leaching works because water carries soluble salts downward while the filter holds back solids. The first water through is the richest. Each later portion is weaker, so the weakest runnings are saved and poured onto the next fresh batch of ash, which conserves both salts and boiling fuel. This reuse of weak liquor is a pattern found throughout chemistry."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_potash_and_lye_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f17_potash_and_lye_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Use white or pale grey ash from fully burned, untreated wood. Hardwood and many herbaceous plant stalks generally give more potash than conifers, though plants and soils vary. Black ash is mostly unburned carbon. Ash must be kept dry, since rain washes the useful salts away."
+              },
+              {
+                "kind": "table",
+                "columns": ["Container", "Suitability"],
+                "rows": [
+                  ["Wooden tub or hollow log", "Good, sound wood"],
+                  ["Salvaged heavy plastic", "Good if it held only food"],
+                  ["Sound fired pot", "Fair, may weep"],
+                  ["Aluminium, zinc or galvanised metal", "Never, alkali attacks it"],
+                  ["Iron", "Usable for boiling, may stain"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use soft water such as rainwater where possible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ash from different fuels should be kept in separate marked containers until you have compared them. Burn a measured volume of each, leach them the same way and compare the weight or volume of dry residue. Seaweed and shore plants give ash richer in sodium salts, which behave somewhat differently, especially when soap is made."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_potash_and_lye_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f17_potash_and_lye_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Using coal ash, rubbish ash or painted timber gives contaminated liquid. Pouring water fast makes weak runnings. Strength varies greatly from batch to batch, and without proper measurement you can only estimate it. This is why home made lye soap can be harsh or fail to set."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ash is also a useful field and compost addition, so decide how much to spare for leaching. Heavy use of ash on soil raises alkalinity, which can harm some crops."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Strength cannot be judged by colour, since brown tint comes largely from traces of organic matter. Potash is also impure and takes up moisture readily, turning pasty if left open. Treat all figures about yield as rough, and never assume that two batches with the same appearance will behave the same way."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f17_potash_and_lye_build",
+    "floorId": "floor_17",
+    "subjectId": "f17_potash_and_lye",
+    "shelf": "Build",
+    "title": "Building an ash leaching set from scratch",
+    "description": "Leaching alkali from wood ash for cleaning, processing and later soap and glass.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f17_potash_and_lye_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f17_potash_and_lye_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need clean wood ash from floor 3 fires and [[Charcoal Making]], rain water collected as in [[Rain Harvesting]], tubs from [[Woodworking Basics]] or [[Sawing and Joinery]], straw and fine twigs from your harvest, fire and boiling vessels from floor 3, and slaked lime from [[Lime Burning]] only if you later study stronger alkali."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A tub or barrel holding about 50 to 100 litres, with a small drain hole near the base",
+                  "A wooden plug, a layer of small stones and a thick layer of straw",
+                  "A stand and a collecting vessel safe for alkali",
+                  "A long wooden paddle",
+                  "Eye protection, waterproof gloves, apron and closed shoes",
+                  "A bucket of clean water and a supply of vinegar or sour whey for tools only"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Lye burns skin and can destroy eyes, and the damage may continue after the pain eases. Flush splashes with plenty of running clean water for at least twenty minutes and get skilled care for any eye or swallowed exposure. Do not induce vomiting. Do not pour vinegar into eyes or onto burns as a remedy."
+              },
+              {
+                "kind": "paragraph",
+                "text": "! Keep every lye vessel clearly marked, covered and out of reach of children. Never use food or drinking vessels for it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Arrange the work area on firm level ground away from the kitchen, animals and drinking water. Set the stand so that the collecting vessel sits fully under the drain with no gap to splash across. Wash water should be within a few steps, reachable by someone whose eyes are shut, and a second adult should know where it is."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_potash_and_lye_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f17_potash_and_lye_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Gather and sieve ash",
+                    "detail": "Collect cold ash only. Let it sit several days in a fireproof, dry container, then sieve away charcoal and stones."
+                  },
+                  {
+                    "title": "Prepare the tub",
+                    "detail": "Raise it on stones. Put gravel over the drain, then 5 to 10 cm of straw to act as a filter. Fit the plug."
+                  },
+                  {
+                    "title": "Pack the ash",
+                    "detail": "Fill to about a hand below the rim, tamping gently so water cannot rush down one channel. Make a shallow hollow on top."
+                  },
+                  {
+                    "title": "Add water slowly",
+                    "detail": "Pour warm or soft water into the hollow a few litres at a time, waiting for it to soak in. Continue until the ash is saturated."
+                  },
+                  {
+                    "title": "Soak",
+                    "detail": "Leave for one or two days, covered."
+                  },
+                  {
+                    "title": "Drain",
+                    "detail": "Open the plug and let liquid run gently into the collecting vessel. Brown to amber liquid is usual. Keep faces well back."
+                  },
+                  {
+                    "title": "Strengthen if weak",
+                    "detail": "Pour the first runnings back through, or through a fresh tub of ash."
+                  },
+                  {
+                    "title": "Evaporate for potash",
+                    "detail": "Boil in a wide open iron or sound ceramic pot outdoors, never more than half full. Reduce heat as it thickens, because it spatters. Stop when a damp solid remains."
+                  },
+                  {
+                    "title": "Dry and store",
+                    "detail": "Scrape out cool residue, dry it further near gentle heat and seal it airtight, since it draws water from the air."
+                  },
+                  {
+                    "title": "Dispose of spent ash",
+                    "detail": "Spread it thinly on suitable soil or add small amounts to compost, away from wells and streams."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "! Do not heat lye in aluminium: it corrodes the metal and releases flammable hydrogen gas. Do not combine ash lye with unknown salvaged chemicals."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_potash_and_lye_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f17_potash_and_lye_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A common field guide is that a fresh egg or small potato floats just showing at the surface in strong runnings, and sinks in weak liquid. This depends on temperature and the object, so it is only approximate; discard the test item. Never taste lye or test it on skin."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Red cabbage or similar plant juice turns blue-green to yellow in alkali, showing that it is alkaline though not exactly how strong."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "No drainage: straw packed too tight or ash too fine, so rebuild the filter",
+                  "Pale weak liquid: poor ash, too much water or too quick",
+                  "Cloudy liquid: filter again through clean straw and let it settle",
+                  "Little potash after boiling: ash was rained on or from low-yield wood"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record wood type, ash volume, water volume and test result."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If a spill occurs, keep people and animals away, dilute with a large amount of water where it can drain into waste ground, or soak it up with dry earth or ash and shovel it aside with protection on. Rinse tools, gloves and the stand after every session and leave them to dry apart from cooking equipment."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Liquid weeping through tub seams: swell the wood with plain water before packing, or move to a sounder vessel"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_potash_and_lye_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f17_potash_and_lye_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Lye and potash are central to [[Soap Making]] and [[Laundry and Disinfection]], help in [[Dyes]] and [[Leather Tanning]], and later flux sand in [[Glassmaking]]. Leaching and evaporating introduce the [[Separation Methods]] of chemistry, and the behaviour of alkalis prepares you for [[Acids and Bases]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Once several batches have been recorded, the village can set a simple routine: dry ash stored after each firing, a leaching day each month and a labelled shelf for finished potash. Teach new workers the splash drill before they handle any liquid."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f17_tar_and_pitch_understand",
+    "floorId": "floor_17",
+    "subjectId": "f17_tar_and_pitch",
+    "shelf": "Understand",
+    "title": "How tar and pitch work",
+    "description": "Collecting wood tar from heated resinous wood and thickening it into waterproof pitch.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f17_tar_and_pitch_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f17_tar_and_pitch_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Heating wood without air releases vapours. When those vapours meet a cooler surface they condense into a watery sour liquid and a dark, sticky tar. Resin-rich wood such as pine yields much more tar than most hardwoods. Some barks, notably birch, give a useful tar too."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gently heating tar drives off lighter parts and leaves pitch, which is stiff when cold and soft when warm. Both repel water and slow decay. Mixed with powdered charcoal or fibre, pitch becomes a stronger glue or filler, as touched on in [[Glues and Finishes]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The method separates two spaces: a hot sealed chamber holding the wood, and a cool collecting vessel below it. Fire is applied outside the sealed chamber, so the vapours are not simply burned."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The order of products shows what is happening inside. Steam and pale watery liquid arrive first, followed by thin amber tar, then darker and thicker tar as the temperature climbs. When flow stops although heating continues, the wood has largely become charcoal. A clay-lined funnel pit can do the same job on a larger scale without a metal vessel, though it leaks more."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_tar_and_pitch_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f17_tar_and_pitch_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The richest material is old pine stumps and heartwood at the base of branches, often called fatwood. It is heavy, reddish or amber, smells strongly of resin and may look glassy. Split it into thin pieces."
+              },
+              {
+                "kind": "table",
+                "columns": ["Material", "Product", "Remarks"],
+                "rows": [
+                  ["Pine stumps and knots", "Plenty of tar", "Best choice"],
+                  ["Fresh sapwood", "Little tar, much water", "Season first"],
+                  ["Birch outer bark", "Dark aromatic tar", "Take from felled trees"],
+                  ["Tapped resin", "Softens to glue", "Gentle heat only"],
+                  ["Salvaged treated wood", "Toxic", "Never use"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Do not strip bark from living trees in a ring, which kills them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Look for stumps left several years after felling, where the outer wood has rotted away and a hard resin core remains. Tapped resin collected from natural wounds can be gathered in small amounts without further cutting. Harvest lightly, since deliberately wounding many trees invites rot and insects."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_tar_and_pitch_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f17_tar_and_pitch_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Leaks in the chamber let air in, and the load simply burns. A collecting pot placed too close to the fire catches alight or boils off its contents. Overheating pitch makes it brittle and risks ignition."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wood tar contains substances that irritate skin and some that may cause cancer with repeated exposure. It must never be used on food containers, drinking water vessels or as a medicine at this stage. Yields are modest, often a small share of the wood weight, and vary greatly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tar is not a cure for every leak. It softens in strong sun, may crack in hard frost and must be renewed on boats and roofs as part of regular upkeep. Wide gaps need to be packed with fibre first. Where a surface contacts food, drinking water, young animals or bare skin for long periods, choose another material."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f17_tar_and_pitch_build",
+    "floorId": "floor_17",
+    "subjectId": "f17_tar_and_pitch",
+    "shelf": "Build",
+    "title": "Building an outdoor tar retort from scratch",
+    "description": "Collecting wood tar from heated resinous wood and thickening it into waterproof pitch.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f17_tar_and_pitch_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f17_tar_and_pitch_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need resinous wood from [[Felling Trees]], splitting tools from floor 6 and floor 8, a sound salvaged metal pot with a lid or a clay-plastered pit, earth and clay as sealant, fire skills from [[Fire]], sand and water, and the rules in [[Kiln Safety]]."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A lidded metal vessel of about 10 to 20 litres that held only food, with a few small holes in its base",
+                  "A smaller metal catch vessel",
+                  "Finely split resinous wood",
+                  "A stiff mud made of clay and sand",
+                  "Fuel for an outside fire",
+                  "Long handled tongs or sticks, thick gloves and eye protection"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Wood vapours and hot tar are highly flammable. Never heat a completely sealed container, which can burst. The drain holes must stay open as the escape path. Run the work outdoors with nothing combustible within 5 m, and keep sand and a lid ready to smother flames. Do not throw water on burning tar or pitch."
+              },
+              {
+                "kind": "paragraph",
+                "text": "! Smoke and fumes irritate lungs. Stand upwind, keep children away, and wash skin with soap or oil and then water after contact."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Do a dry assembly before the first run, checking that the retort sits level, the drain holes sit above the opening and the catch vessel cannot tip. Split the wood to about finger or thumb thickness and keep it under cover. Place spare mud nearby, wet and ready to seal leaks from arm's length using a long paddle."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_tar_and_pitch_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f17_tar_and_pitch_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Check the vessel",
+                    "detail": "Reject anything with unknown residue, paint inside or weak seams. Make five or six holes about 5 mm across in the centre of the base."
+                  },
+                  {
+                    "title": "Dig the catch hole",
+                    "detail": "In dry mineral soil, set the catch vessel level in a small pit."
+                  },
+                  {
+                    "title": "Fit the collar",
+                    "detail": "Place a flat stone or metal sheet with a central hole over the catch vessel, then seat the retort so its holes drain through it. Seal the join thickly with mud."
+                  },
+                  {
+                    "title": "Load wood",
+                    "detail": "Pack split pieces upright and tightly, close the lid and seal the rim with mud. The base holes stay clear."
+                  },
+                  {
+                    "title": "Protect the join",
+                    "detail": "Bank earth about 10 cm deep over the collar so fire cannot reach the catch vessel."
+                  },
+                  {
+                    "title": "Build the outer fire",
+                    "detail": "Raise fuel around and over the retort. Light and bring heat up gradually over half an hour."
+                  },
+                  {
+                    "title": "Maintain",
+                    "detail": "Keep an even hot fire for one to two hours, standing back. Flames jetting from a crack mean stop adding fuel and wait."
+                  },
+                  {
+                    "title": "Cool completely",
+                    "detail": "Let everything cool for several hours or overnight before touching. Opening hot lets air ignite the charge."
+                  },
+                  {
+                    "title": "Recover",
+                    "detail": "Lift the retort, then the catch vessel. Let water separate from tar and pour it off carefully. Keep the charcoal left inside."
+                  },
+                  {
+                    "title": "Make pitch",
+                    "detail": "Warm tar in an open vessel less than half full over gentle coals, stirring with a long stick. Drop a little into cold water; it is ready when it sets firm yet kneads in a warm hand."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Hot pitch sticks to skin and keeps burning. Cool the area immediately with abundant clean water, do not pull the pitch off, and seek skilled care for any burn larger than a palm or on face, hands or joints."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_tar_and_pitch_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f17_tar_and_pitch_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good tar is dark brown, pours slowly and smells smoky and resinous. Paint a stick and a patch of cord, leave them to cure, then soak them and compare with untreated pieces. Pitch should seal a seam without cracking when flexed gently on a cool day."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Only ash inside: air leak, so improve seals",
+                  "Mostly watery liquid: wood too wet or low in resin",
+                  "No flow: fire too weak or holes blocked, to be checked only when cold",
+                  "Brittle pitch: overheated; soften with a little fresh tar",
+                  "Sticky pitch in sun: heat a little longer"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Store finished tar in lidded, labelled containers outdoors or in a separate shed, away from flame and food. Dispose of the sour watery liquid by pouring small amounts onto waste ground far from wells and streams, or keep it sealed and labelled until a safe use is established. Do not tip it into ponds."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Note weight of wood loaded, hours of firing and volume of tar so later runs can be compared fairly."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Retort warped or leaking: retire it rather than repairing it with unknown materials"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_tar_and_pitch_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f17_tar_and_pitch_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Tar and pitch waterproof [[Rafts and Boats]], cordage, roofs and buried timber, and strengthen the joints made in [[Hafting and Handles]]. The retort introduces condensation, used later in [[Separation Methods]] and [[Gas and Coke]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A modest annual run is usually enough for repairs. Plan it after timber felling, when stumps and resinous offcuts are available, and combine it with boat, roof and rope maintenance so that fresh tar is used while it still spreads well. The charcoal left in the retort returns to the fuel store after the same resting period as any other fresh charcoal."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f17_kiln_safety_understand",
+    "floorId": "floor_17",
+    "subjectId": "f17_kiln_safety",
+    "shelf": "Understand",
+    "title": "How kiln hazards work",
+    "description": "Rules that protect people, homes and forests during all high-heat work.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f17_kiln_safety_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f17_kiln_safety_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Hot work harms in five main ways: burns, poisonous or suffocating gases, fire spread, collapse or bursting, and caustic or irritating materials. Each has a different warning sign and a different defence. Good practice puts distance, design and habit between people and the hazard, so that safety does not depend on constant luck."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Carbon monoxide comes from burning with limited air. It binds to the blood and starves the brain of oxygen. It has no colour or smell, and a person may become confused before realising anything is wrong. Carbon dioxide from lime burning is heavier than air and can collect in pits."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Radiant heat and glowing materials burn from a distance. Many fired structures look cold long before they are cold inside."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Defences work best in layers. Siting a kiln far from homes protects even sleeping people; a firebreak limits a spark; a second watcher notices what the first misses; and protective clothing reduces harm when everything else fails. If you remove one layer to save effort, the others must carry more than they were meant to."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_kiln_safety_understand_c2",
+        "title": "Materials and how to recognise hazards",
+        "pages": [
+          {
+            "id": "f17_kiln_safety_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Learn what bursts: waterlogged river stones, flint, wet clay walls, sealed vessels and damp metal moulds. Learn what burns: thatch, dry grass, peat soil, roots and stored fuel."
+              },
+              {
+                "kind": "table",
+                "columns": ["Warning sign", "Meaning", "Action"],
+                "rows": [
+                  [
+                    "Headache, dizziness, nausea",
+                    "Possible carbon monoxide",
+                    "Fresh air, stop work"
+                  ],
+                  ["Cracks widening, bulging wall", "Collapse risk", "Move away, do not prop"],
+                  ["Hissing or popping stones", "Moisture or bursting stone", "Retreat and wait"],
+                  ["Smoke from soil nearby", "Roots or peat burning", "Dig out and douse"],
+                  ["Sudden flame at a vent", "Gas ignition", "Stand clear, keep faces away"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat itself is a hazard to workers before any burn occurs. Heavy sweating, cramps, weakness and headache signal heat exhaustion and call for shade, rest and fluids. Hot dry skin, confusion or collapse signal heatstroke, an emergency that needs immediate cooling and skilled help. Headache may also mean gas, so move the person into fresh air in either case."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Learn the ground as well as the kiln. Dig a small test pit to see whether dark fibrous soil, buried roots or old rubbish lie beneath, because any of these can smoulder unseen for days and surface some distance away."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_kiln_safety_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f17_kiln_safety_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "People relax during long burns, especially at night, when fatigue and gas together are most dangerous. Pouring water onto hot masonry or molten pitch causes spatter, steam and cracking. Loose clothing and synthetic fabrics catch or melt."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No home made test reliably measures carbon monoxide. A flame burning or a person feeling well does not prove the air is safe. The only dependable protection is to work in open moving air and to stay out of enclosed places near combustion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Colour of glow gives a rough guide to heat, from dull red through cherry and orange toward yellow, but daylight and tired eyes make it unreliable. Staring into very hot openings for long periods may harm the eyes. Glance briefly from a distance and shade the view, and treat all colour judgements as approximate."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f17_kiln_safety_build",
+    "floorId": "floor_17",
+    "subjectId": "f17_kiln_safety",
+    "shelf": "Build",
+    "title": "Building a kiln safety system from scratch",
+    "description": "Rules that protect people, homes and forests during all high-heat work.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f17_kiln_safety_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f17_kiln_safety_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need the fire rules of [[Fire Safety]] on floor 3, first aid from [[Wound Care]] on floor 10, settlement layout from [[Settlement Planning]] on floor 11, shared rules from [[Rules and Dispute Settlement]], water supply from [[Wells]] and storage on floor 13, and records from floor 9."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A kiln yard on mineral soil, ideally 30 m or more from homes and stores, downwind of the prevailing wind",
+                  "At least 200 litres of water and a heap of dry sand",
+                  "Beaters, shovels and rakes with long handles",
+                  "Clean cloths, a burn kit and a stretcher",
+                  "Marked boundary posts",
+                  "A signal such as a horn or struck metal"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never use kilns, charcoal braziers or smouldering fuel to warm a room or shelter. People die in their sleep from the gas. If someone collapses near a kiln, do not rush into an enclosed or low space after them. Get them to fresh air only if you can do so without becoming a victim, call for help, start rescue breathing or chest compressions if trained and needed, and get skilled care."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree written rules before any kiln is built, posted or read aloud at each firing. State who may light, who may stop a firing, what weather forbids work and how children and animals are kept out. Anyone present should have the authority to call a halt when they see danger."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_kiln_safety_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f17_kiln_safety_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Site the yard",
+                    "detail": "Walk the area with the council. Choose open level ground away from dry forest, water sources and paths used by children."
+                  },
+                  {
+                    "title": "Clear a firebreak",
+                    "detail": "Strip vegetation to bare soil for at least 5 m around each kiln. Check for peat or thick roots by digging a test hole."
+                  },
+                  {
+                    "title": "Mark zones",
+                    "detail": "Mark an inner zone for the trained worker, an outer zone for helpers, and a boundary no visitor crosses."
+                  },
+                  {
+                    "title": "Place equipment",
+                    "detail": "Put water, sand and tools upwind at the edge, and check them before every firing."
+                  },
+                  {
+                    "title": "Dress properly",
+                    "detail": "Wear close fitting wool, leather or heavy plant fibre, tied hair, closed footwear, gloves and eye protection."
+                  },
+                  {
+                    "title": "Brief the team",
+                    "detail": "Name a firing lead, a second watcher and relief times. No one works a firing alone. State the stop signal."
+                  },
+                  {
+                    "title": "Inspect the structure",
+                    "detail": "Look for cracks, slumped walls and wet patches. Dry new kilns with small fires over days."
+                  },
+                  {
+                    "title": "Check weather",
+                    "detail": "Postpone in high wind, drought fire danger or still heavy air that traps smoke."
+                  },
+                  {
+                    "title": "Monitor and record",
+                    "detail": "Log times, vents, smoke colour, who is on watch and any near miss. Swap watchers every few hours."
+                  },
+                  {
+                    "title": "Close down",
+                    "detail": "Mark the kiln hot, cover it, post a watcher until cold, and inspect the surrounding ground the next two mornings."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "! Burns: cool with clean running water for about twenty minutes, remove rings and unstuck clothing, cover loosely with a clean cloth, and do not apply tar, ash, fat or ice. Large, deep, facial, hand or child burns need skilled care."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_kiln_safety_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f17_kiln_safety_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Hold a drill before the first firing. Time how long it takes to raise the alarm, gather at the meeting point and bring water to the kiln. Ask each worker to state the symptoms of gas poisoning and what to do. Feel the ground at the firebreak edge during a burn; warmth suggests burning roots."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the log monthly. Near misses are free lessons if people report them without blame."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Smoke drifting into homes: change firing days or move the yard",
+                  "Watchers falling asleep: shorten shifts and pair people",
+                  "Repeated cracking: dry longer and thicken walls",
+                  "Missing tools: assign a checker and a fixed storage place",
+                  "Complaints of headaches: stop, find the source and increase distance and airflow"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "After any burn, collapse, gas symptom or escaped fire, stop and look for causes in the design and routine, not only in one person's action. Change something concrete, record it and tell every crew. Replace worn gloves and cracked tool handles at once, and refill water and sand before people go home."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the equipment, not only the people. Carry a full water vessel the distance from store to kiln, swing the beater, and open the burn kit to confirm that cloths are clean and dry. Replace anything that has been borrowed for other work. A checklist kept as a row of tally marks is enough, provided one named person signs it with their mark before every firing and the firing lead looks at it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f17_kiln_safety_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f17_kiln_safety_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "These habits protect [[Charcoal Making]], [[Lime Burning]] and [[Pottery and Kilns]]. They scale up to [[Mine Safety]], [[Metal Fume Safety]], [[Workshop Safety]] and [[Boiler Safety]], where the same ideas of hazard zones, named responsibility and honest reporting save lives."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A trained firing lead can pass the system on by supervising newcomers through two or three complete firings before they take charge. Keep the written rules, the log and the equipment checklist together, and revisit the site plan whenever new houses, fields or kilns are added nearby, so that safe distances are not slowly lost."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Newcomers should first practise the alarm, the first aid steps and the closing routine with a cold kiln"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

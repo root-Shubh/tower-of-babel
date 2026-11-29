@@ -1,0 +1,1776 @@
+[
+  {
+    "id": "f67_electrical_power_understand",
+    "floorId": "floor_67",
+    "subjectId": "f67_electrical_power",
+    "shelf": "Understand",
+    "title": "How electrical power works",
+    "description": "The measurement and budgeting of power and energy so that supply matches demand.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f67_electrical_power_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f67_electrical_power_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Power is the rate at which energy is delivered. In a direct current circuit, power in watts equals voltage multiplied by current. A 12 volt lamp drawing 2 amperes uses 24 watts. Energy is power multiplied by time: one thousand watts for one hour is a kilowatt-hour, the practical unit for sharing and charging for electricity."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In alternating current circuits that contain motors or transformers, current and voltage may not rise and fall together. The product of effective voltage and current is called apparent power, measured in volt-amperes. The useful part is smaller, and the ratio of the two is the power factor. Cables and generators must be sized for the current, even the part that does no useful work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A grid stores almost nothing. At every moment generation must equal use plus losses. If demand exceeds supply, alternators slow, frequency falls and voltage sags. If demand drops suddenly, they speed up. Keeping this balance is the central task of anyone who runs a power system."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Losses matter in every budget. Wires, transformers, battery charging and idle machines all consume energy that no user sees. A battery bank may return only about two thirds to four fifths of what was put into it, so energy used directly at the time of generation goes further than energy stored."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_electrical_power_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f67_electrical_power_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Ammeter and voltmeter: for instant readings at the station and main feeders.",
+                  "Wattmeter: has both current and voltage connections and reads true power.",
+                  "Energy meter: a spinning disc or electronic counter that records kilowatt-hours; salvage and check against a known load.",
+                  "Frequency indicator: vibrating reeds of different lengths or a meter dial.",
+                  "Known resistive loads: heating elements or lamps with readable ratings for checking instruments."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Appliance", "Typical power (approximate)"],
+                "rows": [
+                  ["Efficient lamp", "3 to 15 W"],
+                  ["Radio receiver", "5 to 30 W"],
+                  ["Small refrigerator, while running", "60 to 200 W"],
+                  ["Small workshop motor", "300 W to 2 kW"],
+                  ["Cooking ring or kettle", "1 to 3 kW"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ratings printed on equipment are a starting point. Measure where you can, since age, load and starting surges change real demand."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_electrical_power_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f67_electrical_power_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "People often confuse kilowatts with kilowatt-hours. A station rated 3 kilowatts can supply at most 3 kilowatts at one instant, but about 72 kilowatt-hours in a full day if run continuously at that level. A budget needs both figures: peak power and daily energy."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A second mistake is assuming everyone will use power at different times without checking. Evening cooking and lighting tend to coincide. Electric heating can swallow the whole supply of a small station, so it is usually best fed only from surplus through a controller."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Motor starting surges can be several times running current and can collapse a small system. Stagger large starts and know which loads may be shed first."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No meter is perfect. Compare instruments against each other and against known loads, record the difference as shown in [[Error and Repeatability]], and do not argue over small discrepancies that fall within the uncertainty."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f67_electrical_power_build",
+    "floorId": "floor_67",
+    "subjectId": "f67_electrical_power",
+    "shelf": "Build",
+    "title": "Building a power budget and control station from scratch",
+    "description": "The measurement and budgeting of power and energy so that supply matches demand.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f67_electrical_power_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f67_electrical_power_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "A working source such as [[Hydroelectric Plants]] or [[Alternators]] (floor 66).",
+                  "Meters from [[Electrical Measurement]] (floor 64).",
+                  "Arithmetic and ratios from [[Fractions and Ratios]] (floor 27) and clocks from [[Timekeeping]] (floor 28).",
+                  "A way to decide priorities openly, from [[Councils and Voting]] (floor 31).",
+                  "Record books as in [[Accounting]] (floor 30)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather the community's needs before connecting anything. List every intended load, its power, the hours it will run and the person responsible. Be honest about what the source can deliver in its worst season, not its best."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Fitting meters exposes live conductors. Mount and connect them with the supply off and proven dead, and enclose all terminals before energising."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a simple connection register with one line per building: who is responsible, the appliances present, the agreed limit and the date of inspection. Set up a clock visible from the board so that readings carry reliable times."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide in advance how disputes are settled. A written rule that applies equally to the operator's own house prevents much resentment when supply is short."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_electrical_power_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f67_electrical_power_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Measure the firm supply",
+                    "detail": "Record the output the station can hold through the driest week or calmest spell. Use about 80 per cent of this as the figure you plan to allocate, keeping the rest in reserve."
+                  },
+                  {
+                    "title": "Rank the loads",
+                    "detail": "Put clinic lighting, medicine cooling, water pumping and communication first; workshops next; household comforts after. Write the ranking down and have it approved."
+                  },
+                  {
+                    "title": "Make the daily table",
+                    "detail": "For each hour of the day, add the power of loads expected to run. Find the highest hour and the total energy. Remember that refrigerators cycle on and off."
+                  },
+                  {
+                    "title": "Level the demand",
+                    "detail": "Move pumping, battery charging and water heating into quiet hours. Agree workshop timetables so that two large motors are not started together."
+                  },
+                  {
+                    "title": "Build the main board",
+                    "detail": "On a non-combustible backing in a dry room, mount an isolator, main protective device, voltmeter, ammeter, frequency indicator and a separate switch and fuse for each feeder. Label every item."
+                  },
+                  {
+                    "title": "Set limits per user",
+                    "detail": "Give each connection a fuse or breaker matched to its agreed share, for instance a few hundred watts for a home in a small scheme. Record the rating in the book."
+                  },
+                  {
+                    "title": "Write load shedding rules",
+                    "detail": "State the readings at which feeders are switched off and the order, for example when frequency or voltage falls more than about five per cent for longer than a minute. Restore one feeder at a time."
+                  },
+                  {
+                    "title": "Log and review",
+                    "detail": "Read meters at fixed times each day, total energy weekly, and hold a monthly review of faults, shortages and fair contributions."
+                  }
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Load", "Power", "Hours per day", "Energy per day"],
+                "rows": [
+                  ["Ten clinic and street lamps", "100 W", "10", "1.0 kWh"],
+                  ["Water pump", "750 W", "3", "2.25 kWh"],
+                  ["Vaccine refrigerator (running half the time)", "100 W", "12", "1.2 kWh"],
+                  ["Workshop motor", "1500 W", "5", "7.5 kWh"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "After the first week, replace estimates with measurements. Switch large loads on one at a time while watching the station ammeter, and note both the surge and the steady current. Correct the daily table and recompute the peak."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In a direct current battery system, keep the same table in ampere-hours as well. Plan to use no more than about half of a lead-acid bank's capacity in an ordinary cycle, since deep discharge shortens its life."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_electrical_power_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f67_electrical_power_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Compare the sum of user meters with the station meter. Losses in a short low voltage system should be modest; a gap much above a tenth to a fifth suggests long thin lines, a faulty meter, leakage or unauthorised connection. These thresholds are rough guides."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Meaning", "Action"],
+                "rows": [
+                  [
+                    "Lamps dim every evening",
+                    "Peak exceeds supply or lines too thin",
+                    "Shift loads; measure voltage at the far end"
+                  ],
+                  ["Frequency dips on motor start", "Surge too large", "Add soft start or stagger"],
+                  [
+                    "Station fuse blows",
+                    "Overload or fault",
+                    "Disconnect feeders and reconnect singly"
+                  ],
+                  [
+                    "Current high but little useful work",
+                    "Poor power factor",
+                    "Avoid idling motors; size motors correctly"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the shedding plan once with everyone warned. If operators cannot find the right switch quickly in poor light, relabel the board."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A board that distributes power can deliver a fatal shock or a violent arc. Only trained people may open it, standing on a dry insulating surface, with a second person present who knows how to isolate the supply."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check the energy meters themselves once a year by running a known resistive load for a timed hour. A 1 kilowatt heater should advance the meter by close to one unit, allowing for its actual supply voltage, which changes the power it draws."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_electrical_power_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f67_electrical_power_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A power budget turns a fragile generator into a public service. It supports decisions about when to build more capacity, guides line design in [[Transmission]], and gives fair numbers for contributions or tariffs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It also prepares you to connect further stations, to size battery banks as in [[Batteries and Cells]], and to plan efficient [[Lighting]], which often frees more power than a new turbine would add."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Publish the daily table where users can read it. People who understand why a limit exists are far more likely to respect it and to report faults early."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the budget after each change of season. Water sources shrink, nights lengthen and new appliances appear, and a table that was sound six months ago may now promise power that does not exist."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f67_electrical_power_foundations",
+    "floorId": "floor_67",
+    "subjectId": "f67_electrical_power",
+    "shelf": "Foundations",
+    "title": "Electrical Power: Foundations",
+    "description": "How electricity is generated, carried over long distances and delivered safely to homes.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f67_electrical_power_foundations_c1",
+        "title": "Generation",
+        "pages": [
+          {
+            "id": "f67_electrical_power_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Most electricity is generated by spinning a magnet within coils of wire. The motion comes from turbines driven by steam, flowing water or wind.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Power is the rate at which energy is transferred, measured in watts. A kilowatt-hour is the energy used by a one-kilowatt load running for one hour.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Hydroelectric plants use falling water.",
+                  "Thermal plants heat water into steam.",
+                  "Wind turbines turn in moving air."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Generating stations and their wiring carry lethal voltages. Keep well clear of substations and overhead lines."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_electrical_power_foundations_c2",
+        "title": "Transmission",
+        "pages": [
+          {
+            "id": "f67_electrical_power_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Transformers raise voltage for long-distance transmission and lower it again near consumers. High voltage reduces the current needed for the same power, which cuts losses in the wires.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The late 1800s debate between direct and alternating current was won largely by alternating current, because transformers made it easy to change voltage."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Grid operators balance supply and demand every moment. Failures can cascade, so networks are designed with redundant routes.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Household wiring must be installed or repaired by a qualified electrician. Faulty connections can overheat and start fires."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f67_electrical_power_practice",
+    "floorId": "floor_67",
+    "subjectId": "f67_electrical_power",
+    "shelf": "Practice",
+    "title": "Electrical Power: Practice",
+    "description": "Covers reading an electricity bill, estimating energy use and the safe habits that prevent electrical accidents.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f67_electrical_power_practice_c1",
+        "title": "Estimating Energy Use",
+        "pages": [
+          {
+            "id": "f67_electrical_power_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Energy used equals the power rating of an appliance multiplied by the hours it runs. Dividing the watts by one thousand gives kilowatts before multiplying by hours.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Read the rating",
+                    "detail": "Find the wattage on the appliance label."
+                  },
+                  {
+                    "title": "Convert to kilowatts",
+                    "detail": "Divide watts by one thousand."
+                  },
+                  {
+                    "title": "Multiply by hours",
+                    "detail": "The result is kilowatt-hours used."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Multiplying by the unit price gives an estimated cost. Standby power adds up over a year, even when devices seem off.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_electrical_power_practice_c2",
+        "title": "Safe Habits at Home",
+        "pages": [
+          {
+            "id": "f67_electrical_power_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Keep cords away from water and heat.",
+                  "Do not overload a single socket.",
+                  "Replace damaged plugs and cables."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Residual current devices cut the supply quickly when they detect current leaking to earth. They are a standard protection in many homes.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never touch exposed wires, and never try to free a person touching a live source with your bare hands. Switch off the supply or call emergency services."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f67_transmission_understand",
+    "floorId": "floor_67",
+    "subjectId": "f67_transmission",
+    "shelf": "Understand",
+    "title": "How transmission works",
+    "description": "Moving large amounts of power over distance at raised voltage to limit losses.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f67_transmission_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f67_transmission_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Every conductor has resistance, so some power turns to heat on the way. The loss equals current squared multiplied by resistance. For the same power, doubling the voltage halves the current and cuts line loss to a quarter. This is why power is stepped up by transformers for the journey and stepped down again near users."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Resistance rises with length and falls with cross-sectional area. Copper has a resistivity of about 0.017 ohm square millimetres per metre and aluminium about 0.028. A two-wire line has current flowing out and back, so count both conductors."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Voltage drop matters as much as lost power. A common design aim is to keep the drop from source to farthest user within about 5 to 10 per cent. Long lines also have inductance and capacitance that affect voltage in alternating current systems, increasingly so as distance grows."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A worked example shows the effect. Sending 5 kilowatts at 230 volts needs about 22 amperes. Through a line with 1 ohm total resistance the loss is nearly 500 watts. At ten times the voltage the current is a tenth and the loss falls to about 5 watts, although transformers at each end add losses of their own."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_transmission_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f67_transmission_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Item", "Recognise good material by", "Reject if"],
+                "rows": [
+                  [
+                    "Aluminium conductor with steel core",
+                    "Silvery strands round a darker steel centre",
+                    "Broken strands, white powdery corrosion"
+                  ],
+                  [
+                    "Copper conductor",
+                    "Reddish metal under brown or green surface",
+                    "Nicks, kinks, brittle annealed patches"
+                  ],
+                  [
+                    "Porcelain or glass insulator",
+                    "Rings clearly when tapped, smooth glaze",
+                    "Dull sound, cracks, chips to the body"
+                  ],
+                  [
+                    "Timber pole",
+                    "Straight, sound, seasoned and preserved",
+                    "Soft at ground line, deep splits, hollow sound"
+                  ],
+                  [
+                    "Transformer",
+                    "Sealed tank or dry coils with readable plate",
+                    "Oil leaks, burnt smell, unknown old oil"
+                  ]
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Old transformers and capacitors may contain persistent toxic oils. Do not drain, burn or reuse unknown oil, do not let it touch skin or water, and set suspect units aside in a bunded, covered store."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Aluminium and copper joined directly corrode, especially when wet. Use a proper bimetal connector and keep joints under mechanical clamping."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_transmission_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f67_transmission_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The typical amateur error is using high voltage because it saves wire without having the insulation, clearances, switchgear, protective devices and trained people it requires. High voltage can arc across a gap, so a person need not touch a conductor to be killed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lines also fail mechanically. Wire sags more when hot and tightens in cold weather; wind and ice add load. Poles at corners and ends bear sideways pull and need stays or struts."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Higher voltage line work requires specialised training, rated equipment and strict switching procedures. This text teaches principles only for voltages above ordinary mains. If trained linemen are not available, stay with short low voltage lines and place generation near the load."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Distance limits low voltage distribution. Beyond several hundred metres with more than a few kilowatts, the conductors needed become very heavy, and that is the point to seek competent help with transformers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, a line is a permanent obligation. Someone must patrol it, cut vegetation, replace rotten poles and answer fault reports, often in bad weather. Build only as much as the community can maintain."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f67_transmission_build",
+    "floorId": "floor_67",
+    "subjectId": "f67_transmission",
+    "shelf": "Build",
+    "title": "Planning and building lines from scratch",
+    "description": "Moving large amounts of power over distance at raised voltage to limit losses.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f67_transmission_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f67_transmission_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "A load estimate from [[Electrical Power]] (this floor).",
+                  "Conductor drawn by [[Wire Drawing]] (floor 38) or salvaged cable.",
+                  "Transformer principles from [[Coils and Transformers]] (floor 65).",
+                  "Poles from [[Seasoning Timber]] (floor 8) and foundations from the methods of [[Loads and Stresses]] (floor 42).",
+                  "Route survey skills from [[Surveying]] (floor 29).",
+                  "Safety discipline from [[Electrical Safety]] (floor 64)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The procedure below is for a low voltage line built while completely disconnected from any source. Obtain agreement on the route, access and tree clearance from landholders first, and choose a route that avoids roofs, flood channels, playgrounds and places where tall carts or masts pass."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather insulators, tie wire, stays, anchors, rollers, ropes, a tensioning tackle as in [[Levers and Pulleys]], ladders or climbing gear, and enough spare conductor for repairs. Inspect every lifting rope before use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Produce a drawing showing pole numbers, spans, conductor size, protective devices and every point where the line can be isolated. Keep one copy at the station and one with the line team."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_transmission_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f67_transmission_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Calculate current",
+                    "detail": "Divide the power at the far end by the voltage. For 2 kilowatts at 230 volts this is about 9 amperes with a resistive load; allow more for motors."
+                  },
+                  {
+                    "title": "Calculate voltage drop",
+                    "detail": "Drop equals 2 times length in metres times current times resistivity, divided by area in square millimetres. For 200 m, 9 A and 10 mm squared copper the drop is about 6 volts, under 3 per cent."
+                  },
+                  {
+                    "title": "Choose conductor",
+                    "detail": "Pick the smallest area that satisfies both voltage drop and heating, then check mechanical strength. Very thin soft wire will not survive as an overhead span even if electrically adequate."
+                  },
+                  {
+                    "title": "Survey and stake",
+                    "detail": "Mark poles roughly 30 to 50 m apart for light low voltage lines, closer on bends and slopes. Keep conductors well above head and cart height, commonly at least 5 to 6 m over roads; use any applicable standard you hold."
+                  },
+                  {
+                    "title": "Set poles",
+                    "detail": "Dig holes about one sixth of pole length deep, deeper in soft ground. Raise with a team using ropes and props, plumb the pole, and ram fill in thin layers."
+                  },
+                  {
+                    "title": "Stay corners and ends",
+                    "detail": "Fix a stay wire opposite the line pull, anchored to a buried block, with an insulator inserted above head height."
+                  },
+                  {
+                    "title": "String conductors",
+                    "detail": "Pay out over rollers without dragging or kinking, tension evenly to a consistent sag, then tie to insulators with matching soft wire."
+                  },
+                  {
+                    "title": "Test, inspect and energise",
+                    "detail": "With the line isolated, check continuity, check that no conductor connects to earth or another conductor, walk the route, warn residents, then energise from the station with someone watching the ammeter."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Treat every line as live until it is disconnected at all possible sources, tested dead and earthed by a competent person. Private generators and battery inverters can feed a line backwards and electrocute a worker. Require a changeover switch for every private source."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Falls from poles and dropped poles cause serious injury. Use a belt or harness, inspect the pole before climbing, keep helpers outside the drop zone and appoint one person to call lifting commands."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Treat timber before erection, especially the section that will sit at ground level where moisture and air together feed rot. Use preservatives with gloves and keep them away from wells. Cap the pole top with a sloping cut and cover to shed rain."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mount insulators on firm crossarms or brackets with conductors spaced widely enough that wind cannot swing them together, commonly 30 cm or more on short low voltage spans."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For buried cable, use only cable made for burial, lay it in a bedded trench at least half a metre deep, place warning tiles or tape above it and record the route on the drawing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_transmission_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f67_transmission_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Measure voltage at both ends with normal load and compare the drop with your calculation. A much larger drop indicates a poor joint, undersized wire or more load than planned. After dark, with the line live, listen and look from the ground only for sizzling, glowing or arcing joints."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Likely cause", "Response"],
+                "rows": [
+                  [
+                    "Warm or discoloured joint",
+                    "Loose or corroded connection",
+                    "Isolate and remake"
+                  ],
+                  [
+                    "Flicker in wind",
+                    "Conductors clashing or loose tie",
+                    "Increase spacing, retension"
+                  ],
+                  ["Leakage in rain", "Cracked or dirty insulator", "Isolate and replace"],
+                  ["Leaning pole", "Poor footing or missing stay", "Isolate, reset, stay"],
+                  ["Tree contact", "Growth into line", "Isolate before cutting"]
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A fallen wire can energise the ground around it. Keep everyone at least 10 m away, do not touch anyone still in contact, and cut supply at the source before approaching."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect the whole route at fixed intervals and after storms. Number the poles so that a report can say exactly where trouble lies."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before the first energising, confirm that the protective device at the station will operate for a fault at the far end. A long thin line may limit fault current so much that a large fuse never blows; use a smaller device or an intermediate fuse."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_transmission_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f67_transmission_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Lines allow generation to sit where water or fuel is, and users to live where land is good. Several villages can share reserve capacity and a clinic can be supplied from two directions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Within buildings the work continues under [[Distribution and Wiring]], and no line is complete without the measures in [[Protection and Earthing]]. The same pole routes can later carry the [[Cables]] of a telephone system, kept at a safe separation below the power conductors."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f67_distribution_and_wiring_understand",
+    "floorId": "floor_67",
+    "subjectId": "f67_distribution_and_wiring",
+    "shelf": "Understand",
+    "title": "How distribution and wiring work",
+    "description": "The safe delivery of low voltage power into buildings and to individual points of use.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f67_distribution_and_wiring_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f67_distribution_and_wiring_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Distribution takes power from a substation or station board to many users. A radial system branches outward like a tree and is simple to protect and fault-find. A ring feeds each point from two directions but needs more careful protection. Small settlements should begin radially."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inside a building, a supply passes through a meter or service fuse, a main switch, a protective board and then separate circuits. Lamps and sockets connect in parallel, so each receives the full voltage and one failure does not darken the rest. Switches and fuses go in the live conductor, never only in the neutral."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wire heats according to the current it carries. Cables bundled together, buried in thatch or insulation, or run through hot places cool poorly and must carry less. The protective device is chosen to protect the cable, not merely the appliance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Single-phase supplies use a live and a neutral. Where a three-phase system feeds a street, houses are connected to different phases in turn so that the loads remain roughly equal. An unbalanced system overheats the neutral, and a broken shared neutral can place far more than normal voltage across lightly loaded homes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_distribution_and_wiring_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f67_distribution_and_wiring_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Copper area", "Conservative fuse or breaker", "Typical use"],
+                "rows": [
+                  ["1.5 square mm", "10 A", "Lighting"],
+                  ["2.5 square mm", "16 A", "Socket outlets"],
+                  ["4 square mm", "20 A", "Heavier single appliance"],
+                  ["6 square mm", "25 to 32 A", "Short feeders"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "These pairings are deliberately cautious, general figures. Heat, insulation type, bundling and length change the safe value, so follow any rated tables you recover."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Sound insulation is flexible and unbroken; cracked, sticky or crumbling covering must be scrapped.",
+                  "Colour codes differ between regions and periods. Test and label; never trust colour alone on salvaged wiring.",
+                  "Aluminium building wire is silvery and needs connectors rated for it.",
+                  "Accessories should close fully, grip pins firmly and show no scorch marks."
+                ]
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early installations used bare or cloth-covered wire on wooden strips and open knife switches. They caused many shocks and fires and are not acceptable practice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test salvaged cable along its whole length. Flex it, look at both ends for green or black corrosion, and measure insulation between cores. Short sound pieces are useful inside equipment but should not be chained into long hidden runs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_distribution_and_wiring_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f67_distribution_and_wiring_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Loose terminals are a leading cause of electrical fire: they heat, loosen further and eventually arc. Twisted and taped joints behind walls or in roofs are especially dangerous. Every joint belongs inside an accessible enclosure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Other errors include fitting a larger fuse to stop nuisance blowing, running flexible cord as permanent wiring, putting sockets near basins, daisy-chaining many adaptors and omitting the earth conductor."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Water, wet floors and metal surroundings make ordinary voltages far more lethal. Keep sockets and switches out of wash areas, and use extra-low voltage or professionally designed protected circuits there."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Capacity is also a limit. A building wired for two lamps cannot safely take a cooker later simply by adding a socket. Reassess the supply cable, board and earth whenever a large load is proposed."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f67_distribution_and_wiring_build",
+    "floorId": "floor_67",
+    "subjectId": "f67_distribution_and_wiring",
+    "shelf": "Build",
+    "title": "Wiring a building from scratch",
+    "description": "The safe delivery of low voltage power into buildings and to individual points of use.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f67_distribution_and_wiring_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f67_distribution_and_wiring_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "A tested supply line from [[Transmission]] and a budget from [[Electrical Power]] (this floor).",
+                  "Circuit knowledge from [[Circuits]] (floor 64).",
+                  "Insulated cable from [[Wire and Insulation]] (floor 65), tested before use.",
+                  "Protective devices and earth described in [[Protection and Earthing]] (this floor).",
+                  "Building skills from [[Timber Framing]] (floor 19) and [[Mortar and Plaster]] (floor 20)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw each room and mark lamps, switches, sockets and the board before buying or salvaging parts. Provide enough outlets that no one needs a tangle of adaptors. Keep the first houses simple: one lighting circuit and one or two socket circuits."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do all installation with the building disconnected from every source, including private batteries and generators. Connection to the supply should be made only by a trained person after inspection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Collect insulated tools, a cable stripper or sharp knife, a continuity tester made from a cell and lamp, labels, clips, enclosed junction boxes and spare fuses of each rating. Dry, test and sort salvaged accessories before work starts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree a written wiring standard for the settlement covering colours, circuit sizes, socket positions and who may inspect. Consistency lets any trained person understand any house."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_distribution_and_wiring_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f67_distribution_and_wiring_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Place the board",
+                    "detail": "Choose a dry, reachable, ventilated spot at about chest height, away from fuel, bedding and thatch. Mount on a non-combustible backing."
+                  },
+                  {
+                    "title": "Plan circuits",
+                    "detail": "Group points so that each circuit's likely load stays under about 80 per cent of its protective rating. Give any large appliance its own circuit."
+                  },
+                  {
+                    "title": "Run cable",
+                    "detail": "Use straight vertical and horizontal routes so later workers can predict them. Clip every 25 to 40 cm, use gentle bends, sleeve through walls and sharp edges, and protect low runs with conduit."
+                  },
+                  {
+                    "title": "Fit boxes and accessories",
+                    "detail": "Strip only enough insulation to enter the terminal fully. Do not nick strands. Tighten, tug each wire and check again. Clamp the cable sheath at entry."
+                  },
+                  {
+                    "title": "Wire lighting",
+                    "detail": "Take live through the switch to the lamp holder and return by neutral. Connect the switched live to the centre contact of a screw holder."
+                  },
+                  {
+                    "title": "Wire sockets",
+                    "detail": "Connect live, neutral and earth to the marked terminals consistently throughout. Check the convention printed on the fitting."
+                  },
+                  {
+                    "title": "Connect earth",
+                    "detail": "Bring every circuit earth and metal fitting back to the main earth bar, in an unbroken conductor with no switch or fuse."
+                  },
+                  {
+                    "title": "Test before power",
+                    "detail": "Check earth continuity, insulation between conductors, correct polarity with a battery and lamp, and that each fuse disconnects only its circuit."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Drilling and chasing walls can hit hidden cables and makes harmful dust. Confirm supplies are dead, wear eye protection and damp down masonry dust."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In thatched, timber or earth buildings take extra care. Keep cable visible on the surface where it can be inspected, hold it clear of roofing straw, and protect it against rodents with conduit. Where a cable passes through an outside wall, slope the sleeve downward to the outside and form a drip loop so that rain runs off before reaching the entry."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_distribution_and_wiring_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f67_distribution_and_wiring_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An insulation test between live and earth and between neutral and earth should show very high resistance, preferably many megohms on new work. After energising, test each socket for voltage and polarity with a reliable tester and press the test button on any earth leakage device."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Action"],
+                "rows": [
+                  ["Fuse blows at once", "Short circuit", "Isolate, split the circuit and test"],
+                  [
+                    "Leakage device trips",
+                    "Current escaping to earth",
+                    "Unplug appliances, test wiring and dampness"
+                  ],
+                  [
+                    "Crackle or fishy smell",
+                    "Overheating connection",
+                    "Switch off and open the point"
+                  ],
+                  [
+                    "One lamp very bright, others dim on a multi-wire system",
+                    "Broken neutral",
+                    "Disconnect supply at once"
+                  ],
+                  ["Lamp holder live with switch off", "Switch in neutral", "Rewire"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Issue each household a drawing and a card showing which fuse feeds what and where the main switch is. Reinspect at least yearly and after floods, storms, rodent damage or alterations."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Load each new circuit for an hour with its heaviest expected appliances and then, with power switched off and proven dead, feel terminals and cable for warmth. Any noticeably hot spot must be corrected before the installation is accepted."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, label the board while the facts are fresh. Write the circuit name, protective rating, cable size and test date next to each device, and file the same entries in the station register."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_distribution_and_wiring_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f67_distribution_and_wiring_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Safe wiring brings light to study and care, power to sewing machines, pumps and workshop tools, and charging points for radios. Poor wiring brings fire, so the inspector's role is as important as the installer's."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Train inspectors through [[Apprenticeship]] and record every installation. The same practices serve the [[Exchanges]] and station rooms of the coming communication floor, and prepare the larger [[Building Services]] of modern construction."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Handover is part of the job. Walk each household through the main switch, the meaning of a blown fuse and a tripped leakage device, and the signs that call for an inspector: heat, smell, sparks, tingles or damaged insulation. Children should learn early that sockets, fallen wires and the board are never to be touched."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f67_protection_and_earthing_understand",
+    "floorId": "floor_67",
+    "subjectId": "f67_protection_and_earthing",
+    "shelf": "Understand",
+    "title": "How protection and earthing work",
+    "description": "The fuses, breakers, leakage devices and earth connections that cut off faults before they kill or burn.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f67_protection_and_earthing_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f67_protection_and_earthing_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A fault happens when current takes a path it should not. In a short circuit it flows directly between conductors, and a very large current results. In an earth fault it flows to metalwork or ground, perhaps through a person. Protection must notice and disconnect quickly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A fuse is a deliberately weak link that melts when current is too high. A circuit breaker opens a contact using heat for modest overloads and a magnet for heavy faults. Neither protects well against shock, because a current far too small to blow a fuse can stop a heart. A residual current device compares the current going out with that returning and opens if they differ, commonly by 30 milliamperes for personal protection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Earthing connects exposed metal to a common conductor joined to the ground and, in many systems, to the supply neutral at one defined point. If a live wire touches a metal case, enough fault current flows to operate the protection, and the case is held nearer to earth voltage meanwhile."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Current through the body, not voltage alone, does the harm. Even some tens of milliamperes across the chest can disturb the heart or stop breathing, and wet skin lets far more current pass than dry skin."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_protection_and_earthing_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f67_protection_and_earthing_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Earth electrode: copper or copper-coated steel rod, galvanised pipe or buried strip, with a bolted clamp.",
+                  "Earth conductor: copper of generous size, protected from damage and clearly marked.",
+                  "Fuse links: enclosed cartridges are preferred; read the current and voltage rating and whether suitable for direct current.",
+                  "Breakers: salvaged units must operate crisply, reset firmly and show no burn marks.",
+                  "Leakage devices: identified by a test button and a marked trip current."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Direct current arcs do not extinguish themselves as readily as alternating arcs. A switch or fuse marked only for alternating current may fail violently on a battery bank. Check the marking."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never replace a fuse with nails, foil or thick wire. The cable then becomes the fuse and burns inside the wall."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_protection_and_earthing_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f67_protection_and_earthing_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Many believe that an earth rod alone makes equipment safe. Soil resistance is often too high for a rod to pass enough current to blow a fuse; a leakage device is then essential. Dry sand and rock are particularly poor, and resistance changes with season."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Other mistakes are joining neutral and earth at several places inside a building, breaking the earth to cure hum or tripping, and bonding some metal items but not those beside them. A person bridging two metal objects at different voltages receives the difference."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protection does not make live work safe. A leakage device cannot detect a person touching live and neutral at once, and it can fail, so it is a second line of defence behind insulation, enclosures and isolation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lightning carries enormous current. Surge arrestors and good bonding reduce damage, but no home-built measure guarantees safety. During storms keep away from lines, wired equipment and tall conductors."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f67_protection_and_earthing_build",
+    "floorId": "floor_67",
+    "subjectId": "f67_protection_and_earthing",
+    "shelf": "Build",
+    "title": "Building protection and earthing from scratch",
+    "description": "The fuses, breakers, leakage devices and earth connections that cut off faults before they kill or burn.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f67_protection_and_earthing_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f67_protection_and_earthing_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Wired circuits from [[Distribution and Wiring]] (this floor).",
+                  "Measurement methods from [[Electrical Measurement]] (floor 64).",
+                  "Shock first aid principles from [[Electrical Safety]] (floor 64) and [[Wound Care]] (floor 10).",
+                  "Rods or strip from [[Forging]] (floor 35) or salvage, and clamps from [[Coppersmithing]] (floor 34).",
+                  "Knowledge of soil from [[Soil Basics]] (floor 12)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Settle on one earthing arrangement for the whole system with whoever designs the station, and write it down. Mixing arrangements between neighbouring buildings creates dangerous voltage differences. Where anyone with formal electrical training is available, have them approve the scheme."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A fault can raise earth conductors and electrodes to a dangerous voltage. Disconnect the supply before opening or testing any earth connection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Collect spare fuse links of every rating in use, labelled in separate tins. Make a diagram of the earthing system showing each electrode, clamp, bar and bond, so that later alterations do not silently remove one."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_protection_and_earthing_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f67_protection_and_earthing_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose the electrode site",
+                    "detail": "Pick permanently moist soil close to the board, away from buried water pipes and cables of unknown purpose. Dig a test hole first to check for services."
+                  },
+                  {
+                    "title": "Install the electrode",
+                    "detail": "Drive a rod 1.5 to 2.5 m deep with a protective cap, or bury 10 m or more of bare strip at least half a metre down. Several rods spaced at least their own length apart work better than one."
+                  },
+                  {
+                    "title": "Connect it",
+                    "detail": "Clean metal to brightness, clamp firmly, coat against corrosion and cover with an inspection box. Run the earth conductor to the board without sharp bends."
+                  },
+                  {
+                    "title": "Establish the main bar",
+                    "detail": "Join electrode, circuit earths, metal water pipes and structural metal that could become live to a single accessible bar, one bolt per conductor."
+                  },
+                  {
+                    "title": "Grade the protection",
+                    "detail": "Size the final circuit device to the cable, then the main device larger, so that a fault trips the nearest one first."
+                  },
+                  {
+                    "title": "Fit leakage protection",
+                    "detail": "Install a 30 milliampere device on circuits that people touch, and always on outdoor and workshop sockets. A less sensitive delayed one at the source may protect long feeders against fire."
+                  },
+                  {
+                    "title": "Measure the earth",
+                    "detail": "Use an earth resistance tester if available. Lower is better; values well under 100 ohms are often sought where leakage devices give the shock protection, but required figures depend on the arrangement."
+                  },
+                  {
+                    "title": "Test and label",
+                    "detail": "Verify continuity from each metal fitting to the bar, operate every test button, and label the main switch and bar with warnings."
+                  }
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Device", "Protects against", "Does not protect against"],
+                "rows": [
+                  ["Fuse", "Overload and short circuit", "Small shock currents"],
+                  ["Circuit breaker", "Overload and short circuit", "Small shock currents"],
+                  [
+                    "Leakage device",
+                    "Current escaping to earth",
+                    "Contact between live and neutral"
+                  ],
+                  ["Earth conductor", "Live metal casings", "Damaged insulation on bare live parts"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check polarity and the neutral link before relying on any protection. In some arrangements the neutral is earthed only at the source; in others also at each service entrance. Follow the one arrangement your system has chosen, and never create an extra link because it seems to stop a fault symptom."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For battery systems, place a fuse close to the battery terminal, since a spanner or damaged cable can draw hundreds of amperes and cause burns, fire or battery rupture. Cover terminals with insulating caps."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protect mains-fed workshops further with emergency stop switches at exits, placed so that anyone can reach one without leaning over a machine."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_protection_and_earthing_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f67_protection_and_earthing_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Press each leakage test button monthly; the supply must drop at once. A button that works proves the mechanism but not the earth wiring, so check earth continuity separately each year. Record electrode resistance in wet and dry seasons."
+              },
+              {
+                "kind": "table",
+                "columns": ["Finding", "Concern", "Remedy"],
+                "rows": [
+                  [
+                    "Test button does nothing",
+                    "Failed or unpowered device",
+                    "Isolate circuit and replace"
+                  ],
+                  [
+                    "Frequent tripping",
+                    "Damp, damaged cable or faulty appliance",
+                    "Find the leak; never bypass"
+                  ],
+                  ["High earth resistance", "Dry soil or corroded joint", "Add rods, remake clamp"],
+                  ["Tingle from a casing", "Missing earth or fault", "Disconnect immediately"],
+                  ["Upstream device trips first", "Poor grading", "Revise ratings"]
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "For electric shock, switch off the supply before touching the casualty. If you cannot, and only at ordinary low voltage, push them clear with a dry non-conducting object. Never approach a high voltage casualty until the line is confirmed dead. Call for skilled care, give rescue breathing and chest compressions if trained and needed, and have every serious shock examined."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Verify grading by considering each circuit in turn: identify which device should open for a fault at the farthest point and write that expectation in the register. When a real fault occurs, compare what happened with what you expected and correct any mismatch."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_protection_and_earthing_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f67_protection_and_earthing_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "With protection in place, electricity can safely enter clinics, schools and workshops. Operators can isolate one faulty branch while the rest stays alive, which greatly improves reliability."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The earthing practice continues into radio masts in [[Antennas]], telephone line arrestors in [[Cables]] and the lightning and fire measures of [[Fire Protection]]. Keep a test register with dates, readings and signatures so that neglect cannot hide."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reward early reporting. Households that mention a tingling tap, a warm plug or a scorched fitting give the inspector a chance to prevent a death, so such reports should be answered the same day."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f67_lighting_understand",
+    "floorId": "floor_67",
+    "subjectId": "f67_lighting",
+    "shelf": "Understand",
+    "title": "How electric lighting works",
+    "description": "Producing and placing electric light efficiently and safely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f67_lighting_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f67_lighting_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A filament lamp passes current through a fine wire that glows white hot. It is simple but turns only a few per cent of its power into visible light. Gas discharge lamps pass current through vapour; fluorescent tubes turn the resulting ultraviolet into visible light with a coating. Light emitting diodes produce light directly in a semiconductor and are far more efficient and long-lived."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Light output is measured in lumens. The amount falling on a surface is measured in lux, which is lumens per square metre. For a point-like lamp, doubling the distance roughly quarters the illumination, so a small lamp near the work often beats a powerful lamp on a high ceiling."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Different tasks need different levels. As rough guides, around 50 to 100 lux serves for passages, 150 to 300 for general rooms and 300 to 750 for reading, sewing or fine work. Surgery and very fine tasks need more, with backup supplies."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Colour matters too. Warm yellowish light is restful in the evening, while whiter light helps people judge colours of cloth, wounds and wiring. Poor colour quality can hide the signs a nurse needs to see."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_lighting_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f67_lighting_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Lamp", "Recognition", "Approximate lumens per watt"],
+                "rows": [
+                  ["Filament", "Visible thin wire in clear bulb, runs very hot", "8 to 15"],
+                  ["Fluorescent", "White coated glass tube or coil, needs ballast", "50 to 90"],
+                  [
+                    "Light emitting diode",
+                    "Small yellowish chips behind a lens or cover",
+                    "70 to 150"
+                  ],
+                  ["Arc lamp (historical)", "Two carbon rods", "Bright but hazardous"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Salvaged diodes and their driver circuits are the most valuable find. A diode needs controlled current; connecting it straight to a battery usually destroys it. A series resistor works for low power: resistance equals supply voltage minus diode voltage, divided by the wanted current."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Fluorescent tubes contain mercury. Store them upright and protected. If one breaks, clear the room and ventilate, avoid sweeping with a broom that spreads powder, lift fragments with damp card into a sealed container and keep it away from water and food."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Carbon arc lamps lit early streets but give intense ultraviolet light, fumes, heat and fire risk, and are not suitable for homes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_lighting_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f67_lighting_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Glare is a frequent failing: an unshaded bright lamp in the line of sight makes it harder to see. Shade the source and light walls and ceiling, which reflect light back. Pale limewashed surfaces can add noticeably to useful light."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Low voltage systems suffer from voltage drop; the same lamps need far thicker wire at 12 volts than at 230. Over-voltage sharply shortens filament life, while under-voltage makes filaments dim and orange."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Home-wound filament lamps need vacuum pumps, glass-to-metal seals and fine filament, which is demanding work. Treat it as a long-term workshop goal and conserve salvaged lamps meanwhile. Early carbonised filaments are feasible in principle but short-lived and uncertain without good vacuum."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Light quality also depends on a steady supply. Slowly turning machines can make lamps flicker noticeably, which tires the eyes and can make a rotating tool appear still. Never rely on a single flickering source beside moving machinery."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f67_lighting_build",
+    "floorId": "floor_67",
+    "subjectId": "f67_lighting",
+    "shelf": "Build",
+    "title": "Building a lighting system from scratch",
+    "description": "Producing and placing electric light efficiently and safely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f67_lighting_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f67_lighting_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Protected circuits from [[Distribution and Wiring]] and [[Protection and Earthing]] (this floor).",
+                  "Bulb and shade glass from [[Glassmaking]] (floor 45).",
+                  "Reflectors from [[Sheet Metal]] (floor 38) and optics from [[Lenses and Mirrors]] (floor 45).",
+                  "Batteries from [[Batteries and Cells]] (floor 64) for emergency light.",
+                  "A salvage inventory following [[Supply Inventory]] (floor 2)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Survey where light changes lives most: birth room and clinic, school, kitchen, workshop and dangerous paths. Put efficient lamps there first. Count available lamps and set aside spares for medical use."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Hot lamps ignite cloth, paper and thatch. Keep at least a hand span or more from filament lamps to anything combustible, and never drape cloth over a lamp."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather lamp holders, switches, cable, brackets, whitewash made as in [[Lime Burning]], and a stable ladder. Sort salvaged lamps by voltage and type and test each on a protected bench circuit before installing it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mark the voltage beside every socket and holder. Mixing a low voltage battery circuit and a mains circuit with identical fittings leads to destroyed lamps and shocks, so choose fittings that cannot be interchanged."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_lighting_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f67_lighting_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Estimate lumens",
+                    "detail": "Multiply the wanted lux by the area in square metres, then roughly double it to allow for losses. A 3 by 4 m schoolroom corner at 300 lux needs about 7000 lumens, or less if lamps hang close to desks."
+                  },
+                  {
+                    "title": "Choose lamps",
+                    "detail": "Divide by lumens per watt to find power. Use several moderate lamps spread out in place of one intense source."
+                  },
+                  {
+                    "title": "Make reflectors",
+                    "detail": "Cut shallow cones of bright metal or whitened sheet, leaving ventilation holes at the top. Smooth every edge and keep metal clear of terminals."
+                  },
+                  {
+                    "title": "Mount fittings",
+                    "detail": "Hang lamps from rigid supports, not by their live wires. In damp, dusty or knock-prone places use enclosed fittings with guards."
+                  },
+                  {
+                    "title": "Place switches",
+                    "detail": "Put a switch at each entrance, at a consistent height, and separate rows so that daylight-side lamps can be turned off."
+                  },
+                  {
+                    "title": "Add emergency light",
+                    "detail": "Provide battery lamps at exits, the clinic and the power station, kept charged through a fused charger and tested monthly."
+                  },
+                  {
+                    "title": "Light outdoor hazards",
+                    "detail": "Use weather-resistant fittings on posts at crossings, steps and water edges, protected by a leakage device and switched from a sheltered place."
+                  },
+                  {
+                    "title": "Measure and adjust",
+                    "detail": "Compare brightness with a simple grease spot photometer: a paper with an oily spot looks even when lamps on both sides give equal light, and the squared distances give their ratio."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Switch off and let a lamp cool before changing it. A broken bulb leaves live bare parts; isolate the circuit before removing the stump. Work from a stable ladder held by a helper."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a low voltage village system, run the main cable at the highest practical voltage and reduce it near the lamps with a suitable converter. Check drop with all lamps on: more than about half a volt on a 12 volt circuit is already noticeable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In the birth room and operating area, provide two independent sources and a movable lamp on a stable stand, so that one failure does not leave the attendant in darkness."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Whiten ceilings and upper walls and keep windows clean, so that daylight does as much of the work as possible and lamps are needed for fewer hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_lighting_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f67_lighting_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ask users to read small print and thread a needle at their normal places, including older people, who need considerably more light. Check that no one faces a bare bright source and that stairs have no deep shadows."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Remedy"],
+                "rows": [
+                  ["Dim at far rooms", "Voltage drop", "Thicker cable or move supply"],
+                  [
+                    "Short lamp life",
+                    "Over-voltage or vibration",
+                    "Measure voltage; add flexible mount"
+                  ],
+                  ["Flicker", "Loose contact or unsteady source", "Tighten; check generator speed"],
+                  [
+                    "Diode lamp overheats",
+                    "Enclosed with no heat path",
+                    "Add metal heat sink and vents"
+                  ],
+                  ["Emergency lamp fades quickly", "Worn battery", "Test capacity and replace"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clean lamps and reflectors on a schedule, since dust and soot can remove a large share of light. Record failures by location; repeated losses in one spot reveal a fixable fault."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the emergency lamps by switching off the main supply during an evening drill, announced beforehand. Walk every exit route and note where people hesitate, then move or add a lamp at that point."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the measurements. A short table of room, lamp type, power and judged adequacy lets you compare designs and shows where one better placed lamp could replace two poor ones."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_lighting_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f67_lighting_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable light lengthens the working and learning day, makes night births and emergency care safer, and reduces the fire and smoke hazards of flame lamps."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The knowledge of glass, vacuum and filaments leads toward electron tubes used in [[Transmitters and Licensing]]. Efficient lighting also leaves more of your budget in [[Electrical Power]] free for pumps, refrigeration and workshops."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Better light also needs rules for its use: switch off in empty rooms, report broken guards, and return portable lamps to their charging places each morning."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]
