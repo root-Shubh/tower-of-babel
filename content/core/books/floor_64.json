@@ -1,0 +1,1395 @@
+[
+  {
+    "id": "f64_static_and_current_understand",
+    "floorId": "floor_64",
+    "subjectId": "f64_static_and_current",
+    "shelf": "Understand",
+    "title": "How charge and current work",
+    "description": "The behaviour of electric charge at rest and in steady flow.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f64_static_and_current_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f64_static_and_current_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Matter contains positive and negative charge, usually in equal amounts. Rubbing two unlike materials can move negative charge from one to the other, leaving both charged. Like charges repel and unlike charges attract, with a force that weakens quickly with distance. A charged object can also pull on a neutral scrap by shifting the charges within it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A current is charge in motion. In metals, loosely held negative particles drift along the wire when a source maintains a difference of electrical pressure, called voltage, between its ends. Current is measured in amperes. By long convention it is said to flow from the positive terminal round the circuit to the negative, although the electrons in a metal drift the other way. Either description works if used consistently."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Current needs a complete path. It does three easily observed things: heats the conductor, produces magnetism around it and drives chemical change in conducting liquids. Static charge, by contrast, can reach high voltage while holding very little charge, so it sparks sharply and then is gone."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_static_and_current_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f64_static_and_current_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Conductors let charge move freely. Copper is the practical favourite; silver is slightly better, aluminium lighter, iron much poorer. Salt water and acids conduct by moving charged particles. Graphite conducts moderately. Damp wood, damp cloth and the human body conduct enough to be dangerous at high voltage."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Insulators hold charge in place: dry glass, glazed porcelain, dry silk, wax, shellac, resin, rubber and dry seasoned wood. None is perfect. Surface moisture, dirt and cracks create leaks, which explains why static experiments succeed on dry days and fail on humid ones."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test a material by placing it in a gap in a low-voltage circuit with a sensitive indicator. Strong deflection marks a good conductor, weak deflection a poor one, and none an insulator at that voltage, which does not promise safety at higher voltage."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_static_and_current_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f64_static_and_current_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "People often say a battery or generator gets used up of electricity. Charge circulates; what is spent is energy, delivered to lamp, heater or motor. Current is the same going into a lamp as coming out. Another confusion is between voltage and current: voltage drives, current is the resulting flow, and resistance limits it."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Lightning is a giant electrical discharge. Never fly kites or raise rods or wires to collect it; this has killed experimenters. In storms shelter in a substantial building away from wires and pipes."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Charge stored by rubbing machines or glass jar condensers can accumulate into painful or dangerous shocks. Keep jars small, do not connect several together and discharge them with an insulated tool before touching."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Static sparks can ignite fuel vapour and dust. Simple instruments only indicate charge roughly, and weather changes results greatly, so record humidity and repeat observations."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f64_static_and_current_build",
+    "floorId": "floor_64",
+    "subjectId": "f64_static_and_current",
+    "shelf": "Build",
+    "title": "Building charge and current demonstrations from scratch",
+    "description": "The behaviour of electric charge at rest and in steady flow.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f64_static_and_current_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f64_static_and_current_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Work in pairs, with one person handling materials and the other watching and writing. Prepare two sets of each insulator so that a charged item can be compared with an untouched one. Scrape clean the ends of every wire and check coil insulation for bare spots before winding. Keep steel knives, tools and nails at least an arm's length from the compass, and mark on the bench where it stands."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a dry room away from fuels, dust and flammable vapour, and gather the following."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Glass rods and clean jars, from [[Glassmaking]] (floor 45)",
+                  "Resin, wax or shellac-like gum, from [[Tar and Pitch]] (floor 17) and [[Glues and Finishes]] (floor 8)",
+                  "Dry wool, silk or fur, from [[Wool and Eggs]] (floor 15) and [[Looms and Weaving]] (floor 21)",
+                  "Thin metal leaf or foil, from [[Coppersmithing]] (floor 34) or [[Zinc, Lead and Tin Handling]] (floor 48)",
+                  "Copper wire, from [[Wire Drawing]] (floor 38)",
+                  "A compass needle, from [[The Compass]] (floor 43)",
+                  "Salt, vinegar and zinc strip for one simple cell, from [[Salt Production]] (floor 47)",
+                  "A notebook ruled for conditions and results, from [[Experiment Records]] (floor 32)"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dry the glass, cloth and stands near a stove, though never so close that they scorch, and let them cool. Fingerprints and humid breath spoil insulation, so handle insulators by one end."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_static_and_current_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f64_static_and_current_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Move from charge at rest to a steady current."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Charge a rod",
+                    "detail": "Rub a dry glass rod briskly with silk, and a resin or wax rod with wool, for about 20 seconds. Each should lift tiny dry paper scraps from a centimetre or so away. If neither does, dry everything and try again."
+                  },
+                  {
+                    "title": "Show two kinds",
+                    "detail": "Hang one charged resin rod level on a dry silk thread. Bring a second charged resin rod near: it pushes away. Bring charged glass near: it attracts."
+                  },
+                  {
+                    "title": "Make an electroscope",
+                    "detail": "Pass a copper wire through a waxed stopper into a dry jar. Bend the lower end and drape over it a narrow strip of thinnest leaf about 5 cm long, so two halves hang side by side. Add a smooth metal knob on top."
+                  },
+                  {
+                    "title": "Test charge and leakage",
+                    "detail": "Touch a charged rod to the knob; the leaves spread. Time how long they take to fall halfway. A few seconds means damp or dirty insulation."
+                  },
+                  {
+                    "title": "Show conduction",
+                    "detail": "Touch the knob in turn with dry glass, a held wire, damp cord and dry wood. Fast collapse marks a conductor draining charge to your body."
+                  },
+                  {
+                    "title": "Make a current indicator",
+                    "detail": "Wind 20 to 50 turns of insulated wire in a flat loop around a compass, with the wire running north to south along the needle at rest."
+                  },
+                  {
+                    "title": "Produce a steady current",
+                    "detail": "Put clean zinc and copper strips, not touching, in salt water. Connect them to the coil. The needle should swing and hold, though it will weaken over minutes."
+                  },
+                  {
+                    "title": "Reverse and vary",
+                    "detail": "Swap the connections and the swing reverses. Raise the plates so less is immersed and the swing falls. Remove one wire and it returns to rest."
+                  },
+                  {
+                    "title": "Record",
+                    "detail": "Note date, weather, materials, distance, deflection and anything unexpected. Disconnect cells and wipe the plates when finished."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_static_and_current_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f64_static_and_current_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A good electroscope on a dry day keeps its leaves apart for at least half a minute. The current indicator must read zero with the circuit broken and move the same way every time for the same connections."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  ["No static effect", "Humid air or dirty insulator", "Dry, clean, change cloth"],
+                  [
+                    "Leaves stick to jar",
+                    "Jar charged or leaves too long",
+                    "Breathe not on it, discharge, trim"
+                  ],
+                  [
+                    "Needle does not move",
+                    "Open joint or insulation left on ends",
+                    "Scrape ends bright, tighten"
+                  ],
+                  [
+                    "Needle moves with wires disconnected",
+                    "Nearby iron or magnet",
+                    "Move away from tools and nails"
+                  ],
+                  ["Swing fades rapidly", "Gas on the copper plate", "Lift, wipe and replace plate"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "To show that the compass responds to current and not to the metal, move the same unconnected strips near it: copper and zinc should have no effect. Have a second person repeat each result without coaching. If two attempts disagree, change one factor at a time until the cause is found."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_static_and_current_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f64_static_and_current_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Write a short explanation of each result in the learner's own words, separating what was seen, such as leaves spreading, from the idea used to explain it, such as like charges repelling. Revisit the demonstrations in a humid season and compare. Pupils who have seen the same apparatus succeed and fail for known reasons will check connections, dryness and surroundings before doubting or inventing a principle, which is a valuable habit for every later electrical floor."
+              },
+              {
+                "kind": "paragraph",
+                "text": "These observations lead directly to [[Batteries and Cells]] and [[Circuits]] on this floor, and the swinging needle opens the path to [[Electromagnetism]] and [[Induction]]. Understanding static also informs dust and fuel handling safety, and later [[Wire and Insulation]]. Keep the electroscope and indicator as teaching tools, and write beside each the conditions in which it works, so students learn that a failed demonstration is evidence to investigate."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f64_batteries_and_cells_understand",
+    "floorId": "floor_64",
+    "subjectId": "f64_batteries_and_cells",
+    "shelf": "Understand",
+    "title": "How cells work",
+    "description": "Devices that turn chemical change into electric current, and how to build and maintain them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f64_batteries_and_cells_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f64_batteries_and_cells_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Two quantities describe what a cell can do. Its voltage sets how strongly it drives current, and its capacity, often counted as amperes multiplied by hours, sets how long it can keep doing so before the reactants or surfaces give out. Drawing a heavy current usually yields less total charge than drawing a gentle one, and cold slows the chemistry. A cell showing normal voltage with nothing connected may still collapse under load, so test it while it is working."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A cell has two different electrodes in a conducting liquid or paste called the electrolyte. One metal gives up electrons more readily than the other. When the outside wire joins them, electrons travel through it while charged particles move through the electrolyte to complete the circuit. The chemical change is the fuel; when reactants are consumed or surfaces blocked, current falls."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Voltage depends mainly on the materials, not on size. A larger plate area and shorter distance between plates reduce internal resistance and allow more current. Cells in series, positive of one to negative of the next, add their voltages. Cells in parallel, like terminals joined, keep one voltage and share the current."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Primary cells are discarded or rebuilt after use. Secondary cells, such as lead and acid accumulators, can be recharged by driving current backwards, which reverses the chemical change with some loss of energy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_batteries_and_cells_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f64_batteries_and_cells_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Zinc is a bluish-white metal that makes a good negative electrode. Copper serves as the positive electrode. Clean surfaces matter; dull oxide and grease hinder action. A copper and zinc pair gives roughly 1 volt, often between about 0.7 and 1.1 depending on electrolyte and condition."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The gravity form of the Daniell cell uses copper in copper sulphate solution at the bottom and zinc in a weaker zinc sulphate or salt solution floating above; a porous unglazed pot can separate the two instead. It gives about 1.1 volts steadily. Copper sulphate forms blue crystals and is harmful if swallowed and to water life."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lead plates are soft, grey and heavy. In a charged accumulator the positive plate carries a dark brown coating and the negative is grey, immersed in dilute sulphuric acid. White hard crusts show sulphation from standing discharged."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_batteries_and_cells_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f64_batteries_and_cells_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Simple salt cells polarise: hydrogen bubbles cover the copper and current drops. Impurities in zinc cause it to waste away even when idle, so lift plates out after use. Mixing old and new cells makes the weak ones heat or reverse."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Sulphuric acid burns skin and blinds. Always add acid slowly to water, never water to acid. Wear eye protection and acid-resistant covering, use glass or other proven containers and flush splashes with running water for at least 20 minutes while seeking skilled help."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Charging gives off hydrogen and oxygen that explode from a single spark. A short circuit across an accumulator can melt tools, burn flesh and burst the case."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Home cells supply little energy for the metal consumed. They suit signalling, plating and study far better than heating or heavy work. Capacity figures for hand-made cells vary widely and must be measured."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f64_batteries_and_cells_build",
+    "floorId": "floor_64",
+    "subjectId": "f64_batteries_and_cells",
+    "shelf": "Build",
+    "title": "Building cells from scratch",
+    "description": "Devices that turn chemical change into electric current, and how to build and maintain them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f64_batteries_and_cells_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f64_batteries_and_cells_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Decide what the cells are for, because a bell used a few seconds a day and an indicator left on for hours demand different designs. Estimate the voltage and current needed from a trial load. Prepare labels, a tray under every jar, a log with the date of assembly and a separate locked shelf for chemicals. Make one practice cell with salt water before handling any copper sulphate or acid."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work at a bench with ventilation, water, spill sand and no flame."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Zinc, lead and copper sheet, from [[Zinc, Lead and Tin Handling]] (floor 48) and [[Coppersmithing]] (floor 34)",
+                  "Glass or glazed jars and unglazed porous pots, from [[Glassmaking]] (floor 45) and [[Pottery and Kilns]] (floor 18)",
+                  "Salt and copper sulphate, from [[Acids and Bases]] (floor 47) methods",
+                  "Sulphuric acid from trained makers, from [[Sulphur and Phosphate Industry]] (floor 62), needed only for accumulators",
+                  "Wire and screw terminals, from [[Wire Drawing]] (floor 38) and [[Screw Threads]] (floor 37)",
+                  "Safety practice from [[Chemical Safety]] (floor 46) and [[Laboratory Practice]] (floor 46)",
+                  "A current indicator from [[Static and Current]] (this floor)"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Wash hands after handling lead, copper salts and zinc solutions, keep food and children out, and never melt or sand lead indoors. Collect spent liquids and metals for recovery instead of pouring them away."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_batteries_and_cells_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f64_batteries_and_cells_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Build a gravity or porous pot cell first. Leave accumulators until acid handling is practised."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare electrodes",
+                    "detail": "Cut a copper sheet and a thick zinc plate about 10 cm by 10 cm, each with an attached lead. Scrub bright and rinse. Coat the joint above the liquid with pitch or wax against corrosion."
+                  },
+                  {
+                    "title": "Prepare the porous pot",
+                    "detail": "Use an unglazed, lightly fired pot that dampens on the outside within minutes without dripping. Soak it in clean water."
+                  },
+                  {
+                    "title": "Make solutions",
+                    "detail": "In labelled jars dissolve copper sulphate in water until deep blue and nearly saturated. For the zinc side use weak salt water, about 1 small spoon per cup."
+                  },
+                  {
+                    "title": "Assemble",
+                    "detail": "Stand copper in the outer jar with blue solution and zinc in the porous pot, with liquid levels about equal. Keep metal pieces from touching one another or the other solution."
+                  },
+                  {
+                    "title": "Test one cell",
+                    "detail": "Connect to the indicator. Expect an immediate steady deflection. Note it, and again after 30 minutes under a small load."
+                  },
+                  {
+                    "title": "Join cells in series",
+                    "detail": "Build three or four identical cells, each in its own jar. Connect copper of one to zinc of the next with short thick wires. A reversed cell shows as reduced output."
+                  },
+                  {
+                    "title": "Maintain",
+                    "detail": "Top up with water, replace crystals as blue colour fades, scrape the zinc and renew sludged solution. Lift plates and rinse if idle for days."
+                  },
+                  {
+                    "title": "Prepare lead plates",
+                    "detail": "Only after training, mount two or more lead sheets separated by glass or wood spacers in a covered but vented jar of dilute acid mixed beforehand by a competent person and allowed to cool."
+                  },
+                  {
+                    "title": "Form and charge",
+                    "detail": "Charge gently from several primary cells or a later generator, positive to positive, in open air. Alternate charge and discharge many times to build capacity. Stop if hot, and keep sparks away by switching off before disconnecting."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_batteries_and_cells_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f64_batteries_and_cells_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test the whole bank under its real load at the start and end of a working period. If output is poor, connect the indicator to one cell at a time to find the weak member instead of dismantling all of them. Repair or replace it and note the cause. Never test an accumulator by shorting its terminals to see a spark; this can burst the case and ignite gas."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure each cell's deflection with the same indicator and load, and record the time taken to fall to half. That gives a practical comparison of capacity."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Cause", "Remedy"],
+                "rows": [
+                  ["No output", "Broken lead or dry pot", "Check joints, refill, soak pot"],
+                  [
+                    "Rapid fall",
+                    "Polarisation or spent solution",
+                    "Renew copper salt, clean plates"
+                  ],
+                  [
+                    "Zinc coated brown",
+                    "Copper solution crossing over",
+                    "Replace pot or keep cell under light load"
+                  ],
+                  ["White crust on lead", "Left discharged", "Recharge slowly, replace if severe"],
+                  ["Warm cell at rest", "Internal short", "Separate plates, remove debris"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Weigh the zinc before and after a week to learn how much metal a given service consumes, and compare with the useful work done. Keep each jar numbered with its history so failing cells are found quickly. Inspect for cracks before each use and stand jars in a tray able to hold a full spill."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_batteries_and_cells_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f64_batteries_and_cells_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Assign a named attendant who inspects, tops up and records every few days, with a deputy. A neglected bank fails exactly when a signal is needed. Plan supplies of zinc, copper salt and clean water, and recover copper from spent sludge. Compare the labour and metal consumed with the service given, since this honest figure shows why mechanical generators, studied two floors higher, are such an important next step."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dependable cells power [[Circuits]] and [[Electrical Measurement]], supply [[Telegraphy]] and bells, and permit [[Electrorefining Principles]] to be applied at small scale. Accumulators later support [[Energy Storage]] and [[Emergency Radio Nets]]. A recovery routine for zinc, lead and copper links this work to [[Material Recycling]], reducing both cost and poisoning risk."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f64_circuits_understand",
+    "floorId": "floor_64",
+    "subjectId": "f64_circuits",
+    "shelf": "Understand",
+    "title": "How circuits work",
+    "description": "Connecting sources, conductors, switches and loads, and predicting their behaviour.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f64_circuits_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f64_circuits_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Wires themselves have resistance, so some voltage is lost along them before it reaches the load, and that share of energy warms the wire. Long thin runs to a distant bell or lamp may therefore fail although the same parts work on the bench. The remedy is thicker wire, a shorter route or a load that needs less current. Heating rises with the square of current: doubling current through the same wire produces about four times as much heat."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A circuit is a closed path containing a source and a load. An open circuit has a gap and no current. A short circuit offers an easy path that bypasses the load, so current becomes large and wires and cells overheat."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Resistance opposes current and is measured in ohms. For many metal conductors at steady temperature, voltage equals current times resistance. A 6 volt source across 12 ohms drives 0.5 ampere. Power, the rate of energy use, equals voltage times current, here 3 watts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Resistance rises with wire length and falls as cross section grows. In a series circuit one current passes through every part, resistances add and voltage is shared. In a parallel circuit each branch gets the full voltage, branch currents add and the total resistance is lower than that of any single branch. At every junction the current entering equals the current leaving."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_circuits_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f64_circuits_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Copper wire is soft, reddish and takes joints well. Judge thickness by measuring ten close turns on a rod and dividing by ten. Thin wire heats sooner and loses more voltage over distance. Iron wire and certain alloys have higher resistance and serve in resistors and heating elements."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Insulation may be spun cotton or silk soaked in varnish or wax, or rubber where available. Bare wires must be spaced on insulating supports. Switches are springy metal contacts moved by an insulating handle. Fuses are short pieces of thin wire or low-melting alloy mounted on a noncombustible base."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Faults reveal themselves by warmth, discolouration, a smell of scorching, green or white corrosion, loose screws, brittle insulation and lamps that flicker when a wire is moved."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_circuits_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f64_circuits_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Beginners connect a wire directly across a source, leave twisted joints loose, or assume current is consumed along the path. Ohm's relation fails for lamp filaments as they heat, for cells and arcs, and for many other devices, so measure rather than assume. Sources have internal resistance, so voltage drops under load."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not use these methods with mains or any high voltage supply. Work on extra low voltage only, such as a few cells. Treat even low voltage sources of high current as a burn and fire hazard."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never replace a fuse with thicker wire or a nail. It removes the protection that prevents fire."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hand-made resistors and fuses vary, so each needs testing. Calculations ignore joint resistance and temperature unless these are included, and errors of a fifth or more are common with rough parts."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f64_circuits_build",
+    "floorId": "floor_64",
+    "subjectId": "f64_circuits",
+    "shelf": "Build",
+    "title": "Building circuits from scratch",
+    "description": "Connecting sources, conductors, switches and loads, and predicting their behaviour.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f64_circuits_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f64_circuits_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test each cell, wire and terminal singly before building anything larger, and set aside failures for repair. Prepare a card for each practice circuit showing the drawing, the expected behaviour and a space for measured results. Decide that the switch is always open while hands are changing connections, and make this the first thing a partner checks. Keep a small stock of spare fuse wire, labelled by gauge."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a dry wooden bench with a master disconnect near your hand."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Two to six tested cells, from [[Batteries and Cells]] (this floor)",
+                  "Insulated copper wire, from [[Wire Drawing]] (floor 38) with fibre covering from [[Spinning]] (floor 21)",
+                  "Wooden boards and brass or copper terminals, from [[Sawing and Joinery]] (floor 8) and [[Bronze Alloys]] (floor 34)",
+                  "Thin iron wire for resistors, from [[Wire Drawing]] (floor 38)",
+                  "Soldering tools, from [[Welding and Soldering]] (floor 38)",
+                  "A current indicator, from [[Static and Current]] (this floor)",
+                  "Arithmetic with proportions and simple formulas, from [[Fractions and Ratios]] (floor 27)"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A true filament lamp may not yet be available. Use a short length of very fine iron wire as a visible load, or a traded small lamp, and treat any glowing wire as a source of burns."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_circuits_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f64_circuits_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Draw each circuit before wiring it."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Agree symbols",
+                    "detail": "Choose one drawing mark each for cell, wire, junction, switch, resistor, fuse and indicator. Post the key above the bench."
+                  },
+                  {
+                    "title": "Make boards and terminals",
+                    "detail": "Fix screw terminals about 3 cm apart on dry waxed boards. Label them. Scrape wire ends bright and wrap clockwise under washers so tightening closes the loop."
+                  },
+                  {
+                    "title": "Make a switch and fuse",
+                    "detail": "Screw a springy copper strip so it presses a stud, with a wooden knob. Mount a short thin fuse wire between two terminals on tile or slate, next to the source positive."
+                  },
+                  {
+                    "title": "Close a simple loop",
+                    "detail": "Wire source, fuse, switch, resistor and indicator in one ring with the switch open. Check against the drawing, then close briefly and watch for heat before leaving it on."
+                  },
+                  {
+                    "title": "Wire series loads",
+                    "detail": "Add a second equal resistor in line. The current should fall to roughly half if source resistance is small."
+                  },
+                  {
+                    "title": "Wire parallel loads",
+                    "detail": "Reconnect both across the same two points. Total current should rise to about twice the single load value. Measure each branch."
+                  },
+                  {
+                    "title": "Test wire length",
+                    "detail": "Stretch resistance wire along a metre rule and tap it with a sliding contact at 25, 50, 75 and 100 cm. Current should fall as the included length grows."
+                  },
+                  {
+                    "title": "Calibrate the fuse",
+                    "detail": "Behind a shield, on a noncombustible surface, find which wire gauge carries normal current coolly yet melts soon when current rises. Record gauge and length and prepare spares."
+                  },
+                  {
+                    "title": "Make two-way control",
+                    "detail": "Use two changeover switches joined by two wires so a signal can be turned on or off from either end. Check all four switch positions."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_circuits_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f64_circuits_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Set challenges in which a teacher hides one fault, such as a broken wire inside its covering, a loose washer or a reversed cell, and the learner must find it using the drawing and the indicator. Require them to say what they expect before each test. Guessing and swapping parts at random may succeed on a small board but fails on a long line, where each test costs a walk."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Predict each reading, write it down, then measure. Agreement within about a fifth is reasonable for rough parts; closer agreement comes with better instruments."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Action"],
+                "rows": [
+                  [
+                    "Nothing works",
+                    "Open joint, blown fuse or flat cell",
+                    "Test source, then each link in order"
+                  ],
+                  [
+                    "Fuse melts at once",
+                    "Short circuit",
+                    "Disconnect, trace the drawing, find bare contact"
+                  ],
+                  ["Warm joint", "Loose or dirty connection", "Clean, tighten or solder"],
+                  ["Output fades", "Source weakening", "Test cells singly"],
+                  ["Flicker on touch", "Broken strand or loose screw", "Replace wire, remake joint"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fault finding goes fastest by halving: test the middle of the path, decide which half holds the break and repeat. Disconnect the source before altering anything. After each session open the switch, remove one source lead and confirm that nothing remains warm."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_circuits_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f64_circuits_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A practical first service is a call bell or signal lamp between two buildings, run at extra low voltage on well supported, insulated and labelled wire. Keep the route away from water, roofs struck by lightning and places where animals chew. Before relying on it, measure the current at the far end, agree a daily test and keep a simpler backup, such as a runner or hand bell, for the day it fails."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Circuit skill is needed for [[Electrical Measurement]], [[Telephones]], [[Distribution and Wiring]] and [[Protection and Earthing]]. Series and parallel switches also model logical and and or, an idea taken much further in [[Logic Gates]]. Keep tested drawings in a bound book with measured values and mistakes found, so that others can rebuild and verify each arrangement."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f64_electrical_measurement_understand",
+    "floorId": "floor_64",
+    "subjectId": "f64_electrical_measurement",
+    "shelf": "Understand",
+    "title": "How electrical measurement works",
+    "description": "Making and using instruments that put numbers on current, voltage and resistance.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f64_electrical_measurement_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f64_electrical_measurement_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Connecting any instrument changes the circuit a little. An ammeter with noticeable resistance lowers the current it is meant to report, and a voltmeter that draws noticeable current lowers the voltage across a weak source. Compare the instrument's resistance with that of the circuit to judge whether the disturbance matters, and note it on the record. Balance methods, in which no current passes through the indicator at the moment of reading, avoid much of this difficulty."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electricity is known through its effects. A current in a coil turns a magnetic needle; the greater the current and the more turns, the greater the twist. A current heats a wire, which lengthens. A current through a plating bath deposits metal in proportion to the total charge passed, which offers a basic way to calibrate."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An ammeter measures current and is placed in series, so it should have very low resistance. A voltmeter measures voltage between two points and is placed across them, so it should have very high resistance and draw little current. The same sensitive movement can serve either role with a low-resistance bypass, called a shunt, or a high series resistance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A bridge circuit compares an unknown resistance with a known one. When the middle indicator reads zero, the ratios of the two sides are equal, so the result does not depend on the indicator's calibration or exact source voltage."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_electrical_measurement_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f64_electrical_measurement_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A good movement has a light needle on a sharp low-friction pivot or fine suspension, a compact coil of insulated copper wire and a draught-proof glazed case. Non-magnetic fittings of brass, copper and wood prevent false pull. A mirror under the pointer helps the reader look straight down."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Standards need stable materials. Resistance coils should use an alloy whose resistance changes little with temperature, where such wire can be made or obtained; the exact composition and behaviour should be tested. Iron and copper change noticeably as they warm."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Copper deposition offers a reference: one ampere flowing for one hour deposits close to 1.19 g of copper from copper sulphate solution, given clean plates and gentle current. Weigh the washed and dried cathode before and after."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_electrical_measurement_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f64_electrical_measurement_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Connecting an ammeter across a source makes a short circuit that destroys it. Reading from the side introduces parallax. A tangent galvanometer works with the coil aligned along the earth's magnetic field, and nearby iron or other currents upset it. Its reading follows the tangent of the deflection angle, so equal steps of angle do not mean equal steps of current; mid-scale angles near 45 degrees are most precise."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Use only low-voltage sources with home-made instruments. Their insulation is untested and must never be connected to high voltage or mains."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Calibration drifts with temperature, pivot wear, magnet or field changes and knocks. A figure with many decimal places is not therefore accurate. State the uncertainty, and distinguish agreement between your own instruments from agreement with an outside standard."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f64_electrical_measurement_build",
+    "floorId": "floor_64",
+    "subjectId": "f64_electrical_measurement",
+    "shelf": "Build",
+    "title": "Building measuring instruments from scratch",
+    "description": "Making and using instruments that put numbers on current, voltage and resistance.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f64_electrical_measurement_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f64_electrical_measurement_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Walk the compass slowly over the bench to find hidden iron: nails, bolts or buried pipes will swing the needle, and the bench must move if they do. Prepare a record sheet with columns for date, time, turns used, forward readings, reversed readings, average, temperature and observer. Practise weighing the same clean copper plate several times until the balance results agree closely, because the plating calibration is only as good as that weighing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set up a bench far from iron pipes, tools, stoves and other current-carrying wires."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Compass needle and card divided in degrees, from [[The Compass]] (floor 43) and [[Geometry]] (floor 29)",
+                  "Insulated copper wire, from [[Wire Drawing]] (floor 38)",
+                  "Wooden formers, brass screws and glass cover, from [[Woodworking Basics]] (floor 6) and [[Glassmaking]] (floor 45)",
+                  "Accurate balance and standard masses, from [[Weights and Balances]] (floor 28)",
+                  "A reliable clock, from [[Timekeeping]] (floor 28)",
+                  "Steady cells and a plating jar, from [[Batteries and Cells]] (this floor)",
+                  "Switches, fuses and boards, from [[Circuits]] (this floor)",
+                  "Methods for repeated readings and uncertainty, from [[Error and Repeatability]] (floor 28)"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_electrical_measurement_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f64_electrical_measurement_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Build the indicator, calibrate it, then extend its uses."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Wind the galvanometer",
+                    "detail": "Wind about 10 even turns on a circular former roughly 20 cm across, with a separate winding of more turns for weak currents. Count and label turns."
+                  },
+                  {
+                    "title": "Mount and level",
+                    "detail": "Place the compass at the exact centre, level the base, and turn the whole instrument until the coil plane lies along the resting needle. The pointer reads zero."
+                  },
+                  {
+                    "title": "Read both ways",
+                    "detail": "Pass a steady current, tap the case, read both needle ends, reverse the connections and read again. Average the four readings."
+                  },
+                  {
+                    "title": "Calibrate by plating",
+                    "detail": "Connect cells, fuse, adjustable resistor, galvanometer and two copper plates in copper sulphate in series. Hold the deflection near 45 degrees for 60 minutes, adjusting gently, then rinse, dry and weigh the cathode. Current in amperes equals gain in grams divided by 1.19 and by time in hours."
+                  },
+                  {
+                    "title": "Find the constant",
+                    "detail": "Divide current by the tangent of the average angle. Multiply that constant by the tangent of any later reading to get current. Repeat on three days."
+                  },
+                  {
+                    "title": "Make standard resistors",
+                    "detail": "Wind lengths of chosen wire, folded back on itself, onto wooden spools with firm terminals. Adopt one as the community reference, assign it a value from voltage and current if a calibrated source allows, or call it one local unit."
+                  },
+                  {
+                    "title": "Build a slide bridge",
+                    "detail": "Stretch a uniform wire along a metre rule. Connect a known resistor and an unknown one across the ends, the indicator from their junction to a sliding contact. At zero, unknown divided by known equals the matching wire length ratio."
+                  },
+                  {
+                    "title": "Compare voltages",
+                    "detail": "Put a long uniform wire across a steady source and find the length at which a test cell gives zero indicator current. Lengths compare voltages without drawing from the test cell at balance."
+                  },
+                  {
+                    "title": "Document",
+                    "detail": "Attach to each instrument a card with constant, range, date, temperature and tested accuracy."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_electrical_measurement_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f64_electrical_measurement_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Have a second observer take readings without seeing yours. Differences larger than a degree suggest parallax, sticking or a misaligned scale. Plot current from plating against the tangent of angle for several current values; the points should fall close to a straight line through zero. Curvature or a large offset points to a compass off centre, a coil that is not upright or a coil plane not aligned with the resting needle."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Swap known and unknown arms in the bridge; the balance point should mirror itself. Repeat each calibration and compare the spread."
+              },
+              {
+                "kind": "table",
+                "columns": ["Error", "Cause", "Remedy"],
+                "rows": [
+                  ["Zero shifts", "Iron nearby or base moved", "Clear bench, realign"],
+                  [
+                    "Sticky needle",
+                    "Dirty pivot or static on glass",
+                    "Clean, damp cloth wipe and dry"
+                  ],
+                  ["Plated copper spongy", "Current too large", "Larger plates or lower current"],
+                  ["Bridge never balances", "Open arm or reversed connection", "Trace the circuit"],
+                  [
+                    "Readings drift",
+                    "Wires warming or cells fading",
+                    "Close switch briefly, renew source"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plating results within a few per cent of one another are good for a first workshop. If a trusted outside instrument or standard can be borrowed, compare it and record the difference without quietly changing old entries."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_electrical_measurement_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f64_electrical_measurement_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "With comparable numbers, workshops can order wire by resistance, check cell health before it fails and find where a long line is broken. Name a keeper for the community references who lends copies for daily use and keeps the originals stored dry. When better standards arrive, convert old records by a written factor and keep both figures, so that earlier work remains usable instead of being discarded."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measurement turns electrical craft into engineering. It supports [[Wire and Insulation]], [[Electrical Power]], [[Cables]] fault location and [[Test Instruments]]. Protect the reference resistor and calibration books, make duplicates for other workshops, and recheck them on a fixed schedule so that results from distant places can be compared."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f64_electrical_safety_understand",
+    "floorId": "floor_64",
+    "subjectId": "f64_electrical_safety",
+    "shelf": "Understand",
+    "title": "How electrical hazards work",
+    "description": "Preventing shock, burns, fire and explosion, and responding when accidents happen.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f64_electrical_safety_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f64_electrical_safety_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Time matters as well as size. A brief touch may cause a startle and a fall, while the same current held for seconds can stop breathing or burn deeply. Secondary injuries from falling off ladders or jerking into machinery are common. Electrical burns may look small on the skin while tissue beneath is badly damaged along the path. Prevention therefore aims both to stop current reaching a person and to cut it off quickly if something goes wrong."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Harm from shock depends on the current through the body, its path, its duration and its type. Current across the chest can stop effective heartbeat or breathing, and alternating current can lock muscles so the victim cannot let go. A current of only some tens of milliamperes can be fatal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The current that flows depends on voltage and on body and contact resistance. Dry intact skin resists considerably; wet, sweaty or broken skin resists far less. Extra low voltage in dry conditions is much safer, but no voltage should be called safe in every condition, especially with water, wounds or confined metal spaces."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Even where shock is unlikely, high current heats. A metal tool, ring or watch band across a battery can glow in seconds. Loose joints, overloaded thin wire and damaged insulation start fires. Sparks ignite hydrogen, fuel vapour and dust."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_electrical_safety_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f64_electrical_safety_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Protective materials include dry seasoned wood, glazed ceramic, glass, sound rubber and tested insulation. Wet, cracked, charred or oily insulation cannot be trusted. Gloves of ordinary cloth or leather are not electrical protection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Danger signs are tingling from a case, scorch marks, a sharp burnt or fishy smell, buzzing, warm switches, repeatedly blown fuses, bare conductors, swollen or leaking cells and water near equipment. Any one of these means disconnect safely and investigate."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protection comes in layers: insulation, enclosures, a clearly marked isolating switch, a correctly sized fuse as close to the source as practical, tidy secured wiring and rules about who may work on what. Earthing and automatic leakage protection are essential for mains systems and are treated in [[Protection and Earthing]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_electrical_safety_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f64_electrical_safety_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common errors include trusting a switch without testing, assuming a dead lamp means a dead circuit, working alone, using water on electrical fires while energised and grabbing a shocked person. A fuse protects wiring from overheating; it usually will not act fast or low enough to save a person from shock."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never touch someone still in contact with a source. Switch off first. If that is impossible at low voltage, a trained helper may separate them with a long dry insulating object. Near high-voltage or fallen lines, keep far back, commonly at least 10 m and farther in wet conditions, and wait for qualified isolation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "This floor does not qualify anyone to install or repair mains power. Distances and limits given in local rules take priority. Equipment that stores charge can shock after disconnection. Where you are unsure whether something is dead, treat it as live."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f64_electrical_safety_build",
+    "floorId": "floor_64",
+    "subjectId": "f64_electrical_safety",
+    "shelf": "Build",
+    "title": "Building electrical safety from scratch",
+    "description": "Preventing shock, burns, fire and explosion, and responding when accidents happen.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f64_electrical_safety_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f64_electrical_safety_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Walk through the planned work area with the people who will use it. Mark the isolator in a bright colour, clear the route to it and the exit, and mount the written rules and rescue steps where they can be read while standing. Check who holds first aid training on each shift, how skilled help is summoned and where clean water for burns is kept, well away from the powered bench."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Introduce rules before the first powered workshop, with one person in charge."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "First aid and resuscitation skills, from [[Circulation and Breathing]] (floor 50) and [[Wound Care]] (floor 10)",
+                  "Dry sand, covers and fire plan, from [[Fire Safety]] (floor 3)",
+                  "Insulating materials from [[Glassmaking]] (floor 45), [[Glazes]] (floor 18) and [[Seasoning Timber]] (floor 8)",
+                  "Fuses and isolating switches, from [[Circuits]] (this floor)",
+                  "An indicator for proving circuits dead, from [[Electrical Measurement]] (this floor)",
+                  "Hazard ranking and reporting, from [[Worker Safety]] (floor 59)",
+                  "Spill water and acid precautions, from [[Chemical Safety]] (floor 46)"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not demonstrate shock on any person or animal. No game, test of courage or healing practice involving current is permitted."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_electrical_safety_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f64_electrical_safety_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Put protections in place and rehearse them."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Set a voltage limit",
+                    "detail": "Restrict all learner work to a few cells, for example no more than 12 volts, on dry benches. Higher voltages require a separate written approval and a qualified person."
+                  },
+                  {
+                    "title": "Arrange the bench",
+                    "detail": "Use a dry insulating surface and floor, keep water and drinks away, and place one isolating switch where anyone can reach it without crossing the equipment."
+                  },
+                  {
+                    "title": "Fuse each source",
+                    "detail": "Mount a tested fuse at the source terminal of each battery bank. Cover terminals with wooden or ceramic guards so a dropped tool cannot bridge them."
+                  },
+                  {
+                    "title": "Remove metal from the body",
+                    "detail": "Take off rings, chains and watches. Wrap tool shanks in sound insulating material and lay tools aside from batteries."
+                  },
+                  {
+                    "title": "Isolate and prove dead",
+                    "detail": "Switch off, disconnect a lead, tag it with your name, check the indicator on a known live source, test the work point, then check the indicator on the known source again."
+                  },
+                  {
+                    "title": "Ventilate charging",
+                    "detail": "Charge accumulators outdoors or in a through-draught, away from flame and living space. Connect leads before switching on and switch off before removing them."
+                  },
+                  {
+                    "title": "Prepare fire response",
+                    "detail": "Keep dry sand by the bench. Disconnect power if safe. Never throw water on energised equipment or burning acid cells; leave and call help if fire grows."
+                  },
+                  {
+                    "title": "Rehearse shock rescue",
+                    "detail": "Drill: look, switch off, call for help, check response and breathing, give resuscitation if needed, cool burns with clean cool running water for about 20 minutes once power is off."
+                  },
+                  {
+                    "title": "Inspect and log",
+                    "detail": "Before use, look over wires, joints, fuses and cells. Tag faults, remove them from service and record the repair and the checker."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Anyone who has had a significant shock, any shock across the chest, loss of consciousness or an electrical burn needs skilled assessment even if they feel well. Internal injury and rhythm problems may not show at once."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_electrical_safety_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f64_electrical_safety_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Repeat the walk-through after any change of equipment, room or people. Test the isolator under normal conditions to confirm it truly removes power from every item on the bench, including any second source or accumulator that feeds in separately. A single forgotten supply can leave a circuit live although the main switch is off, so mark every source on the drawing and check each one."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold an unannounced drill each month. A helper should reach the isolator within seconds and nobody should touch the casualty before power is off."
+              },
+              {
+                "kind": "table",
+                "columns": ["Finding", "Risk", "Correction"],
+                "rows": [
+                  ["Fuse wire thicker than listed", "Fire", "Replace, find who changed it and why"],
+                  ["Tools resting on cells", "Short and burns", "Add covers and tool rack"],
+                  ["Learner works alone", "Delayed rescue", "Require a second person"],
+                  ["Warm joint after use", "Future fire", "Remake before next session"],
+                  ["Tag removed by another", "Live contact", "Enforce owner-only removal"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask each learner to show isolation and proving dead without prompting, and to explain why the indicator is tested both before and after. Review every blown fuse, spark and tingle as a warning, finding the cause before power returns. Keep names out of public summaries but never omit the facts."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_electrical_safety_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f64_electrical_safety_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Set a clear path for gaining wider responsibility: learner on cells under watch, then independent low-voltage worker after practical examination, and only later, under experienced supervision with proper earthing and protection, work on higher energy systems. Record who holds each level and renew it yearly. Authority to stop work belongs to everyone, including visitors and the newest apprentice, and using it in good faith is praised."
+              },
+              {
+                "kind": "paragraph",
+                "text": "These habits are the condition for moving on to [[Dynamos]], [[Electric Motors]], [[Transmission]] and [[Distribution and Wiring]], where energies are far greater and mistakes usually fatal. Share the rules with builders, fire watchers and healers, post the rescue steps by every battery room, and revise them whenever new equipment or higher voltages arrive."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

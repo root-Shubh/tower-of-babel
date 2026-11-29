@@ -1,0 +1,60 @@
+# Changelog
+
+All notable changes to The Tower of Babel are recorded here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
+[Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+### Added
+
+- Repository set-up: licence, contributing guide, pull request template (SVTOB-9).
+- App skeleton: Capacitor 8, React 19 and TypeScript 6 for Android and iOS. Opens in the
+  Home Base and switches to the Tower at any time. No network permission (SVTOB-10).
+- The Tower's 18 floors, from Primitive Survival to Modern Science and Space Exploration,
+  with era, context and architecture for each (SVTOB-14).
+- Navigation history: the Tower and the Home Base each remember where you were, back
+  restores the exact screen and scroll position, and the Android back button walks the
+  history instead of closing the app (SVTOB-17).
+- The Tower: an 18-storey illustrated building that opens at the ground floor and tapers as
+  you climb, with materials changing from rough stone to glass and research panels. Tap any
+  floor to enter it; visited floors are marked and remembered (SVTOB-18).
+- Floors as pie charts: entering a floor shows its subjects as slices of a pie. Tap a slice
+  (or its list entry) to open that subject. The text description moved under "About this
+  floor" (SVTOB-81).
+- Shelves and books: each subject has shelves, and each shelf holds several books. Tap a
+  book to read it: chapters and pages, with its licence and authorship at the end. The
+  first 72 subjects each have two shelves with one book each (SVTOB-82).
+- The Tower now has 100 floors, from Primitive Survival to Grand Synthesis. Each floor has
+  four subjects, and each subject has two shelves with one book each (SVTOB-83).
+- Notes: write, edit and delete your own notes on any floor, subject or book. Notes are
+  kept on this device, separate from the library, and never change its content (SVTOB-84).
+- Search: find floors, subjects and books by word, including partial words and words with one
+  typo. Results are ranked, can be narrowed by kind, and show a snippet. Searches are recorded
+  in the adventure log (SVTOB-79).
+- A web of knowledge: names of other subjects and floors are links inside books. Each subject
+  lists what it mentions, what links to it and related subjects on other floors, and each floor
+  lists its connected floors (SVTOB-80).
+- A redesigned Home Base: an illustrated study with a view of the Tower, progress totals, and
+  an adventure log of your path, searches and latest notes, each one tap from reopening.
+  Search keeps its results when you return to it (SVTOB-85).
+- Your own bookshelf in the Home Base: add EPUB, PDF, text, Markdown and HTML files. They are
+  stored on the device, read in the app with your place remembered, found by search, and can
+  carry notes (SVTOB-91).
+- A rebuild-from-scratch curriculum: the 100 floors now follow the order a civilization would
+  need them, replacing the earlier repeated floors. Floors have four to six sections, a
+  guided path with Mark as done, Next and Previous, and a Continue card on the Home Base
+  (SVTOB-89).
+- Far longer guides: every section has an Understand guide and a step-by-step Build guide,
+  with hazards stated (SVTOB-90).
+
+### Fixed
+
+- Subject, reader, search and notes screens have side margins, and titles no longer sit under
+  the Search button (SVTOB-86).
+- Connected floors, related subjects and links inside books are styled as cards and underlined
+  links instead of plain buttons (SVTOB-87).
+- PDFs can be added and read on phones with an older Android WebView, and the Previous and
+  Next buttons in your own books stay on one row (SVTOB-92).
+- One-word subject names no longer turn ordinary words into links, and the content check
+  named in the contributing guide now exists and runs in CI (SVTOB-88).

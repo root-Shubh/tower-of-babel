@@ -1,0 +1,2030 @@
+[
+  {
+    "id": "f99_qubits_understand",
+    "floorId": "floor_99",
+    "subjectId": "f99_qubits",
+    "shelf": "Understand",
+    "title": "How qubits work",
+    "description": "The two-state quantum systems that carry quantum information.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f99_qubits_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f99_qubits_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A classical bit is either 0 or 1. A qubit is a quantum system with two chosen states, and before measurement it can be in a superposition described by two complex numbers called amplitudes. The probability of each result is the squared size of its amplitude, and the two probabilities add to one. These ideas extend [[Light and Quanta]] and use [[Probability]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measurement in the 0 and 1 basis returns one definite result and leaves the qubit in the matching state, so a single qubit cannot reveal its full amplitudes. Estimating them requires preparing the same state many times and measuring in several bases. The relative phase between amplitudes does not show in one basis but controls interference after further operations."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Several qubits can be entangled, meaning the whole has a definite state that cannot be described as separate states for each part. Measurements on them show correlations unlike shared classical coins, yet they cannot be used to send messages faster than light. Describing n qubits generally needs two to the power n amplitudes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_qubits_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f99_qubits_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Physical qubit", "Two states", "Main demand"],
+                "rows": [
+                  ["Photon", "Two polarisations or paths", "Low loss and single photon detection"],
+                  ["Trapped ion", "Two internal energy levels", "High vacuum and stable lasers"],
+                  ["Neutral atom", "Two atomic levels", "Laser trapping"],
+                  [
+                    "Superconducting circuit",
+                    "Two circuit energy levels",
+                    "Extreme cold and microwaves"
+                  ],
+                  ["Spin in solid", "Spin up or down", "Very pure materials and control"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A system makes a useful qubit when it can be reliably prepared, controlled, measured, made to interact with others and kept coherent for many operations. Coherence is the survival of the phase relationship. It is lost through unwanted coupling with heat, stray fields, vibration or light."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Bright polarised light behaves in ways that mirror single qubit mathematics, so polarisers are excellent teaching tools. A bright beam, however, contains enormous numbers of photons and is not by itself a quantum computer."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_qubits_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f99_qubits_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "It is wrong to say a qubit stores both answers so that all can be read at once. Each measurement of a qubit yields at most one ordinary bit. Useful quantum work must arrange interference so that wanted results become likely."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Entanglement does not allow instant signalling, because each side alone sees random results until the records are compared through an ordinary channel. Copying an unknown quantum state exactly is impossible, which affects both error handling and communication."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Real devices suffer preparation errors, imperfect operations and misread results. A count of qubits says little without error rates, connectivity and coherence times. Treat performance claims as uncertain until independently checked as in [[Scientific Method]]."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Qubit hardware may involve liquid nitrogen or helium, high vacuum, high voltage and powerful lasers. Cold liquids can freeze tissue and silently displace breathable air; invisible laser beams can blind instantly. Only trained teams with oxygen monitoring, interlocks and proper eye protection should work with them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_qubits_build",
+    "floorId": "floor_99",
+    "subjectId": "f99_qubits",
+    "shelf": "Build",
+    "title": "Building a qubit simulator and polarisation demonstration from scratch",
+    "description": "The two-state quantum systems that carry quantum information.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f99_qubits_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f99_qubits_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Real qubit hardware is beyond most rebuilding workshops for a long time. What you can build now is a faithful numerical simulator for a few qubits and a daylight polarisation demonstration that makes the mathematics visible."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Working computer from [[Processor Design]] and [[Storage]], floor 80",
+                  "A programming language and test habit from [[Programming Languages]] and [[Software Testing]], floor 81",
+                  "Complex numbers and tables of numbers, extending [[Algebra]], floor 74",
+                  "Two or three polarising sheets salvaged from display screens or sunglasses",
+                  "A low-brightness lamp, card mounts and a marked angle scale from [[Geometry]], floor 29",
+                  "A light sensor from [[Sensors]], floor 85"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A complex number is a pair of real numbers with the rule that the imaginary unit squared equals minus one. Write and test addition, multiplication and squared size before anything else. A state of one qubit is a list of two such numbers, and an operation is a two by two table that must preserve total probability."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide on one written convention for the order of binary digits and use it in every function and diagram, since reversed numbering is the commonest source of confusing results. Prepare tests before the program: state the input, operation and expected amplitudes for each. Use only a low-voltage lamp that stays cool near the polarising sheets, and keep lasers out of this exercise entirely."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_qubits_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f99_qubits_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Represent a state",
+                    "detail": "Create a list of two to the power n complex numbers, starting with 1 in the all-zero position and 0 elsewhere. Add a check that the squared sizes total 1 within a tiny tolerance."
+                  },
+                  {
+                    "title": "Add basic gates",
+                    "detail": "Implement the NOT operation, which swaps two amplitudes, the Z operation, which flips the sign of the one state, and the Hadamard operation, which forms sum and difference each divided by the square root of two."
+                  },
+                  {
+                    "title": "Extend to many qubits",
+                    "detail": "To act on one chosen qubit, pair every list position with the position that differs only in that binary digit, and apply the two by two table to each pair. Label which end is qubit zero."
+                  },
+                  {
+                    "title": "Add controlled NOT",
+                    "detail": "For positions where the control digit is 1, swap the two amplitudes that differ in the target digit. Test all four ordinary inputs against the expected truth table."
+                  },
+                  {
+                    "title": "Simulate measurement",
+                    "detail": "Draw a random number between 0 and 1, walk through cumulative probabilities and report the matching result. Run thousands of repeats and tabulate counts."
+                  },
+                  {
+                    "title": "Make an entangled pair",
+                    "detail": "Apply Hadamard to the first qubit then controlled NOT to the second. Results should be only 00 and 11, each near half."
+                  },
+                  {
+                    "title": "Set up polarisers",
+                    "detail": "Align two sheets in front of the lamp and sensor. Record background light first, then readings every 15 degrees as the second sheet turns from 0 to 90."
+                  },
+                  {
+                    "title": "Compare with theory",
+                    "detail": "Subtract background and divide by the aligned value. The readings should roughly follow the square of the cosine of the angle, with leftover leakage."
+                  },
+                  {
+                    "title": "Try the third sheet",
+                    "detail": "Cross two sheets to near darkness and insert a third at 45 degrees between them. Some light returns, showing how an intermediate measurement basis changes the outcome."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_qubits_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f99_qubits_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Apply Hadamard twice to either ordinary state and confirm you get the starting state. Apply it once and sample 10,000 times: each result should normally lie within about 150 counts of 5,000. Check probability totals after long random gate sequences."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Check"],
+                "rows": [
+                  [
+                    "Probabilities exceed one",
+                    "Pairs updated using already changed values; copy first"
+                  ],
+                  ["Wrong qubit changes", "Binary digit numbering reversed"],
+                  ["Hadamard twice fails", "Sign or square root factor wrong"],
+                  ["Optical curve flattened", "Sensor saturated or room light too strong"],
+                  ["Never dark when crossed", "Sheets imperfect or include extra layers"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure how running time and memory grow as you add qubits. Each added qubit doubles the list. At 16 bytes per amplitude, 20 qubits need about 16 million bytes and 30 need about 16 thousand million. Stop before exhausting memory. Have another person calculate a two qubit sequence by hand and compare every amplitude with the program, not only the sampled results."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For the optical bench, repeat the angle series three times, removing and replacing the rotating sheet between runs. Plot the mean and the spread. Check the sensor response separately by moving the lamp to known distances or adding identical neutral layers, because a sensor that is not proportional to light will distort the curve even when the polarisers behave well."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write down every difference between the bench and the simulator: many photons, imperfect sheets, stray light and sensor noise. A learner who can name these differences understands what has and has not been shown."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the program under version control and run all tests after every change, however small it seems."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_qubits_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f99_qubits_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A trusted simulator lets learners experiment with [[Quantum Algorithms]], add noise for [[Quantum Error Correction]] and rehearse protocols in [[Quantum Communication]] without fragile hardware."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The polarisation bench connects abstract amplitudes with light that can be seen and measured, preparing for [[Precision Sensing]]. Keep the code, tests and measured curve together, and state clearly that the simulator reproduces ideal mathematics and not the faults of any particular device."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write a short lesson in which a student predicts each result before running it. Wrong predictions, discussed openly, are the quickest route to replacing everyday intuition with the rules of amplitudes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_qubits_foundations",
+    "floorId": "floor_99",
+    "subjectId": "f99_qubits",
+    "shelf": "Foundations",
+    "title": "Qubits: Foundations",
+    "description": "How a qubit differs from a classical bit and why superposition matters.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f99_qubits_foundations_c1",
+        "title": "Classical bits and qubits",
+        "pages": [
+          {
+            "id": "f99_qubits_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A classical bit is either zero or one. A qubit can be in a combination of both, described by amplitudes that determine the probability of each result when it is measured.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The idea of quantum information processing grew in the 1980s, when researchers asked whether quantum systems could simulate nature more efficiently than classical computers.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Superposition allows a combination of basis states.",
+                  "Measurement gives one definite outcome.",
+                  "Entanglement links the states of two or more qubits."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quantum systems behave in ways that have no direct everyday equivalent. Particles can interfere with themselves and share correlations that cannot be explained by independent parts. These features are the raw material that quantum information uses."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_qubits_foundations_c2",
+        "title": "Physical realisations",
+        "pages": [
+          {
+            "id": "f99_qubits_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Qubits can be built from superconducting circuits, trapped ions, photons and other systems. Each approach trades off speed, connectivity and sensitivity to noise.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Quantum systems are fragile, and maintaining coherence long enough to compute is one of the central engineering challenges. Experimental groups have demonstrated small quantum processors using several different physical platforms, each with its own advantages. Progress is measured by qubit quality, connectivity and error rates, not by qubit count alone. The field therefore values careful benchmarking as highly as headline achievements."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Claims about the number of qubits in a device must be read with care, since quality matters as much as quantity.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A qubit is described on a sphere in a helpful picture, with the poles representing the basic states. Rotations of the sphere correspond to operations on the qubit. The picture helps visualise why small errors can shift the state in unwanted directions."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_qubits_practice",
+    "floorId": "floor_99",
+    "subjectId": "f99_qubits",
+    "shelf": "Practice",
+    "title": "Qubits: Practice",
+    "description": "Understanding how qubit errors arise and why error correction is needed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f99_qubits_practice_c1",
+        "title": "Sources of error",
+        "pages": [
+          {
+            "id": "f99_qubits_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Qubits lose their state through interaction with their surroundings, a process called decoherence. Imperfect control operations also introduce errors.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Decoherence erodes quantum information over time.",
+                  "Gate errors arise from imperfect operations.",
+                  "Readout errors occur when measurement is inaccurate."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reducing error rates is as important as increasing the number of qubits.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A simple way to build intuition is to compare a coin that is spinning in the air with a qubit in superposition. The coin is not yet heads or tails, but once it lands it shows one result. This analogy is limited, yet it captures the idea of an undecided state."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_qubits_practice_c2",
+        "title": "Error correction",
+        "pages": [
+          {
+            "id": "f99_qubits_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Quantum error correction spreads information across several physical qubits so that errors can be detected and fixed without measuring the stored information directly. This requires many physical qubits to make one reliable logical qubit.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Theoretical error correction schemes were developed in the mid 1990s, showing that reliable computation is possible in principle. Students exploring the topic can start with simple two level systems, such as spin or polarisation, before moving to larger examples. This gradual approach builds intuition for the rules that govern all quantum devices. Noise can also be studied directly by running a device many times and measuring how often results differ from the expected answer. Such experiments give a practical measure of quality. Comparing these figures across devices helps researchers judge progress honestly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practical fault tolerant computers remain a long term research goal rather than a present day reality.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quantum hardware research depends on careful control of temperature, electromagnetic noise and timing. Small changes in the environment can have large effects on fragile states. Progress therefore relies on engineering as well as theory."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_quantum_algorithms_understand",
+    "floorId": "floor_99",
+    "subjectId": "f99_quantum_algorithms",
+    "shelf": "Understand",
+    "title": "How quantum algorithms work",
+    "description": "Procedures that use interference and entanglement to solve certain problems with fewer steps.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f99_quantum_algorithms_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f99_quantum_algorithms_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A quantum algorithm prepares qubits, applies a sequence of reversible operations and measures. The design goal is that amplitudes leading to wrong answers cancel while those leading to useful answers reinforce. Superposition alone gives only random samples; structured interference creates advantage."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Search with an unmarked list is a clear example. A routine that recognises the right item is used to flip its sign, then a second operation reflects all amplitudes about their average. Repeating the pair raises the chance of the right item. It needs about the square root of the number of items in recogniser calls, compared with a number proportional to the whole list classically."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A period finding method can factor large whole numbers far faster than the best known classical methods, in principle, which threatens some [[Public Key Cryptography]]. Quantum computers may also simulate molecules and materials naturally. They are not believed to solve every hard search problem quickly. This continues [[Algorithms]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every operation before measurement must be reversible, so a circuit that computes a function usually keeps its input and writes the result into extra qubits, which must later be cleaned."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_algorithms_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f99_quantum_algorithms_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Ingredient", "Role", "Question to ask"],
+                "rows": [
+                  ["Input encoding", "Loads the problem", "How costly is loading"],
+                  ["Oracle", "Marks or computes a property", "Can it be built efficiently"],
+                  ["Interference step", "Concentrates probability", "Why do wrong answers cancel"],
+                  ["Measurement", "Yields ordinary bits", "How many repeats are needed"],
+                  ["Verification", "Checks the answer", "Is checking cheap"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A circuit diagram shows qubits as horizontal lines and operations from left to right. Count qubits, depth meaning the longest chain of sequential steps, and especially the number of two qubit operations, which are often the noisiest."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A promising problem has mathematical structure, small input to load, a short output and a way to check results. Problems that require reading huge data sets may lose the claimed speed in loading alone."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Extra working qubits left uncleaned can stay entangled with the answer and spoil the interference the method relies on."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_algorithms_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f99_quantum_algorithms_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Running search too long lowers success again, because the amplitude rotates past the target. The number of repeats must suit the list size and number of marked items."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparisons are misleading when a quantum method is set against a poor classical one, or when error correction costs are ignored. A simulator on a classical computer gains no speed: it pays the full exponential price."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Many proposed methods for noisy devices have uncertain advantage. State clearly whether a result is proved, supported by experiment or conjectured. Predictions about when large machines will exist are uncertain."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not use these methods or any machine to attack others' systems or read protected data. The responsible response to future code breaking is to inventory your own encryption and plan migration to resistant methods with qualified review, guided by [[Digital Ethics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Always ask whether a newer classical method has narrowed the claimed gap, since such advances have happened and published comparisons age."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_quantum_algorithms_build",
+    "floorId": "floor_99",
+    "subjectId": "f99_quantum_algorithms",
+    "shelf": "Build",
+    "title": "Building a search algorithm on a simulator from scratch",
+    "description": "Procedures that use interference and entanglement to solve certain problems with fewer steps.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f99_quantum_algorithms_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f99_quantum_algorithms_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Implement quantum search for a small marked item and measure how success changes with repetition. Everything runs on your own simulator, with a classical search written beside it for honest comparison."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Tested simulator from [[Qubits]], this floor",
+                  "Reversible logic ideas from [[Logic Gates]], floor 79",
+                  "Graphing and statistics from [[Statistics]], floor 74",
+                  "Source history from [[Version Control]], floor 82",
+                  "A notebook of predictions made before each run, from [[Experiment Records]], floor 32"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start with 2 qubits, representing four items, then 3 and 4. Write on paper what each amplitude should be after every stage of the two qubit case. Keep the oracle as a separate function that knows the target, while the rest of the program does not read it directly. This separation guards against accidentally cheating."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write the classical version first and test it: draw positions in random order and stop at the marked one, then average the number of checks over many trials. For N items it should average close to half of N. This baseline protects you from admiring a quantum result without something fair to compare it against. Plan graphs with labelled axes before running any experiments."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_algorithms_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f99_quantum_algorithms_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare uniform state",
+                    "detail": "Begin at all zeros and apply Hadamard to every qubit. For four qubits each of sixteen amplitudes should equal one quarter."
+                  },
+                  {
+                    "title": "Write the oracle",
+                    "detail": "Multiply only the marked position's amplitude by minus one. Confirm all measurement probabilities are unchanged at this stage."
+                  },
+                  {
+                    "title": "Write the reflection",
+                    "detail": "Calculate the average amplitude, then replace each amplitude a by twice the average minus a."
+                  },
+                  {
+                    "title": "Check one round",
+                    "detail": "With two qubits, one oracle and reflection should place all probability on the marked item. Test each of the four possible targets."
+                  },
+                  {
+                    "title": "Predict repetitions",
+                    "detail": "For one target among N items, use the whole number near 0.785 times the square root of N, and compare neighbouring whole numbers. For sixteen items this is about three."
+                  },
+                  {
+                    "title": "Record the curve",
+                    "detail": "For zero to eight rounds, record the exact success probability and 1,000 sampled measurements. Graph both."
+                  },
+                  {
+                    "title": "Build it from gates",
+                    "detail": "Replace direct arithmetic with gate sequences for two and three qubits. Compare amplitudes allowing for one overall phase shared by all."
+                  },
+                  {
+                    "title": "Add noise",
+                    "detail": "After each gate, flip a random qubit with a small chance such as 0.1 percent, then 1 percent. Average many runs and plot success."
+                  },
+                  {
+                    "title": "Compare fairly",
+                    "detail": "Count oracle calls for classical random search without repeating items and for quantum search including repeats needed to reach the same confidence."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_algorithms_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f99_quantum_algorithms_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "For sixteen items, success should start at one sixteenth, rise to more than nine tenths at about three rounds and fall afterwards. Total probability must remain one in noiseless runs. Choose targets randomly so that success is not built into a special position."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Likely cause"],
+                "rows": [
+                  ["Probability never changes", "Oracle or reflection not applied"],
+                  ["Only some targets work", "Binary numbering or gate controls wrong"],
+                  ["Peak at unexpected round", "Wrong N or marked count"],
+                  ["Gate and arithmetic differ", "Inspect after each stage on two qubits"],
+                  ["Noise improves greatly", "Too few trials or noise code reversed"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask a second person to review the program for any step that reads the target outside the oracle. Fix the random seed to reproduce a surprising run, then repeat with several seeds. In your report separate oracle calls from actual running time, and mention that building a real oracle and correcting errors may cost far more than the counting suggests."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Print the amplitudes after each stage for the two and three qubit cases and compare them with your paper table. The marked amplitude should turn negative after the oracle and then stand well above the others after reflection. If it does not, stop and test each operation alone."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test two marked items among sixteen and confirm that the best number of rounds falls. Then run with no marked item and with all items marked, and make sure that the program reports that no meaningful search occurred."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For noisy runs, graph success against noise level for several circuit depths. Note where the quantum method no longer beats simple guessing with the same number of oracle calls."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_algorithms_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f99_quantum_algorithms_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The same circuit habits let you study period finding on tiny numbers and simple molecular models, always checked classically. They prepare designers to ask where a quantum method could truly help."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Noise experiments lead directly to [[Quantum Error Correction]]. Awareness of future decryption supports planning in [[Authentication]] and secure archives. Publish code with expected outputs so that students can alter one step and explain why interference then fails."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a written list of questions to ask of any new algorithm: what is the input cost, what structure is used, what is proved and how is the answer verified. Apply it as a group exercise."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Note clearly in each report that the results come from a classical simulation."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_quantum_algorithms_foundations",
+    "floorId": "floor_99",
+    "subjectId": "f99_quantum_algorithms",
+    "shelf": "Foundations",
+    "title": "Quantum Algorithms: Foundations",
+    "description": "The main ideas behind quantum algorithms and the kinds of speed up they offer.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f99_quantum_algorithms_foundations_c1",
+        "title": "Interference",
+        "pages": [
+          {
+            "id": "f99_quantum_algorithms_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Quantum algorithms arrange amplitudes so that paths leading to wrong answers cancel while paths leading to right answers reinforce. This interference is the source of their advantage.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Peter Shor's 1994 algorithm for factoring large numbers showed that a quantum computer could solve a problem believed hard for classical machines.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Initial states are prepared in superposition.",
+                  "Operations create interference between paths.",
+                  "Measurement is made to reveal the answer with high probability."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quantum algorithms are designed with the same care as classical ones, but they must respect the rules of quantum measurement. Each operation must be reversible, which is a constraint that shapes the design. Many ideas come from mathematics as well as physics."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_algorithms_foundations_c2",
+        "title": "Speed ups and limits",
+        "pages": [
+          {
+            "id": "f99_quantum_algorithms_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Quantum speed ups are not universal. For many problems the advantage is small, unclear or absent, and some tasks that appear quantum are no faster than the best classical methods.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Grover's search algorithm, introduced in 1996, gives a quadratic speed up for unstructured search, which is significant but smaller than the exponential gains seen in some other cases. The search for quantum advantage has encouraged researchers to examine many problems in chemistry, optimisation and finance, testing where quantum methods could help. Some promising ideas have been matched by improved classical methods, which shows how dynamic the comparison is. Careful assessment remains essential as the field moves forward."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Careful comparison with the best classical methods is needed before claiming a quantum advantage.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some quantum methods are inspired by simulations of physical systems. Chemists and physicists are interested in how quantum computers might model molecules more directly than classical methods. This application is among the most discussed in the field."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_quantum_algorithms_practice",
+    "floorId": "floor_99",
+    "subjectId": "f99_quantum_algorithms",
+    "shelf": "Practice",
+    "title": "Quantum Algorithms: Practice",
+    "description": "Thinking through how quantum algorithms are evaluated and tested.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f99_quantum_algorithms_practice_c1",
+        "title": "Benchmarking",
+        "pages": [
+          {
+            "id": "f99_quantum_algorithms_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Researchers compare quantum algorithms against well tuned classical methods on the same problem. Results should include the cost of error correction and the size of the input where the advantage begins.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Define the problem and its input size.",
+                  "Choose strong classical baselines.",
+                  "Estimate resources including error correction.",
+                  "Report where any advantage holds and where it does not."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simulations on classical computers help test algorithms before hardware is available, though they are limited in size.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A useful exercise is to write a short description of a problem and list the resources a solution would need. Include the number of inputs, the operations and the expected output. This structure helps compare quantum and classical approaches fairly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_algorithms_practice_c2",
+        "title": "Realistic expectations",
+        "pages": [
+          {
+            "id": "f99_quantum_algorithms_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Near term quantum devices are small and noisy, so current research often focuses on tasks such as simulating simple physical systems or testing ideas on small instances.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Quantum computing is a research field with many unproven claims. Treat headline results and commercial promises with caution until independent reviews confirm them."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Several hype cycles in the field have shown the value of publishing detailed, reproducible results. Writing clear explanations of an algorithm is itself a useful exercise, because it forces the author to state each assumption. Peer review of such explanations often reveals gaps that the author had not noticed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clear reporting of assumptions helps students and policy makers judge what quantum computers may and may not achieve.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Testing quantum methods on simulators is a practical step before hardware is ready. Simulators reveal logical errors in a design, although they cannot reproduce every feature of real devices. Combining simulation with small hardware tests gives a more reliable picture."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_quantum_error_correction_understand",
+    "floorId": "floor_99",
+    "subjectId": "f99_quantum_error_correction",
+    "shelf": "Understand",
+    "title": "How quantum error correction works",
+    "description": "Protecting fragile quantum information by spreading it across several qubits and checking for errors.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f99_quantum_error_correction_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f99_quantum_error_correction_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Classical repetition sends 000 for 0 and takes the majority if one bit flips. Quantum states cannot simply be copied or read directly, so codes spread one logical qubit through entanglement across several physical qubits. Extra qubits measure only relationships, such as whether two qubits agree, without revealing the protected value."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The recorded answers are called a syndrome. A decoder uses the syndrome to infer which error most likely occurred and applies or tracks a correction. Quantum errors include bit flips, phase flips and combinations; correcting a suitable set of these also handles small continuous disturbances because measurement of checks resolves them into cases."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Below a certain physical error level, called a threshold, enlarging a suitable code can reduce logical errors, provided the assumptions about noise hold. Above it, more parts add more trouble. Thresholds depend on the code, the hardware and the decoder. Surface codes arrange qubits on a grid with local checks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check qubits are reset and reused round after round, so protection is an ongoing process of watching and responding rather than a single repair."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_error_correction_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f99_quantum_error_correction_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Term", "Meaning", "Watch for"],
+                "rows": [
+                  ["Physical qubit", "Actual device", "Its own error rate"],
+                  ["Logical qubit", "Protected encoded information", "Overall failure rate"],
+                  ["Syndrome qubit", "Collects check result", "Can itself be wrong"],
+                  ["Distance", "Size of smallest undetected logical error", "Larger costs more"],
+                  ["Decoder", "Interprets checks", "Must keep up with time"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A three qubit repetition code protects against one bit flip but not a phase flip. It is still the best first experiment because every case can be written in a short table. Codes of nine, seven or five physical qubits can protect against any single qubit error under ideal checking."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Evidence of real success is a logical qubit that lasts longer or fails less often than the best comparable single physical qubit, under the same conditions and without discarding unfavourable runs unnoticed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Overhead is the number of physical parts spent for each logical qubit, including those used only for checking and routing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_error_correction_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f99_quantum_error_correction_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Perfect measurement is often assumed. Real checks are noisy, so they are repeated and decoded over time. A single faulty operation can spread errors to several qubits unless circuits are designed to limit it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Errors may be correlated through shared wiring, temperature or cosmic disturbances, defeating a model that assumes independence. Leakage into states outside the chosen pair needs separate handling."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protecting a stored state is not the same as computing with it. Universal fault-tolerant operations may demand large extra resources. Estimates of how many physical qubits a useful problem needs vary widely and are uncertain."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not report only runs that passed checks without stating how many were discarded. Selective reporting creates false confidence, as warned in [[Statistics]] and [[Experiment Records]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A decoder can also guess wrongly in a consistent way, which turns a correctable fault into a logical error without any warning signal."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_quantum_error_correction_build",
+    "floorId": "floor_99",
+    "subjectId": "f99_quantum_error_correction",
+    "shelf": "Build",
+    "title": "Building and testing a repetition code from scratch",
+    "description": "Protecting fragile quantum information by spreading it across several qubits and checking for errors.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f99_quantum_error_correction_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f99_quantum_error_correction_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You will simulate a three bit flip code, measure how often it fails, and then discover its limits with phase errors. A physical analogy with coins can introduce the idea before programming."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Simulator with controlled NOT from [[Qubits]], this floor",
+                  "Random sampling and noise from [[Quantum Algorithms]], this floor",
+                  "Binary parity from [[Binary Numbers]], floor 79",
+                  "Probability calculation from [[Probability]], floor 74",
+                  "Automated tests from [[Software Testing]], floor 81",
+                  "Three coins and record sheets"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "With coins, let heads mean 0. One person secretly sets all three alike and may turn one over. Another learns only whether coins one and two agree and whether coins two and three agree, then corrects. Players soon find that two flips fool the method, which is exactly the limit to measure in software."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before coding, write the table of all eight patterns of data flips from none to all three. For each, note the two parity results, the correction chosen and whether the final value is right. Four patterns should succeed and four fail. This table is your oracle for testing the program. Decide how a logical failure will be defined and counted, and write that definition at the top of the results file."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_error_correction_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f99_quantum_error_correction_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Encode",
+                    "detail": "Prepare the first qubit in a chosen state with the others at zero. Apply controlled NOT from first to second and from first to third. Verify only the 000 and 111 amplitudes carry weight."
+                  },
+                  {
+                    "title": "Add check qubits",
+                    "detail": "Extend to five qubits. Copy the parity of data one and two into check A using two controlled NOT operations, and parity of data two and three into check B."
+                  },
+                  {
+                    "title": "Measure checks only",
+                    "detail": "Measure A and B, remove amplitudes inconsistent with the results and rescale remaining ones so probability totals one. Do not measure the data."
+                  },
+                  {
+                    "title": "Decode",
+                    "detail": "Result 00 means no correction; 10 means flip data one; 11 means flip data two; 01 means flip data three. Test your digit order carefully."
+                  },
+                  {
+                    "title": "Test each single error",
+                    "detail": "Prepare several superposition states, inject one flip on each data qubit in turn, correct and compare all amplitudes with the encoded original."
+                  },
+                  {
+                    "title": "Randomise errors",
+                    "detail": "Flip each data qubit independently with probability p. Use p of 0.01, 0.05, 0.1, 0.3, 0.5 and 0.6, at least 100,000 trials for small p."
+                  },
+                  {
+                    "title": "Compare with formula",
+                    "detail": "Ideal logical failure is 3 p squared minus 2 p cubed. Graph it with measured rates and the line equal to p."
+                  },
+                  {
+                    "title": "Break the checks",
+                    "detail": "Make syndrome reading wrong with a small probability, then repeat checks three times and use the majority. Compare failures, adding data errors between rounds too."
+                  },
+                  {
+                    "title": "Try phase errors",
+                    "detail": "Apply Z errors and observe that these checks do not detect them. Then change basis with Hadamards to build the phase-flip version and note its opposite weakness."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_error_correction_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f99_quantum_error_correction_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "At p equal to 0.1 predicted logical failure is 0.028, so about 2,800 failures should occur in 100,000 trials. At one half encoding gives no benefit, and above one half it is worse under this decoder."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Check"],
+                "rows": [
+                  ["Single error uncorrected", "Syndrome order or correction target"],
+                  ["Superposition destroyed", "Data measured instead of parity checks"],
+                  ["Failure near p", "Decoder not applied or errors correlated"],
+                  ["Check results random", "Check qubits not reset between rounds"],
+                  ["Phase errors counted success", "Compare full state, not just ordinary bits"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Add correlated noise that flips two neighbouring qubits together and see how the benefit shrinks. Report the number of trials and the spread expected from chance. Ask another builder to reproduce one curve from your written description alone. Any difference in noise timing, initial state or definition of failure should be written into the method."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test every row of the eight case table automatically, with both ordinary and superposition inputs. Compare the corrected state with the intended state through the size of their overlap, which should be one for successful cases. Where it is smaller, print the amplitudes and trace the first stage at which they differ."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run several rounds in sequence and plot survival of the logical value against round number, alongside a single unprotected bit exposed to the same error chance per round. Vary the interval between checks: frequent perfect checks help, but faulty frequent checks can add harm."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record running time and memory use too, so that later extensions to larger codes can be planned realistically."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_error_correction_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f99_quantum_error_correction_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The habit of encoding, checking and decoding appears in memory protection, radio links and [[Offline-First Systems]]. Larger code simulations can explore grids and better decoders."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It also gives a sober yardstick for hardware claims. Anyone evaluating a quantum project can now ask for logical error rates, overheads, discarded data and noise assumptions before trusting promised performance in [[Quantum Algorithms]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use the coin game to teach newcomers, then show them the program. Linking a physical action to each line of code helps them see why checking relationships can protect a secret value."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_quantum_error_correction_foundations",
+    "floorId": "floor_99",
+    "subjectId": "f99_quantum_error_correction",
+    "shelf": "Foundations",
+    "title": "Quantum Error Correction: Foundations",
+    "description": "Why quantum errors occur, the principle of encoding information across several physical qubits, and why correction is costly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f99_quantum_error_correction_foundations_c1",
+        "title": "Why Errors Happen",
+        "pages": [
+          {
+            "id": "f99_quantum_error_correction_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Quantum states are disturbed by unwanted interactions, pulses that are slightly wrong, and imperfect measurements. These disturbances cause errors that flip or dephase qubits, and small error rates add up quickly over the many operations a useful computation requires."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Classical computers correct errors by copying bits and comparing them, but quantum states cannot be copied in general. Quantum error correction therefore spreads information across several physical qubits in a way that reveals errors without revealing the encoded information."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The theory of quantum error correction was developed in the mid-1990s, showing that noise could be managed in principle despite the no-cloning limit."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_error_correction_foundations_c2",
+        "title": "Cost and Thresholds",
+        "pages": [
+          {
+            "id": "f99_quantum_error_correction_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Error correction requires many physical qubits for each logical qubit, and it demands fast, accurate measurements of error syndromes. The overhead is large, which is why careful engineering of low-noise hardware remains essential even with correction."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A central idea is the threshold: if physical error rates fall below a certain level, adding more qubits to the code can reduce logical errors. Demonstrating that behaviour in hardware is a major goal, because it determines whether large machines become practical."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Error correction also changes how algorithms are written. Designers must choose which operations are easy to protect and which must be carried out with special techniques, since some gates are more costly to implement fault-tolerantly than others. These constraints shape the architecture of future machines as much as any single hardware advance."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Fault-tolerant gates can be much more costly than simple ones",
+                  "Architecture choices depend on which operations are cheap to protect"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_quantum_error_correction_practice",
+    "floorId": "floor_99",
+    "subjectId": "f99_quantum_error_correction",
+    "shelf": "Practice",
+    "title": "Quantum Error Correction: Practice",
+    "description": "Assessing error correction: codes, overhead and the evidence needed before trusting a logical qubit.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f99_quantum_error_correction_practice_c1",
+        "title": "Codes and Syndromes",
+        "pages": [
+          {
+            "id": "f99_quantum_error_correction_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A quantum error-correcting code defines how logical information is encoded and which measurements reveal errors. Syndrome measurements tell the decoder where an error probably occurred, and the decoder chooses a correction without disturbing the protected information."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Encode logical information across physical qubits",
+                  "Measure syndromes without reading the data",
+                  "Decode the syndrome and apply a correction"
+                ]
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Encode logical information across several physical qubits",
+                  "Measure syndromes without reading the protected data",
+                  "Decode the syndrome and apply the correction"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_error_correction_practice_c2",
+        "title": "Evidence and Honest Claims",
+        "pages": [
+          {
+            "id": "f99_quantum_error_correction_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Claims about logical qubits should be supported by data showing that errors are suppressed as the code grows. Single runs of short circuits are not enough, and reports should state the measured error rates, the decoding method and the number of trials."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Readers should distinguish between demonstrations, which show a principle works, and practical machines, which must run useful tasks reliably. Clear reporting helps the field judge progress fairly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decoders are themselves computational tasks that must run fast enough to keep pace with the hardware. A correction that arrives too late can be as harmful as a wrong one, so researchers study decoding speed and its scaling together with the code itself. Progress in decoding is therefore a central part of building practical quantum machines."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Measure decoding time as well as decoding accuracy",
+                  "Check that syndrome measurements do not disturb the protected data",
+                  "Report the code distance and the physical error rate used",
+                  "Test logical error rates over repeated rounds",
+                  "Compare the cost of each code in physical qubits",
+                  "Record the number of syndrome rounds used in each test",
+                  "Check whether logical error rates fall as the code grows",
+                  "Compare decoder performance on the same error samples",
+                  "Document how the decoder handles unusual syndromes",
+                  "Report failures as well as successes"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_quantum_communication_understand",
+    "floorId": "floor_99",
+    "subjectId": "f99_quantum_communication",
+    "shelf": "Understand",
+    "title": "How quantum communication works",
+    "description": "Sharing information and secret keys through quantum states, with ordinary channels to check them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f99_quantum_communication_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f99_quantum_communication_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In quantum key distribution, a sender transmits quantum states, such as single photons in different polarisations, and a receiver measures them in randomly chosen bases. They publicly compare which bases matched, keep those results and test a sample for errors. Interception generally disturbs unknown states and raises the error rate."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The remaining bits are corrected for ordinary noise and then shortened by privacy amplification, which removes a possible listener's partial knowledge. The public channel must be authenticated, or an attacker can pretend to each party. Quantum methods therefore need earlier trust and classical protection, such as in [[Authentication]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teleportation transfers an unknown quantum state using shared entanglement plus two ordinary bits. It neither moves matter nor exceeds light speed, and the original state is consumed. Long links suffer loss, and quantum signals cannot be amplified by plain copying; repeaters that overcome this remained a development challenge, as far as this library knows."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The protocol succeeds only if the receiver's choices cannot be predicted, so random number generation is part of its security."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_communication_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f99_quantum_communication_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Part", "Function", "Practical weakness"],
+                "rows": [
+                  ["Photon source", "Creates signal states", "May emit more than one photon"],
+                  ["Polarisation optics", "Sets and measures bases", "Misalignment makes errors"],
+                  ["Fibre or open path", "Carries photons", "Loss, drift and daylight"],
+                  ["Single photon detector", "Registers arrivals", "Dark counts and tampering"],
+                  [
+                    "Authenticated channel",
+                    "Compares bases",
+                    "Needs a prior secret or trusted keys"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dimmed laser light is not a perfect single photon source: some pulses contain several photons. Serious systems use extra techniques, such as varying pulse strength, to bound what can leak."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A healthy link has a stable low error rate on matched bases and a steady detection rate. Sudden changes may come from temperature, alignment, equipment faults or interference with the link."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Time stamps let both sides agree which detections belong to which pulses, and poor timing appears as errors."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_communication_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f99_quantum_communication_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Calling a system unbreakable is misleading. Security proofs assume particular device behaviour. Real detectors, random generators, computers, operators and stored keys can leak. The endpoints need physical and software protection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quantum key distribution supplies key material; it does not by itself encrypt files, prove identity, keep a service available or stop an authorised person from sharing secrets. Well reviewed classical cryptography is usually far more practical."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A tabletop demonstration with bright light teaches the sorting rules but offers no security at all, because a listener can take a small part of the beam without noticeable effect."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Even low-power-looking lasers can injure eyes, and infrared beams are invisible. Use a diffuse ordinary lamp or the lowest hazard class source, keep beams below eye level, remove reflective items and never view a beam through optics."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Losses limit distance and rate sharply, and relay stations that read the key must be physically trusted and guarded."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keys also need careful handling after creation: storage, single use where the method demands it, destruction and a record of who had access."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_quantum_communication_build",
+    "floorId": "floor_99",
+    "subjectId": "f99_quantum_communication",
+    "shelf": "Build",
+    "title": "Building a key exchange demonstration from scratch",
+    "description": "Sharing information and secret keys through quantum states, with ordinary channels to check them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f99_quantum_communication_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f99_quantum_communication_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Build a classroom and computer model of key exchange that shows basis matching and the effect of interception. Label it clearly as a demonstration that protects nothing."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Simulator from [[Qubits]], this floor",
+                  "Coins or reliable random source for choices, using [[Probability]], floor 74",
+                  "Cards marked with four polarisation directions",
+                  "Optional lamp, polarising sheets and sensor from [[Sensors]], floor 85",
+                  "Message integrity and key ideas from [[Ciphers]] and [[Authentication]], floor 84",
+                  "A wired local link from [[Local Networks]], floor 83"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Assign roles: sender, receiver, interceptor and record keeper. Use basis names straight and diagonal. In each basis choose two directions for 0 and 1. Prepare a sheet with columns for position, sender bit, sender basis, receiver basis, result, kept and tested."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw the arrangement showing which messages travel on the signal path and which on the announcement path. Agree the order of steps and forbid anyone from announcing bases early. The interceptor may listen to every announcement and handle every signal card, but may not look at private sheets. Prepare blank sheets for at least three full rounds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_communication_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f99_quantum_communication_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose randomly",
+                    "detail": "For at least 64 positions in the card game, the sender tosses one coin for the bit and another for basis. Keep choices hidden."
+                  },
+                  {
+                    "title": "Receive",
+                    "detail": "The receiver independently tosses for basis. If it matches the card, record the card's bit; otherwise toss a coin for the result."
+                  },
+                  {
+                    "title": "Reveal bases only",
+                    "detail": "After all positions are received, both announce basis choices but not bits. Retain matching positions, expected to be about half."
+                  },
+                  {
+                    "title": "Test a sample",
+                    "detail": "Randomly select about half the retained positions, announce those bits, count disagreements and discard them. The clean model should show none."
+                  },
+                  {
+                    "title": "Add an interceptor",
+                    "detail": "Repeat with a third player choosing a basis, recording a result and sending a fresh card based on it. Matched tested positions should now disagree about one quarter of the time."
+                  },
+                  {
+                    "title": "Program it",
+                    "detail": "Simulate 100,000 positions with and without interception. Record kept fraction and error rate, then intercept only 10 percent and 50 percent."
+                  },
+                  {
+                    "title": "Add noise",
+                    "detail": "Add random errors of 1 to 5 percent and loss of signals. Observe that honest noise and partial interception can look alike, so a protocol treats unexplained errors cautiously."
+                  },
+                  {
+                    "title": "Set an abort rule",
+                    "detail": "Before running, state an error limit for the demonstration. If exceeded, discard all key bits. Real limits require a full security analysis."
+                  },
+                  {
+                    "title": "Reflect on identity",
+                    "detail": "Let an impostor sit between players on the announcement channel and show why authentication is necessary."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_communication_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f99_quantum_communication_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "With large trial numbers and no noise, kept fraction should be near 50 percent and errors zero. Full interception should give an error near 25 percent on kept bits. Interception of a fraction should give about one quarter of that fraction."
+              },
+              {
+                "kind": "table",
+                "columns": ["Result", "Cause to check"],
+                "rows": [
+                  ["Errors without interceptor", "Basis labels or mismatched positions"],
+                  ["Interception gives no errors", "Interceptor secretly sees sender basis"],
+                  ["Kept fraction far from half", "Random choices linked or biased"],
+                  ["Test bits stay in key", "Discard step missing"],
+                  ["Small runs vary widely", "Increase positions and report spread"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test random choices for obvious bias, remembering that passing simple counts does not prove cryptographic randomness. Review logs to ensure that demonstration keys are never reused to protect real information. Invite a learner to explain what the interceptor gains and where the model omits correction, privacy amplification and device faults."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repeat the clean and intercepted trials many times with only 20 positions and note how often interception produces no tested error. Then increase to 100 and 500 positions. Plot how the chance of missing the interceptor falls with the number of tested bits; for full interception it should be close to three quarters raised to that number."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Walk through the written log of one failed round to find where bits were mismatched or announced early. Procedural mistakes by the players resemble real faults in operations and deserve the same attention as noise."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Have the group list every item they had to trust: random tosses, private sheets, card handling and the announcement voice. Compare this list with the table of real components and weaknesses."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, have a person who missed the lesson run one round from the written instructions alone. Correct any step they misread, then repeat with fresh sheets so that earlier answers cannot guide the players."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_quantum_communication_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f99_quantum_communication_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The exercise makes trust assumptions concrete and strengthens study of [[Public Key Cryptography]], network protocols and secure operations. Research groups can later test single photon hardware with proper safety controls."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It also helps councils judge costly proposals. Compare risk, reach, maintenance and classical alternatives before funding a link. The simulation skills feed [[Precision Sensing]], where photon counting statistics set limits on how finely light can be measured."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Archive the lesson plan and program with the clear label demonstration only. Revisit it when new hardware or reviewed standards appear, and update statements about what was still uncertain."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_precision_sensing_understand",
+    "floorId": "floor_99",
+    "subjectId": "f99_precision_sensing",
+    "shelf": "Understand",
+    "title": "How precision sensing works",
+    "description": "Using stable quantum effects and careful statistics to measure time, fields, motion and distance very finely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f99_precision_sensing_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f99_precision_sensing_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A precision sensor links the quantity of interest to something measurable with great consistency, often a frequency or a phase. Atoms of the same isotope share the same energy level differences, so a clock can steer an oscillator to an atomic transition. Interferometers turn tiny path differences into changes in brightness."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Resolution, stability and accuracy differ. A sensor may detect small changes yet carry a large fixed offset. Averaging independent random noise usually improves uncertainty in proportion to one over the square root of the number of samples, until drift takes over. Suitably prepared quantum states can in principle do better, though loss easily destroys the gain."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every measurement requires a comparison and an uncertainty. Reference signals, repeated exchange of positions and subtraction of background separate the wanted effect from disturbance, as in [[Error and Repeatability]] and [[Timekeeping]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A common strategy is to modulate the effect, switching it on and off or reversing it, so that slow drift can be separated from the signal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_precision_sensing_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f99_precision_sensing_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Sensor", "Measures", "Main disturbance"],
+                "rows": [
+                  ["Atomic clock", "Time and frequency", "Temperature and magnetic fields"],
+                  ["Optical interferometer", "Small displacement", "Vibration and air currents"],
+                  ["Atom interferometer", "Acceleration and gravity", "Motion and field changes"],
+                  [
+                    "Quantum magnetometer",
+                    "Weak magnetic fields",
+                    "Nearby iron and electrical noise"
+                  ],
+                  ["Photon counter", "Very weak light", "Dark counts and saturation"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Salvaged atomic frequency standards may survive from communication or laboratory equipment. They carry maker labels, a precise output frequency and warm-up requirements. Do not open sealed physics packages, which can contain hazardous materials and high voltages."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stable construction uses stiff supports, low thermal expansion materials, shielding, clean power and distance from motors. The quietness of the site often limits performance more than the electronics."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sensor records should include warm-up time, orientation and nearby equipment, since all can shift the result."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_precision_sensing_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f99_precision_sensing_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Printing many digits does not create precision. Averaging cannot remove a constant bias, and long averages of a drifting instrument can worsen the answer. Plot readings against time before calculating means."
+              },
+              {
+                "kind": "paragraph",
+                "text": "People may unconsciously stop collecting when the result looks right or discard inconvenient points. Fix rules in advance and, where possible, hide which condition is being measured. Correlation with room temperature or a nearby machine often explains an exciting signal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Most quantum sensors need skilled construction and calibration. Claimed laboratory performance may not survive field vibration or power changes. State what is uncertain and use a simpler sensor when it meets the need."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Precision apparatus may contain lasers, high voltage, vacuum vessels, cryogens or radioactive sources. Eye injury, shock, implosion, cold burns and suffocation are possible. Follow [[Electrical Safety]] and [[Radioactivity and Protection]], and leave sealed assemblies to trained people."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Calibration expires. Compare against a reference at planned intervals and after any move, repair or power loss."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A single instrument cannot easily reveal its own fault, so important quantities should be checked by a second method built on a different principle."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_precision_sensing_build",
+    "floorId": "floor_99",
+    "subjectId": "f99_precision_sensing",
+    "shelf": "Build",
+    "title": "Building a precision timing and averaging experiment from scratch",
+    "description": "Using stable quantum effects and careful statistics to measure time, fields, motion and distance very finely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f99_precision_sensing_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f99_precision_sensing_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Compare two electronic oscillators over many days and learn to estimate frequency difference, drift and uncertainty. This uses safe low-voltage equipment and teaches the discipline required by any quantum sensor."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Two crystal oscillators or timing boards, from [[Oscillators]], floor 76",
+                  "A counter and indicator, from [[Sequential Circuits]], floor 79",
+                  "Temperature sensor from [[Sensors]], floor 85",
+                  "Computer logging from [[Input and Output]], floor 80",
+                  "A radio time signal or other trusted reference if one operates, from [[Emergency Radio Nets]], floor 69",
+                  "Insulated draught-free box with ventilation suited to the electronics"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide the question in advance, for example how much one board gains on the other each day and how temperature affects it. Neither board is automatically correct: without an outside reference you can measure only their difference. Record serial marks, wiring and supply arrangements."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check that input voltages from the boards suit the counter, using a meter and the part markings, and connect grounds before signals. Estimate the expected resolution on paper and predict the likely size of the frequency difference. Prepare a log for hand notes such as door openings, power flickers and anyone touching the equipment, with times from the same clock used by the computer."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_precision_sensing_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f99_precision_sensing_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Mount and warm up",
+                    "detail": "Fix both boards firmly in the insulated box, fuse the low-voltage supply and wait at least an hour. Confirm that nothing overheats."
+                  },
+                  {
+                    "title": "Count cycles",
+                    "detail": "Use one oscillator to define a gate of about 10 seconds and count the other's cycles. A single-cycle ambiguity in about 10 million cycles gives near one part in ten million resolution."
+                  },
+                  {
+                    "title": "Check the counter",
+                    "detail": "Feed both inputs from one oscillator. The count should equal the expected number apart from at most about one count."
+                  },
+                  {
+                    "title": "Log continuously",
+                    "detail": "Store time, count and temperature for 48 hours. Mark gaps and disturbances; do not fill missing values with guesses."
+                  },
+                  {
+                    "title": "Plot raw data",
+                    "detail": "Convert count difference into fractional frequency difference. Look for steps, slow drift and daily patterns."
+                  },
+                  {
+                    "title": "Average in blocks",
+                    "detail": "Compare scatter of averages over 10, 100 and 1,000 seconds. Use consecutive differences between block averages and note where longer averaging stops helping."
+                  },
+                  {
+                    "title": "Test temperature",
+                    "detail": "Gently change room conditions within the equipment rating over several hours. Fit a simple relation and check it on separate data."
+                  },
+                  {
+                    "title": "Compare a reference",
+                    "detail": "Over several days compare accumulated clock offset with a trusted time signal, noting receiving and reading uncertainty."
+                  },
+                  {
+                    "title": "State result",
+                    "detail": "Report value, estimated uncertainty, duration, temperature range, excluded intervals and reason for exclusion."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_precision_sensing_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f99_precision_sensing_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Swap which oscillator defines the gate. The fractional difference should change sign with nearly the same size. Repeat on another day. Results should agree within the stated uncertainty after allowing for temperature."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Remedy"],
+                "rows": [
+                  [
+                    "Random large jumps",
+                    "Check connections, input levels and counter synchronising"
+                  ],
+                  ["Daily wave", "Insulate and record temperature correction"],
+                  ["Zero changes without noise", "Resolution too coarse; extend gate"],
+                  ["Long averages worsen", "Drift present; model or shorten comparison"],
+                  ["Reference disagreement", "Check signal identity and timing delays"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Deliberately start a nearby motor or move cables for a labelled interval and see whether the log responds. Then add separation or shielding and repeat. Never remove protective enclosures to improve a signal. Ask someone else to analyse an unlabeled copy of the data using the written rules and compare results; large disagreement means that the method is still ambiguous."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimate uncertainty from the scatter of independent block averages, dividing the spread by the square root of the number of blocks only where the blocks show no trend. Add separately the possible offsets from the reference, counter resolution and temperature correction, and explain how they were combined."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Split the record into first and second halves and analyse each alone. Agreement within uncertainty supports stability; disagreement points to ageing, a step change or an uncertainty that was set too small."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Restart the whole system after a day without power and see whether it returns to the same difference. Record how long it takes to settle, and use that as the required warm-up in future work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Present the final graph with error bars and a plain sentence saying what was measured relative to what. A reader should be able to see the drift, the gaps and the excluded intervals without consulting the raw file, and should know where that file is kept."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_precision_sensing_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f99_precision_sensing_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Careful timing improves radio networks, navigation, power monitoring and scientific records. It prepares you to maintain surviving atomic standards and to understand [[Satellites]] timing without trusting it blindly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The methods of reference, background, averaging and honest uncertainty apply to [[Gravity and Spacetime]], earth monitoring and medicine. Keep the longest records safely, because slow effects appear only after years and future builders can reanalyse them with better references."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Turn the experiment into a standing reference station with one person responsible, a monthly comparison and a printed summary, so the settlement always knows how good its timekeeping is."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

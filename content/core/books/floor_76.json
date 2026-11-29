@@ -1,0 +1,1330 @@
+[
+  {
+    "id": "f76_vacuum_technology_understand",
+    "floorId": "floor_76",
+    "subjectId": "f76_vacuum_technology",
+    "shelf": "Understand",
+    "title": "How vacuum technology works",
+    "description": "Removing gas from sealed vessels, measuring what remains and keeping it out.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f76_vacuum_technology_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f76_vacuum_technology_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A vacuum is simply a space with far fewer gas molecules than the surrounding air. Pressure comes from molecules striking the walls, so removing molecules lowers pressure. At atmospheric pressure, about 101 kPa, a molecule travels less than a tenth of a micrometre before hitting another. At one millionth of that pressure it travels a few centimetres, and near 0.0001 Pa it travels tens of metres, which lets electrons cross a valve without collisions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pumping happens in stages because no single simple pump covers the whole range. A mechanical pump traps a pocket of gas, compresses it and pushes it out, and typically reaches somewhere around 1 Pa when well made and oil sealed. A second stage, such as a diffusion pump, drags the remaining molecules away with a stream of heavy vapour. Finally a getter, a reactive metal film inside the sealed tube, captures gas released over later months. The ideas of pressure and flow come from [[Pressure and Flow]], and the molecular picture from [[Kinetic Theory]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The rate of pumping through a narrow pipe falls sharply. At low pressure, doubling the bore of a tube can raise its conductance about eightfold, while doubling the length halves it. Short, wide connections therefore matter more than a powerful pump."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_vacuum_technology_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f76_vacuum_technology_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Glass is the usual envelope. Borosilicate glass, found in many laboratory vessels and oven dishes, tolerates thermal shock; soda-lime glass is softer and cracks more readily when heated unevenly. Wires passing through glass must expand at nearly the same rate as the glass or the seal leaks or cracks on cooling. Salvaged lamp bases and old valve stems contain matched seal wires and are very valuable. Platinum, tungsten with hard glass, and certain nickel-iron alloys have historically been used."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pump parts need smooth, round surfaces and clean oil of low vapour pressure. Ordinary lubricating oil contains light fractions that boil off under vacuum and spoil the result. Thick rubber hose that does not collapse is useful for rough stages. Recognise a poor material by what it releases: wood, paper, many plastics and fingerprints all give off gas for hours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_vacuum_technology_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f76_vacuum_technology_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The commonest mistake is blaming the pump when the system leaks. Every joint, tap and seal is a suspect. The second is trapped water: a film of moisture on glass evaporates slowly and holds the pressure high until the glass is baked. The third is outgassing from metal parts, which release dissolved gas when they become hot in service."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Limits are real. A hand-built mechanical pump alone is good enough for lamps filled with inert gas, rough distillation and discharge tubes, but not for high quality valves. Mercury was the classic working fluid for diffusion pumps and gauges, and it is poisonous. Low vapour pressure oils are far preferable where you can salvage them. Treat any figure you obtain from an improvised gauge as uncertain until two different methods agree."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "An evacuated glass vessel holds back about ten newtons on every square centimetre. A scratched or large vessel can implode and throw sharp fragments. Wear eye and face protection, use thick round shapes, and surround the vessel with a mesh guard or cloth wrap."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f76_vacuum_technology_build",
+    "floorId": "floor_76",
+    "subjectId": "f76_vacuum_technology",
+    "shelf": "Build",
+    "title": "Building a vacuum system from scratch",
+    "description": "Removing gas from sealed vessels, measuring what remains and keeping it out.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f76_vacuum_technology_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f76_vacuum_technology_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a workshop able to bore smooth cylinders and fit pistons or vanes, from [[Machine Tools]] on floor 39 and [[The Lathe]] on floor 37. You need glass tubing and the skill to heat, bend and seal it, from [[Glassmaking]] on floor 45. A motor from [[Electric Motors]] on floor 66 drives the pump, and [[Laboratory Practice]] on floor 46 gives you clean habits."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A salvaged refrigeration compressor (the best starting point) or a machined rotary or piston pump",
+                  "Thick-walled hose, glass tubing of 8 to 15 mm bore, and two or three good taps",
+                  "Clean low-volatility oil, about half a litre",
+                  "A glass U-tube at least 900 mm tall or a salvaged dial vacuum gauge",
+                  "A high voltage spark source from an induction coil, for the discharge test only",
+                  "A mesh guard, safety glasses and a face shield"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Refrigeration circuits hold pressurised refrigerant and oil. Recover or have the charge recovered into a suitable cylinder before cutting any pipe, never cut near a flame, and ventilate well."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_vacuum_technology_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f76_vacuum_technology_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare the pump",
+                    "detail": "Remove the compressor with its starting parts intact. Identify the suction and discharge pipes by briefly running it and feeling for flow with a wet finger. Keep it upright so the oil stays in place, and fit a loose oil trap of a jar and tube on the discharge side."
+                  },
+                  {
+                    "title": "Build a trap",
+                    "detail": "Between pump and work, fit a sealed bottle of at least 500 ml with two short tubes. It catches oil that sucks back when power stops. Check that the bottle is round and heavy walled, then wrap it in cloth tape."
+                  },
+                  {
+                    "title": "Make short wide connections",
+                    "detail": "Join parts with the shortest possible runs of the widest bore you have. Push hose at least 30 mm over each glass end and wire it gently. Grease joints with a thin, even film until they look uniformly clear with no streaks."
+                  },
+                  {
+                    "title": "Fit the gauge",
+                    "detail": "For a simple absolute gauge, make a closed-end U-tube filled with low-volatility oil, heated gently and tipped to remove bubbles from the closed arm. The difference in oil levels shows pressure; 100 mm of oil of density 0.9 is roughly 0.9 kPa. It reads usefully only near the low end."
+                  },
+                  {
+                    "title": "Leak test in sections",
+                    "detail": "Close the tap to the work, pump the manifold for 10 minutes, close the pump tap and watch the gauge for 15 minutes. A steady rise means a leak; a rise that slows and stops suggests moisture or outgassing. Open one section at a time to locate it."
+                  },
+                  {
+                    "title": "Dry and bake",
+                    "detail": "With pumping running, warm the glassware evenly with warm air or an insulated oven up to about 150 degrees C for borosilicate, for an hour or more. Heat and cool slowly, over at least 30 minutes, to avoid cracking."
+                  },
+                  {
+                    "title": "Seal off",
+                    "detail": "Make a narrow neck with thickened walls in the exhaust tube before assembly. While pumping, soften the neck evenly with a small flame so it collapses inward, then draw it apart. If the wall sucks a hole, the glass was too thin or heating uneven."
+                  },
+                  {
+                    "title": "Fire the getter",
+                    "detail": "If you have a salvaged getter ring, heat it through the glass with an induction coil until a silvery film appears. A white film later means air has entered."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not handle mercury as an open liquid or build a mercury diffusion pump without sealed construction, a spill tray, a cold trap and trained supervision. Mercury vapour damages the nervous system and has no smell."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_vacuum_technology_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f76_vacuum_technology_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A discharge test gives a visual estimate. With two electrodes in a side tube and a high voltage coil of limited current, observe through a guard in dim light. Colours depend on the gas and are only approximate."
+              },
+              {
+                "kind": "table",
+                "columns": ["Appearance", "Rough meaning", "Action"],
+                "rows": [
+                  [
+                    "No glow, spark only outside",
+                    "Near atmospheric or a large leak",
+                    "Check taps and hoses"
+                  ],
+                  ["Thin purple streamers", "Around a few kPa", "Keep pumping, check oil"],
+                  [
+                    "Glow filling the tube, banded",
+                    "Tens to hundreds of Pa",
+                    "Mechanical stage working"
+                  ],
+                  [
+                    "Faint glow on the walls, mostly dark",
+                    "Around 1 Pa or lower",
+                    "Ready for second stage or getter"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "If pressure stalls high, change the oil, shorten connections and bake again. If it rises after shutting the tap, paint soapy water on joints with the system lightly pressurised by a hand bulb, never from a compressed gas cylinder. If oil foams, it holds dissolved water or air; run the pump longer."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Discharge tubes run above roughly 5 kV at low pressure can emit X-rays that you cannot sense. Keep voltage as low as will give a glow, run it for only seconds, and stand back."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_vacuum_technology_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f76_vacuum_technology_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A working vacuum line lets you attempt [[Thermionic Valves]], evacuate and refill lamps for [[Lighting]], and distil heat-sensitive liquids in [[Separation Methods]]. It supports leak testing for [[Refrigeration]] equipment and the particle and discharge tubes used in [[Electrons and Nuclei]]. Keep a log of pump-down times for each assembly; a sudden change is your earliest warning of a leak or contaminated oil."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f76_thermionic_valves_understand",
+    "floorId": "floor_76",
+    "subjectId": "f76_thermionic_valves",
+    "shelf": "Understand",
+    "title": "How thermionic valves work",
+    "description": "Controlling a stream of electrons from a hot cathode inside an evacuated envelope.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f76_thermionic_valves_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f76_thermionic_valves_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A hot metal surface releases electrons, a process called thermionic emission. In an evacuated tube, a positive plate, the anode, attracts those electrons, so current flows from cathode to anode. When the anode is negative it repels them and almost no current flows. This two-electrode valve, the diode, therefore rectifies alternating current."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Adding a wire mesh or helix, the control grid, between cathode and anode gives the triode. The grid sits much closer to the cathode than the anode does, so a small voltage on it has a large effect on the electron stream. Kept slightly negative, the grid draws almost no current, which means a weak source can control a much larger current. Three numbers describe a triode: amplification factor (how much more effective the grid is than the anode), transconductance (change in anode current per volt of grid change) and anode resistance. The factor equals the product of the other two."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electrons waiting near the cathode form a space charge that limits current at low voltage. Extra grids, as in the tetrode and pentode, shield the control grid from the anode, reducing unwanted feedback and raising gain. Basic ideas come from [[Static and Current]] and the circuits from [[Circuits]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_thermionic_valves_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f76_thermionic_valves_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cathodes may be pure tungsten, which runs white hot above about 2200 degrees C and is robust but wasteful. Thoriated tungsten runs bright yellow and contains a small amount of radioactive thorium. Oxide-coated cathodes, with alkaline earth oxides on nickel, glow only dull red and are efficient but easily poisoned by poor vacuum. Anodes are nickel, molybdenum or blackened steel; grids are fine nickel or molybdenum wire wound on two support rods. Mica sheets space the electrodes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Salvaged valves are your best source. A silvery or dark mirror patch inside the glass shows a healthy getter. A chalky white patch means air has entered and the valve is dead. A rattle suggests broken parts. Printed type codes often indicate heater voltage, but treat unfamiliar codes as uncertain until you find a record or test cautiously."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_thermionic_valves_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f76_thermionic_valves_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Builders often overheat filaments. A few percent of excess voltage can shorten life drastically, while strong undervoltage can also harm some cathodes. Another error is applying anode voltage before the cathode is warm in power rectifiers. Letting the grid go positive in a small valve draws grid current and distorts the signal. Electrodes that touch when hot cause intermittent shorts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Valves have limits: they need heater power, high voltage, space and careful cooling. Electron travel time and the capacitance between electrodes restrict high frequency performance. Home-made valves are likely to have low gain, short life and wide variation between units, so expect to measure each one individually. A diode and a rough triode are realistic early goals; matched, long-life pentodes demand an industrial level of cleanliness."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Anode supplies of 100 to 300 volts or more can stop the heart, and capacitors hold the charge after switch-off. Switch off, unplug, discharge each capacitor through a resistor with an insulated tool, and confirm with a meter before touching anything."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f76_thermionic_valves_build",
+    "floorId": "floor_76",
+    "subjectId": "f76_thermionic_valves",
+    "shelf": "Build",
+    "title": "Building and testing thermionic valves from scratch",
+    "description": "Controlling a stream of electrons from a hot cathode inside an evacuated envelope.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f76_thermionic_valves_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f76_thermionic_valves_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need the pump line from [[Vacuum Technology]] on this floor, glass working from [[Glassmaking]] on floor 45, fine wire from [[Wire Drawing]] on floor 38, precision jigs from [[Gauges and Jigs]] on floor 39, batteries from [[Batteries and Cells]] and meters from [[Electrical Measurement]] on floor 64, and induction heating knowledge from [[Induction]] on floor 65."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Salvaged valves for comparison, and lamp stems with intact seals",
+                  "Tungsten filament wire from large lamps, nickel strip and fine nickel wire",
+                  "Mica sheet, a grid winding mandrel of 3 to 5 mm, and a small spot welder or tiny crimps",
+                  "A filament supply of 0 to 12 volts adjustable and an anode supply of 0 to 100 volts with a series resistor"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Some old cathode coatings, getters and electrode materials contain barium, thorium or beryllium compounds. Do not break, grind or scrape salvaged valves. If one breaks, ventilate, avoid dust, wipe with damp paper while wearing gloves, and bag the waste."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set aside a clean bench with a lint-free cloth, covered jars for prepared parts and a labelled tray for each valve under construction. Decide before starting what success means: for a first attempt, a diode that rectifies for ten hours is a worthwhile result. Number every build and record dimensions, materials, bake time and final pressure estimate, so that differences between good and bad valves can be traced to a cause. Expect several failures from cracked seals before the first working unit."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_thermionic_valves_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f76_thermionic_valves_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Test salvaged valves first",
+                    "detail": "Check filament continuity with a low-range ohmmeter; it should read a few ohms to a few hundred ohms. Check that no other pins show continuity to one another. Record each type, filament voltage and result, because working spares may outperform anything you make."
+                  },
+                  {
+                    "title": "Build a diode stem",
+                    "detail": "Weld or crimp a filament of lamp tungsten, about 20 to 30 mm long, between two sealed lead wires. Mount a nickel anode cylinder of about 10 mm diameter around it on a third lead, with at least 2 mm clearance everywhere."
+                  },
+                  {
+                    "title": "Clean the parts",
+                    "detail": "Wash in clean solvent with ventilation, rinse in distilled water, dry, and handle afterward only with clean tweezers. Fingerprints release gas for the life of the tube."
+                  },
+                  {
+                    "title": "Add a control grid",
+                    "detail": "For a triode, wind fine wire at a pitch near 1 mm on two support rods, about 1 to 2 mm from the filament. The grid must be centred and cannot sag. Check under magnification and shake gently before sealing."
+                  },
+                  {
+                    "title": "Seal and evacuate",
+                    "detail": "Seal the stem into the envelope, anneal the joint slowly, attach to the pump and bake. Raise the filament voltage in small steps while pumping, waiting each time for the gauge to recover from released gas."
+                  },
+                  {
+                    "title": "Outgas the metal",
+                    "detail": "Heat the anode through the glass by induction until dull red, in short periods, until little further gas appears. Fire the getter if fitted and seal off the neck."
+                  },
+                  {
+                    "title": "Age the valve",
+                    "detail": "Run the filament at its working brightness for an hour with a low anode voltage, 20 to 30 volts, through a protective resistor of several thousand ohms. Current should settle; blue glow indicates residual gas."
+                  },
+                  {
+                    "title": "Fit a base",
+                    "detail": "Cement the envelope into a base, label the leads, and record the filament voltage that gives adequate current without excess brightness."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_thermionic_valves_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f76_thermionic_valves_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Measure anode current at several anode voltages, then repeat for several grid voltages. Plot the curves using [[Functions and Graphs]]."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Current flows with anode negative",
+                    "Short or leakage across stem",
+                    "Inspect spacing, clean the seal"
+                  ],
+                  ["Blue or purple glow inside", "Gas present", "Reject or re-exhaust"],
+                  [
+                    "Grid has no effect",
+                    "Open grid lead or grid too far out",
+                    "Check continuity, rebuild closer"
+                  ],
+                  [
+                    "Current falls over hours",
+                    "Poisoned cathode or leak",
+                    "Improve baking, check getter"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A usable diode passes at least a hundred times more current forward than reverse. A usable triode shows an anode current that changes smoothly with grid voltage; an amplification factor above about 3 is a good first result, though your figure may differ."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run a life test on one representative valve of each design. Leave it at normal filament voltage and a modest anode current, and repeat the same three measurements after 1, 10 and 50 hours. A fall of more than about a fifth in current is a sign that vacuum, cathode or cleaning needs improvement. Stop the test if the anode glows red, the envelope becomes too hot to approach, or a colour appears inside the tube."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Store finished valves upright in padded boxes with a card showing pin connections, filament voltage, curves and test date. Matching two valves for a later circuit is then a matter of comparing cards instead of rebuilding the test setup."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_thermionic_valves_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f76_thermionic_valves_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Diodes give rectified power and detection that improve on [[Crystal Receivers]]. Triodes make [[Amplifiers]] and [[Oscillators]] possible, which strengthen [[Transmitters and Licensing]] and long distance [[Telephones]]. Careful curve plotting prepares you for [[Diodes]] and [[Transistors]], and valve switching circuits can demonstrate the ideas later used in [[Logic Gates]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f76_amplifiers_understand",
+    "floorId": "floor_76",
+    "subjectId": "f76_amplifiers",
+    "shelf": "Understand",
+    "title": "How amplifiers work",
+    "description": "Using a controlled supply to make a larger copy of a weak electrical signal.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f76_amplifiers_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f76_amplifiers_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An amplifier does not create energy. It lets a weak input control the flow of power from a supply, producing a larger output of similar shape. In a common cathode triode stage, the signal is applied to the grid, and changing anode current through a load resistor creates a changing voltage at the anode. The output is inverted: when the grid rises, the anode voltage falls."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The stage must be biased, meaning set to a resting point in the middle of its usable range. A resistor in the cathode lead is the simplest method: the resting current raises the cathode voltage, making the grid negative by comparison. A capacitor across that resistor keeps the bias steady for signal frequencies and preserves gain. Gain of a triode stage is approximately the amplification factor multiplied by load resistance divided by the sum of load and anode resistance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stages are linked through capacitors or transformers, which pass the changing signal while blocking steady voltage. Negative feedback, returning part of the output in opposition to the input, lowers gain but reduces distortion and makes behaviour depend less on the particular valve, as [[Feedback and Control]] later develops."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_amplifiers_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f76_amplifiers_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Resistors can be salvaged and often carry coloured bands that encode value; measure each one because old carbon types drift upward. Capacitors may be paper, mica, ceramic or electrolytic. Electrolytic types are polarised, marked with a stripe or sign, and degrade in storage: bulging, crust or leaking paste means discard. Old paper capacitors frequently leak current and spoil bias. Transformers come from audio and radio equipment, or you can wind them using [[Coils and Transformers]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mount parts on a metal chassis or dry hardwood board. Use insulated wire with intact covering, rated for the voltage. A smell of hot varnish or a discoloured resistor shows an overload."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_amplifiers_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f76_amplifiers_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Hum usually arises from poor supply smoothing, long unshielded grid leads or ground connections made at scattered points. Distortion comes from wrong bias, too large an input or a worn valve. Unwanted oscillation arises when output couples back to input through nearby wires, shared supply impedance or a transformer placed carelessly. Forgetting the grid leak resistor leaves the grid floating, and the stage drifts or blocks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every amplifier has limited bandwidth, output swing and noise performance. Low frequencies are limited by coupling capacitors and transformer size; high frequencies by stray capacitance. Adding gain also amplifies noise from the first stage, so that stage deserves the best parts and the shortest leads. Gain predictions from home-made valves are uncertain, so measure rather than calculate alone."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "The anode supply and charged smoothing capacitors are lethal. Work with one hand kept away from the circuit, use an insulating mat, have another person nearby, and never probe a live chassis with bare tools."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f76_amplifiers_build",
+    "floorId": "floor_76",
+    "subjectId": "f76_amplifiers",
+    "shelf": "Build",
+    "title": "Building a two stage audio amplifier from scratch",
+    "description": "Using a controlled supply to make a larger copy of a weak electrical signal.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f76_amplifiers_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f76_amplifiers_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need valves from [[Thermionic Valves]] on this floor, resistors, wire and soldering from [[Welding and Soldering]] on floor 38, circuit laws from [[Circuits]] on floor 64, transformers from [[Coils and Transformers]] on floor 65, mains safety from [[Protection and Earthing]] on floor 67, and headphones from [[Telephones]] on floor 68."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Two small triodes, preferably salvaged and tested",
+                  "Anode supply of about 60 to 120 volts from a battery stack or isolated, fused supply",
+                  "Filament supply matched to the valves",
+                  "Resistors near 1 megohm, 100 kilohm and 1 to 2.2 kilohm; a volume control near 500 kilohm",
+                  "Coupling capacitors of 0.01 to 0.1 microfarad rated at least twice the supply voltage, and cathode capacitors of 10 to 50 microfarad",
+                  "An output transformer for loudspeaker use"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Begin with a battery supply and current-limiting fuse. A direct connection to mains without an isolating transformer makes the chassis itself live."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a voltage table with columns for expected and measured values at every valve pin, and fill in the expected column before power is first applied. This turns fault finding into a comparison instead of guesswork. Keep a discharge tool ready, made from a resistor of about 10 kilohm with adequate power and voltage rating, enclosed in an insulating tube with a ground clip. Check the resistor itself before each work session, since an open one gives false reassurance."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_amplifiers_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f76_amplifiers_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw the circuit",
+                    "detail": "Draw both stages with every value and ground point. Mark voltages you expect: with a 90 volt supply, aim for the anode near half the supply at rest. Have another person check the drawing."
+                  },
+                  {
+                    "title": "Lay out the chassis",
+                    "detail": "Place the input at one end and output at the other. Keep transformers at right angles to each other. Mount a common ground bar of thick copper near the input."
+                  },
+                  {
+                    "title": "Wire the heaters",
+                    "detail": "Twist heater wires together, connect them and confirm the correct voltage at the valve pins before adding any anode supply. Each filament should glow evenly."
+                  },
+                  {
+                    "title": "Build the second stage",
+                    "detail": "Fit its anode load, cathode resistor and capacitor, and grid leak. Solder with bright, concave joints, and cover exposed high voltage terminals."
+                  },
+                  {
+                    "title": "Power and measure",
+                    "detail": "Switch off, check for shorts between supply and ground with the ohmmeter, then power up. Measure anode and cathode voltages with a high resistance meter. A cathode voltage of 0.5 to 3 volts is typical for small triodes; an anode sitting at full supply means no current."
+                  },
+                  {
+                    "title": "Add the first stage",
+                    "detail": "Wire it identically, linking to the volume control and second grid through a coupling capacitor. Discharge capacitors before each change."
+                  },
+                  {
+                    "title": "Shield the input",
+                    "detail": "Run the input lead through braided screening connected to ground at one end. Keep it under 150 mm where possible."
+                  },
+                  {
+                    "title": "Add output and feedback",
+                    "detail": "Connect headphones through a transformer or blocking capacitor, never directly in series with high voltage on the head. Only after stable operation, try a 100 kilohm to 1 megohm feedback resistor; if it howls, reverse the transformer secondary or remove it."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never wear headphones connected directly to a high voltage anode circuit. A single insulation fault puts the supply across the head."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_amplifiers_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f76_amplifiers_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Inject a steady tone from a safe source of about 50 millivolts and compare input and output voltages with an alternating voltage meter or [[Test Instruments]]. A two stage triode amplifier may give a gain of several hundred, depending greatly on the valves."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Check"],
+                "rows": [
+                  ["Silence", "Open connection or no heater", "Voltages stage by stage"],
+                  ["Loud hum", "Poor smoothing or grounding", "Add capacitance, shorten grid lead"],
+                  [
+                    "Squeal",
+                    "Unwanted feedback",
+                    "Separate input and output, add supply decoupling"
+                  ],
+                  ["Harsh sound", "Wrong bias or overload", "Measure cathode voltage, lower input"],
+                  [
+                    "Gradual fade and thumps",
+                    "Leaking coupling capacitor",
+                    "Measure grid for positive voltage"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Touching an insulated screwdriver near the first grid should produce a buzz; do this only with the chassis covered so that high voltage points are unreachable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Find the largest undistorted output by raising the input slowly until the tone in headphones turns harsh or the output stops rising in proportion, then note both voltages and use about two thirds of that level in service. Check the response at a low, middle and high pitch, for example 200, 1000 and 3000 hertz, which covers intelligible speech. If low notes are weak, enlarge the coupling and cathode capacitors. If high notes are weak, shorten leads and reduce load resistance slightly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, run the amplifier for an hour while checking by smell and by meter. Voltages should stay within about a tenth of their first values. Close the chassis with a ventilated cover and mark the supply voltage and the discharge warning on the outside."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_amplifiers_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f76_amplifiers_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Amplifiers extend telephone lines in [[Exchanges]], improve reception beyond [[Crystal Receivers]], strengthen weak signals from [[Sensors]] and form the heart of [[Oscillators]]. They also make meters that barely load the circuit under test, which you will use throughout semiconductor work in [[Transistors]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f76_oscillators_understand",
+    "floorId": "floor_76",
+    "subjectId": "f76_oscillators",
+    "shelf": "Understand",
+    "title": "How oscillators work",
+    "description": "Circuits that generate steady alternating signals of chosen frequency.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f76_oscillators_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f76_oscillators_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An oscillator is an amplifier whose output is fed back to its input in a way that reinforces it. Two conditions must hold: the total gain around the loop must be at least one, and the returning signal must arrive in step with the original. Noise starts the process, the amplitude grows, and then the amplifier's own limits reduce the effective gain until the level is steady."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Something must set the frequency. A coil and capacitor form a resonant circuit in which energy swings between magnetic and electric fields. Its frequency is one divided by two pi times the square root of inductance times capacitance. A 200 microhenry coil with 200 picofarads resonates near 800 kilohertz. At audio frequencies, networks of resistors and capacitors are more practical. A quartz crystal vibrates mechanically at a very precise frequency and acts like an exceptionally sharp resonator."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The quality of a resonator describes how little energy it loses each cycle. Higher quality gives a purer and steadier signal. The background comes from [[Waves and Sound]], [[Induction]] and [[Radio Waves]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_oscillators_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f76_oscillators_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good radio coils use thick or multi-strand wire on a rigid, dry former. Variable capacitors with interleaved metal plates are prized salvage; plates must turn without touching. Mica and certain ceramic capacitors are steadier with temperature than paper types. Quartz crystals are found in sealed metal cans stamped with a frequency, usually in old radios and clocks. A tuning fork provides an independent audio reference."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For audio oscillators, a small transformer supplies both feedback and output. Ferrite rods and cores, dark brittle ceramic pieces, raise inductance greatly but change with temperature and strong fields."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_oscillators_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f76_oscillators_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "No oscillation usually means the feedback winding is connected backwards, so swap its two ends. Weak gain, a lossy coil or excessive loading also stop it. Drift comes from warming parts, moving wires, changing supply voltage and the nearness of your hand. Too much feedback causes a distorted waveform with many harmonics, which are extra frequencies at multiples of the intended one."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Oscillators connected to antennas are transmitters. Harmonics and drift can interfere with emergency channels, so test into a closed dummy load, keep power minimal and follow the community rules set out under [[Transmitters and Licensing]]. Frequency calculations from home-wound coils are estimates because stray capacitance and coil shape matter; always confirm against a reference. Crystals cannot be tuned far from their marked values."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A radio frequency circuit at even modest power can cause painful burns that look small but go deep. Do not touch coils or output terminals while powered."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Phase matters as much as strength. A single valve stage inverts its signal, so the feedback path, whether a transformer winding or a chain of resistors and capacitors, has to invert it again before it returns to the grid."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f76_oscillators_build",
+    "floorId": "floor_76",
+    "subjectId": "f76_oscillators",
+    "shelf": "Build",
+    "title": "Building audio and radio oscillators from scratch",
+    "description": "Circuits that generate steady alternating signals of chosen frequency.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f76_oscillators_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f76_oscillators_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need an amplifier stage from [[Amplifiers]] and valves from [[Thermionic Valves]] on this floor, coil winding from [[Coils and Transformers]] on floor 65, tuning and reception from [[Crystal Receivers]] on floor 69, timing from [[Timekeeping]] on floor 28, and mains safety from [[Electrical Safety]] on floor 64."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "One tested triode, with filament and 45 to 90 volt battery supply",
+                  "A small transformer with at least two windings, ratio roughly 1 to 3",
+                  "A cylindrical former about 50 mm across and 0.4 mm insulated copper wire",
+                  "A variable capacitor near 300 to 500 picofarad",
+                  "Resistors of 10 kilohm to 1 megohm, assorted capacitors and headphones with a transformer",
+                  "A radio receiver of known calibration if one survives"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan two builds on separate boards: the audio oscillator first, because you can hear whether it works and low frequencies forgive long leads, and the radio oscillator second. Prepare a log with columns for time, supply voltage, dial setting, measured pitch or frequency and room temperature. Estimate the expected frequency range from your coil and capacitor values before powering up, so that a result far from the estimate prompts a search for a wiring or counting error."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_oscillators_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f76_oscillators_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Build the audio loop",
+                    "detail": "Connect one transformer winding in the anode circuit and the other between grid and cathode, with a 100 kilohm grid resistor. Take output through a third winding or small capacitor feeding the headphone transformer."
+                  },
+                  {
+                    "title": "Start it",
+                    "detail": "Power the filament, then the anode supply. If silent, switch off, discharge, and swap the two grid winding leads. A clear tone shows success."
+                  },
+                  {
+                    "title": "Set the pitch",
+                    "detail": "Add capacitors from 1000 picofarad to 0.1 microfarad across a winding. Larger values lower the pitch. Compare with a tuning fork or a measured vibrating string and label each switch position."
+                  },
+                  {
+                    "title": "Wind the radio coil",
+                    "detail": "Wind about 60 close turns on the 50 mm former, which gives roughly 150 to 200 microhenries, and a feedback winding of 15 turns 5 mm from the grounded end."
+                  },
+                  {
+                    "title": "Assemble the tuned oscillator",
+                    "detail": "Connect the main coil and variable capacitor to the grid through 100 picofarad, with a 47 to 100 kilohm grid leak. Place the feedback winding in the anode lead, bypassed to ground with 0.01 microfarad."
+                  },
+                  {
+                    "title": "Confirm oscillation",
+                    "detail": "Measure the grid leak with a high resistance meter; a negative voltage of a few volts appears when oscillating and vanishes if you short the tuned coil with the power off and then restart."
+                  },
+                  {
+                    "title": "Stabilise and enclose",
+                    "detail": "Fix the coil rigidly, shorten leads, place the circuit in a grounded metal box and add a second valve as a buffer so the load does not shift the frequency."
+                  },
+                  {
+                    "title": "Calibrate the dial",
+                    "detail": "Listen for the whistle against known stations or a crystal source. Record dial angle against frequency at ten or more points and draw a graph."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not connect the radio oscillator to an outdoor antenna during testing. A short wire a few centimetres long is enough for a nearby receiver to hear it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_oscillators_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f76_oscillators_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A working oscillator starts reliably each time, holds pitch for minutes and changes frequency smoothly as the capacitor turns. Leave it on for 30 minutes and log drift every five minutes; settling after warm-up is normal."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Cause", "Remedy"],
+                "rows": [
+                  ["No tone", "Feedback reversed or open coil", "Swap leads, test continuity"],
+                  [
+                    "Motorboating pulses",
+                    "Grid time constant too long",
+                    "Reduce grid resistor or capacitor"
+                  ],
+                  ["Frequency jumps", "Loose joint or touching plates", "Resolder, align plates"],
+                  ["Rough tone", "Too much feedback or ripple", "Remove turns, smooth supply"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "For two oscillators close in frequency, the audible beat equals their difference. Tuning to zero beat compares them with great sensitivity."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test sensitivity to the supply by reducing the battery voltage by about a tenth, using a series resistor or fewer cells, and noting the change in pitch. Then move your hand near the closed box. A good build barely responds to either. If it does, increase the tuning capacitance in relation to stray capacitance, loosen the feedback coupling to the lowest level that still starts reliably, and take output through the buffer stage only."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check the harmonics by tuning the receiver to twice and three times the working frequency. Weaker whistles there are normal; strong ones mean the feedback is excessive or the load is poorly isolated. Reduce them before the circuit is used as the first stage of any transmitter, and keep the licensed operator informed of what you are testing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When you are satisfied, fix the settings with a drop of wax on trimmed parts, draw the final circuit as actually built, and file it with the calibration graph so that another person can repair the unit."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_oscillators_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f76_oscillators_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Stable oscillators drive transmitters for [[Emergency Radio Nets]], heterodyne receivers, signal sources for [[Test Instruments]] and precise clocks that improve [[Timekeeping]]. Switching oscillators provide the clock pulses needed by [[Sequential Circuits]], and frequency comparison underlies later [[Precision Sensing]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f76_test_instruments_understand",
+    "floorId": "floor_76",
+    "subjectId": "f76_test_instruments",
+    "shelf": "Understand",
+    "title": "How test instruments work",
+    "description": "Meters, signal sources and displays that show what a circuit is really doing.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f76_test_instruments_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f76_test_instruments_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An instrument converts a quantity you cannot sense into movement, light or sound you can read. The moving coil meter passes current through a light coil in a magnet's field; torque turns it against a hairspring in proportion to current. A series resistor turns it into a voltmeter, and a parallel shunt turns it into a larger range ammeter. Adding a cell gives an ohmmeter."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every instrument disturbs what it measures. A voltmeter draws some current, and in a high resistance circuit this lowers the reading. A valve voltmeter presents a very high input resistance because the signal drives only a grid. A bridge compares an unknown with known parts and reads by finding zero, so its accuracy depends on the standards rather than on the meter."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The cathode ray tube steers an electron beam onto a glowing screen. Deflecting it horizontally at a steady rate and vertically with a signal draws a graph of voltage against time. This is the oscilloscope. Principles come from [[Electrical Measurement]] and [[Error and Repeatability]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_test_instruments_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f76_test_instruments_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Sensitive meter movements are found in old test sets, vehicle gauges and radio equipment. The scale often shows full scale current; a movement of 50 microamperes to 1 milliampere is ideal. A needle that swings freely and returns to zero is healthy. Precision resistors, often wire wound in manganin or similar alloy with little temperature change, are worth preserving as references. Standard cells and known battery chemistries give voltage references, though aged cells are uncertain."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cathode ray tubes survive in old instruments, with a flat face and long narrow neck. Fine copper wire, jewelled bearings and permanent magnets complete a meter workshop."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_test_instruments_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f76_test_instruments_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Connecting an ammeter across a supply destroys it and may cause a burn or fire, because its resistance is very low. Measuring resistance in a powered circuit does the same to an ohmmeter. Reading from an angle adds parallax error; a mirrored scale helps. Forgetting meter loading leads to false diagnoses in valve grid circuits."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Accuracy cannot exceed that of the reference used for calibration. State each result with an estimated uncertainty and the date. Home-built meters may reach a few percent, while bridges with good standards can do considerably better. An oscilloscope's usable frequency range is limited by its amplifiers. Simple instruments also respond differently to average, peak and effective values of alternating signals."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Cathode ray tubes use thousands of volts, keep a charge long after power is removed, and can implode if struck on the neck. Do not open or service them without a trained person, an insulated discharge tool, and face protection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sensitivity and range are separate ideas: a sensitive movement can serve very large ranges once suitable resistors are added."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f76_test_instruments_build",
+    "floorId": "floor_76",
+    "subjectId": "f76_test_instruments",
+    "shelf": "Build",
+    "title": "Building and calibrating test instruments from scratch",
+    "description": "Meters, signal sources and displays that show what a circuit is really doing.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f76_test_instruments_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f76_test_instruments_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a salvaged or hand-built meter movement, using [[Magnetism]] on floor 65 and [[Springs]] on floor 38; resistance wire from [[Wire Drawing]]; reference standards and habits from [[Error and Repeatability]] on floor 28; cells from [[Batteries and Cells]] on floor 64; and [[Amplifiers]] and [[Oscillators]] from this floor."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A meter movement, a selector switch, two probes with finger guards",
+                  "Resistance wire, several trusted resistors and a one metre straight slide wire",
+                  "A fresh cell, fuses and an insulating box of dry hardwood or plastic",
+                  "A notebook for calibration records"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose one set of working references and protect them: a few of your best resistors, a measured length of resistance wire and a fresh cell kept only for comparison. Never use these for repairs. Store them dry and at a steady temperature, and label each with its assumed value, how that value was obtained and how uncertain it is. Work out all multiplier and shunt values on paper first, then have a second person check the arithmetic before wiring."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_test_instruments_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f76_test_instruments_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Characterise the movement",
+                    "detail": "Connect it in series with a cell and a large resistor, starting at 100 kilohm and reducing until full scale. Measure series current with a trusted meter, or compute it from known voltage and resistance. Find coil resistance by adding a variable shunt until the reading halves, keeping total current nearly constant with the large series resistor."
+                  },
+                  {
+                    "title": "Make voltage ranges",
+                    "detail": "Series resistance equals desired full scale voltage divided by full scale current, minus coil resistance. For a 100 microampere movement and 10 volts, total resistance is 100 kilohm. Use resistors rated for the voltage and chain several for ranges above 100 volts."
+                  },
+                  {
+                    "title": "Make current ranges",
+                    "detail": "Shunt resistance equals coil resistance times movement current divided by the extra current. Wind shunts from resistance wire and solder them directly across the terminals so a switch fault cannot send all current through the coil."
+                  },
+                  {
+                    "title": "Add protection",
+                    "detail": "Fit a fuse in the input lead, insulate every terminal and use shrouded probes. Mark the maximum voltage on the case."
+                  },
+                  {
+                    "title": "Add ohms ranges",
+                    "detail": "Put a cell, adjustable resistor and the meter in series. Zero with probes shorted, then mark the scale using known resistors. Half scale equals the internal resistance."
+                  },
+                  {
+                    "title": "Build a slide wire bridge",
+                    "detail": "Stretch uniform wire along a metre rule. Connect the unknown and a known resistor across the ends, a sensitive meter between their junction and a sliding contact, and power from one cell through a protective resistor. At zero reading, unknown divided by known equals the ratio of the corresponding wire lengths."
+                  },
+                  {
+                    "title": "Make a signal injector and tracer",
+                    "detail": "Box an audio oscillator with an adjustable output through a capacitor, and a shielded amplifier with a probe. Follow a signal stage by stage to find where it disappears."
+                  },
+                  {
+                    "title": "Calibrate and record",
+                    "detail": "Compare each range at five points against the best reference you have. Write a correction table, date it and attach it to the lid."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Before touching probes to an unknown point, select the highest voltage range. Connect the common lead first, keep fingers behind the guards, and use clips so that one hand stays free."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_test_instruments_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f76_test_instruments_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test repeatability by measuring the same item ten times, reconnecting each time, and apply [[Statistics]] to the scatter. Reverse bridge arms and repeat to expose end errors."
+              },
+              {
+                "kind": "table",
+                "columns": ["Check", "Pass sign", "If it fails"],
+                "rows": [
+                  [
+                    "Needle zero",
+                    "Returns exactly when disconnected",
+                    "Adjust spring, remove dust"
+                  ],
+                  [
+                    "Linearity",
+                    "Equal steps give equal movement",
+                    "Inspect magnet gap and bearings"
+                  ],
+                  [
+                    "Range agreement",
+                    "Two ranges agree within a few percent",
+                    "Recheck resistor values"
+                  ],
+                  [
+                    "Bridge balance",
+                    "Sharp null in the middle third",
+                    "Choose a closer known resistor"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recalibrate after drops, overloads or large temperature changes, and at least yearly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test meter loading on purpose. Join two 1 megohm resistors in series across a 10 volt battery and measure across one. A perfect instrument would show 5 volts. A lower reading reveals the input resistance of your meter, which you can calculate and write on the case. Repeat with a valve voltmeter if you build one, using a triode in a balanced arrangement so that the pointer reads zero with no input, and allow it to warm for at least ten minutes before adjusting zero."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When an instrument disagrees with expectation, test it on a known source before blaming the circuit. Replace weak internal cells promptly and check them for leakage that would corrode the contacts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hang a card beside each instrument listing its ranges, input resistance, fuse rating, last calibration date and any known fault. A second user can then judge how far to trust a reading."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f76_test_instruments_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f76_test_instruments_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable instruments let you plot valve curves, maintain [[Emergency Radio Nets]], verify [[Distribution and Wiring]] faults, grade materials for [[Pure Materials]], test [[Diodes]] and [[Transistors]] and troubleshoot [[Logic Gates]]. Counting instruments and detectors also underpin safe work in [[Radioactivity and Protection]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

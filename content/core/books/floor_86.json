@@ -1,0 +1,1490 @@
+[
+  {
+    "id": "f86_solar_power_understand",
+    "floorId": "floor_86",
+    "subjectId": "f86_solar_power",
+    "shelf": "Understand",
+    "title": "How solar power works",
+    "description": "Turning sunlight into heat and electricity, sized to real daily demand.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f86_solar_power_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f86_solar_power_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Sunlight delivers roughly 1000 watts per square metre to a surface facing the sun on a clear day, and much less under cloud, at low sun angles or in the morning and evening. Designers use peak sun hours, meaning the day's total energy expressed as hours at 1000 watts per square metre. Many places receive between 2 and 6, and the worst month, not the average, decides whether a system works."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat collection is the easy route. A dark absorber under clear glass lets short-wave light in and holds much of the longer-wave heat, and can warm water well above comfortable washing temperature. A simple collector may capture a third to a half of the arriving energy, while a photovoltaic panel typically converts about 15 to 22 percent into electricity when new."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A photovoltaic cell is a large diode, built on the ideas in [[Diodes]]. Light frees electron and hole pairs in the semiconductor, and the electric field at the junction pushes them apart, giving a voltage of about half a volt per silicon cell. Cells in series add voltage and cells in parallel add current."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Current from a cell is nearly proportional to the light falling on it, while voltage changes much less with brightness and falls as the cell warms. Each panel therefore has a best operating point where voltage times current is greatest. A maximum power point controller searches for it continually, and a simpler switching controller just connects the panel to the battery and accepts some loss."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_solar_power_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f86_solar_power_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Making high-purity silicon cells needs the full capability of [[Pure Materials]] and is unlikely early in rebuilding, so salvaged panels are valuable. Inspect them for the following features."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A rating label giving peak power, open-circuit voltage and short-circuit current",
+                  "Intact front glass; cracks let in water and cause rapid corrosion",
+                  "No browning, bubbling or peeling of the layers behind the glass",
+                  "A sealed junction box with sound insulation and uncorroded connectors",
+                  "Thin-film panels look uniformly dark, while crystalline panels show separate square or clipped-corner cells"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "For thermal collectors you need copper or steel tube, a thin metal absorber sheet, matte black paint, glass, an insulating layer such as wool or dry fibre kept below its scorching point, and a weathertight timber or sheet-metal box."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_solar_power_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f86_solar_power_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Shading is the most underestimated fault. A shadow across one cell in a series string can cut the output of the whole panel sharply and heat the shaded cell. Heat also lowers photovoltaic output, so leave an air gap behind panels. Dust, bird droppings and leaves can remove a noticeable share of output between cleanings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Solar power stops at night and falls in overcast seasons, so it needs [[Energy Storage]] or a second source. A system sized on midsummer sun will fail in the dark months."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A string of panels in daylight produces a dangerous direct voltage that cannot be switched off at the source. Direct current arcs persist and cause fires. Cover panels with opaque cloth before working, and never unplug connectors under load."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Direction matters less than beginners fear: a panel turned 20 or 30 degrees away from the ideal usually loses only a modest amount. Poor cable, a flat battery left in storage and an unnoticed blown fuse waste far more. Do not use mirrors to boost panels, because the extra heat damages seals and cells."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f86_solar_power_build",
+    "floorId": "floor_86",
+    "subjectId": "f86_solar_power",
+    "shelf": "Build",
+    "title": "Building a solar power system from scratch",
+    "description": "Turning sunlight into heat and electricity, sized to real daily demand.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f86_solar_power_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f86_solar_power_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need the following, each drawing on an earlier floor."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Salvaged panels, or collector materials: tube and sheet from [[Sheet Metal]] (floor 38), glass from [[Glassmaking]] (floor 45)",
+                  "Insulated cable, fuses, switches and an earth electrode from [[Protection and Earthing]] (floor 67)",
+                  "Voltmeter and ammeter from [[Electrical Measurement]] (floor 64)",
+                  "Batteries from [[Batteries and Cells]] (floor 64)",
+                  "Timber or steel mounting frame, plumb line and angle gauge from floors 19, 29 and 38"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write down every load, its wattage and its daily hours. Four 5 watt lamps for 4 hours use 80 watt-hours; a 40 watt appliance for 5 hours uses 200. Cut waste before buying capacity."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Allow two or three people for several days. Gather spare fuses, waterproof glands, labels, a notebook and opaque covers, and confirm that you can disconnect every part of the circuit without touching bare metal. If the roof is weak or steep, build a ground frame instead; it is easier to clean and far safer."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_solar_power_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f86_solar_power_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Survey the sun",
+                    "detail": "Choose a spot clear of shade from mid-morning to mid-afternoon in the worst season. Plant a 1 metre vertical stick and mark shadows hourly; note trees and roofs that will intrude when the sun is lowest."
+                  },
+                  {
+                    "title": "Size the array",
+                    "detail": "Divide daily watt-hours by worst-month peak sun hours, then divide by about 0.6 to cover losses. For 400 watt-hours and 3 sun hours this gives roughly 220 watts. If sun hours are unknown, assume a low figure and measure for a year."
+                  },
+                  {
+                    "title": "Test each panel",
+                    "detail": "In bright sun, measure open-circuit voltage and briefly short-circuit current through a meter rated well above the label values. Reject panels far below rating or with hot spots. Group panels of closely matching voltage and current."
+                  },
+                  {
+                    "title": "Build the frame",
+                    "detail": "Tilt toward the equator at about the latitude angle, adding up to 15 degrees if winter output matters most. Keep at least 15 degrees so rain washes the surface. Leave 10 centimetres of air behind and anchor against wind lift."
+                  },
+                  {
+                    "title": "Wire with protection",
+                    "detail": "Follow a drawn diagram. Fit a fuse close to the battery positive terminal, a direct-current rated isolator between array and controller, and fuses on each parallel string. Use thick cable and short runs so voltage drop stays under about 3 percent."
+                  },
+                  {
+                    "title": "Add a charge controller",
+                    "detail": "Connect the battery to the controller first and the panels second. The controller must match battery chemistry and voltage. Without one, a battery can overcharge, vent gas and be ruined."
+                  },
+                  {
+                    "title": "Bond and earth",
+                    "detail": "Connect metal frames to an earth electrode and check continuity. Keep cable entries facing downward with drip loops so water cannot run into boxes."
+                  },
+                  {
+                    "title": "Make a water heater",
+                    "detail": "Fix tube in a serpentine on the black absorber at about 10 to 15 centimetre spacing, insulate the back with 5 centimetres of material, glaze the front, and place the insulated tank above the collector so warm water rises by itself."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A closed solar water circuit can boil in strong sun. Provide an open vent or a pressure relief valve that cannot be shut off, and mix hot output with cold before anyone bathes to prevent scalds."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Roof work kills. Use a secured ladder, a roped harness and a second person, and never handle large panels in wind."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Label and hand over",
+                    "detail": "Mark every cable with its polarity and destination, post the diagram beside the controller, and teach at least two people the shutdown order: switch off loads, open the array isolator, then open the battery isolator."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_solar_power_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f86_solar_power_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "At noon on a clear day, controller input power should commonly reach 60 to 80 percent of the label total. After a sunny day the battery should read full, and it should still hold above its minimum after a normal night."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Action"],
+                "rows": [
+                  [
+                    "No current",
+                    "Open fuse or reversed connector",
+                    "Cover panels, trace circuit with a meter"
+                  ],
+                  [
+                    "Low output",
+                    "Shade, dirt or failed bypass diode",
+                    "Clean, move or test panels singly"
+                  ],
+                  ["Warm joint", "Loose or corroded connection", "Isolate and remake the joint"],
+                  [
+                    "Battery never full",
+                    "Demand too high or array too small",
+                    "Reduce loads or add panels"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "For water heating, log inlet and tank temperatures hourly. A tank that cools overnight is losing heat through poor insulation or reverse circulation, which a higher tank position or a check valve prevents."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record weekly output as described in [[Experiment Records]] so slow decline is noticed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wipe the glass with soft cloth and plain water in the cool of morning, since cold water on very hot glass may crack it. Open the junction boxes yearly, with the array covered, and look for green corrosion, insect nests and moisture. For insulation faults, look for tripped protection or sensations of tingle on frames, and treat either as a reason to isolate at once."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_solar_power_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f86_solar_power_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable solar supply runs lamps, radios, medicine cooling and computers far from rivers. It feeds [[Energy Storage]] and later [[Grid Integration]], where many small arrays support one another. Long records of output also teach your community how its seasons really behave, and the same knowledge powers [[Satellites]] on a much higher floor."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Because panels have no moving parts, a well-installed array can serve for decades while slowly losing output. That makes it a good first supply for a distant school or clinic, where a trained caretaker needs only cleaning, inspection and a log book."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f86_wind_turbines_understand",
+    "floorId": "floor_86",
+    "subjectId": "f86_wind_turbines",
+    "shelf": "Understand",
+    "title": "How wind turbines work",
+    "description": "Extracting power from moving air with safe, maintainable rotors.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f86_wind_turbines_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f86_wind_turbines_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The power carried by wind equals half the air density times the swept area times the cube of the speed. Air density near sea level is about 1.2 kilograms per cubic metre. Doubling speed gives eight times the power, so a site averaging 5 metres per second offers almost twice the energy of one averaging 4. Doubling rotor diameter gives four times the area."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No rotor can take all of it, because air must keep moving to leave the blades. The theoretical ceiling, called the Betz limit, is about 59 percent. A well-made small turbine may achieve 25 to 35 percent at the shaft, less after generator and wiring losses."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Modern fast rotors work by lift, like the wings studied in [[Aerodynamics]]. Tip speed ratio is blade tip speed divided by wind speed. Electrical turbines with three blades usually run near 5 to 7. The many-bladed pumps of [[Windmills]] run near 1, giving high starting torque for water lifting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Generators and rotors must be matched. The rotor's best speed rises in proportion to wind speed, while the generator only begins charging once its voltage exceeds that of the battery. A good design starts charging in light wind and loads the rotor increasingly as it speeds up, keeping the tip speed ratio near its best value across the common range."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_wind_turbines_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f86_wind_turbines_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Blades are best carved from straight-grained, knot-free, seasoned softwood or built from laminated timber. Reject wood with splits, slope of grain, rot or uneven density. The generator is commonly a permanent magnet alternator built on the principles of [[Alternators]], with a rectifier to charge batteries. Salvaged motors with permanent magnets can serve if they produce useful voltage at low speed."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Blade stock: dry, light, straight grain, ringing sound when tapped",
+                  "Hub: thick steel plates with bolts of known quality",
+                  "Tower: sound steel pipe with guy wires, or a braced lattice",
+                  "Bearings: turn smoothly with no roughness or play"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Guy wire should be uncrushed steel cable with properly formed eyes and at least two or three clamps oriented correctly at each end. Anchors need depth and mass in firm soil. Test them with a pull well above expected storm load before trusting them. Rope stretches and rots, so use it for lifting only when inspected, never as a permanent guy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_wind_turbines_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f86_wind_turbines_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The commonest mistake is a short tower. Buildings and trees create slow, turbulent air for a long distance downwind. A useful rule is that the rotor should be at least 10 metres above anything within about 100 metres. Another error is judging a site on memorable gusts; measure average speed for several months."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every turbine needs a way to survive storms: a furling tail that turns the rotor out of the wind, an electrical brake, or both. A generator that loses its load can overspeed, so the dump load must always be connected."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A thrown blade or falling tower can kill. Place the tower more than its own height from dwellings and paths, and keep people away from the rotor plane in strong wind."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Small turbines wear quickly compared with panels. Bearings, leading edges, bolts and cables all need attention, and a machine nobody can lower will eventually be abandoned or fail dangerously. Icing unbalances blades, and salt air corrodes fittings."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f86_wind_turbines_build",
+    "floorId": "floor_86",
+    "subjectId": "f86_wind_turbines",
+    "shelf": "Build",
+    "title": "Building a small wind turbine from scratch",
+    "description": "Extracting power from moving air with safe, maintainable rotors.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f86_wind_turbines_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f86_wind_turbines_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Wind records using methods from [[Weather Observation]] (floor 43)",
+                  "Carving, gluing and finishing skills from [[Sawing and Joinery]] and [[Glues and Finishes]] (floor 8)",
+                  "Shaft, hub and bearings made on [[The Lathe]] (floor 37)",
+                  "Magnets, wire and coil winding from [[Coils and Transformers]] (floor 65)",
+                  "Rectifier from [[Diodes]] (floor 78) and storage from [[Batteries and Cells]] (floor 64)",
+                  "Gin pole, ropes and pulleys from [[Ropes and Cranes]] (floor 24)"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start with a rotor of about 1.5 to 2 metres. It is large enough to teach every lesson and small enough to lower by hand with a small team."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose an open site with firm soil, well away from overhead wires. Prepare eye protection, hard hats, gloves, a brake switch tested on the bench, and a written lifting plan naming one person who gives all commands. Postpone raising in gusty or stormy weather."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_wind_turbines_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f86_wind_turbines_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Measure the wind",
+                    "detail": "Mount a cup anemometer at the planned height. Count turns for one minute at fixed times, calibrate against walking speed on calm days, and log for at least three months. Averages under about 4 metres per second seldom justify a turbine."
+                  },
+                  {
+                    "title": "Mark the blades",
+                    "detail": "For three blades, make each longer root section wider and more twisted than the tip. A chord of about 15 centimetres near the root tapering to 7 centimetres at the tip suits a 1.8 metre rotor, with twist falling from around 12 degrees to about 3. Treat these as starting values to be tested."
+                  },
+                  {
+                    "title": "Carve and match",
+                    "detail": "Shape a flat windward face and a curved leeward face with a thin trailing edge. Use one cardboard template at five stations on all blades. Weigh each blade and find its balance point; trim until they agree."
+                  },
+                  {
+                    "title": "Seal and assemble",
+                    "detail": "Apply several coats of finish, protect the leading edge with a tough strip, and bolt blades between two hub discs with locking nuts. Check that all tips pass the same fixed mark within a few millimetres."
+                  },
+                  {
+                    "title": "Balance the rotor",
+                    "detail": "Mount it on a free-turning shaft indoors. A heavy spot settles to the bottom; add small weights opposite until the rotor rests in any position."
+                  },
+                  {
+                    "title": "Build the head",
+                    "detail": "Fit generator, yaw bearing and hinged furling tail. Let the power cable hang loose inside the tower so it can twist, with a plug at the base to untwist it."
+                  },
+                  {
+                    "title": "Raise the tower",
+                    "detail": "Set a hinged base and four guy anchors, with guys spread to at least half the tower height. Raise with a gin pole while everyone stands outside the fall line. Rehearse first without the turbine."
+                  },
+                  {
+                    "title": "Connect the load",
+                    "detail": "Fuse near the battery, fit a brake switch that shorts the alternator output, and provide a diversion resistor sized above maximum generator power, mounted on a non-flammable surface."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never work beneath a raising tower or on a turbine that can turn. Brake it, tie the blades, and lower it in calm weather. Never climb a guyed pipe tower."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Strong magnets can crush fingers and chip. Keep them separated by wooden spacers and wear eye protection."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Bench test the generator",
+                    "detail": "Spin it at a counted speed with a lathe or a belt drive, record voltage at several speeds, and find the speed where it exceeds battery voltage. Compare this with the expected rotor speed, found from tip speed ratio, wind speed and rotor circumference."
+                  },
+                  {
+                    "title": "Commission gently",
+                    "detail": "In light wind release the brake and watch for vibration, rubbing or yaw jerks for at least an hour. Apply the brake and inspect bolts before leaving it unattended."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_wind_turbines_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f86_wind_turbines_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The rotor should start turning in a light breeze of about 3 to 4 metres per second and run without vibration. Compare measured electrical power with the formula using swept area and logged wind speed; reaching 20 percent overall is respectable for a homemade machine."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Action"],
+                "rows": [
+                  ["Shaking", "Imbalance or blades out of track", "Lower and rebalance"],
+                  [
+                    "Rotor spins slowly under load",
+                    "Generator too strong for rotor",
+                    "Adjust coil connection or air gap"
+                  ],
+                  ["Fast but little charge", "Generator voltage too low", "Rewind with more turns"],
+                  [
+                    "Does not furl",
+                    "Tail hinge stiff or tail too heavy",
+                    "Free hinge and trim tail"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect bolts, guys, blade edges and cable monthly and after every storm."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Listen as well as measure. A new rhythmic thump, whistle or grinding usually announces a loose blade, damaged edge or failing bearing. Tighten clamps after the first week and again after a month, since new cables and timber settle. Write each inspection in a log with the date, the wind and what was changed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_wind_turbines_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f86_wind_turbines_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Wind often blows when sun is weak, so the pair complements each other in [[Grid Integration]]. Blade carving and balancing deepen your grasp of [[Aircraft Principles]], and the turbine can charge [[Energy Storage]] or drive pumps for fields and towns."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A community that can survey wind, carve blades and maintain towers can scale in sensible stages, building several identical small machines with shared spare parts instead of one large risky one. Identical designs also make faults easier to compare and repairs faster to teach."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f86_micro_hydro_understand",
+    "floorId": "floor_86",
+    "subjectId": "f86_micro_hydro",
+    "shelf": "Understand",
+    "title": "How micro hydro works",
+    "description": "Small continuous power from streams with minimal harm to the river.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f86_micro_hydro_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f86_micro_hydro_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Water power in watts is approximately flow in litres per second times head in metres times 9.81, multiplied by overall efficiency. With 20 litres per second, 10 metres of head and 50 percent efficiency, output is about 980 watts. Because it runs day and night, that yields around 23 kilowatt-hours daily, far more than a solar array of similar rating."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A run-of-river scheme diverts part of the stream through an intake, a settling basin and a pipe called a penstock to a turbine, then returns it. Little or no storage dam is needed, which limits cost, danger and ecological damage compared with the large works of [[Hydroelectric Plants]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Turbine choice follows head. Pelton wheels with split buckets suit high head and small flow. Crossflow turbines, made from curved pipe strips between discs, suit medium conditions and are forgiving to build. Waterwheels and propeller types suit very low head."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Efficiency losses add up along the chain: pipe friction, nozzle, turbine, bearings, belts, generator and wires each take a share. Small homemade plants often deliver 40 to 60 percent of the theoretical water power, and well-made ones more. Gains are cheapest early in the chain, through a generous pipe, a smooth intake and a well-aimed jet."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_micro_hydro_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f86_micro_hydro_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Penstock pipe must be smooth inside and strong enough for the full static pressure, about 0.1 bar per metre of head, plus a margin for surges. Check salvaged pipe for pitting, cracks, brittleness and a stated pressure rating. Intake screens should be corrosion-resistant bars that can be raked clean. Foundations need sound rock or well-built masonry above flood marks."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Flood evidence: debris lines, scoured banks, stranded logs",
+                  "Good intake site: stable rock, outside of a gentle bend, steady depth",
+                  "Poor site: loose gravel bar, landslip slope, fish spawning bed"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good turbine metal resists impact and abrasion. Salvaged pump impellers can sometimes be run backward as turbines when head and flow suit them, though matching them takes testing. Gate valves close gradually and are preferable on the penstock to quick lever valves."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_micro_hydro_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f86_micro_hydro_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Builders often measure flow once in the wet season and find the machine starved later. Measure monthly through a full year and design for dry-season flow, leaving most of it in the channel. A narrow pipe wastes head to friction; aim to lose no more than about 10 to 20 percent. Sediment wears buckets, and air entering a shallow intake causes surging."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Closing a valve quickly on a full penstock creates water hammer, a pressure spike able to burst pipes and fittings. Close and open valves slowly, over many seconds or longer on long lines."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Taking water affects neighbours and river life. Agree shares through [[Councils and Voting]] before building."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Floods destroy more schemes than mechanical faults. An intake needs a way for excess water, logs and gravel to pass, and the powerhouse must sit above the highest remembered flood. Slopes holding channels can slip when seepage saturates them, so inspect for cracks and leaning trees. Freezing and drought set further limits."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f86_micro_hydro_build",
+    "floorId": "floor_86",
+    "subjectId": "f86_micro_hydro",
+    "shelf": "Build",
+    "title": "Building a micro hydro plant from scratch",
+    "description": "Small continuous power from streams with minimal harm to the river.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f86_micro_hydro_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f86_micro_hydro_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Levelling tools from [[Levelling]] (floor 29)",
+                  "Weir, channel and masonry skills from [[Dams and Millraces]] (floor 40) and [[Mortar and Plaster]] (floor 20)",
+                  "Pipes and valves from [[Pipes and Valves]] (floor 41)",
+                  "Turbine metalwork using [[Welding and Soldering]] (floor 38)",
+                  "Generator from [[Alternators]] (floor 66) and distribution from [[Distribution and Wiring]] (floor 67)",
+                  "Bucket of known volume, timer and measuring line from floor 28"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan for two to several weeks of labour. Walk the route in heavy rain to see where water collects and which banks erode. Obtain agreement from landholders and downstream users, and decide who clears the screen each day, how repairs are paid for and who may open the powerhouse."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Collect spare bearings, belts, seals and a second nozzle before commissioning, because a small broken part can stop the whole plant for weeks. Make drawings of the intake, pipe route and turbine so that others can repair them, and file them with the flow records and the water-sharing agreement."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_micro_hydro_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f86_micro_hydro_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Measure flow",
+                    "detail": "Channel a small stream into a bucket and time its filling several times. For larger streams, build a temporary notched weir, or multiply cross-section area by float speed times about 0.8. Repeat each month."
+                  },
+                  {
+                    "title": "Measure head",
+                    "detail": "Level in stages from the proposed intake surface down to the turbine nozzle height, adding each drop. Survey back again; the two results should agree within a few percent."
+                  },
+                  {
+                    "title": "Estimate and agree",
+                    "detail": "Calculate dry-season power at 50 percent efficiency. Reserve an environmental flow, often at least half of low flow unless local observation shows more is needed, and record the agreement."
+                  },
+                  {
+                    "title": "Build intake and settling basin",
+                    "detail": "Make a low weir with an overflow, a raked screen with gaps smaller than the nozzle, and a basin wide and long enough that water slows and sand drops, with a drain gate for flushing."
+                  },
+                  {
+                    "title": "Lay the penstock",
+                    "detail": "Keep a steady downhill run without high points that trap air. Bury or shade it, anchor bends and the foot in masonry, put an air vent just below the intake gate, and pressure test gradually."
+                  },
+                  {
+                    "title": "Make the turbine",
+                    "detail": "For a crossflow rotor, weld 20 or so curved strips cut from pipe between two discs, with the inner edges pointing nearly radially. Balance it, mount on sealed bearings outside the wet casing, and make an adjustable nozzle."
+                  },
+                  {
+                    "title": "Couple the generator",
+                    "detail": "Choose pulley sizes so the generator reaches rated speed with the turbine near its best speed, roughly half the water jet's drive for peripheral speed. Guard all belts and shafts."
+                  },
+                  {
+                    "title": "Control the load",
+                    "detail": "Fit an electronic or manual load controller that sends surplus power to water-heating elements, keeping speed and voltage steady as users switch on and off."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Water and electricity in one shed demand a raised dry floor, earthed metalwork, residual-current protection where available and a clearly labelled isolator outside."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never enter an intake, basin or tailrace during high water, and never work on the turbine until the gate is closed, locked and the pipe drained."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Commission slowly",
+                    "detail": "Flush the pipe with the nozzle removed, refit it, open the intake gate gently to fill without trapped air, then open the nozzle a little at a time while watching speed, voltage, joints and anchors. Test the overspeed response with dump load connected and the water supply ready to be shut."
+                  }
+                ]
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Plan routine care",
+                    "detail": "Post a rota covering daily screen raking and gauge reading, weekly belt and bearing checks, and basin flushing whenever silt reaches about one third of its depth. Name a deputy for each task so that illness never leaves the intake unattended."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_micro_hydro_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f86_micro_hydro_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Read a pressure gauge at the pipe foot with the nozzle closed; it should match head at roughly 0.1 bar per metre. With full flow the reading drops by the friction loss. Compare electrical output with the calculated figure."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Action"],
+                "rows": [
+                  ["Pressure falls over days", "Blocked screen or silt", "Rake and flush"],
+                  ["Pulsing output", "Air entering intake", "Deepen intake submergence"],
+                  ["Hot bearing", "Misalignment or water in grease", "Realign and repack"],
+                  ["Low power", "Worn nozzle or wrong speed ratio", "Refit and change pulleys"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a daily log of pressure, voltage and flow."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect weekly for leaks, settling anchors, silt depth and loose guards. After each flood walk the whole line before restarting. Check that the reserved flow still passes the weir in the driest week, and watch whether fish and water insects remain above and below the intake; a decline calls for releasing more water or improving passage."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_micro_hydro_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f86_micro_hydro_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Continuous hydro makes workshops, refrigeration and night services dependable, and gives [[Grid Integration]] a steady backbone. The flow records support [[Hydrology]] and the care of river life described in [[Fisheries Management]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Surplus night power can heat water, charge portable batteries, dry crops or run slow mill work, so little need be wasted. Operators trained here learn speed control, protection and record keeping that transfer directly to larger stations and to shared grids."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f86_energy_storage_understand",
+    "floorId": "floor_86",
+    "subjectId": "f86_energy_storage",
+    "shelf": "Understand",
+    "title": "How energy storage works",
+    "description": "Holding surplus energy as chemistry, height or heat until it is needed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f86_energy_storage_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f86_energy_storage_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Storage moves energy in time. Every method loses some on the way in and out, and the fraction returned is the round-trip efficiency. Lead-acid batteries commonly return about 70 to 85 percent, healthy lithium batteries about 90 percent or more, and pumped water perhaps 60 to 80 percent in good large schemes and less in small ones."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Capacity in watt-hours equals battery voltage times ampere-hours, but only part is usable. Lead-acid cells last much longer if discharged by no more than about half. Lifting water stores very little per kilogram: 1000 litres raised 10 metres holds only about 27 watt-hours before losses. Heat is far larger: warming 100 litres of water by 40 degrees holds about 4.7 kilowatt-hours."
+              },
+              {
+                "kind": "paragraph",
+                "text": "So match the store to the job. Keep heat as heat, use batteries for lamps and electronics, and reserve raised water for places with large ponds and real height."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rate matters as well as quantity. A battery gives less total charge when drained quickly, particularly lead-acid, whose rating is usually quoted for a slow discharge over about 20 hours. Power capacity, measured in watts, sets which loads can run at once, while energy capacity, in watt-hours, sets how long they run. Standing losses also drain every store gradually, through self-discharge, leaks or heat escaping."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_energy_storage_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f86_energy_storage_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Lead-acid batteries have heavy cases, often with filler caps, and contain sulphuric acid and lead plates. Lithium packs are light, sealed and need a battery management system that watches every cell. Nickel-iron cells, filled with alkali, are rugged and tolerant of abuse but less efficient and give off much gas."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Healthy lead-acid: even specific gravity across cells, no bulging or white crust",
+                  "Reject any lithium cell that is swollen, punctured, burnt or deeply discharged for long",
+                  "Never mix chemistries, ages or capacities in one bank",
+                  "Thermal stores: sealed tank, thick dry insulation, minimal pipe losses"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Containers and supports should match the hazard. Acid attacks steel and concrete over time, so use a plastic-lined or well-coated tray. Alkaline cells need separate tools and clearly separate containers, because even slight acid contamination harms them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_energy_storage_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f86_energy_storage_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Chronic undercharging is the usual death of lead-acid banks, as hard sulphate builds on the plates. Oversized parallel strings share current unevenly. Heat shortens life, and charging lithium cells below freezing damages them."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Charging batteries releases hydrogen from many types, and a spark can explode it. Ventilate from the highest point and keep flames and switches away."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A battery bank can drive thousands of amperes through a dropped spanner, causing burns and molten metal. Remove rings and watches, insulate tool handles and cover terminals."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Damaged lithium cells can catch fire without warning and are very hard to extinguish. Store salvaged packs outside dwellings on non-flammable ground."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No store makes energy. A large bank fed by a small source stays partly empty and ages quickly. All batteries wear out, so a community must budget replacements and recycling from the start. Raised water sounds simple but demands enormous volumes and sound banks, whose failure endangers people below."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f86_energy_storage_build",
+    "floorId": "floor_86",
+    "subjectId": "f86_energy_storage",
+    "shelf": "Build",
+    "title": "Building an energy store from scratch",
+    "description": "Holding surplus energy as chemistry, height or heat until it is needed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f86_energy_storage_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f86_energy_storage_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Cells or salvaged batteries and testing methods from [[Batteries and Cells]] (floor 64)",
+                  "Hydrometer made using floor 28 methods and glass from floor 45",
+                  "Fuses, cable and meters from [[Electrical Safety]] and [[Electrical Measurement]] (floor 64)",
+                  "Acid and alkali handling from [[Chemical Safety]] (floor 46)",
+                  "Tank, insulation and pipe from floors 38 and 41",
+                  "Water, baking soda or similar mild alkali, goggles, apron and gloves"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Post a notice with the chemistry, voltage, fuse rating and emergency steps. Keep a suitable fire extinguisher or dry sand nearby, knowing these may only protect surroundings if lithium cells burn; evacuate and avoid the smoke. Restrict access to trained keepers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide in advance which loads the store must protect. Medical cooling, a radio and a few lamps come first; heating elements and workshop motors do not belong on a small battery. Fit separate fused outputs for essential and optional loads so that the optional ones can be disconnected first without touching anything else."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_energy_storage_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f86_energy_storage_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Budget energy",
+                    "detail": "Total daily watt-hours and choose days of reserve, often two or three. For 400 watt-hours daily, two days and 50 percent usable depth, a lead-acid bank needs about 1600 watt-hours, or roughly 135 ampere-hours at 12 volts."
+                  },
+                  {
+                    "title": "Sort the batteries",
+                    "detail": "Charge each fully, rest it 12 hours, record voltage and, for open cells, specific gravity. Then discharge through a known load to a safe cutoff and time it. Group units of similar measured capacity."
+                  },
+                  {
+                    "title": "Prepare the room",
+                    "detail": "Use a cool, dry, ventilated enclosure away from sleeping areas, with a low-side air inlet, high outlet, acid-resistant shelf, spill neutraliser and plenty of rinsing water."
+                  },
+                  {
+                    "title": "Connect safely",
+                    "detail": "Fit insulated links of equal length, taking positive and negative from opposite corners of parallel banks. Put the main fuse within a few tens of centimetres of the terminal. Make the last connection away from the cells where possible, with the load off."
+                  },
+                  {
+                    "title": "Set charging limits",
+                    "detail": "Use settings from the maker's label if present. For a 12 volt flooded lead-acid bank, absorption is typically around 14.4 volts and float around 13.5 near 25 degrees; verify against any available data and reduce when hot."
+                  },
+                  {
+                    "title": "Maintain",
+                    "detail": "Monthly, top up flooded cells with distilled water to the mark, clean terminals and record readings. Perform an occasional controlled equalising charge only on types that permit it."
+                  },
+                  {
+                    "title": "Build a thermal store",
+                    "detail": "Insulate a vented tank with at least 10 centimetres of dry material, draw hot water from the top, return cold at the bottom, and send surplus electric power to an element protected by a thermostat and high-temperature cutout."
+                  },
+                  {
+                    "title": "Log performance",
+                    "detail": "Note daily energy in and out so efficiency and ageing are visible."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "If acid splashes in eyes, flush with clean water for at least 20 minutes and seek skilled care. Add acid to water, never water to acid."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Test the cutoffs",
+                    "detail": "Draw the bank down under supervision until the low-voltage disconnect operates, typically near 11.8 to 12.0 volts under light load for a 12 volt lead-acid bank, then recharge at once and confirm that charging limits are reached and held."
+                  }
+                ]
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Retire with care",
+                    "detail": "When a unit fails its capacity test, disconnect the bank, remove it with two people keeping it upright, label it as failed, and hold it in a sheltered, bunded place until a competent recycler takes it. Never open lead or lithium cells at home."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_energy_storage_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f86_energy_storage_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "After full charge and rest, a healthy 12 volt lead-acid battery reads about 12.6 to 12.8 volts; near 12.0 means largely discharged. Run a timed capacity test twice yearly and plan replacement when capacity falls well below about 70 percent."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Action"],
+                "rows": [
+                  ["One cell low", "Failing cell", "Equalise or remove unit"],
+                  ["Fast voltage collapse", "Sulphation or lost capacity", "Test and retire"],
+                  ["Warm cable", "Undersized or loose", "Isolate and replace"],
+                  ["Heavy gassing", "Charge voltage too high", "Lower settings"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recycle dead lead batteries through [[Material Recycling]]; lead dust and electrolyte must not reach soil or water."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Feel connections for warmth with the back of an insulated-gloved hand only where no bare live parts are exposed, or compare millivolt drops across each link under load; one unusually high reading marks a poor joint. For the thermal store, measure the temperature fall over one night with no draw. A drop of more than a few degrees suggests wet or thin insulation, or hot water circulating through pipes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_energy_storage_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f86_energy_storage_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Storage turns variable sun and wind into night lighting, medical cooling and communication. It is essential to [[Grid Integration]] and to remote [[Emergency Radio Nets]], and it supports sensors and controllers from [[Industrial Controllers]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good storage also teaches careful budgeting. When a community sees measured energy in and out, it can plan which services run at night, which wait for sun or wind, and how much reserve the clinic must never spend."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A measured, protected store also lets small workshops schedule charging of portable packs, supplies standby power for pump controls, and gives apprentices a safe setting, under supervision, to practise circuit diagrams, fusing and fault finding before they work on larger systems."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f86_grid_integration_understand",
+    "floorId": "floor_86",
+    "subjectId": "f86_grid_integration",
+    "shelf": "Understand",
+    "title": "How grid integration works",
+    "description": "Combining variable sources, stores and loads into one stable supply.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f86_grid_integration_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f86_grid_integration_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An alternating-current grid must match generation to demand at every instant. When demand exceeds supply, rotating generators slow and frequency falls; surplus makes it rise. Voltage varies with line loading and reactive power. Control therefore acts on timescales from fractions of a second to seasons, using the ideas of [[Feedback and Control]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Droop control lets several generators share load without talking: each raises output slightly as frequency falls. Inverters, which turn direct into alternating current using [[Transistors]], can follow an existing grid or form one. A small microgrid needs at least one forming source and a clear plan for what trips first when supply runs short."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Diversity helps. Sun, wind and water rarely fail together, and demand can be moved, for instance by pumping water or heating tanks when power is plentiful."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Alternating-current systems carry both active power, which does work, and reactive power, which sustains magnetic and electric fields in motors, transformers and cables. Reactive current heats conductors although it delivers no net energy. Capacitors or inverter controls can supply it near the load. Direct-current microgrids avoid frequency and phase problems, but their arcs are harder to interrupt."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_grid_integration_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f86_grid_integration_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need conductors, transformers, protective devices, meters and an isolating point for every source. Inverter labels state voltage, frequency, continuous and surge power, and whether the unit is grid-following or grid-forming. Pure sine units suit motors and electronics; crude square-wave units cause heating and noise."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Anti-islanding: automatic disconnection when the grid disappears",
+                  "Synchronising aid: synchroscope, lamps or an approved electronic relay",
+                  "Priority list: clinic, water pumps, communication, then households and workshops"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Breakers carry ratings for voltage, normal current and the largest fault current they can safely interrupt. A breaker rated for alternating current may fail on direct current. Reject devices with scorched contacts, cracked housings, unreadable ratings or signs of tampering, and do not replace a fuse with wire."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_grid_integration_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f86_grid_integration_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Closing an unsynchronised generator onto a live line causes violent mechanical shock and huge currents. Frequency, phase order, voltage and phase angle must all match. Another mistake is adding sources without recalculating fault current and protection settings. Large motors starting on a small grid can collapse voltage. A microgrid cannot promise unlimited supply, and rules for sharing shortage matter as much as hardware."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Back-feed from a private generator or solar inverter can energise a line believed dead and kill a repair worker. Require a lockable isolator and test every conductor before touching it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Complex automatic control can hide faults until it fails. Keep a manual mode that operators understand and can run without computers or communication links. Never assume salvaged inverters will share load; many cannot be paralleled at all. Check documentation or test in pairs on a small load, and treat undocumented behaviour as uncertain."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f86_grid_integration_build",
+    "floorId": "floor_86",
+    "subjectId": "f86_grid_integration",
+    "shelf": "Build",
+    "title": "Building a community microgrid from scratch",
+    "description": "Combining variable sources, stores and loads into one stable supply.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f86_grid_integration_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f86_grid_integration_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Working sources from this floor and storage from [[Energy Storage]]",
+                  "Poles, lines, transformers from [[Transmission]] and [[Distribution and Wiring]] (floor 67)",
+                  "Protective earthing and breakers from [[Protection and Earthing]] (floor 67)",
+                  "Meters, controllers and communication from floors 69, 83 and 85",
+                  "An agreed operating charter from [[Public Works Administration]] (floor 31)"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Appoint trained operators. High-voltage work belongs only to people with proven competence and a written permit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare insulated gloves and tools in tested condition, lockout tags, a voltage tester, spare protective devices, a first-aid kit and at least two people trained in resuscitation. Tell all users when commissioning will take place and which feeders will be live."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Collect the labels, manuals and test results of every source and inverter in one binder. Decide who has authority to switch feeders, how that person is contacted at night, and who takes over in their absence. Print the single-line diagram large enough to read by lamplight and mark every isolating point with a number that matches a tag in the field."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_grid_integration_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f86_grid_integration_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Map loads and sources",
+                    "detail": "Draw a single-line diagram, list every load with peak and daily energy, and log demand over several weeks to find the evening peak."
+                  },
+                  {
+                    "title": "Choose system standard",
+                    "detail": "Adopt one frequency and one voltage matching most salvaged equipment. Write them down with colour codes and plug types so later additions agree."
+                  },
+                  {
+                    "title": "Size capacity",
+                    "detail": "Provide firm supply, meaning generation plus storage that survives the worst calm cloudy dry spell, for essential loads with at least 20 percent margin."
+                  },
+                  {
+                    "title": "Design protection",
+                    "detail": "Give each source and feeder its own correctly rated breaker or fuse so a fault trips the nearest device first. Check that the smallest source can still deliver enough fault current to operate it, or add electronic protection."
+                  },
+                  {
+                    "title": "Start with one island",
+                    "detail": "Energise one grid-forming source with a small load. Record voltage and frequency while switching loads on and off."
+                  },
+                  {
+                    "title": "Add sources one at a time",
+                    "detail": "Verify phase rotation and synchronisation before closing. Set generator or inverter droop of a few percent, so the units share load smoothly."
+                  },
+                  {
+                    "title": "Program shedding",
+                    "detail": "As frequency or battery charge falls past set points, disconnect low-priority feeders in stages and restore them one by one with delays."
+                  },
+                  {
+                    "title": "Write procedures",
+                    "detail": "Prepare start-up, shutdown, restart after blackout, isolation, tagging and fault reporting sheets. Rehearse restart quarterly."
+                  },
+                  {
+                    "title": "Share fairly",
+                    "detail": "Meter each connection, publish outage and usage records, and agree charges for maintenance and battery replacement."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Before maintenance, isolate every possible source, lock and tag, prove the tester works, test dead, then apply earths. Arc flash from switchgear causes severe burns."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prove protection",
+                    "detail": "Test earth resistance, insulation and breaker operation before energising each feeder. Record results beside the single-line diagram, and keep any failed section disconnected with a tag stating why."
+                  }
+                ]
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Restart after blackout",
+                    "detail": "Open all feeder breakers, find and clear the cause, start the forming source, then close the clinic feeder first. Add other feeders one at a time, waiting until voltage and frequency settle, because many motors and cold loads starting together can trip the system again."
+                  },
+                  {
+                    "title": "Review growth",
+                    "detail": "Require anyone wanting a new large load or private source to apply in writing. An operator checks capacity, wiring, isolation and protection before approval, then updates the diagram and the load table."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_grid_integration_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f86_grid_integration_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Voltage at the furthest customer should stay within about 6 to 10 percent of nominal at peak, and frequency should settle quickly after load steps without hunting. Deliberately open the main source in a supervised test and confirm that the reserve carries essential loads."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Action"],
+                "rows": [
+                  [
+                    "Lights dim at distant homes",
+                    "Thin or long feeder",
+                    "Upgrade conductor or raise transmission voltage"
+                  ],
+                  ["Frequency oscillates", "Controllers fighting", "Reduce gain, adjust droop"],
+                  ["Whole grid trips", "Poor selectivity", "Recalculate ratings"],
+                  ["Battery drains each week", "Demand exceeds supply", "Shift loads, add source"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review logs monthly. Rising peak demand, frequent shedding or increasing battery depth of discharge show that growth is overtaking supply. Walk the lines after storms, looking for leaning poles, sagging conductors, damaged insulators and tree contact. Keep the public well away from any fallen wire and assume it is live."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold a drill in which radio or network links are switched off and operators run the grid by hand from the printed sheets. Note every step that caused hesitation, correct the sheet and repeat. Check that tags, keys and testers are where the procedure says they are, and that the earth electrodes still measure close to their commissioning values in both wet and dry seasons."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_grid_integration_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f86_grid_integration_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A dependable renewable grid powers clinics, computing, [[Network Services]] and industry without constant fuel. It provides the foundation for [[Resilient Infrastructure]] and lets planners compare this path against [[Reactor Principles]] with clear measurements of demand."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The skills of balancing, forecasting from weather records and publishing fair rules prepare the community to run other shared networks. Operators can later automate dispatch with the programs of [[Software Design]], provided the manual procedures remain practised and printed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "With steady power and written operating discipline, a town can plan cold storage, water treatment pumping and night schooling as dependable services rather than occasional luxuries. Neighbouring islands can later be joined into one larger network, provided their voltage, frequency, protection and rules for sharing are reconciled first and tested under supervision."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

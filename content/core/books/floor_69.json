@@ -1,0 +1,1727 @@
+[
+  {
+    "id": "f69_radio_waves_understand",
+    "floorId": "floor_69",
+    "subjectId": "f69_radio_waves",
+    "shelf": "Understand",
+    "title": "How radio waves work",
+    "description": "Learn what radio waves are, how they travel and how to observe and predict their behaviour.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f69_radio_waves_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f69_radio_waves_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A rapidly changing current in a conductor sends out linked electric and magnetic fields that travel through space as an electromagnetic wave. It moves at about 300,000 kilometres per second, as light does. The ideas of oscillation and wavelength from [[Waves and Sound]] apply, but radio needs no air or other medium."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Frequency is the number of cycles each second, measured in hertz. Wavelength in metres is roughly 300 divided by frequency in megahertz. A 1 MHz broadcast has a wavelength near 300 m; a 150 MHz hand radio signal is about 2 m long. Size of antennas and behaviour over terrain follow from this figure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Information is added by modulation. The simplest method switches the wave on and off in a code, as in [[Signal Codes]]. Amplitude modulation varies its strength with the voice. Frequency modulation varies its frequency and resists many kinds of crackle."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Ground wave: follows the earth's surface, best at low frequencies",
+                  "Sky wave: bent back by electrically charged upper air, mainly below about 30 MHz",
+                  "Line of sight: dominant at higher frequencies, limited by horizon and obstacles"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Two other effects shape what you hear. Reflection from buildings, cliffs or water lets a wave arrive by more than one route, so that the copies add at one spot and cancel a few paces away. Diffraction lets waves bend slightly over ridges and around corners, more readily at long wavelengths. This is why moving a hand radio one or two metres can rescue a failing contact at short wavelengths."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_radio_waves_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f69_radio_waves_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Radio waves cannot be seen, so they are recognised by their effects. A simple receiver, a salvaged portable set or even the crackle during a thunderstorm shows their presence. Lightning is a natural broad-band source and can be heard far away on low frequencies."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Metal reflects and screens waves; a closed metal box or mesh keeps them out. Dry wood, brick and canvas pass them with some loss. Wet foliage, earth and rock absorb them, more strongly as frequency rises. Hills cast radio shadows."
+              },
+              {
+                "kind": "table",
+                "columns": ["Band", "Approximate frequency", "Typical behaviour"],
+                "rows": [
+                  [
+                    "Long and medium wave",
+                    "150 kHz to 1.6 MHz",
+                    "Ground wave by day, farther at night"
+                  ],
+                  ["Shortwave", "3 to 30 MHz", "Long distances by sky wave, variable"],
+                  ["Very high", "30 to 300 MHz", "Mostly line of sight"],
+                  ["Ultra high", "300 MHz to 3 GHz", "Short range, small antennas"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_radio_waves_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f69_radio_waves_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Range is not set by transmitter power alone. Received strength falls steeply with distance, and raising an antenna often helps more than doubling power. Obstacles, noise from motors and bad connections can matter more than either."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sky wave conditions change with hour, season and solar activity, so a path that works at noon may fail at midnight. Predictions are only estimates; keep logs and trust local experience. Radio is also public: anyone nearby with a receiver can listen."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spectrum is shared. A badly adjusted transmitter spills energy onto other frequencies and may blot out rescue, aircraft or marine traffic. Rules and coordination are covered under [[Transmitters and Licensing]]."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Thunderstorms deliver enormous energy to tall wires. Stop listening on outdoor antennas, disconnect them outside the building if it can be done well before the storm arrives, and never handle them while thunder is audible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A receiver also has limits of its own. It cannot recover a signal buried below the surrounding noise, and a very strong nearby station may overload it and appear all over the dial. Before blaming the path, try a shorter antenna or move away from the strong source."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f69_radio_waves_build",
+    "floorId": "floor_69",
+    "subjectId": "f69_radio_waves",
+    "shelf": "Build",
+    "title": "Building a propagation survey from scratch",
+    "description": "Learn what radio waves are, how they travel and how to observe and predict their behaviour.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f69_radio_waves_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f69_radio_waves_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a working receiver, either salvaged or the one built under [[Crystal Receivers]], and an antenna from [[Antennas]]. A clock set by the methods in [[Timekeeping]], a local map from [[Mapping the Area]] and a bound logbook as taught in [[Experiment Records]] complete the kit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Find a lawful, steady signal to observe: a broadcast station, a published time signal if one still operates, or a licensed local operator willing to transmit test messages on an agreed schedule. Do not create your own transmissions for this survey without permission."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A compass from [[The Compass]]",
+                  "Two spare batteries or a charging method from [[Batteries and Cells]]",
+                  "Prepared log sheets with columns for time, place, frequency, strength and noise"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Allow at least two weeks for a first survey, and plan to repeat it in the wet and dry seasons. Assign one person to keep the master map and to copy field notes into it each evening while memories are fresh."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_radio_waves_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f69_radio_waves_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Agree a reporting scale",
+                    "detail": "Use five steps for strength, from 1 barely detectable to 5 very strong, and five for readability, from 1 unreadable to 5 perfectly clear. Have all observers listen to the same signal together and settle their judgements."
+                  },
+                  {
+                    "title": "Establish a home station",
+                    "detail": "Choose a quiet spot away from motors, chargers and lamps. Note antenna type, height, direction and earth connection. Do not change them during the first week."
+                  },
+                  {
+                    "title": "Listen on a schedule",
+                    "detail": "Record at dawn, midday, dusk and two hours after dark for seven days. Spend at least five minutes on each station and note fading, crackle and weather."
+                  },
+                  {
+                    "title": "Map the near field",
+                    "detail": "Walk or ride outward in eight compass directions. Stop every kilometre, record the same station and mark the point on the map. Note ridges, valleys, buildings and water."
+                  },
+                  {
+                    "title": "Test height",
+                    "detail": "At two weak points, repeat the reading from a safe higher position such as a hillside or upper floor. Never climb towers or trees in wind for this purpose."
+                  },
+                  {
+                    "title": "Find noise sources",
+                    "detail": "When noise rises, switch off local devices one at a time. Rotate a portable receiver with a rod antenna; a sharp drop in a signal shows the rod end pointing toward the source."
+                  },
+                  {
+                    "title": "Draw the coverage map",
+                    "detail": "Colour points good, marginal or none, separately for day and night. Join areas cautiously and leave unvisited ground blank instead of guessing."
+                  },
+                  {
+                    "title": "Summarise",
+                    "detail": "Write one page stating best times, dead zones and likely relay sites. Update it after each season."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Fieldwork has ordinary hazards that kill more often than radio does: weather, rivers, traffic and falls. Travel in pairs, carry water and a signalling means as in [[Signalling and Navigation]], and report your route."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_radio_waves_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f69_radio_waves_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A second observer should repeat five of your points and agree within one step on the scale. Larger differences usually mean different equipment, a different time or unclear definitions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check that your results fit theory: strength should generally fall with distance and shadows should lie behind high ground. Exceptions are worth rechecking, since they can reveal reflections or a night-time sky wave path."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Likely reason", "Action"],
+                "rows": [
+                  [
+                    "Strong by night, absent by day",
+                    "Sky wave path",
+                    "Schedule traffic after dark"
+                  ],
+                  ["Dead spot behind ridge", "Terrain shadow", "Plan a relay on the crest"],
+                  [
+                    "Buzz at regular times",
+                    "Local machine",
+                    "Identify and ask the owner to suppress it"
+                  ],
+                  ["Slow fading", "Changing upper air", "Repeat messages and try another band"],
+                  [
+                    "Sudden total silence",
+                    "Fault or station off air",
+                    "Check batteries and a second receiver"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check your clock against the agreed community time before each session, since a mistake of an hour can make a night-time path look like a daytime one. Keep the same receiver volume and the same listener where possible, and note any change of battery, because weak cells reduce sensitivity."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For each important destination, count how many scheduled listening periods gave readability of three or better. If a path works on nine days out of ten at dusk but only two at noon, record exactly that. A simple fraction of successful attempts is more useful to planners than a single best reading, and it applies the habits later developed in [[Statistics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test a suspected sky wave path over at least a month. Mark periods of unusual silence or unusually distant reception, and compare them with weather and observations of the sun without assuming a cause. The upper atmosphere is complex, and any pattern you find from a short record is uncertain."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_radio_waves_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f69_radio_waves_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A coverage map tells you where [[Antennas]] should go, which villages need a relay and when long-distance contact is likely. It is the planning basis for [[Emergency Radio Nets]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The habit of careful logging also feeds [[Weather Observation]], because storms can be heard approaching. Later work on [[Oscillators]] and [[Amplifiers]] explains how stronger and cleaner signals are generated and received."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Preserve the original logs together with the finished map. A new operator can then see which areas rest on many observations and which on only one, and can decide where further work will be most valuable. Mark proposed relay sites for a follow-up visit that considers access, shelter, water and landowner consent."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f69_radio_waves_foundations",
+    "floorId": "floor_69",
+    "subjectId": "f69_radio_waves",
+    "shelf": "Foundations",
+    "title": "Radio Waves: Foundations",
+    "description": "An introduction to electromagnetic waves that carry information through the air without wires.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f69_radio_waves_foundations_c1",
+        "title": "Waves Through Space",
+        "pages": [
+          {
+            "id": "f69_radio_waves_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Radio waves are electromagnetic waves with long wavelengths, longer than visible light. An accelerating electric charge in an antenna can radiate them, and a second antenna can detect them by the small currents they induce.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "In the late nineteenth century, experiments confirmed that electromagnetic waves travel at the speed of light. This result linked electricity, magnetism and optics into one theory and made wireless communication a realistic goal.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Transmitter: makes an oscillating current in an antenna",
+                  "Waves: travel through space at light speed",
+                  "Receiver: picks up tiny induced currents",
+                  "Tuning: selects one frequency from many"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_radio_waves_foundations_c2",
+        "title": "Carrying Information",
+        "pages": [
+          {
+            "id": "f69_radio_waves_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A radio wave by itself carries no message. The message is imposed on the wave by varying its amplitude, its frequency or its phase, a process called modulation. The receiver reverses the process to recover the original signal.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Early radio broadcasting depended on these methods, and the choice between amplitude and frequency modulation affected sound quality and resistance to interference. Each method has trade-offs that engineers still weigh today.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early radio experimenters often built their equipment by hand, and the rapid growth of broadcasting soon led governments to regulate which frequencies could be used."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Radio signals weaken with distance, and the received power falls off roughly with the square of the distance from a point source in free space. Obstacles, reflections and atmospheric conditions cause additional variation, so practical coverage depends on the environment as well as on the transmitter power.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Radio astronomy uses the same principles in reverse, collecting faint waves from space with large antennas. Discoveries in this field have revealed sources that cannot be seen with ordinary telescopes, showing the value of observing across the whole electromagnetic spectrum.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f69_radio_waves_practice",
+    "floorId": "floor_69",
+    "subjectId": "f69_radio_waves",
+    "shelf": "Practice",
+    "title": "Radio Waves: Practice",
+    "description": "Practical ideas for tuning, checking and using radio equipment within legal and safety limits.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f69_radio_waves_practice_c1",
+        "title": "Relating Frequency and Wavelength",
+        "pages": [
+          {
+            "id": "f69_radio_waves_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The wavelength of a radio wave equals the speed of light divided by its frequency. Higher frequencies have shorter wavelengths, and the physical size of an antenna is usually related to a fraction of the wavelength it serves.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Radio waves at different frequencies behave differently in the atmosphere. Lower frequencies can travel farther around obstacles, while higher frequencies carry more data but are more easily blocked by buildings and terrain.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Choose the frequency band for the task",
+                  "Compute the wavelength",
+                  "Size the antenna as a fraction of that wavelength",
+                  "Check the local rules for the band"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_radio_waves_practice_c2",
+        "title": "Antennas and Exposure",
+        "pages": [
+          {
+            "id": "f69_radio_waves_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Transmitters and high-gain antennas can expose people to strong radio-frequency energy, and high-power installations can cause burns. Keep clear of antennas while they transmit, respect published exclusion distances, and never climb near an antenna without training."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Antennas must be installed away from power lines, since contact with overhead conductors can be fatal. Plan the route for the mast and guy wires before any work begins, and consult a qualified installer for large structures.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Operating a transmitter also requires permission in most countries. Licensing rules set the frequencies, power levels and identification duties that keep radio use orderly and safe for others.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measuring signal strength requires a calibrated receiver and a consistent antenna. Readings change when an operator moves or when nearby metal objects are introduced. Recording the setup and the time of each measurement makes comparisons between sessions meaningful.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measurement logs for radio equipment should include frequency, bandwidth, power, antenna type and the location of the test. These details allow the measurements to be repeated and compared, and they support any review of compliance with local rules.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f69_antennas_understand",
+    "floorId": "floor_69",
+    "subjectId": "f69_antennas",
+    "shelf": "Understand",
+    "title": "How antennas work",
+    "description": "Design, erect and test simple wire antennas and their earth connections safely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f69_antennas_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f69_antennas_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An antenna turns electrical oscillations into radio waves and waves back into small currents. The same antenna works both ways. It performs best when its length suits the wavelength, a condition called resonance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The basic resonant form is the half-wave dipole: a wire about half a wavelength long, cut at the centre and fed there. A practical length in metres is about 143 divided by frequency in megahertz. At 7 MHz this gives roughly 20.4 m, or 10.2 m each side. A vertical quarter wave, about 71 divided by the frequency, works against the earth or several radial wires."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A dipole radiates most strongly broadside to the wire and weakly off the ends. A vertical radiates equally in all compass directions. Waves have polarisation, matching the wire direction, and for line of sight links both stations should use the same one."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Height: usually the cheapest improvement",
+                  "Matching: antenna and feed line should suit each other, or power reflects back",
+                  "Long random wires: good for receiving, uneven for transmitting"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The point where the feed line joins has an electrical property called impedance, loosely the ratio of voltage to current there. A half-wave dipole in open space presents roughly 70 ohms, which suits common coaxial cable reasonably well. Other shapes differ widely and may need a matching device between line and antenna."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_antennas_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f69_antennas_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Copper wire of 1 to 2 mm diameter from [[Wire Drawing]] is ideal; hard drawn copper or copper-covered steel stretches less. Galvanised iron wire works for receiving but loses more energy. Bare wire is acceptable if it touches nothing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Insulators at the ends can be glazed porcelain from [[Pottery and Kilns]], glass, or well-oiled hard wood for receiving only. Ropes should be rot resistant, as in [[Fibre and Cordage]]. Coaxial cable, salvaged from television or radio installations, has a centre wire, an insulating core and a woven shield; reject it if water has entered and corroded the braid."
+              },
+              {
+                "kind": "table",
+                "columns": ["Part", "Good choice", "Watch for"],
+                "rows": [
+                  ["Radiating wire", "Copper", "Kinks and corrosion"],
+                  ["End insulator", "Glazed ceramic", "Cracks that hold water"],
+                  ["Mast", "Seasoned timber or pipe", "Rot, rust and weak joints"],
+                  ["Feed line", "Coaxial or spaced twin wire", "Water entry and crushing"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_antennas_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f69_antennas_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common faults are wires strung too low, joints twisted but not soldered, and feed lines run along gutters or metal roofs. Each wastes signal or detunes the antenna."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A short antenna can receive usefully but transmits poorly without matching coils, which add loss. Cutting exactly to formula is only a starting point; nearby ground, trees and buildings shift resonance, so leave spare wire folded back for trimming."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An earth connection carries signal current in many simple stations. It is not automatically a lightning protection system. Bonding and protective earthing follow [[Protection and Earthing]]."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never raise any mast or wire where it could touch or fall onto a power line. Keep a horizontal distance of at least twice the combined height of mast and antenna. Contact with overhead lines kills instantly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Records matter too. Without a note of lengths, height and direction, a successful antenna cannot be rebuilt after a storm."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f69_antennas_build",
+    "floorId": "floor_69",
+    "subjectId": "f69_antennas",
+    "shelf": "Build",
+    "title": "Building a wire dipole from scratch",
+    "description": "Design, erect and test simple wire antennas and their earth connections safely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f69_antennas_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f69_antennas_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Choose the frequency you are permitted to receive or use. Gather wire from [[Wire and Insulation]], two end insulators and a centre insulator, rope, two supports from seasoned timber as in [[Seasoning Timber]], soldering gear from [[Welding and Soldering]], and a tape measure to the standard of [[Length and Volume Standards]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "You also need a pulley from [[Levers and Pulleys]], guy stakes, a helper and a calm dry day. Walk the site and look up in every direction for wires, dead branches and paths used by people or animals."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Receiver with antenna and earth terminals",
+                  "Continuity tester from [[Electrical Measurement]]",
+                  "Warning flags to tie on low ropes"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw the planned layout with measured distances to buildings, trees, paths and any cable. Show the drawing to a second person and ask them to look for hazards you missed. Agree who calls a halt, since anyone present should be able to stop the lift."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_antennas_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f69_antennas_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Calculate and cut",
+                    "detail": "Divide 143 by the frequency in megahertz. Halve the answer for each leg and add 30 cm to each for fastening and trimming. Measure twice with the wire laid straight."
+                  },
+                  {
+                    "title": "Make the centre",
+                    "detail": "Fix both legs to a centre insulator so the pull is taken mechanically and not by the joint. Connect the feed line, one conductor to each leg. Solder and wrap against water, with a drip loop below."
+                  },
+                  {
+                    "title": "Fit the ends",
+                    "detail": "Thread each leg through an end insulator, fold back the spare and wrap it temporarily. Tie rope to the other hole."
+                  },
+                  {
+                    "title": "Raise supports",
+                    "detail": "Set poles one fifth of their length into firm ground, or use three guy ropes spaced evenly at about 45 degrees. Keep people outside the fall zone while lifting."
+                  },
+                  {
+                    "title": "Hoist the wire",
+                    "detail": "Run the halyard through a pulley and raise both ends evenly. Aim for at least a quarter wavelength of height where practical; for short range regional contact lower heights can still work. Leave a little sag, perhaps 3 percent of span."
+                  },
+                  {
+                    "title": "Orient it",
+                    "detail": "Turn the broadside of the wire toward the stations you most need to hear, using the map and compass."
+                  },
+                  {
+                    "title": "Bring in the feed line",
+                    "detail": "Lead it away at right angles for as far as possible. Enter the building through an insulating tube sloping upward inward, and provide an outside disconnect point."
+                  },
+                  {
+                    "title": "Add the earth",
+                    "detail": "For receivers needing one, drive a metal rod at least 1 m into damp soil and connect it with a short thick wire. Check first that no buried pipe or cable lies there."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Ladders and climbing cause most antenna injuries. Foot the ladder on firm ground at a lean of about one unit out for four up, have it held, keep three points of contact and do all possible assembly on the ground."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_antennas_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f69_antennas_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test continuity along each leg and confirm that the two legs are not connected to each other or to earth when disconnected from the receiver. Listen to a known station and record the strength on your scale, then compare with your previous antenna at the same hour."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A licensed operator with a standing wave meter can check matching using minimum permitted power, then trim both legs equally in steps of a few centimetres. Do not transmit to test unless authorised."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Fix"],
+                "rows": [
+                  ["Weak everywhere", "Broken joint or wet feed line", "Test and replace"],
+                  [
+                    "Crackle in wind",
+                    "Loose connection or wire rubbing",
+                    "Solder and clear branches"
+                  ],
+                  ["Heavy buzzing", "Close to noisy equipment", "Move antenna or feed line"],
+                  ["Sags after rain", "Rope or wire stretch", "Retension with pulley"],
+                  ["Strong only one way", "Normal dipole pattern", "Rotate or add a second antenna"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect monthly and after every storm."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check guy ropes by leaning on each lightly from a safe side and watching the mast. It should stay upright without bowing. Mark the stake positions so that a loosened or moved stake is obvious on the next visit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare day and night reports from at least three distant listeners or three received stations. Change only one thing between trials, such as height or orientation, and run both trials close together in time, because propagation changes can easily hide or exaggerate the effect of your alteration."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Open and inspect the centre joint after the first week of rain. Green or white deposits, damp insulation or a darkened cable braid show that water is getting in. Cut back to clean metal, remake the joint and seal it again, always leaving the lower side able to drain. Record the repair, the date and the wire lengths on the station drawing so that an identical replacement can be cut quickly after storm damage."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_antennas_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f69_antennas_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good antennas let weak equipment achieve useful results and make [[Crystal Receivers]] audible. They are essential to every station in [[Emergency Radio Nets]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Experiments with length and direction build practical understanding for navigation beacons and later [[Network Services]] carried over radio links. Keep a drawing of each installation using [[Technical Drawing]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold a spare dipole, coiled and labelled with its frequency, together with rope and insulators. A trained pair should be able to erect it at an emergency site in under an hour without taking shortcuts around the power line and climbing rules."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f69_crystal_receivers_understand",
+    "floorId": "floor_69",
+    "subjectId": "f69_crystal_receivers",
+    "shelf": "Understand",
+    "title": "How crystal receivers work",
+    "description": "Build a battery-free receiver for strong amplitude-modulated stations and understand each stage.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f69_crystal_receivers_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f69_crystal_receivers_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A crystal receiver runs entirely on energy collected by its antenna. It has four parts: antenna and earth, a tuned circuit, a detector and a sensitive earphone. Because nothing amplifies the signal, every part must lose as little as possible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The tuned circuit joins a coil with a capacitor, which stores charge between separated plates. Together they oscillate most readily at one frequency. Changing coil turns or capacitor area selects a different station. Coil practice comes from [[Coils and Transformers]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The detector passes current more easily in one direction than the other. It removes half of the radio wave, leaving an average that rises and falls with the sound. The earphone cannot follow the rapid radio cycles but responds to this slower variation."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Selectivity: ability to separate stations",
+                  "Sensitivity: ability to hear weak ones",
+                  "The two often conflict, since heavy loading by antenna and earphone broadens tuning"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Think of the signal as passing through a chain. The antenna collects a very small amount of energy, the tuned circuit favours one frequency, the detector turns its slow variations into audible current and the earphone converts that current into air movement. A weakness at any link limits the whole set, so improvement means finding the weakest link first."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_crystal_receivers_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f69_crystal_receivers_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The best detector is a salvaged germanium diode, usually a small glass tube with a band at one end. Silicon signal diodes need a stronger signal and often give silence; Schottky types are better. The historical alternative is a crystal of galena, a heavy, soft, brilliant grey lead sulphide with cubic cleavage, touched by a fine springy wire. Not every spot works."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The earphone must be high impedance, such as an old headset with thousands of turns, or a piezoelectric earpiece with a resistor of about 47,000 to 100,000 ohms across it. Ordinary low impedance music headphones will be silent without a matching transformer."
+              },
+              {
+                "kind": "table",
+                "columns": ["Part", "Home source", "Salvage source"],
+                "rows": [
+                  ["Coil", "Insulated wire on a tube", "Old radio sets"],
+                  ["Capacitor", "Foil and waxed paper", "Tuning capacitor"],
+                  ["Detector", "Galena and fine wire", "Germanium diode"],
+                  ["Earphone", "Difficult to make", "Old telephone or headset"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a coil former that stays dry and keeps its shape. Cardboard should be baked gently and varnished before winding, and green wood should be avoided."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_crystal_receivers_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f69_crystal_receivers_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Silence usually comes from enamel not scraped from the wire ends, a short antenna, a poor earth or the wrong earphone. Check these before rebuilding the coil."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The set needs a reasonably strong amplitude-modulated station, perhaps within a few tens of kilometres by day and farther at night. It cannot receive frequency modulation properly or most digital broadcasts. If no station exists locally, it will hear little."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Galena contains lead. Handle it little, never grind or heat it, store it in a labelled closed box and wash your hands afterwards. Keep it away from children and food."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Humidity also matters. Damp wood and paper leak current and damp the tuned circuit, so that a set which worked on a dry day becomes dull and broad. Dry the parts gently and seal them with wax or shellac, keeping heat well away from the diode and earpiece."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f69_crystal_receivers_build",
+    "floorId": "floor_69",
+    "subjectId": "f69_crystal_receivers",
+    "shelf": "Build",
+    "title": "Building a crystal receiver from scratch",
+    "description": "Build a battery-free receiver for strong amplitude-modulated stations and understand each stage.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f69_crystal_receivers_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f69_crystal_receivers_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need about 25 m of insulated wire of 0.3 to 0.5 mm diameter from [[Wire and Insulation]], a dry card or wooden tube 50 mm in diameter and 150 mm long, a baseboard from [[Woodworking Basics]], brass screws as terminals, foil or thin metal sheet and waxed paper."
+              },
+              {
+                "kind": "paragraph",
+                "text": "You also need a detector, a suitable earphone, an antenna of 20 m or more from [[Antennas]] and a good earth. Knowledge of circuit symbols from [[Circuits]] will help you draw the layout first."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Sandpaper for scraping wire",
+                  "Soldering tools or tight screw terminals",
+                  "A meter to test continuity"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw the circuit with each connection numbered and tick the numbers as you make them. Test every part you can before assembly: the coil should show continuity, the capacitor should show none between its plates in any position, and a diode should read differently when the meter leads are reversed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_crystal_receivers_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f69_crystal_receivers_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Wind the coil",
+                    "detail": "Anchor the wire through two small holes. Wind 80 to 100 turns, close and even, without overlaps. Twist out a small loop as a tap every 10 turns. Anchor the end and apply a thin coat of shellac only to the first and last turns."
+                  },
+                  {
+                    "title": "Prepare the taps",
+                    "detail": "Scrape the enamel from each loop until bright all round. Mount the coil horizontally on the baseboard with wooden blocks."
+                  },
+                  {
+                    "title": "Make the tuning capacitor",
+                    "detail": "Glue foil, about 10 by 12 cm, to a board and cover it with one layer of waxed paper. Put a second foil on card above it. Sliding the card changes overlap and therefore capacitance. Attach flexible leads to both foils."
+                  },
+                  {
+                    "title": "Connect the tuned circuit",
+                    "detail": "Join one capacitor lead to the start of the coil and the other to its end. Connect the earth to the coil start."
+                  },
+                  {
+                    "title": "Connect the antenna",
+                    "detail": "Attach the antenna lead to a clip that can reach any tap. A lower tap gives sharper tuning; a higher one gives more volume."
+                  },
+                  {
+                    "title": "Fit detector and earphone",
+                    "detail": "Run the detector from a tap or the coil top to one earphone terminal, and return the other terminal to earth. Add the parallel resistor for a piezo earpiece. When soldering a diode, grip the lead with pliers to draw off heat."
+                  },
+                  {
+                    "title": "Tune",
+                    "detail": "In a quiet room, slide the capacitor slowly from end to end. Move the antenna and detector clips to other taps and repeat. With galena, probe the surface gently until sound appears and then leave it undisturbed."
+                  },
+                  {
+                    "title": "Mount permanently",
+                    "detail": "Fix the working connections, label the best settings for each station and cover the set against dust."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never use a household mains pipe, gas pipe or electrical socket as an antenna or earth, and never connect this set to any powered supply. Disconnect the outdoor antenna during storms."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_crystal_receivers_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f69_crystal_receivers_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Touch the detector junction lightly with a finger; faint clicks or hum show the earphone is alive. Disconnect the antenna and confirm the station vanishes. Evening listening usually brings more stations."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Total silence",
+                    "Open joint or wrong earphone",
+                    "Trace continuity from antenna to earth"
+                  ],
+                  [
+                    "Faint sound",
+                    "Short antenna or dry earth",
+                    "Lengthen wire and wet the earth site"
+                  ],
+                  ["Two stations together", "Heavy loading", "Use a lower antenna tap"],
+                  [
+                    "Tuning does nothing",
+                    "Foils shorted or lead broken",
+                    "Replace paper and check leads"
+                  ],
+                  ["Station only at one end", "Coil size mismatched", "Add or remove turns"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "If it still fails, test the coil, detector and earphone one at a time against a second known part."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When a station is heard, measure the effect of each choice. Record which antenna tap, detector tap and slider position give the loudest sound, and which give the best separation from a neighbour. A loud but muddled setting may suit a single strong station, while a quieter and sharper setting serves better when two compete."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Improve the earth in stages, noting loudness after each: a longer rod, moist soil, a second rod connected nearby, or a buried bare wire several metres long. Do the same with antenna length and height. Because your ears judge loudness poorly from memory, switch between old and new arrangements within the same minute where possible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Have someone who did not build the set tune it from your written instructions. Note where they hesitate and add labels or a diagram on the base. A receiver intended for a household should work without exposing loose connections that a child can pull apart."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_crystal_receivers_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f69_crystal_receivers_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "This receiver gives a community news, time signals and warnings without spending scarce cells. It teaches resonance and detection, which reappear in [[Thermionic Valves]], [[Amplifiers]] and [[Diodes]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Build several, train children to repair them as part of [[Schooling Children]], and use their reports to extend the survey in [[Radio Waves]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a small spares box holding a tested diode, earpiece, insulated wire and clips. Record the date and strength of reception once a month. A gradual decline usually points to a corroding antenna joint or a dried earth site, which can be corrected before the set is urgently needed."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f69_transmitters_and_licensing_understand",
+    "floorId": "floor_69",
+    "subjectId": "f69_transmitters_and_licensing",
+    "shelf": "Understand",
+    "title": "How transmitters and licensing work",
+    "description": "Operate radio transmitters lawfully, safely and without harmful interference.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f69_transmitters_and_licensing_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f69_transmitters_and_licensing_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A transmitter generates a steady radio frequency, adds information to it, strengthens it and delivers it to an antenna. An oscillator sets the frequency, a modulator adds voice or keying, and filters remove unwanted harmonics, which are multiples of the intended frequency."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Because transmissions travel beyond the builder's sight, one faulty unit can block messages for many people. Societies therefore divide the spectrum into bands, license stations, assign identifying call signs, limit power and require operators to show competence. Where a national authority exists, its rules apply and this floor does not replace them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Where no authority survives, the community should adopt an interim code through [[Law and Governance]]: a spectrum keeper, a frequency register, power limits, identification and a complaint procedure. Surrender interim permissions when lawful administration returns."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Use the least power that gives reliable contact",
+                  "Identify your station at the start, end and regularly during contacts",
+                  "Listen before transmitting"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Power, bandwidth and duty matter together. Bandwidth is the slice of spectrum a signal occupies; hand-keyed code needs very little, speech needs more and moving pictures far more. Duty is the share of time spent transmitting, which affects heating of the equipment, battery use and how crowded a channel becomes. Licence conditions commonly limit all of these."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_transmitters_and_licensing_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f69_transmitters_and_licensing_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Prefer factory-made transceivers that were approved for the service you use. Look for an intact case, model label, maker's rating plate, manual, matching battery and antenna. Note the frequency range and power. A radio able to transmit on a frequency is not thereby permitted to do so."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Old valve transmitters contain voltages of hundreds or thousands of volts. Modern sets have delicate output stages that can be damaged by transmitting without a proper antenna or dummy load, a shielded resistor that absorbs power for testing."
+              },
+              {
+                "kind": "table",
+                "columns": ["Service type", "Typical use", "Usual condition"],
+                "rows": [
+                  ["Licence-free handheld", "Short local links", "Fixed low power and antenna"],
+                  ["Amateur", "Training, experiment, relief", "Examination and call sign"],
+                  [
+                    "Marine and air",
+                    "Safety of vessels and aircraft",
+                    "Restricted to those services"
+                  ],
+                  ["Broadcast", "Public announcements", "Specific station permit"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_transmitters_and_licensing_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f69_transmitters_and_licensing_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Frequent errors are leaving a microphone switch held down, speaking over a weaker station, using excess power and altering equipment without checking the output. Any of these can silence others."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Home construction of transmitters demands instruments to measure frequency and unwanted emissions. Until those exist, as developed in [[Test Instruments]] and [[Oscillators]], limit work to maintaining approved sets. This section deliberately gives no circuit for a transmitter."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Radio offers no privacy. Do not send medical details, store locations or names of vulnerable people unless essential."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Transmitter power supplies and antennas can cause electrocution and deep radio frequency burns. Only trained people open equipment; capacitors can stay charged after power is removed. Never touch an antenna during transmission and keep people well away from high power or microwave antennas."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some uses are normally forbidden: false or misleading signals, deliberate jamming, impersonating another station and unauthorised use of distress, aircraft or marine frequencies. Genuine emergencies may allow wider latitude under some national rules, but this varies, so learn the exact wording beforehand and do not assume it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f69_transmitters_and_licensing_build",
+    "floorId": "floor_69",
+    "subjectId": "f69_transmitters_and_licensing",
+    "shelf": "Build",
+    "title": "Building a licensed station from scratch",
+    "description": "Operate radio transmitters lawfully, safely and without harmful interference.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f69_transmitters_and_licensing_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f69_transmitters_and_licensing_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Obtain permission from the relevant authority, or the written interim approval of your council from [[Councils and Voting]]. You need an approved transceiver, a charged supply from [[Batteries and Cells]], a fuse, an antenna from [[Antennas]] cut for the band, and a dry sheltered operating position."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Appoint at least two operators and one person responsible for the log. Operators need literacy, calm speech and basic electrical safety from [[Electrical Safety]]."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A clock showing one agreed time standard",
+                  "Frequency register and bound log",
+                  "Manual for the radio, or notes written by someone who knows it"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set aside several evenings for study before any operator touches the transmit key. A short written and spoken test should cover frequencies, call signs, distress priority, battery hazards and how to switch the station off in a fault. Repeat the test yearly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_transmitters_and_licensing_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f69_transmitters_and_licensing_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Study the rules",
+                    "detail": "Learn permitted frequencies, power, identification and priority of distress calls. Write them on a single card kept at the station and examine each operator orally."
+                  },
+                  {
+                    "title": "Register the station",
+                    "detail": "Record owner, operators, equipment serial numbers, location, call sign and approved frequencies with the licensing body or spectrum keeper."
+                  },
+                  {
+                    "title": "Prepare the position",
+                    "detail": "Mount the radio away from damp, heat and children. Route cables so nobody trips. Place the supply fuse close to the battery positive terminal and check polarity twice."
+                  },
+                  {
+                    "title": "Connect the antenna first",
+                    "detail": "Attach the correct antenna or dummy load before power. Have a competent person measure matching at the lowest power; a high reflected reading means stop and repair."
+                  },
+                  {
+                    "title": "Programme and lock channels",
+                    "detail": "Enter only approved frequencies. Label each channel in plain words and disable or tape controls that operators must not change."
+                  },
+                  {
+                    "title": "Practise procedure",
+                    "detail": "Listen for thirty seconds, press the key, pause half a second, say the called station then your own, and finish with over. Keep each transmission under about 30 seconds and leave gaps for urgent calls."
+                  },
+                  {
+                    "title": "Make a first contact",
+                    "detail": "Use low power at short range. Exchange signal reports and increase power only if readability is poor."
+                  },
+                  {
+                    "title": "Keep the log and maintain",
+                    "detail": "Record time, stations, subject and faults. Weekly, inspect plugs, cables and battery, and test with a scheduled contact."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Charging batteries release flammable gas. Charge in a ventilated place away from flames and sparks, cover terminals against dropped tools and never charge damaged or swollen cells."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rehearse a fault shutdown as well. The operator should release the key, switch off the radio, remove supply power at the fused point if it can be reached safely, move people away from smoke or heat and report to the station owner. A tagged radio stays out of use until a competent person has examined it and written down what was found."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_transmitters_and_licensing_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f69_transmitters_and_licensing_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A distant station should confirm that your speech is clear and that you are on the agreed frequency. A monitoring receiver on neighbouring frequencies, placed at moderate distance, should not hear strong splatter."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Action"],
+                "rows": [
+                  [
+                    "Distorted speech",
+                    "Microphone too close or overloaded",
+                    "Hold a hand's width away and speak evenly"
+                  ],
+                  [
+                    "Radio resets on transmit",
+                    "Weak battery or thin leads",
+                    "Recharge and use thicker short cable"
+                  ],
+                  ["Hot antenna plug", "Poor match or bad contact", "Stop and inspect"],
+                  [
+                    "Complaint of interference",
+                    "Fault or wrong setting",
+                    "Cease at once and investigate"
+                  ],
+                  ["No replies", "Wrong channel or schedule", "Verify register and time"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the log monthly with the spectrum keeper and correct recurring faults."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Examine each operator in a practical session. They should connect the equipment in the correct order, choose the approved channel, listen before calling, identify correctly, pass a short message with figures and shut down safely. Fail and retrain anyone who guesses at a frequency or cannot say when to stop transmitting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Have a second licensed station confirm your frequency and audio at low and normal power after any repair. Where a suitable meter exists, a competent person should also check output and reflected power against the manufacturer's figures. Tag any radio that fails and remove it from service until it has been checked again."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If interference is reported, stop transmitting, write down the time and description, and test jointly with the person affected using brief authorised transmissions. Inspect connectors, filters and settings. Report the outcome to the spectrum keeper. Treat complaints as useful evidence and avoid arguing about them on air."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_transmitters_and_licensing_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f69_transmitters_and_licensing_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Licensed stations form the backbone of [[Emergency Radio Nets]] and connect clinics, ferries and watch posts. Shared rules also model how later communities govern [[Local Networks]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The discipline of identification and records supports [[Digital Ethics]] much later. Future technical work on [[Transistors]] will allow local repair and design under proper testing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A maintained register shows who can be reached, on which channel and with what equipment. It lets a council plan coverage, share spare batteries and arrange training. Renew entries each year, withdraw those for lost or broken sets and report stolen equipment so that unfamiliar use of a call sign can be questioned. Training records show who may deputise."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f69_emergency_radio_nets_understand",
+    "floorId": "floor_69",
+    "subjectId": "f69_emergency_radio_nets",
+    "shelf": "Understand",
+    "title": "How emergency radio nets work",
+    "description": "Organise scheduled stations, message handling and backup arrangements that work during disasters.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f69_emergency_radio_nets_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f69_emergency_radio_nets_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A net is a group of stations sharing a frequency under agreed rules. In a directed net, one control station decides who speaks. This prevents many people talking at once when urgency is highest."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Messages are ranked. Immediate danger to life comes first, then urgent needs affecting safety, then routine welfare and supply traffic. Every operator must yield to a higher priority."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reliability comes from redundancy: alternate control, spare frequency, spare power, trained deputies and non-radio fallbacks such as runners, flags and bells. A net that depends on one person or one battery will fail when needed."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Plan before the event",
+                  "Practise on a fixed schedule",
+                  "Write down every message that requires action"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Control is a service to the net and carries no special authority over rescue work itself. The control operator keeps a list of who has checked in, what traffic is waiting and who has not replied. Decisions about evacuation or supplies remain with the appointed leaders, and the net carries their words accurately."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_emergency_radio_nets_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f69_emergency_radio_nets_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Each post needs a radio permitted for the net, at least two charged batteries, an antenna, message forms, pencils, a clock and a printed plan. A kit that has not been tested in a month should be treated as unknown."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good sites are dry, above flood level, reachable on foot and clear of unstable slopes. High ground helps coverage but may be exposed to lightning and wind. Use your survey from [[Radio Waves]] to choose relay points."
+              },
+              {
+                "kind": "table",
+                "columns": ["Role", "Duty", "Backup"],
+                "rows": [
+                  ["Net control", "Orders traffic and keeps time", "Named deputy"],
+                  ["Relay", "Passes messages across gaps", "Second site"],
+                  ["Field station", "Reports from the scene", "Runner"],
+                  ["Message clerk", "Copies and delivers", "Any trained reader"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Print the plan on a single sheet where possible: station names, frequencies, check times, priority words, relay routes and fallback rules. Keep one copy with every radio and a master copy dated and signed by the council. Replace all copies together whenever anything changes, and collect the old ones so that nobody follows an outdated frequency."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_emergency_radio_nets_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f69_emergency_radio_nets_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Rumour travels well by radio. Operators must separate what they saw from what they were told, and name the source. Long unprepared messages block the channel; write them first."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Batteries, not radios, are usually the first limit. A receiver draws far less than a transmitter, so listening on a schedule saves power. Radio cannot replace rescuers, medical staff or transport; it only informs them."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Operators who go into floods, fires or damaged buildings to get a better signal become casualties. A station's first duty is its own safety, and any operator may close and withdraw."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fatigue causes errors long before equipment fails. Operators on long shifts mishear numbers and forget to record messages. Limit watches, provide food, water and rest, and arrange a spoken handover that lists unanswered messages. Distressing traffic may also affect operators, who deserve support as described in [[Trauma Support]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f69_emergency_radio_nets_build",
+    "floorId": "floor_69",
+    "subjectId": "f69_emergency_radio_nets",
+    "shelf": "Build",
+    "title": "Building an emergency net from scratch",
+    "description": "Organise scheduled stations, message handling and backup arrangements that work during disasters.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f69_emergency_radio_nets_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f69_emergency_radio_nets_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need licensed stations from [[Transmitters and Licensing]], antennas from [[Antennas]], charged cells, the coverage map and the community role list from [[Safety and Group Roles]]. Agreement from the council in [[Public Works Administration]] gives the net authority and a budget."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide whom the net serves: households, the clinic, the watch on the river, the granary and neighbouring villages. Gather receivers for places that need only warnings."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Numbered message forms with copies",
+                  "A large wall board showing station status",
+                  "Whistles, flags or lamps for fallback signals"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start small, with a control station and two field posts, and expand only after several successful weeks. Walk each runner route in daylight and in poor weather before writing it into the plan, noting crossings that become impassable."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_emergency_radio_nets_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f69_emergency_radio_nets_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Name stations and operators",
+                    "detail": "Give each post a short clear name and list two or three operators. Aim for enough people to cover eight-hour watches for three days without anyone exceeding one shift in three."
+                  },
+                  {
+                    "title": "Set frequencies and times",
+                    "detail": "Choose a primary and an alternate. Hold a daily check at one fixed hour, listening five minutes before. During emergencies, silent stations call every hour or half hour as ordered."
+                  },
+                  {
+                    "title": "Standardise the message",
+                    "detail": "Include number, priority, origin, destination, date and time, text of ideally under 30 words, and the name of the person authorising it. The receiver reads back figures and names."
+                  },
+                  {
+                    "title": "Teach spoken procedure",
+                    "detail": "Use a spelling alphabet, say figures digit by digit and use fixed words for received, repeat and wait. Print them on the plan."
+                  },
+                  {
+                    "title": "Prioritise calls",
+                    "detail": "Control opens by asking for emergency traffic only, then urgent, then routine. Reserve the standard distress word for grave and imminent danger."
+                  },
+                  {
+                    "title": "Plan power",
+                    "detail": "Estimate daily use, for example 22 hours of listening and 2 hours of transmitting, using the radio's rated currents. Stock at least three days with a margin of half again, and rotate charging."
+                  },
+                  {
+                    "title": "Prepare fallbacks",
+                    "detail": "Rule that if no contact occurs for two scheduled periods, a pair of runners goes by a named route. Define whistle and flag meanings."
+                  },
+                  {
+                    "title": "Exercise",
+                    "detail": "Run a short drill monthly and a longer one twice a year, with one station deliberately removed. Mark practice messages clearly at the beginning and end so listeners are not alarmed."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never send a false distress call, even for training. It can divert rescuers from real casualties and destroys trust in the net."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After the first drill, revise forms that left people guessing. Add boxes for time received, time delivered and the name of the person who accepted the message, so that every urgent item can be traced from its source to the action taken."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_emergency_radio_nets_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f69_emergency_radio_nets_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Compare delivered messages with originals after each drill. Count errors, delay from origin to delivery, stations that missed checks and battery remaining."
+              },
+              {
+                "kind": "table",
+                "columns": ["Weakness", "Sign", "Improvement"],
+                "rows": [
+                  ["Garbled names", "Frequent corrections", "Practise spelling alphabet"],
+                  ["Congested channel", "Long waits", "Shorten messages and enforce priority"],
+                  ["Lost messages", "Gaps in numbering", "Clerk signs for each delivery"],
+                  ["Flat batteries", "Silent stations", "Revise charging rota"],
+                  ["Single point of failure", "Net stops without one person", "Train deputies"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A newcomer should be able to open a station using only the written plan. Where they cannot, rewrite the plan."
+              },
+              {
+                "kind": "paragraph",
+                "text": "During each drill, give one observer to every post to note what happened without helping. Include a long place name, a quantity with several digits, a priority interruption and a relayed message. Afterwards, hold a short review the same day, ask each operator what was confusing and assign each correction to a named person with a date."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure battery performance by running a fully charged cell through a realistic duty period and recording when the radio first gives trouble. Replace calculated estimates with these measured figures and retest every few months, since cells lose capacity with age and cold."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the activation method as well as the operating method. Operators need to know what causes the net to open without being asked, for example a flood gauge passing a marked level, strong earth shaking or a bell signal. Time how long it takes from the trigger until control has heard from every post, and aim to reduce delay without sending anyone into danger."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Include the receiving households in at least one exercise each year. Ask them what they heard, what they understood they should do and how long it took the message to arrive. Warnings that are delivered correctly but misunderstood have still failed, so revise the wording until ordinary listeners act on it correctly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f69_emergency_radio_nets_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f69_emergency_radio_nets_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A working net gives early warning of flood, fire and epidemic, supporting [[Epidemics]], [[Weather Observation]] and [[Logistics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The same practices of addressing, priority and acknowledgement underlie [[Packet Switching]] and resilient [[Offline-First Systems]]. File logs in [[Libraries and Archives]] so later planners can learn from each event."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A practised net also serves quieter needs: clinic requests, transport timing, market notices and daily checks on isolated households. Routine use keeps operators skilled and exposes failing equipment early. Schedule such traffic so that it can be halted at once when an urgent call arrives."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

@@ -1,0 +1,1601 @@
+[
+  {
+    "id": "f03_fire_understand",
+    "floorId": "floor_03",
+    "subjectId": "f03_fire",
+    "shelf": "Understand",
+    "title": "How fire works",
+    "description": "Light, feed and control a fire using reliable and improvised ignition.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f03_fire_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f03_fire_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A flame needs three things together: fuel, oxygen from the air and enough heat to start and sustain the reaction. This is often drawn as the fire triangle. Remove any one side and the fire goes out, which is why water cools, soil smothers and a firebreak starves."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wood does not burn as a solid at first. Heating drives off water, then breaks the wood down into flammable gases that burn as visible flame. What remains is glowing charcoal, which burns hot with little flame. Damp wood wastes heat boiling its own water, so it smoulders and smokes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Small pieces have much surface for their weight and heat quickly. That is why a fire is built in stages: tinder that catches from a spark or small flame, kindling that grows the flame, then larger fuel. Air must reach between pieces, yet pieces must sit close enough to share heat. Flames and hot gas rise, so fuel placed above and downwind of a flame catches first."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat also escapes from a fire, mostly upward and as glow. Standing wet or cold wood around the edge warms and dries it, while a very small flame may lose heat faster than it makes it and die. This is why a young fire needs close attention."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_fire_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f03_fire_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Tinder is dry, fine and fluffy: thin shredded inner bark, dead grass, plant down, fine wood shavings, lint or charred cotton cloth. Good tinder takes flame within a second or two. Kindling runs from matchstick to thumb thickness and snaps cleanly. Fuel wood runs from thumb to arm thickness."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ignition is easiest with matches or a lighter. A ferrocerium rod, often sold as a fire steel, throws very hot sparks and works when wet once wiped. A convex lens can focus strong sunlight. Steel struck against a hard sharp stone such as flint gives weaker sparks that need charred tinder. A battery across fine steel wool will ignite it, though this is hard on batteries. Friction methods such as the bow drill work but demand dry wood, practice and effort."
+              },
+              {
+                "kind": "table",
+                "columns": ["Method", "Needs", "Reliability"],
+                "rows": [
+                  ["Matches or lighter", "Dry, fuel remaining", "High"],
+                  ["Fire steel", "Fine dry tinder", "High with practice"],
+                  ["Lens", "Strong sun", "Weather dependent"],
+                  ["Flint and steel", "Char cloth", "Moderate"],
+                  ["Bow drill", "Dry matched woods, skill", "Low until practised"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_fire_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f03_fire_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The commonest failures are damp tinder, too little prepared material, large logs added too soon and fuel packed so tightly that air cannot pass. Blowing hard on a tiny flame scatters its heat; blow gently and steadily at the base of an ember."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Do not use petrol, solvents or other flammable liquids to start a fire. Their vapour travels and flashes. Aerosol cans, sealed containers and wet or layered stones can burst when heated."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fire is not always permitted or sensible. In drought, strong wind or on peat and deep leaf litter, it may escape or burn underground. Friction fire is uncertain in humid weather, so protect stored matches and keep an existing flame as described in [[Carrying Fire]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A further limit is the setting. Stone overhangs can shed slabs when heated, and a fire in a hollow log or against a living tree may smoulder unseen."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f03_fire_build",
+    "floorId": "floor_03",
+    "subjectId": "f03_fire",
+    "shelf": "Build",
+    "title": "Building a fire from scratch",
+    "description": "Light, feed and control a fire using reliable and improvised ignition.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f03_fire_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f03_fire_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "From floor 1 take a camp site and shelter from [[Shelter]], water from [[Water]] and a named watcher through [[Safety and Group Roles]]. From floor 2 take matches, lighter, lens, steel wool, metal containers and gloves found through [[Salvage and Reuse]], listed in the [[Supply Inventory]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Read [[Fire Safety]] on this floor before lighting anything. Choose bare mineral ground at least three metres from shelter, stores and overhanging branches, farther in wind. Clear litter in a circle about two metres across. Keep two buckets of water or loose soil and a green leafy branch or shovel beside it."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never light a fire inside a tent or unventilated shelter. Carbon monoxide kills without warning."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_fire_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f03_fire_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare the hearth",
+                    "detail": "Scrape to bare soil. On wet ground lay a platform of dry sticks. A ring of dry stones from well away from water can mark the edge; never use river stones or flaky rock, which may crack violently."
+                  },
+                  {
+                    "title": "Gather in full before lighting",
+                    "detail": "Collect two large handfuls of tinder, a bundle of fine twigs as thick as both hands can circle, a similar bundle of pencil to thumb sticks, and an armful of larger wood. Sort by size within reach."
+                  },
+                  {
+                    "title": "Dry the starter material",
+                    "detail": "Carry damp bark inside clothing for a while, or split dead sticks and shave the dry heartwood. Make feather sticks by cutting many thin curls that stay attached."
+                  },
+                  {
+                    "title": "Build the structure",
+                    "detail": "Lean a small cone of fine kindling over the tinder, leaving a doorway on the windward side. In wind or damp, instead lay a thumb-thick brace stick and lean fine twigs against it."
+                  },
+                  {
+                    "title": "Light low",
+                    "detail": "Kneel with your back to the wind and apply flame or sparks under the tinder. For a fire steel, hold the striker still near the tinder and draw the rod back, so the bundle is not knocked apart."
+                  },
+                  {
+                    "title": "For a lens or ember",
+                    "detail": "Focus the smallest bright point on charred material until it glows. Fold the ember into a tinder nest, hold it loosely at face height away from your hair, and blow long gentle breaths until it flames."
+                  },
+                  {
+                    "title": "Grow in stages",
+                    "detail": "Add finest twigs first, crosswise so air passes. When they burn strongly, add the next size. Double the thickness only once the previous size is alight. This usually takes five to ten minutes."
+                  },
+                  {
+                    "title": "Shape for the job",
+                    "detail": "Use a small tight fire for boiling. Let flames fall to a glowing bed for even cooking. Lay two parallel green or non-burning supports to hold a pot steady."
+                  },
+                  {
+                    "title": "Extinguish",
+                    "detail": "Stop adding fuel well ahead. Spread the embers, sprinkle water, stir, and repeat until no hiss or steam remains. Feel carefully near, then on, the ash with the back of the hand; it must be cold."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_fire_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f03_fire_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A healthy fire has bright flame, little smoke and pale ash. Time yourself from first spark to a fire able to boil water; with practice and dry material this should be under ten minutes. Practise in wet weather while you still have matches to spare."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Remedy"],
+                "rows": [
+                  [
+                    "Tinder flares then dies",
+                    "Kindling too thick or sparse",
+                    "Prepare finer twigs, more of them"
+                  ],
+                  ["Thick white smoke", "Damp fuel", "Split it, dry beside the fire"],
+                  ["Smoulders", "Too little air", "Lift fuel, open the windward side"],
+                  ["Burns out fast", "Only thin wood", "Add thicker dry pieces gradually"],
+                  ["Sparks fail to catch", "Coarse or damp tinder", "Fluff finer, use char cloth"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make char cloth once a fire is established by placing small squares of pure cotton in a metal tin with a tiny hole in the lid, heating it on embers until smoke stops, then letting it cool closed. Open it only when fully cold."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_fire_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f03_fire_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable flame enables [[Boiling and Cooking]], safer water, warmth, light and drying. It is the basis for [[Charcoal Making]], [[Pottery and Kilns]] and eventually [[Furnaces and Bellows]]. Pair it with [[Firewood and Fuel]] so the skill is never limited by supply."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practise each ignition method you own and record how many attempts succeed out of ten. Keep the best method for emergencies and train with it only enough to stay skilled, since fire steels, matches and lighter fuel are all finite. Store matches in two separate waterproof containers carried by different people, with the striking surface kept dry. Keep a bag of prepared tinder by the shelter and refill it on every dry day, before it is needed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review each failed lighting calmly: was the tinder dry, was there enough fine kindling, did air have a path in, and was the flame shielded? Change one thing at a time so you learn which mattered. Teach a second and third person until each can light a fire unaided."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f03_fire_foundations",
+    "floorId": "floor_03",
+    "subjectId": "f03_fire",
+    "shelf": "Foundations",
+    "title": "Fire: Foundations",
+    "description": "The basic conditions that sustain a flame, and how a small, controlled fire is started and put out safely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f03_fire_foundations_c1",
+        "title": "The Fire Triangle",
+        "pages": [
+          {
+            "id": "f03_fire_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Fire needs fuel, heat and oxygen, and removing any one of them stops combustion. This relationship is often called the fire triangle, and it explains why smothering and cooling both put fires out.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Fuel: dry wood, grass and other combustible material",
+                  "Heat: enough energy to raise fuel to its ignition point",
+                  "Oxygen: normally supplied by ordinary air"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dry, fine material ignites easily, while large, damp pieces burn slowly. The shape and moisture of fuel strongly influence how readily a fire starts.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Historical fire-making relied on friction and sparks, which took considerable skill. Modern practice treats fire as a controlled hazard rather than a casual tool."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_fire_foundations_c2",
+        "title": "Safe Ignition and Control",
+        "pages": [
+          {
+            "id": "f03_fire_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A controlled fire begins small and grows gradually as fuel is added. Keeping a clear area around the fire prevents accidental spread into dry grass or nearby shelter.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Fires can spread quickly and cause severe burns or death. Never leave a fire unattended, and keep water or soil nearby to extinguish it."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare a clear site",
+                    "detail": "Remove dry debris from a wide radius and build on bare soil or stone."
+                  },
+                  {
+                    "title": "Start small",
+                    "detail": "Ignite fine, dry material first, then add larger fuel slowly."
+                  },
+                  {
+                    "title": "Extinguish completely",
+                    "detail": "Drench the fire with water, stir the ashes and check that everything is cool to the touch."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Smoke can harm breathing, especially indoors. Keep fires outdoors or in well-ventilated, approved spaces.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f03_fire_practice",
+    "floorId": "floor_03",
+    "subjectId": "f03_fire",
+    "shelf": "Practice",
+    "title": "Fire: Practice",
+    "description": "The chemistry of combustion and the everyday habits that keep a fire stable, contained and safe.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f03_fire_practice_c1",
+        "title": "Combustion Chemistry",
+        "pages": [
+          {
+            "id": "f03_fire_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Combustion is a rapid reaction between fuel and oxygen that releases heat and light. Most common fuels contain carbon, so complete combustion mainly produces carbon dioxide and water vapour.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Complete combustion produces mostly carbon dioxide and water",
+                  "Incomplete combustion produces carbon monoxide and soot",
+                  "Carbon monoxide is odourless and can cause fatal poisoning"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Flame colour and smoke reveal how efficiently fuel is burning. Yellow, smoky flames often indicate incomplete combustion.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Burning fuel in poorly ventilated places can produce dangerous levels of carbon monoxide. Ensure good airflow and use carbon monoxide alarms where available."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_fire_practice_c2",
+        "title": "Keeping and Controlling Fire",
+        "pages": [
+          {
+            "id": "f03_fire_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Maintaining a fire over time requires a steady fuel supply and the right amount of airflow. Too much air can make flames unstable, while too little causes smoke and smouldering.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Build a bed of coals before adding large fuel",
+                  "Feed the fire gradually from the front",
+                  "Watch wind direction and adjust the fire's position",
+                  "Keep flammable items at a safe distance"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Sparks can travel far in wind and ignite nearby grass, roofs or clothing. Never leave a fire with live embers unattended."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Historic hearths often used stone surrounds to contain the fire and reflect heat. Modern safety guidance still calls for clear distances and non-combustible surfaces."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f03_firewood_and_fuel_understand",
+    "floorId": "floor_03",
+    "subjectId": "f03_firewood_and_fuel",
+    "shelf": "Understand",
+    "title": "How wood fuel works",
+    "description": "Find, cut, season, store and use fuel efficiently and sustainably.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f03_firewood_and_fuel_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f03_firewood_and_fuel_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The heat available from wood depends mostly on its dry weight and moisture. A kilogram of well dried wood gives roughly twice or more the useful heat of a kilogram of freshly cut wood, because green wood may be about half water and that water must be boiled away."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dense woods burn longer and make better coals. Light woods catch easily and burn quickly with fierce flame. Both are useful: light wood to start, dense wood to hold heat."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Seasoning means letting moisture leave the wood into moving air. Water escapes fastest from cut ends and split faces, so wood that is cut short and split dries far quicker than whole logs. Drying commonly takes from a couple of months for thin sticks in warm dry weather to a year or more for large hardwood."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Burning efficiency matters too. A smoky fire sends unburnt fuel away as soot and gas, so a small, hot, well-fed flame usually does more work from the same armful than a large smouldering one."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_firewood_and_fuel_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f03_firewood_and_fuel_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Dead standing branches are usually drier than wood lying on the ground. Dry wood sounds sharp when two pieces are knocked together, feels light, shows cracks across the ends and snaps cleanly. Green wood bends, smells fresh, feels cool and heavy and hisses in the fire."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Punky wood that crumbles has little fuel value, though it can hold a slow ember. Resinous conifer knots light readily even in damp weather but throw soot and sparks. Driftwood from salt water gives corrosive and possibly harmful fumes. Dried animal dung and tightly twisted dry grass are traditional fuels where trees are scarce."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fuel", "Strength", "Caution"],
+                "rows": [
+                  ["Dry twigs", "Fast lighting", "Gone quickly"],
+                  ["Dry hardwood", "Long, even coals", "Slow to catch"],
+                  ["Dry softwood", "Hot flame", "Sparks, soot"],
+                  ["Dried dung", "Steady low heat", "Smoke, handle hygienically"],
+                  ["Painted, treated, boards with glue", "None worth the risk", "Toxic smoke"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Learn by sample: label a few pieces from each kind of wood, burn them separately and note the flame, coals and smoke."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_firewood_and_fuel_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f03_firewood_and_fuel_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "People cut living trees because they are close, getting poor fuel and destroying future supply. Others stack wood on bare soil, cover it tightly so damp is trapped, or wait until the pile is empty before gathering."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some plants give irritating or poisonous smoke, including poison ivy, poison oak and oleander in regions where they grow. Learn local hazards and burn nothing you cannot name if it has milky sap or causes rashes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fuel is limited. A camp can strip the nearby ground within weeks, lengthening walks and exposing soil to erosion. Efficient fireplaces, dry fuel and later [[Replanting]] and [[Stoves and Chimneys]] reduce the demand."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wet weather calls for foresight, so build the dry reserve while conditions are good."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f03_firewood_and_fuel_build",
+    "floorId": "floor_03",
+    "subjectId": "f03_firewood_and_fuel",
+    "shelf": "Build",
+    "title": "Building a fuel supply from scratch",
+    "description": "Find, cut, season, store and use fuel efficiently and sustainably.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f03_firewood_and_fuel_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f03_firewood_and_fuel_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need the fire skills of [[Fire]] on this floor, the pairing and return rules of [[Safety and Group Roles]] and route marking from [[Signalling and Navigation]] on floor 1, and from floor 2 any saws, axes, cord, gloves and sheeting from [[Salvage and Reuse]]. Stone cutting tools come later, so with no salvaged blade collect only wood that can be broken by hand or lever."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not fell standing trees yet. Falling trunks and hanging limbs kill; the method belongs to [[Felling Trees]] (covered later, on floor 8)."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan on a starting estimate of five to fifteen kilograms of dry wood a day for a small group's open cooking fire, more for night warmth. This varies greatly, so weigh or count your own use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose one person to track fuel. That person agrees the sectors, checks the stacks and tells the evening meeting how many days remain."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_firewood_and_fuel_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f03_firewood_and_fuel_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose gathering areas",
+                    "detail": "Divide the surroundings into sectors and use them in turn. Leave streamside vegetation, fruit and food plants, and some dead wood for wildlife and soil."
+                  },
+                  {
+                    "title": "Select dead dry wood",
+                    "detail": "Look up first, then take fallen limbs held off the ground and small dead branches within reach. Do not pull hanging limbs from overhead."
+                  },
+                  {
+                    "title": "Sort by size",
+                    "detail": "Keep four stacks: tinder, finger kindling, wrist fuel and larger pieces. Tinder goes into a closed dry bag."
+                  },
+                  {
+                    "title": "Break or saw safely",
+                    "detail": "Wedge long sticks between two close trunks and pull to snap them, keeping your face clear. If sawing, rest the log firmly and keep the free hand well away. If chopping, use a solid block, stand with legs apart and ensure nobody is within two tool lengths."
+                  },
+                  {
+                    "title": "Split for drying",
+                    "detail": "Split pieces thicker than your wrist with an axe or salvaged wedge. If you have neither, reserve thick logs to feed gradually end first."
+                  },
+                  {
+                    "title": "Build a raised stack",
+                    "detail": "Lay two rails to lift wood about ten centimetres. Stack bark side up in a single or double row, no higher than your waist, with end posts so it cannot topple. Site it in sun and wind, several metres from the fire."
+                  },
+                  {
+                    "title": "Roof the top only",
+                    "detail": "Cover the top with bark or sheet weighted down, leaving the sides open."
+                  },
+                  {
+                    "title": "Keep a ready box",
+                    "detail": "Each evening move the next day's wood and a dry reserve under shelter, at a safe distance from flame."
+                  },
+                  {
+                    "title": "Rotate and record",
+                    "detail": "Add new wood at one end and use from the other. Note date gathered and days of fuel remaining in the [[Supply Inventory]]."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_firewood_and_fuel_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f03_firewood_and_fuel_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Weigh a marked split piece every week; when weight stops falling it is about as dry as the weather allows. Burn a test piece: it should catch readily, flame cleanly and make no hiss or bubbling at the ends."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep at least a week of dry fuel at first, and several months before any cold or wet season."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Remedy"],
+                "rows": [
+                  ["Wood stays damp", "Tight cover or ground contact", "Open sides, raise rails"],
+                  ["Mould or insects", "Old wet stack", "Use first, restack in air"],
+                  ["Stack leans", "Too high or uneven", "Lower, add end supports"],
+                  ["Fuel runs short", "No tracking", "Gather a set amount daily"],
+                  ["Walks grow long", "Local stripping", "Rotate sectors, burn efficiently"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Save fuel with a windbreak of stones or earth set safely back from flames, a lidded pot, soaked grains and beans, and putting the fire out or banking it when not needed. Compare daily use before and after each change."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Inspect before lifting. Snakes, scorpions and stinging insects shelter in wood. Lift with legs, share long loads and wear gloves."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record which local woods burn well, spit or smoke badly. This knowledge grows more valuable as kilns and furnaces demand particular fuels."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Share gathering fairly and teach children to collect only small twigs close to camp with an adult. Walk loads on level routes, tie bundles so they do not shift, and rest before you are exhausted."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_firewood_and_fuel_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f03_firewood_and_fuel_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A dry surplus makes boiling routine and frees time for other work. It prepares you for [[Seasoning Timber]], [[Charcoal Making]] and long kiln firings, where fuel quantity and moisture decide success. It also starts the habit of stewardship that becomes [[Forestry]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimate days of supply by laying aside exactly one day of wood in a marked frame, then counting how many such frames the stack would fill. Repeat the measurement when the weather turns, since cold, wind and extra mouths all raise use. If the figure falls below a week, add a daily gathering party to the routine at once. If dry wood is unavailable, split small pieces finely, dry them a safe distance from the fire and burn a smaller, hotter flame while you rebuild the reserve."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f03_fire_safety_understand",
+    "floorId": "floor_03",
+    "subjectId": "f03_fire_safety",
+    "shelf": "Understand",
+    "title": "How fire causes harm",
+    "description": "Prevent escaped fires, burns and smoke poisoning, and respond when they happen.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f03_fire_safety_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f03_fire_safety_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Fire harms through flame and contact heat, radiant heat, smoke and invisible gas. In enclosed spaces smoke and gas usually kill before flames arrive. Prevention is far more effective than fighting a blaze."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fire spreads by direct contact, by radiation that heats nearby fuel until it ignites, by hot gases rising, and by embers carried on the wind. It runs faster uphill, with wind behind it and through fine dry fuel such as grass."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Carbon monoxide forms whenever fuel burns with limited air, and glowing charcoal makes a great deal of it. It has no smell or colour. Headache, dizziness, nausea, weakness and confusion, especially in several people at once, suggest poisoning."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Children, sleeping people, the very old and anyone unable to move quickly are at greatest risk, so place them farthest from hazards and assign each a helper for emergencies."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_fire_safety_understand_c2",
+        "title": "Hazards and how to recognise them",
+        "pages": [
+          {
+            "id": "f03_fire_safety_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Watch for dry grass, leaf litter, peat, overhanging branches, tent cloth, bedding, loose clothing, long hair, fuel containers and gusting wind. Peat and roots can smoulder underground and surface days later. A shift in smoke direction signals changing wind."
+              },
+              {
+                "kind": "table",
+                "columns": ["Burn appearance", "Usual depth", "Response"],
+                "rows": [
+                  ["Red, painful, no blisters", "Superficial", "Cool, protect"],
+                  [
+                    "Blisters, moist, very painful",
+                    "Partial thickness",
+                    "Cool, cover, seek care if larger than palm"
+                  ],
+                  ["White, brown, leathery, may be painless", "Deep", "Urgent skilled care"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Burns of the face, hands, feet, genitals or over major joints, burns circling a limb, electrical or chemical burns, and burns in babies or old people all need skilled care. Soot around the nose, hoarseness or cough after smoke exposure may mean airway injury that worsens over hours."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hidden danger also comes from objects in the fire itself: sealed cans, batteries, wet stones and unknown rubbish can burst or release fumes. Check fuel before it is added."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_fire_safety_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f03_fire_safety_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Typical errors are leaving a fire unwatched, building it too large, sleeping beside it without space, burying embers instead of drowning them and adding fuel while others cook. Another is believing a fire is dead because no flame shows."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Do not throw water on burning oil or fat; it erupts into a fireball. Do not use water on live electrical equipment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Improvised firefighting handles only a very small, young fire. If it is taller than your waist, spreading fast or producing heavy smoke, raise the alarm and get everyone away. No possessions are worth entering a burning shelter. First aid detail is given in [[Warmth and First Aid]] and [[Wound Care]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Familiarity is a final trap. After weeks without an accident, people stop filling buckets. Make the checks part of the routine so that they do not depend on worry."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f03_fire_safety_build",
+    "floorId": "floor_03",
+    "subjectId": "f03_fire_safety",
+    "shelf": "Build",
+    "title": "Building a fire safety system from scratch",
+    "description": "Prevent escaped fires, burns and smoke poisoning, and respond when they happen.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f03_fire_safety_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f03_fire_safety_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need the alarm signal, meeting point and watch roster of [[Safety and Group Roles]], burn first aid from [[Warmth and First Aid]] and clean water from [[Water]] on floor 1, containers and sheeting found through [[Salvage and Reuse]] and the night watch of the [[Daily Routine]] on floor 2. Study [[Fire]] alongside this section."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather two or more buckets, a shovel or digging stick, a heap of loose mineral soil, a heavy wool or cotton blanket and a distinct alarm such as repeated banging of metal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Walk the site together before setting the zones and mark safe distances on the ground with stones. Note which way smoke drifts in the morning and evening, since valley winds often reverse."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_fire_safety_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f03_fire_safety_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Zone the camp",
+                    "detail": "Place the cooking fire downwind of sleeping shelters at least three metres away, preferably more, and fuel stacks several metres from both. Keep paths between them clear."
+                  },
+                  {
+                    "title": "Clear and edge",
+                    "detail": "Remove litter and grass to bare soil around each fireplace, in a circle about two metres across, and trim low branches."
+                  },
+                  {
+                    "title": "Station equipment",
+                    "detail": "Keep full water containers and soil at every fire. Check them at the morning headcount and refill after use."
+                  },
+                  {
+                    "title": "Appoint a fire keeper",
+                    "detail": "Every lit fire has one named, awake adult. Handover is spoken aloud. If nobody can watch, the fire is put out or safely banked in an enclosed, cleared pit."
+                  },
+                  {
+                    "title": "Set household rules",
+                    "detail": "No running near fire, no sleeping closer than an adult body length or more, children supervised beyond a marked line, pot handles turned inward, long hair tied and loose cloth tucked."
+                  },
+                  {
+                    "title": "Check weather",
+                    "detail": "Before lighting, drop dry grass to read wind. In strong gusts or extreme dryness use only a small sheltered fire for essentials, or none."
+                  },
+                  {
+                    "title": "Ventilate",
+                    "detail": "Keep open flames and coals outside sleeping spaces. Never carry a pan of embers indoors for warmth."
+                  },
+                  {
+                    "title": "Teach the drills",
+                    "detail": "Practise alarm, gather and count. Practise stop, drop and roll for burning clothing: cover the face with the hands, lie down and roll, or smother with a heavy natural-fibre blanket from the head side toward the feet."
+                  },
+                  {
+                    "title": "Rehearse escape",
+                    "detail": "Every shelter has an exit that opens freely and an agreed second way out. Shout the alarm, leave, close nothing that traps others, and do not go back."
+                  },
+                  {
+                    "title": "Close down",
+                    "detail": "Drown, stir and feel the ashes. The last person confirms cold ash to the watcher."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_fire_safety_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f03_fire_safety_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Walk the camp each evening: bare ground around hearths, water full, fuel set back, exits clear. Time a drill, including at dusk; everyone should be counted within two or three minutes. Ask children to show what to do if clothing catches fire."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault found", "Danger", "Correction"],
+                "rows": [
+                  ["Empty bucket", "No quick response", "Assign refilling to the keeper"],
+                  ["Cloth drying close", "Ignition", "Move the rack farther out"],
+                  ["Smoke entering shelter", "Gas poisoning", "Move fire or turn entrance"],
+                  ["Warm ground at old fire", "Hidden embers", "Soak, dig, check again later"],
+                  ["Sparks on roof", "Spreading fire", "Smaller fire, greater distance"]
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Suspected carbon monoxide poisoning: get into fresh air at once without becoming a casualty yourself, call help, check breathing, start resuscitation if needed and arrange urgent medical care even if the person seems better."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Cool burns with cool running or poured water for twenty minutes. Use no ice, butter, ash or plant paste. Remove rings early, cover loosely and watch for chilling and infection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If a small outdoor fire escapes, raise the alarm first. With your escape route behind you, smother edges with soil or beat them downward with a wet branch, working from the burnt side where possible. Withdraw immediately if it grows. Move across the slope and out of the wind's path, never uphill ahead of flames, to bare ground or water."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After any incident, record what happened and change one thing to prevent it recurring."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_fire_safety_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f03_fire_safety_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Safe habits let you cook daily, run drying fires and later operate kilns. They underpin [[Kiln Safety]], [[Stoves and Chimneys]], [[Workshop Safety]] and eventually [[Fire Protection]] for large buildings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Once a week rehearse a night alarm that has been announced in advance. Check that lamps are reachable, paths are free of cords and every sleeper can find the meeting point. Inspect blankets and buckets for damage. Assign someone to account for children and another for anyone injured, so that no one assumes a neighbour has done it. Afterwards ask what slowed people down and remove that obstacle."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In dry seasons widen cleared rings, collect grass from around shelters and fuel stores, and cut back the number of fires to one watched cooking place."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f03_boiling_and_cooking_understand",
+    "floorId": "floor_03",
+    "subjectId": "f03_boiling_and_cooking",
+    "shelf": "Understand",
+    "title": "How heat treats water and food",
+    "description": "Boil water and cook food thoroughly with simple vessels and methods.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f03_boiling_and_cooking_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f03_boiling_and_cooking_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Heat destroys most disease organisms and parasites when it reaches every part for long enough. A rolling boil, with large bubbles that continue when stirred, is a clear signal that needs no thermometer. At sea level water boils near 100 degrees Celsius and no hotter in an open pot; at altitude it boils lower, so boil and cook longer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cooking also softens food, makes starches and many proteins easier to digest and destroys certain natural toxins. It does not destroy every toxin: many poisonous plants and mushrooms, and some poisons made by spoilage organisms, survive cooking."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Boiling does not remove salt, metals, fuel or most industrial chemicals. Evaporation concentrates them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Time and size work together. Heat travels inward slowly, so a thick joint of meat may be burnt outside while the middle stays cool enough for organisms to survive."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_boiling_and_cooking_understand_c2",
+        "title": "Vessels and methods, and how to recognise them",
+        "pages": [
+          {
+            "id": "f03_boiling_and_cooking_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Stainless steel and plain iron or steel pots are best. Aluminium works, though very acidic food should not be stored in it. Intact food cans can serve briefly, but cans with unknown linings or former chemical contents should not be used. Avoid galvanised metal, lead-soldered vessels, glazed decorative pottery and unknown plastics."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without a fireproof pot, water can be heated in a hide, wooden or tightly woven container by dropping in hot stones, a method that relies on later container skills and carries a risk of bursting stones."
+              },
+              {
+                "kind": "table",
+                "columns": ["Method", "How heat reaches food", "Notes"],
+                "rows": [
+                  ["Boiling", "Water", "Safest and simple"],
+                  ["Steaming", "Vapour", "Saves nutrients, needs lid"],
+                  ["Roasting", "Radiation over coals", "Outside chars before inside cooks"],
+                  ["Ash baking", "Buried in hot ash", "Good for roots and tubers"],
+                  ["Stone boiling", "Hot stones in liquid", "Use dry dense stones with care"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Match the vessel to the task. A wide shallow pot heats quickly but loses much water as steam, while a narrow deep one conserves water but needs stirring to heat evenly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_boiling_and_cooking_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f03_boiling_and_cooking_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common errors are judging meat by outer colour, calling steaming water boiling, handling cooked food with the knife used on raw, and leaving cooked food warm for hours. Bacteria multiply rapidly in warm food, so eat it soon, ideally within about two hours, or keep it truly hot or cold."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Never heat sealed containers. Pressure builds until they burst. Do not cook unidentified wild food in the hope that heat will make it safe; wait for [[Plant Identification]] on a later floor."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Over-boiling vegetables loses some vitamins into water, so drink the cooking liquid when the ingredient is known to be safe. Broader hygiene appears in [[Safe Food Handling]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Smoke and char are not harmless seasonings; scrape off heavily burnt portions and avoid breathing cooking smoke for long periods."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f03_boiling_and_cooking_build",
+    "floorId": "floor_03",
+    "subjectId": "f03_boiling_and_cooking",
+    "shelf": "Build",
+    "title": "Building a boiling and cooking station from scratch",
+    "description": "Boil water and cook food thoroughly with simple vessels and methods.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f03_boiling_and_cooking_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f03_boiling_and_cooking_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "From this floor take [[Fire]], dry stock from [[Firewood and Fuel]] and the rules of [[Fire Safety]]. From floor 1 take settled and strained water from [[Water]]. From floor 2 take pots, lids, ladles and metal supports found by [[Salvage and Reuse]] and listed in the [[Supply Inventory]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wash vessels, set up a clean surface off the ground and keep separate containers marked raw and boiled."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a cook for each meal and relieve anyone who is ill with diarrhoea, vomiting or an infected hand wound from food duties."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_boiling_and_cooking_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f03_boiling_and_cooking_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make a stable support",
+                    "detail": "Set three dry, solid, similar-height stones or two metal bars so the pot sits level about a hand's width above the coals. Test with the pot full of cold water and push gently."
+                  },
+                  {
+                    "title": "Prepare the water",
+                    "detail": "Let it settle, pour off the clear part and strain through clean cloth."
+                  },
+                  {
+                    "title": "Fill and cover",
+                    "detail": "Fill no more than about three quarters to prevent boiling over, then lid it. Arrange the handle away from walkways."
+                  },
+                  {
+                    "title": "Heat to a rolling boil",
+                    "detail": "Feed small dry sticks for strong flame. Hold the boil at least one minute, three minutes at high altitude, around two thousand metres and above."
+                  },
+                  {
+                    "title": "Cool and store cleanly",
+                    "detail": "Leave covered. Pour into a washed lidded container; do not add untreated water or dip hands."
+                  },
+                  {
+                    "title": "Cook grains and pulses",
+                    "detail": "Soak beans for eight hours or so where water and weather permit, discard that water and boil in fresh water. Common kidney beans must be boiled vigorously for at least ten minutes before gentle simmering, since low heat can leave a stomach-upsetting toxin."
+                  },
+                  {
+                    "title": "Cook meat and fish",
+                    "detail": "Cut into small even pieces and cook until steaming hot throughout, with no pink or translucent centre and juices clear. Boiling in a stew is the most forgiving method."
+                  },
+                  {
+                    "title": "Roast and ash bake",
+                    "detail": "Use glowing coals, turn often and open one piece at the thickest part to check. Prick whole roots so steam escapes, then bury them in hot ash."
+                  },
+                  {
+                    "title": "Clean up",
+                    "detail": "Scrape pots, scrub with hot water and a little ash or soap if available, rinse with boiled water and dry inverted on a rack. Carry waste well away from camp."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_boiling_and_cooking_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f03_boiling_and_cooking_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Water is properly boiled when the bubbling cannot be stirred away and has lasted the full time. Cooked food is soft or firm as expected throughout. Watch the group over the next days; stomach illness points to a weakness in water, hands, vessels or storage."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Fix"],
+                "rows": [
+                  ["Slow to boil", "No lid, wind, damp fuel", "Cover, shield, use dry sticks"],
+                  ["Burnt bottom", "Heat too fierce, little water", "Raise pot, stir, add water"],
+                  ["Raw centre", "Pieces too large", "Cut smaller, cook longer"],
+                  ["Smoky taste", "Open pot over smoky flame", "Cover, burn drier wood"],
+                  [
+                    "Illness after meals",
+                    "Recontamination or warm storage",
+                    "Review cleaning and timing"
+                  ]
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Scalds are as serious as burns. Lift pots with dry gloves or a hooked stick, warn others, keep children away and never carry boiling liquid over sleeping people."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Damp or river stones can explode when heated. Choose stones from dry ground, heat them with people standing back and handle them with long sticks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure how much wood one boil uses and plan batches. Boiling the day's water in one or two sessions saves fuel compared with many small heatings."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_boiling_and_cooking_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f03_boiling_and_cooking_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Safe water and cooked meals cut illness and free energy for work. The skill supports [[Water Disinfection]] and [[Foraging and Food]] on coming floors, and later [[Drying and Smoking]], [[Baking and Ovens]] and [[Sterilisation]] of instruments."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run a fuel trial. Boil the same measured volume with and without a lid, and then with and without a windbreak, using weighed or counted sticks. Record time and wood used, and adopt the best arrangement. Plan meals so that one fire serves several jobs: heat washing water while grain rests off the boil under its lid, and bake roots in the ash left afterwards. Where food needs long cooking, an insulated box packed with dry grass can hold a boiled, lidded pot hot while it softens; bring it back to a full boil before eating, because temperature inside may fall into the range where bacteria grow."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check pots weekly for cracks, deep pitting and loose handles, and retire any that could spill."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f03_carrying_fire_understand",
+    "floorId": "floor_03",
+    "subjectId": "f03_carrying_fire",
+    "shelf": "Understand",
+    "title": "How carried fire works",
+    "description": "Keep embers alive and move fire between places with minimal risk.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f03_carrying_fire_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f03_carrying_fire_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A glowing ember is fire running slowly. If it receives a little air and loses little heat, it can last for hours. Too much air makes it burn out or flare; too little, or cold and damp, puts it out."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Insulation does the balancing. Fine ash around a coal holds heat and limits oxygen while still letting a small amount through. Slow-burning material such as punky wood or dense fungus creeps forward gradually and can be revived by gentle blowing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keeping fire saves matches and effort, but a carried or banked ember is a live fire. It needs the same respect, a named keeper and a safe ending."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Size helps survival. A cluster of coals keeps itself warm far better than a single small one, which cools through all its surfaces at once."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_carrying_fire_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f03_carrying_fire_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good coals come from dense dry hardwood and are solid, evenly glowing and at least thumb sized. Powdery white flakes are spent. Punky wood is soft, light and dry, and smoulders without flame. Some bracket fungi have been used as slow burners; identify any natural material with care and avoid breathing its smoke."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Containers must not burn through or melt: a metal tin with a few small holes, a fired clay pot if you have a salvaged one, or a thick bundle of damp bark lined with ash for short carries. A slow match is a tight roll of dry shredded bark or natural-fibre cord, wrapped so it smoulders from one end."
+              },
+              {
+                "kind": "table",
+                "columns": ["Method", "Typical duration", "Weakness"],
+                "rows": [
+                  ["Banked hearth", "Overnight", "Fails if ash gets wet"],
+                  ["Lidded tin with ash", "A few hours", "Hot to hold"],
+                  ["Bark bundle", "An hour or so", "Can flare in wind"],
+                  ["Slow match", "Varies by size", "Needs frequent checks"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "These durations are uncertain and depend on materials; test your own."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Whatever the container, line it with something that cannot burn where it touches the hottest coals, and keep a spare handle or sling dry."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_carrying_fire_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f03_carrying_fire_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Frequent mistakes are sealing the container fully, using plastic or thin containers, packing damp green leaves directly on the coal, forgetting to look inside and carrying fire through dry grass in wind. Synthetic cord melts and gives harmful smoke."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A burning container gives off carbon monoxide, so it must never ride in a closed vehicle, tent or sleeping space. Do not carry embers in clothing or a backpack."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Where matches or a fire steel are available, it is often far safer to travel unlit and light a fresh fire on arrival using [[Fire]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Weigh the gain against the risk each time. One saved match is not worth a burnt hillside or an injured carrier."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f03_carrying_fire_build",
+    "floorId": "floor_03",
+    "subjectId": "f03_carrying_fire",
+    "shelf": "Build",
+    "title": "Building a fire keeping kit from scratch",
+    "description": "Keep embers alive and move fire between places with minimal risk.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f03_carrying_fire_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f03_carrying_fire_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need an established fire from [[Fire]], dense dry wood from [[Firewood and Fuel]] and the controls of [[Fire Safety]] on this floor, pairs and routes from [[Safety and Group Roles]] and [[Signalling and Navigation]] on floor 1, and a salvaged metal tin with lid and wire from [[Salvage and Reuse]] on floor 2."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check the tin: no fuel, solvent or paint residue, no plastic parts, and a lining that you are not relying on for food. Burn off nothing indoors."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Name one carrier and one companion before leaving, and agree where the fire will be set down if either of them needs to stop. Pack a pouch of spare punk and dry tinder in a closed bag, apart from the tin."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_carrying_fire_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f03_carrying_fire_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make the carrier",
+                    "detail": "Punch three or four nail-sized holes in the lower side and two near the top. Attach a wire loop handle about thirty centimetres long so that hands stay clear of heat."
+                  },
+                  {
+                    "title": "Line the base",
+                    "detail": "Add two to three centimetres of dry sifted ash or dry mineral earth."
+                  },
+                  {
+                    "title": "Add slow fuel",
+                    "detail": "Place a loose nest of punky wood or dry shredded bark, not packed tight."
+                  },
+                  {
+                    "title": "Select coals",
+                    "detail": "With sticks or tongs lift two or three solid glowing coals into the nest. Cover lightly with more punk and a thin layer of ash."
+                  },
+                  {
+                    "title": "Close and watch",
+                    "detail": "Fit the lid loosely. A faint thread of smoke shows life. After ten minutes, check that the outside is warm but not charring anything."
+                  },
+                  {
+                    "title": "Carry",
+                    "detail": "Hold it at arm's length by the handle, away from dry vegetation, with a companion carrying water. Every fifteen to thirty minutes open it away from your face; add punk if it is consumed, or fan gently if the glow is fading."
+                  },
+                  {
+                    "title": "Revive",
+                    "detail": "Place the glowing material in a prepared tinder nest, blow gently and build up in the usual stages."
+                  },
+                  {
+                    "title": "Bank a hearth overnight",
+                    "detail": "In a cleared pit rake coals together, add one dense log end if needed, and cover with several centimetres of dry ash. Protect from rain without trapping flames under flammable cover. A watcher checks it. In the morning uncover gently, add fine kindling and blow."
+                  },
+                  {
+                    "title": "Make a slow match",
+                    "detail": "Twist or bind dry bark fibre into a roll about two fingers thick. Light one end, blow out any flame, and time how far it smoulders in a quarter hour."
+                  },
+                  {
+                    "title": "Retire the fire",
+                    "detail": "At journey's end or when not needed, empty onto mineral soil, drown, stir and confirm cold. Let the tin cool before packing."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_carrying_fire_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f03_carrying_fire_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test beside camp before relying on it. Carry for one hour, then revive; success is flame within a few minutes without matches. Extend the trial gradually and record which wood and packing lasted longest."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Remedy"],
+                "rows": [
+                  [
+                    "Ember dead",
+                    "Too little air or damp filling",
+                    "Dry filling, open one more hole"
+                  ],
+                  ["Burns up quickly", "Too much draught", "Add ash, close a hole"],
+                  ["Flames appear", "Loose fuel, wind", "Cover with ash, shelter"],
+                  ["Tin too hot", "Thin base lining", "More ash, use longer handle"],
+                  ["Banked coals out", "Shallow or wet ash", "Deeper dry cover, denser wood"]
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A banked or carried fire is never left near bedding, tinder stores or unattended children. In drought or high wind, do not carry fire at all."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mark the usual keeping place so that nobody steps on a hot banked pit. Tell the evening meeting whether fire is being held overnight and who checks it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f03_carrying_fire_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f03_carrying_fire_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A dependable flame makes dawn boiling quicker and supports far camps, drying racks and later kilns. The ideas of controlled air supply lead to [[Charcoal Making]] and [[Pottery and Kilns]], and your trial notes begin the practice of [[Experiment Records]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a short trial record with the date, weather, wood, packing, number of vent holes, hours survived and time needed to revive. After five or six trials a clear pattern usually appears, and you can write a standard packing recipe for others to follow. Change only one factor per trial. If results vary widely, check whether the filling was equally dry each time. Teach the recipe to a second person and watch them carry out every step, including the full extinguishing at the end."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect the tin after each use for rust holes, weakened wire and ash buildup, and replace it before it fails on a journey."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

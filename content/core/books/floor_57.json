@@ -1,0 +1,1492 @@
+[
+  {
+    "id": "f57_movable_type_understand",
+    "floorId": "floor_57",
+    "subjectId": "f57_movable_type",
+    "shelf": "Understand",
+    "title": "How movable type works",
+    "description": "Casting reusable individual letters and composing them into pages.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f57_movable_type_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f57_movable_type_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Movable type breaks writing into small reusable pieces, one raised, mirror-image character on the end of each block. Pieces are assembled into words, lines and pages, inked, printed, then cleaned and returned to storage for the next job. The gain over carving a whole page into one block is that a few thousand pieces can print any text."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It only works if every piece has exactly the same height from foot to printing face, called type height, and the same body depth within a size. A piece 0.1 mm low may print faintly or not at all, and a high one cuts the paper. Width varies by letter, since an m is wider than an i. This is an application of [[Interchangeable Parts]] and [[Gauges and Jigs]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The classic method has three stages. A letter is cut by hand on the end of a steel bar, the punch. The punch is struck into a copper block to make a matrix. The matrix is clamped in an adjustable hand mould, and molten alloy poured in makes any number of identical letters. Alphabetic [[Writing Systems]] need perhaps a hundred or two distinct pieces; scripts with thousands of characters demand far larger stocks, and carved wood or ceramic type may suit them better."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Letters are justified, meaning spaced out so that every line is exactly the same length and the whole page locks into a solid block. A page held only by friction depends on this: one short line lets letters tip or fall out when the frame is lifted. Strips of lower metal or wood placed between lines open the text and make it easier to read."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_movable_type_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f57_movable_type_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Material", "Use", "What to look for", "—"],
+                "rows": [
+                  ["Tool steel", "Punches", "Fine even grain; hardens on quenching", ""],
+                  ["Copper", "Matrices", "Soft, pinkish, takes a sharp impression", ""],
+                  [
+                    "Lead, tin, antimony alloy",
+                    "Cast type",
+                    "Melts low, fills fine detail, hard enough when solid",
+                    ""
+                  ],
+                  [
+                    "Close-grained hardwood",
+                    "Large or emergency type",
+                    "Pear, boxwood or similar, seasoned and crack free",
+                    ""
+                  ],
+                  ["Fired clay", "Alternative type", "Smooth, dense, fine grained", ""]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A traditional type metal is mostly lead with roughly 10 to 30 percent antimony and a few percent to over ten percent tin; recipes varied and the best proportion depends on your metals, so treat it as a starting range. Antimony hardens the alloy and reduces shrinkage; tin helps it flow. Antimony may be hard to obtain, in which case wood type or a lead and tin alloy with shorter life will serve. [[Zinc, Lead and Tin Handling]] covers identification and safe work."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_movable_type_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f57_movable_type_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Beginners cut letters that are not reversed, align letters on different baselines, or let the character face sit off-centre so words show uneven gaps. Casting with a cold mould gives incomplete faces; overheating gives rough surfaces and far more toxic fume. Mixed sizes thrown into one box cost days of sorting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hand setting is slow: a practised compositor may set on the order of a thousand or more characters an hour, so printing pays off only when many copies are wanted. A page tied up in type cannot be reused until it is distributed, which limits how many pages can be held in progress."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Type also wears. Soft metal rounds at the edges after many thousands of impressions, faster with rough paper or excess pressure, so a working printshop needs its matrices and mould in order to renew the stock. Mixing worn and new pieces in one page gives uneven printing that no adjustment of the press can fully cure."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f57_movable_type_build",
+    "floorId": "floor_57",
+    "subjectId": "f57_movable_type",
+    "shelf": "Build",
+    "title": "Building a type foundry from scratch",
+    "description": "Casting reusable individual letters and composing them into pages.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f57_movable_type_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f57_movable_type_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Paper and oil-based ink knowledge from [[Papermaking]] and [[Ink and Pens]] (floor 26), and drying oils from floor 22.",
+                  "Files, gravers and chisels from [[Files and Chisels]] (floor 37).",
+                  "Hardening and tempering from [[Heat Treatment]] (floor 35).",
+                  "Casting skill from [[Casting]] (floor 34) and [[Sand Casting]] (floor 36).",
+                  "Flat plates and precision measurement from [[Flat Surfaces]] and [[Precision Measurement]] (floor 39).",
+                  "Magnifiers from [[Lenses and Mirrors]] (floor 45).",
+                  "Fume control from [[Metal Fume Safety]] (floor 34)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose one plain, sturdy letter style and one text size, with a letter height of about 3 to 4 mm. Draw every character large on squared paper before cutting anything."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Lead poisons slowly through fumes, dust and unwashed hands, and harms children and unborn babies severely. Melt only in a ventilated space reserved for the job, keep temperature as low as casting allows, never eat or smoke there, wash before leaving, and exclude children and pregnant people."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set up the room before melting anything. Separate the dirty casting area from composing and eating places, give it a hard floor that can be damp wiped, and keep a covered tub for waste. Arrange good side daylight at the punch bench, since eye strain ruins fine work. Plan on punch cutting taking a long time: a skilled cutter may finish only a few punches a day, and a beginner far fewer, so a full alphabet with figures is months of work."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_movable_type_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f57_movable_type_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Set the standards",
+                    "detail": "Decide type height, for example 23 mm, and body depth for your text size. Make a hardened steel go and no-go gauge for both and lock master copies away."
+                  },
+                  {
+                    "title": "Cut punches",
+                    "detail": "Anneal a square steel bar about 5 cm long, file the end flat, and cut away metal around the reversed letter with files and gravers. Check often by blackening in a lamp flame and pressing on paper. Harden, then temper to a straw colour."
+                  },
+                  {
+                    "title": "Strike matrices",
+                    "detail": "Rest a polished copper blank on a firm anvil and drive the punch about 1.5 to 2 mm with one square blow or a screw press. File the blank so that depth, tilt and side spacing match your gauge."
+                  },
+                  {
+                    "title": "Build the hand mould",
+                    "detail": "Make two L-shaped steel halves that slide to change width while holding body depth fixed, faced with wood handles, with a funnel mouth and a spring to hold the matrix."
+                  },
+                  {
+                    "title": "Prepare the alloy",
+                    "detail": "Melt lead first, then add the harder metals, stir with a dry iron rod, skim dross into a lidded pot and cast ingots. Every tool and ingot entering the pot must be bone dry."
+                  },
+                  {
+                    "title": "Cast",
+                    "detail": "Warm the mould with a few pourings. Ladle a small charge and give a sharp upward jerk as you pour so the metal reaches the face. Open, hook out the letter, and discard any with rounded or missing detail."
+                  },
+                  {
+                    "title": "Dress",
+                    "detail": "Break off the pouring tail, rub sides on a fine flat stone under a damp film to avoid dust, plane the feet to height and gauge samples from every run."
+                  },
+                  {
+                    "title": "Stock the case",
+                    "detail": "Cast in proportion to use, counting letters in a few pages of your own language; common letters may be needed many times more than rare ones. Include spaces of several widths, which stand lower than letters."
+                  },
+                  {
+                    "title": "Compose",
+                    "detail": "Hold a composing stick set to line length. Set letters nick outward, justify each line with spaces until it is just tight, slide lines onto a flat tray and tie the page with cord."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Water or damp on a ladle, ingot or mould makes molten metal erupt violently. Preheat everything beside the furnace, wear leather apron, boots without open tops and a face shield, and keep a dry sand bucket ready. Never use water on a metal fire."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_movable_type_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f57_movable_type_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Stand a row of mixed letters on a flat plate and slide a straight edge over them: no light should show beneath the edge over any piece. Print a test line repeating each letter between two reference letters such as n and o."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Cause", "Remedy", "—"],
+                "rows": [
+                  ["Faint single letter", "Low type", "Discard; check mould closure", ""],
+                  ["Wandering baseline", "Matrix fitted unevenly", "Refile matrix and recast", ""],
+                  ["Uneven gaps", "Side spacing wrong", "Adjust matrix position", ""],
+                  [
+                    "Hairlines missing",
+                    "Cold mould or sluggish metal",
+                    "Warm mould; adjust alloy",
+                    ""
+                  ],
+                  [
+                    "Page falls apart on lifting",
+                    "Lines not justified",
+                    "Add thin spaces evenly",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Have a second reader proof the first print against the copy, reading aloud, and mark errors with agreed symbols. Pull a new proof after correction because fixing one letter often disturbs another."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count your stock after each large job and recast shortages before the next. Keep damaged type in a separate box for remelting so that it never returns to the case. Store punches lightly oiled in a labelled rack and matrices wrapped, since these are the hardest items to replace; losing one punch can halt a letter for weeks. Print a specimen sheet showing every character and size you own, with the date, and file it with the standards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_movable_type_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f57_movable_type_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Type feeds [[Printing Presses]] and thereby [[Newspapers and Notices]], cheap textbooks for [[Schooling Children]] and uniform tables for navigation and medicine. The foundry is a concentrated lesson in [[Quality Control]] and mass production for [[Division of Labour]]. Print your own foundry manual early, with drawings of the punch, matrix and mould, so the method cannot be lost with one craftsman."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f57_printing_presses_understand",
+    "floorId": "floor_57",
+    "subjectId": "f57_printing_presses",
+    "shelf": "Understand",
+    "title": "How printing presses work",
+    "description": "Building a press that applies even, controllable pressure to produce many clean copies.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f57_printing_presses_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f57_printing_presses_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Printing transfers a thin film of sticky ink from raised surfaces to paper under pressure. The press must bring two surfaces together flat and parallel, deliver enough force across the whole area, release quickly, and let paper and ink be changed between impressions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pressure is force divided by area, as [[Pressure and Flow]] explains, so a large page needs far more total force than a small card. A screw or a toggle linkage multiplies the pull of the printer's arm. A coarse screw moves faster but multiplies less, which is the trade described in [[Levers and Pulleys]] and [[Inclined Planes and Screws]]. Toggles give rising force near the end of travel, exactly where it is needed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A flat press prints a whole page at once. A roller or cylinder press touches only a narrow line at a time, so needs much less force and can be driven continuously by a belt. Relief printing, from raised surfaces, is the easiest to start with. Intaglio holds ink in cut grooves and needs very high pressure. Stencil duplicating pushes ink through openings and suits small runs with little equipment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ink transfer also depends on time and surface. A short pause at full pressure lets ink wet the paper fibres, and a slightly damp sheet is softer and takes a cleaner impression with less force. Paper must then dry flat, or it buckles and mildews. Colour work needs a separate pass for each ink, with the sheet returned to exactly the same position every time, which is called register."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_printing_presses_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f57_printing_presses_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The frame must not spring. Use heavy seasoned hardwood joined with wedged tenons, or cast iron, which is stiff but cracks under shock. The bed holding the type and the platen pressing the paper must be flat: dressed stone, planed cast iron or thick laminated hardwood."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Screw: square or buttress thread in steel or bronze with a matching nut.",
+                  "Ink: lampblack ground into boiled linseed oil, stiff and tacky, stringing a short thread between fingers. Water ink beads on metal.",
+                  "Inking tools: leather balls stuffed with wool, or a roller of dense, smooth, elastic composition such as a cooked glue and syrup mixture, which softens in heat.",
+                  "Paper: even, moderately sized, and slightly damp for hand-made sheets.",
+                  "Packing: a few sheets and a cloth behind the paper to even out small height differences."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_printing_presses_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f57_printing_presses_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Too much ink is the usual fault: letters fill in, edges blur and sheets mark each other. Too much pressure punches type into paper and wears faces. An uneven bed tempts printers to add force when they should add thin paper under the low spot."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A hand press with two or three workers yields perhaps a couple of hundred impressions an hour at best, and actual output depends heavily on practice and sheet size, so plan schedules from your own timings. Fine pictures are hard to reproduce; engraved wood blocks locked up with type work well for diagrams."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wood moves with the seasons, so a wooden press that printed evenly in summer may need fresh packing in a wet winter."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f57_printing_presses_build",
+    "floorId": "floor_57",
+    "subjectId": "f57_printing_presses",
+    "shelf": "Build",
+    "title": "Building a printing press from scratch",
+    "description": "Building a press that applies even, controllable pressure to produce many clean copies.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f57_printing_presses_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f57_printing_presses_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Cast or composed type from [[Movable Type]] (this floor).",
+                  "Heavy joinery from [[Timber Framing]] (floor 19) and [[Sawing and Joinery]] (floor 8).",
+                  "A cut screw from [[Screw Threads]] and [[The Lathe]] (floor 37).",
+                  "Iron castings from [[Cast Iron]] (floor 36) if available.",
+                  "Flat reference surfaces from floor 39 and spirit or water levels from [[Levelling]] (floor 29).",
+                  "Ink, paper and drying racks (floor 26)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a printing area that suits your sheets, for example 30 by 45 cm. Larger beds multiply the force and the difficulty."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Place the press on a solid floor, ideally stone or heavy planks over close joists, with light falling across the bed. Leave room to walk all around it. Arrange the work in a circle: damp paper stack, press, drying lines, then the table for dry sheets, so that clean and wet sheets never cross. Two people make a good crew, one inking and one handling sheets and pulling."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_printing_presses_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f57_printing_presses_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw the press",
+                    "detail": "Prepare front and side views at one tenth size showing uprights, head, screw, platen, bed and sliding carriage. Set the working height near the printer's elbow."
+                  },
+                  {
+                    "title": "Raise the frame",
+                    "detail": "Use two uprights of at least 15 by 15 cm timber, joined by a thick head and a bed support with wedged through-tenons. Brace the top to floor beams or weight the base."
+                  },
+                  {
+                    "title": "Fit the screw",
+                    "detail": "Mount the nut in the head, square to the bed. A screw about 6 to 8 cm across with a lead near 2 to 3 cm lets less than half a turn of the bar open and close the platen."
+                  },
+                  {
+                    "title": "Hang the platen",
+                    "detail": "Join the platen to the screw through a swivel so it descends without twisting, guided in a wooden box. Add a spring or counterweight to lift it."
+                  },
+                  {
+                    "title": "Make the bed and carriage",
+                    "detail": "Set the flat bed on greased rails so it slides out for inking and in under the platen, with a stop at the printing position."
+                  },
+                  {
+                    "title": "Add tympan and frisket",
+                    "detail": "Hinge a cloth-covered frame to carry the sheet on register pins, and a second thin paper mask to hold it and protect margins."
+                  },
+                  {
+                    "title": "Level and make ready",
+                    "detail": "Lock the type in an iron or hardwood frame with wedges, tap faces level with a wood block, print, then paste tissue behind faint areas until impression is even."
+                  },
+                  {
+                    "title": "Ink",
+                    "detail": "Spread a little ink thinly on a slab, charge the roller until it hisses softly, and pass over the type several times in two directions."
+                  },
+                  {
+                    "title": "Print and dry",
+                    "detail": "Lay paper on the pins, fold down, slide in, pull the bar smoothly to a stop, release, slide out and hang the sheet. Print the second side after the first is set, using the same pin holes."
+                  },
+                  {
+                    "title": "Clean",
+                    "detail": "Wipe type with a rag and a little oil or mild alkali solution, rinse and dry, then distribute."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A descending platen and a heavy sliding bed crush fingers. One person only operates the bar, calls before pulling, and no hand goes under the platen. On a belt-driven press, guard rollers and gears and fit a stop within reach."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Oily rags can heat and catch fire on their own. Spread them to dry outdoors or keep them under water in a lidded metal can. Alkali cleaners burn skin and eyes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_printing_presses_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f57_printing_presses_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Print a sheet with solid blocks and fine lines in all four corners and the centre. Density should match everywhere and the back of the sheet should show only a slight impression. Hold two sheets to the light to check that both sides line up within about 1 mm."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Cause", "Remedy", "—"],
+                "rows": [
+                  [
+                    "One corner pale",
+                    "Platen not parallel or bed low",
+                    "Shim the swivel or pack that area",
+                    ""
+                  ],
+                  ["Doubled letters", "Sheet or platen shifting", "Tighten guides; check pins", ""],
+                  ["Filled letters", "Excess or thin ink", "Use less; stiffen ink", ""],
+                  [
+                    "Speckled solids",
+                    "Too little ink or rough paper",
+                    "Add ink gradually; damp paper",
+                    ""
+                  ],
+                  [
+                    "Frame creaks and print weakens",
+                    "Joints loose",
+                    "Drive wedges; add bracing",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Time one hundred good copies and count spoils. Keep these figures to plan paper stocks and labour."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run a breaking-in period of a few hundred impressions on scrap paper. Check wedges, the nut and the carriage rails daily during that time, and mark joints with a scratch line so that movement shows. Grease the screw lightly with clean tallow or oil, keeping it away from the paper. Wipe the roller after each session and hang it so that it does not rest on its surface, which would flatten it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a press log listing job, number of sheets, paper used, spoils and any repair. When the same corner goes pale repeatedly, look for a worn guide or a twisted frame instead of adding more packing. Replace a stripped nut or bent screw immediately, because forcing a damaged thread can let the platen drop without warning."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_printing_presses_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f57_printing_presses_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The press supports [[Newspapers and Notices]], forms for [[Health Records]], standard ledgers and many copies for [[Libraries and Archives]]. A continuous cylinder press can later take power from [[Powered Mills]] or [[Steam Engines]]. The study of rigid frames and linkages leads into [[Mechanisms]], and the need for spare rollers and type teaches [[Maintenance Routines]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f57_newspapers_and_notices_understand",
+    "floorId": "floor_57",
+    "subjectId": "f57_newspapers_and_notices",
+    "shelf": "Understand",
+    "title": "How public information works",
+    "description": "Gathering, checking and publishing public information that people can trust and act on.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f57_newspapers_and_notices_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f57_newspapers_and_notices_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A notice tells people what they must know to act: a boil-water order, a market day, a council decision, a missing child. A newspaper appears at regular intervals and carries news, prices, weather observations, teaching and open discussion. Both are useful only if readers believe them, so accuracy and visible correction of errors are the foundation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Separate three kinds of content and label each: official announcements, reported facts, and opinion. A reported fact should say who saw or said it, where and when. Rumours spread fastest when official information is late, so publish what is known, what is not known and when the next update will come. [[Logic and Reasoning]] and the habits of [[Scientific Method]] help writers weigh evidence."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Control of the press is power. Rules from [[Law and Governance]] and [[Rights and Duties]] should protect fair criticism while forbidding deliberate dangerous falsehoods, and decisions about this should be open and open to appeal. More than one independent publisher is a healthy safeguard."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Regular publication matters as much as content. Readers learn when to expect news, writers work to a deadline, and gaps become noticeable. Prices, harvest estimates and health counts printed in the same place and format each issue let readers compare weeks at a glance and spot a rising problem early."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_newspapers_and_notices_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f57_newspapers_and_notices_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Your materials are paper, ink, type, correspondents and time. Judge each source before relying on it."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Direct witness: saw the event; ask what they saw as opposed to what they concluded.",
+                  "Record holder: council clerk, healer, market keeper with written entries, usually reliable for numbers but possibly late.",
+                  "Second-hand report: treat as a lead only, and seek confirmation.",
+                  "Interested party: may be accurate yet selective; always hear the other side.",
+                  "Anonymous claim: do not print as fact; protect a named confidential source only after verifying."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A single large sheet pasted at wells, markets and schools reaches those who cannot buy copies. Appoint readers to read it aloud, and use simple symbols for urgent warnings so that all can recognise them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_newspapers_and_notices_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f57_newspapers_and_notices_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common failures are printing the first account of an event, misspelling names, mixing opinion into reports, burying the action that readers must take, and omitting dates, so that an old notice is mistaken for a new one. Printing private illness details can cause shunning and make people hide disease."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Printed news travels only as fast as feet, horses and boats until [[Telegraphy]] exists. Literacy limits reach. Publishers also depend on paper supply and money, and whoever pays may expect favour, so state who funds the paper."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Numbers without context mislead: ten cases of fever mean one thing among a hundred people and another among ten thousand, so report the population and compare with the same season before. Engravings are drawn by hand, so label an illustration as a drawing and say whether the artist saw the scene."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f57_newspapers_and_notices_build",
+    "floorId": "floor_57",
+    "subjectId": "f57_newspapers_and_notices",
+    "shelf": "Build",
+    "title": "Building a news and notice service from scratch",
+    "description": "Gathering, checking and publishing public information that people can trust and act on.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f57_newspapers_and_notices_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f57_newspapers_and_notices_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "A working press and type (this floor).",
+                  "Paper supply from [[Papermaking]] (floor 26).",
+                  "Literate writers from [[Schooling Children]] (floor 32).",
+                  "Accounts and prices from [[Accounting]] and [[Markets and Prices]] (floor 30).",
+                  "Council procedures from [[Councils and Voting]] (floor 31).",
+                  "Weather records from [[Weather Observation]] (floor 43) and health reporting from [[Epidemics]] (floor 52)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree in writing who edits, who may order an urgent official notice, how corrections are demanded and who settles complaints."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start small, with a single sheet printed on both sides once a week, and increase only when you have met every deadline for two months. Price it so that paper, ink and wages are covered, while official safety notices are paid from public funds and posted free. Keep a source book in which each item is recorded with its informant, time received and the person who checked it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_newspapers_and_notices_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f57_newspapers_and_notices_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Set up notice boards",
+                    "detail": "Place roofed boards at five or so busy places, with the text starting at about adult eye height. Give each board a keeper who dates sheets and removes expired ones."
+                  },
+                  {
+                    "title": "Design a notice template",
+                    "detail": "Top line states the subject in letters readable from 3 m, about 3 cm high. Then what happened, who is affected, what to do, until when, issuing office and date."
+                  },
+                  {
+                    "title": "Make an emergency routine",
+                    "detail": "Keep common warnings, such as flood, fire, contaminated water and quarantine, ready composed or drafted so they can be printed within an hour."
+                  },
+                  {
+                    "title": "Recruit correspondents",
+                    "detail": "Choose one per district. Give each a form asking what, where, when, who saw it and how sure they are."
+                  },
+                  {
+                    "title": "Hold an editing meeting",
+                    "detail": "Sort items into urgent, useful and optional. Seek a second source for every claim that could harm a person or cause alarm."
+                  },
+                  {
+                    "title": "Write clearly",
+                    "detail": "Put the most important fact first, keep sentences short, use agreed units and give full dates. Read the draft to someone unfamiliar and ask what they would do."
+                  },
+                  {
+                    "title": "Lay out and proof",
+                    "detail": "Use two to four columns of roughly 40 to 60 characters, clear headings, and a fixed place for corrections and public health items. Two people proof numbers and names."
+                  },
+                  {
+                    "title": "Print and distribute",
+                    "detail": "Fix a publication day, send bundles by the postal routes, post copies on boards and have one read aloud at gatherings."
+                  },
+                  {
+                    "title": "Archive",
+                    "detail": "Bind two complete sets of each year's issues and store them in separate buildings."
+                  },
+                  {
+                    "title": "Review",
+                    "detail": "Each month list errors, complaints and late items, and change the routine to address them."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A false or garbled health or flood warning can lead to injury and death. Require a named authorised person to approve urgent notices, state exact places and times, and publish a prominent correction through the same channels as soon as an error is found."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Never print home details or accusations that could incite violence. Report crimes as allegations until [[Courts and Fairness]] procedures have decided them, and give the accused a chance to answer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write headlines that state facts: \"Boil all water from the east well\" is better than \"Danger at the well\". Put figures in small tables. Reserve the same corner of the front page for urgent public instructions so that readers learn to look there first. Translate or read aloud important notices for people who speak another language."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_newspapers_and_notices_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f57_newspapers_and_notices_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test comprehension: stop ten people a day after a notice and ask what it required of them. If fewer than about eight can answer, shorten it, enlarge it or add spoken announcements."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Check", "Action", "—"],
+                "rows": [
+                  [
+                    "Few people see notices",
+                    "Board siting and reading ability",
+                    "Move boards; appoint readers",
+                    ""
+                  ],
+                  [
+                    "Frequent corrections",
+                    "Proofing and sourcing",
+                    "Add second reader; verify names",
+                    ""
+                  ],
+                  ["Rumours persist", "Delay or distrust", "Publish updates on a timetable", ""],
+                  [
+                    "One group complains of bias",
+                    "Space and sources by group",
+                    "Invite replies; broaden correspondents",
+                    ""
+                  ],
+                  [
+                    "Paper runs short",
+                    "Print counts and unsold copies",
+                    "Reduce run; share and post copies",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare each report with what later proved true and keep a private tally by correspondent, so reliability becomes evidence and not impression."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Once a year hold an open meeting where readers can question editors about coverage and funding, and record the answers in the paper. Check that archived copies are dry and free from insect damage, and compile an index of names, places and subjects while memories are fresh. Rehearse an urgent issue twice a year: time how long it takes from the first report to the last board being posted, find the slowest step, and shorten it. Keep a reserve of paper and ink that is used only for emergencies, and renew it before it spoils."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_newspapers_and_notices_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f57_newspapers_and_notices_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A trusted paper speeds disease control in [[Quarantine and Isolation]], carries prices to [[Trade Networks]], warns of crop disease and spreads new techniques. It builds the habits of source checking and archiving that matter for [[History and Preservation]] and [[Digital Ethics]]. Faster channels in [[Radio]] will later shorten delays, but the same standards of verification will apply, and printed copies remain readable when every machine has stopped."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f57_postal_systems_understand",
+    "floorId": "floor_57",
+    "subjectId": "f57_postal_systems",
+    "shelf": "Understand",
+    "title": "How postal systems work",
+    "description": "Moving letters and small parcels reliably between settlements on fixed routes and timetables.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f57_postal_systems_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f57_postal_systems_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A postal system lets anyone send a message without travelling or finding a private carrier. It combines collection points, sorting, scheduled routes, relay stations, delivery and a way to pay. Its value rests on four promises: items arrive, within a known time, unopened, and any failure can be traced."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sorting is repeated division. A letter goes first to the route that serves its region, then to the town, then to the street or household. A clear address form, written from specific to general or the reverse but always the same way, makes this fast. Numbered districts act as a simple code, an application of [[Number Systems]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Relays beat single long journeys. A walker covering perhaps 25 to 35 km a day, or a mounted carrier changing horses, hands bags to a fresh carrier at fixed stations. These distances are rough and depend on terrain and weather. Prepayment by the sender, shown by a stamp or mark, saves collecting money at each door."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Frequency and cost pull against each other. Daily rounds please users but cost the same when bags are nearly empty, while weekly rounds are cheap but too slow for urgent matters. Many systems therefore run a frequent trunk route between large places and less frequent branches, with branch departures timed to meet the trunk arrival. A single missed connection can delay a letter by a whole cycle."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_postal_systems_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f57_postal_systems_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Mail bags of tight canvas or oiled leather with a sealable neck; a good bag sheds water when poured over.",
+                  "Seals of wax or a soft metal crimp bearing an office mark, so tampering shows.",
+                  "Hand stamps cut in hardwood or metal for office name and date.",
+                  "Spring or beam balances to set charges by weight.",
+                  "Sorting frames of pigeonholes, one per destination.",
+                  "A route map with distances and walking times from [[Mapping the Area]] and [[Surveying]].",
+                  "Waybills: sheets listing bags and registered items, signed at each handover."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recruit carriers who are fit, honest and familiar with the ground. Post offices need a dry locked room, a counter, and light good enough to read poor handwriting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A route book describing each leg, with water points, fords and safe lodging, lets a new carrier take over without a guide."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_postal_systems_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f57_postal_systems_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Systems fail through irregular departures, vague addresses, unrecorded handovers, overloaded carriers and prices that do not cover costs. Reading private letters destroys trust and invites a rival, unofficial carriage. Putting money or fragile goods in ordinary bags tempts theft and causes loss."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Speed is bounded by the slowest link, often a river crossing or mountain pass. Remote households may be served only weekly. Mail can also carry pests in parcels of seed or soil, so agricultural quarantine rules must apply."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Uniform charges for a whole region are simple to apply, though nearby users then subsidise distant ones; the choice is political and should be decided openly."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f57_postal_systems_build",
+    "floorId": "floor_57",
+    "subjectId": "f57_postal_systems",
+    "shelf": "Build",
+    "title": "Building a postal service from scratch",
+    "description": "Moving letters and small parcels reliably between settlements on fixed routes and timetables.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f57_postal_systems_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f57_postal_systems_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Roads and bridges from [[Paths and Roads]] and [[Simple Bridges]] (floor 25).",
+                  "Carriers' animals and carts from [[Pack and Draught Animals]] and [[Carts]] (floors 24 and 25).",
+                  "Boats where water routes are better (floor 25).",
+                  "Money, charges and ledgers from [[Money and Credit]] and [[Accounting]] (floor 30).",
+                  "Clocks and calendars from [[Timekeeping]] (floor 28).",
+                  "Printed forms and notices (this floor).",
+                  "A legal rule protecting letters, from floor 31."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count likely traffic by surveying households for two weeks before choosing how often to run."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather what staff will need: written duties, a promise of confidentiality, weatherproof clothing, sound footwear, a lantern, and a whistle or horn. Decide who pays for lost items, injured carriers and sick animals before the first journey. Arrange food, water and shelter at each relay, with a spare carrier or animal where possible."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_postal_systems_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f57_postal_systems_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw the network",
+                    "detail": "Mark settlements, safe routes, seasonal hazards and travel times. Start with one trunk route and short branches. Place relay stations about half a day apart, so a carrier can go out and return the same day."
+                  },
+                  {
+                    "title": "Define addresses",
+                    "detail": "Give each district a number and each household a name or number. Publish the standard order: name, house or street, village, district number, with the sender on the back."
+                  },
+                  {
+                    "title": "Open offices",
+                    "detail": "Each needs a posting box, balance, sorting frame, locked store and day book. Name a postmaster responsible for entries."
+                  },
+                  {
+                    "title": "Set rates",
+                    "detail": "Charge by weight steps, for example up to 20 g, up to 100 g and up to 1 kg, higher for longer distance bands only if costs justify it. Print stamps or use a dated franking mark."
+                  },
+                  {
+                    "title": "Publish the timetable",
+                    "detail": "Fix departure hours, for example three times weekly, and the cut-off time for posting. Leave even when the bag is light."
+                  },
+                  {
+                    "title": "Sort",
+                    "detail": "Cancel stamps, date each item, sort by route, tie bundles with a label and enter the count on the waybill."
+                  },
+                  {
+                    "title": "Hand over",
+                    "detail": "Both carriers check seals and bag count, sign and note time. A broken seal is reported at once and contents listed before a witness."
+                  },
+                  {
+                    "title": "Deliver",
+                    "detail": "Follow a fixed walking order. Hold items for absent people for a stated period, then return them with the reason written."
+                  },
+                  {
+                    "title": "Add registered service",
+                    "detail": "Number valuable letters, require signatures at every step and state the limit of compensation."
+                  },
+                  {
+                    "title": "Audit",
+                    "detail": "Each month send numbered test letters to distant addresses and record delivery time."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Limit carried loads to what a person can manage all day, often around 15 kg for long walks, adjusted to the carrier and terrain."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Floodwater, ice, storms and heat kill carriers who feel bound to keep time. State in writing that no delivery justifies a dangerous crossing, give refuge points, and require carriers on remote routes to report arrival."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Suspicious, leaking or powdery parcels should not be opened or sniffed. Isolate them, wash hands and call the responsible officer. Do not accept corrosive, flammable or otherwise hazardous goods into the mail."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_postal_systems_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f57_postal_systems_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The test letters tell you the typical and worst times. Aim for most to arrive within the published time and investigate every loss through the signed waybills."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy", "—"],
+                "rows": [
+                  [
+                    "Late at one station",
+                    "Tight schedule or bad road",
+                    "Adjust times; repair route",
+                    ""
+                  ],
+                  [
+                    "Frequent misdirection",
+                    "Duplicate names or unclear numbers",
+                    "Revise address list",
+                    ""
+                  ],
+                  ["Cash short", "Unrecorded sales", "Count stamps against takings daily", ""],
+                  ["Wet letters", "Bag seams or open storage", "Oil bags; raise shelves", ""],
+                  [
+                    "Complaints of opened mail",
+                    "Weak seals or access",
+                    "Improve seals; limit room entry",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the fallback by closing one route on paper and tracing where its mail would go."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a station log of arrival and departure times. A glance down a week of entries shows where hours are lost. Revise timetables with the seasons, allowing longer in rain and short winter days, and announce changes on notice boards ahead of time. Inspect bags, seals and balances monthly, checking balances against standard weights. Hold a short review with carriers each quarter, since they see washed-out paths, aggressive dogs and weak bridges before anyone else does, and send those reports to whoever maintains roads."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep spare blank waybills and a written procedure at every office so that a substitute can run it for a week without help."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_postal_systems_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f57_postal_systems_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Regular post carries newspapers, orders, seed samples, accounts and medical reports, strengthening [[Trade Networks]] and [[Health Records]]. The ideas of addressing, relays and sorting offices reappear almost unchanged in [[Exchanges]] and [[Packet Switching]]. Scheduled routes form the first layer of [[Logistics]], and mail contracts can help pay for roads, ships and eventually [[Railways]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Postal accounts also reveal which villages are growing and which routes deserve a better road, so share yearly traffic totals with the council. The same trained staff can distribute public health leaflets, collect weather returns and carry seed samples between breeders, provided each added duty is written into the timetable and paid for."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f57_technical_drawing_understand",
+    "floorId": "floor_57",
+    "subjectId": "f57_technical_drawing",
+    "shelf": "Understand",
+    "title": "How technical drawing works",
+    "description": "Recording the shape, size, material and finish of objects so others can make them exactly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f57_technical_drawing_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f57_technical_drawing_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A technical drawing is an instruction, not a picture. It states shape through views, size through written dimensions, and material, finish and accuracy through notes. A maker should never need to guess or to measure the paper."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The main method is orthographic projection: each view looks straight at one face with all sight lines parallel, so lengths facing the viewer appear true. A front view, top view and side view are usually enough, arranged so that features line up between them. Two conventions exist for where the views sit; choose one, mark it on every sheet and never mix them. A section view imagines a cut through the object to show the inside, with the cut surface shaded by thin slanted lines."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pictorial views, such as isometric drawing with the three main edges at equal angles, help people picture the object but carry dimensions less clearly. [[Geometry]] and [[Scale Drawing]] supply the constructions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Scale states the ratio between drawn length and real length, but the written dimension always gives the real size of the object. Tolerance states how far a size may differ and still work. Every real part differs from its drawing, as [[Error and Repeatability]] teaches, so a size without a stated or standard tolerance is incomplete. A datum is a face or line chosen as the origin for measurements, ideally the one that locates the part in service."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_technical_drawing_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f57_technical_drawing_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a flat smooth board with one true edge, a T-shaped square, two triangles with 45 and 30 and 60 degree angles, compasses, dividers, a protractor, an accurate rule, hard and soft graphite points or fine pens, and strong smooth paper that does not feather. Test a triangle by drawing a vertical line, flipping it and drawing again: the lines should coincide. Half of any gap is the error."
+              },
+              {
+                "kind": "table",
+                "columns": ["Line type", "Appearance", "Meaning", "—"],
+                "rows": [
+                  ["Visible edge", "Thick continuous", "Seen outline", ""],
+                  ["Hidden edge", "Medium dashes", "Behind a surface", ""],
+                  ["Centre line", "Thin long and short dashes", "Axis of symmetry or hole", ""],
+                  ["Dimension", "Thin with arrowheads", "Measured distance", ""],
+                  ["Section hatching", "Thin slanted", "Material cut through", ""]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Copies can be made by tracing on oiled thin paper, by printing from engraved blocks, or by pricking through onto a second sheet."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test your paper by ruling and then erasing a line; good stock stays smooth enough to draw over. Keep it flat in a dry drawer, away from sun and insects. Sharpen graphite to a long point and rotate it while ruling so the line stays even."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_technical_drawing_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f57_technical_drawing_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Typical errors are missing dimensions, the same size given twice with different values, chains of dimensions that accumulate error, no statement of units, and altered drawings with no revision record. Paper stretches with damp, which is why workers must read numbers and never scale from the print."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Drawings cannot show everything. Feel, sequence of operations and heat treatment need written notes or demonstration, and complicated curved surfaces need templates or a model."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A drawing can also be correct yet impossible to make, for instance showing a sharp inside corner that no tool can cut, a hole too deep for the drill, or a casting with a shape that traps the pattern in the mould. Consult the maker early. Over-tight tolerances multiply cost and scrap without improving the machine."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f57_technical_drawing_build",
+    "floorId": "floor_57",
+    "subjectId": "f57_technical_drawing",
+    "shelf": "Build",
+    "title": "Building a drawing office from scratch",
+    "description": "Recording the shape, size, material and finish of objects so others can make them exactly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f57_technical_drawing_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f57_technical_drawing_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Paper and ink (floor 26).",
+                  "Standard units from [[Length and Volume Standards]] (floor 28).",
+                  "Geometric constructions from floor 29.",
+                  "Measuring tools from [[Precision Measurement]] (floor 39).",
+                  "Gauges and fits from [[Gauges and Jigs]] (floor 39).",
+                  "Printing for blank sheets and the standard (this floor)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write a two-page drawing standard covering units, projection convention, line types, lettering, scales and title block. Print it and post it in every workshop."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set the board where light comes from the side opposite your drawing hand, tilted slightly. Wash hands and keep a clean cloth under the wrist. Practise lettering simple upright capitals between ruled guide lines until another person reads every figure correctly at arm's length, paying special care to 1 and 7, 3 and 8, and 5 and 6. Put a printed example of the standard title block beside the board."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_technical_drawing_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f57_technical_drawing_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Study the object",
+                    "detail": "Measure the part or sketch the design freehand. Choose the front view that shows its shape best and decide which other views or sections are truly needed."
+                  },
+                  {
+                    "title": "Choose scale and sheet",
+                    "detail": "Use simple scales such as full size, 1 to 2, 1 to 5, 1 to 10, or 2 to 1 for small parts. Draw a border and a title block at lower right with name, number, material, scale, units, quantity, drawer, checker and date."
+                  },
+                  {
+                    "title": "Lay out lightly",
+                    "detail": "Draw centre lines first, then box in each view, leaving at least 15 mm clear around it for dimensions."
+                  },
+                  {
+                    "title": "Construct details",
+                    "detail": "Draw circles and arcs, then straight edges to meet them. Project features between views using the square and triangle."
+                  },
+                  {
+                    "title": "Darken",
+                    "detail": "Go over final lines in the correct weights, working top to bottom and left to right to avoid smearing."
+                  },
+                  {
+                    "title": "Dimension from datums",
+                    "detail": "Pick one or two reference faces and measure features from them. Give holes by diameter and centre position. State each size once, outside the outline where possible."
+                  },
+                  {
+                    "title": "State accuracy and finish",
+                    "detail": "Give tolerances only as tight as function needs, such as a shaft 20.00 minus 0.02 to 0.05 mm in a hole 20.00 plus 0.03 mm. Note which surfaces are machined and any hardening."
+                  },
+                  {
+                    "title": "List parts",
+                    "detail": "For assemblies, number each part on one drawing and tabulate name, material and quantity. Draw each made part separately."
+                  },
+                  {
+                    "title": "Check independently",
+                    "detail": "A second person reconstructs every size from the sheet, ticking each in coloured ink."
+                  },
+                  {
+                    "title": "File and revise",
+                    "detail": "Keep the signed master. Issue copies with revision letters, record each change and collect the obsolete copies."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Drawings for boilers, lifting gear, bridges and structures protect lives. Require a competent second checker, record load and pressure limits on the sheet, and never alter a safety part on the shop floor without a revised, signed drawing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_technical_drawing_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f57_technical_drawing_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Give the drawing to a maker who has never seen the object and offer no explanation. Compare the finished part with the intent and count every question asked; each question marks a gap in the sheet."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Remedy", "—"],
+                "rows": [
+                  [
+                    "Parts will not assemble",
+                    "Chain dimensions or missing tolerance",
+                    "Dimension from datum; specify fit",
+                    ""
+                  ],
+                  [
+                    "Maker builds mirror image",
+                    "Projection convention confused",
+                    "Mark convention symbol in title block",
+                    ""
+                  ],
+                  [
+                    "Different shops get different sizes",
+                    "Units or local measures differ",
+                    "State unit; compare with standard",
+                    ""
+                  ],
+                  [
+                    "Old version used",
+                    "No revision control",
+                    "Number issues and recall copies",
+                    ""
+                  ],
+                  [
+                    "Sizes unreadable",
+                    "Small or crowded figures",
+                    "Letter at least 3 mm; add detail view",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check your instruments twice a year against reference edges and standard lengths."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold a short meeting with the pattern maker, smith and machinist before releasing a new design, and write their changes onto the master. After the first article is built, mark the drawing with everything that proved difficult and issue a revised sheet. Keep a register listing drawing numbers, titles, current revision and where each copy is held. Make a second set for storage in another building, and open it each year to look for damp, insects and fading ink."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For complex shapes, attach a full-size template or a model and name it on the sheet, giving it the same number so the two are never separated. Practise reading drawings with apprentices by handing them a finished part and asking them to find every dimension on the sheet, then reversing the exercise so they draw a part they have never seen before. Mistakes found this way cost paper instead of metal, and they show which conventions your written standard still explains badly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f57_technical_drawing_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f57_technical_drawing_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good drawings allow [[Boilers]], [[Steam Engines]] and [[Locomotives]] to be built by many workshops to one design, and are the basis of [[Factory Layout]] and [[Steel Frames]]. They protect knowledge for [[Libraries and Archives]]. Later schematic drawings for [[Circuits]] follow the same idea of agreed symbols read identically by everyone."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A shared drawing standard also lets distant towns exchange spare parts. Agree it with neighbouring workshops, exchange copies of registers, and compare reference rules in person once a year so that a size written in one place means the same length in another."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

@@ -1,0 +1,1523 @@
+[
+  {
+    "id": "f97_orbital_mechanics_understand",
+    "floorId": "floor_97",
+    "subjectId": "f97_orbital_mechanics",
+    "shelf": "Understand",
+    "title": "How orbits work",
+    "description": "Calculate how bodies move under gravity and predict where they will be.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f97_orbital_mechanics_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f97_orbital_mechanics_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An orbit is a continuous fall. A body moving sideways fast enough keeps missing the planet as it falls towards it. Gravity weakens with the square of distance from the centre, and this single rule, joined to the laws of [[Motion]] and [[Forces]], explains moons, planets and satellites."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Three regularities, found by careful observation before the force law was understood, are still the working tools. Paths are ellipses with the attracting body at one focus. A line from that body to the orbiting one sweeps equal areas in equal times, so motion is fastest at the closest point. The square of the period grows as the cube of the average distance, taken as half the long axis."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a circular orbit the speed is the square root of mu divided by r, and the period is 2 pi times the square root of r cubed divided by mu. Here r is distance from the centre and mu is the gravity constant of the body. For Earth, mu is about 398600 cubic kilometres per second squared, and its mean radius is about 6371 kilometres. A satellite 400 kilometres up moves near 7.7 kilometres per second and circles in about 92 minutes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Energy explains the shape of the path. The sum of motion energy and gravitational energy stays constant while no engine or drag acts. A bound orbit has negative total energy, and a body with zero or positive total energy leaves for good. Speed at any distance in a bound orbit follows from the vis-viva relation: speed squared equals mu times (2 divided by r, minus 1 divided by a), where a is the semi-major axis."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_orbital_mechanics_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f97_orbital_mechanics_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An orbit is described by six numbers: size (semi-major axis), shape (eccentricity), tilt to the equator (inclination), the direction where it crosses the equator northward, the angle from that crossing to the closest point, and the position along the path at a stated time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recognise orbit types by these features. Low orbits cross the sky in minutes. Polar orbits pass near both poles and cover the whole Earth as it turns. A geostationary orbit lies about 35786 kilometres above the equator and takes one sidereal day, about 23 hours 56 minutes, so the object appears fixed. An eccentricity of 0 is a circle; values near 1 are long thin ellipses."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Published element sets, where any still exist, state an epoch, which is the moment the six numbers were true. Older epochs mean larger errors, especially for low objects."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_orbital_mechanics_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f97_orbital_mechanics_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The commonest mistake is using height above ground where distance from the centre is needed. Others are mixing metres with kilometres, forgetting to convert degrees to radians in programs, and pushing forward to catch an object ahead, which raises the orbit and makes you fall behind."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The simple two-body picture ignores the flattening of Earth, thin upper air, and the pulls of Moon and Sun. These slowly turn and shrink orbits, so predictions for low satellites may drift within days and need fresh measurements. Extreme precision also needs corrections from [[Gravity and Spacetime]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rounding also accumulates over millions of computed steps, so keep full machine precision internally and round only what you display."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f97_orbital_mechanics_build",
+    "floorId": "floor_97",
+    "subjectId": "f97_orbital_mechanics",
+    "shelf": "Build",
+    "title": "Building orbit calculations from scratch",
+    "description": "Calculate how bodies move under gravity and predict where they will be.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f97_orbital_mechanics_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f97_orbital_mechanics_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need trigonometry from [[Trigonometry Basics]] (floor 29), algebra and calculus from [[Algebra]] and [[Calculus]] (floor 74), laws of motion from [[Motion]] (floor 44), sky observation from [[Astronomy]] (floor 43), accurate clocks from [[Timekeeping]] (floor 28), telescopes from [[Telescopes]] (floor 45) and programming from [[Programming]] (floor 81). A notebook and calculator will do for the first five steps."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide on one unit system and write it at the top of the program and the notebook. Choose kilometres, seconds and radians. Make a short table of constants with their meanings, and have a second person copy-check it, since a single wrong digit in a constant spoils every later result."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_orbital_mechanics_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f97_orbital_mechanics_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Check circular orbits by hand",
+                    "detail": "Take r as 6771 kilometres. Divide 398600 by r and take the square root to get about 7.67 kilometres per second. Divide the circumference, 2 pi r, by that speed and obtain about 5545 seconds, or 92 minutes."
+                  },
+                  {
+                    "title": "Test the period law",
+                    "detail": "Compute periods for r of 7000, 10000, 20000 and 42164 kilometres. Confirm that period squared divided by r cubed is the same each time. The last should give close to 86164 seconds."
+                  },
+                  {
+                    "title": "Write a time step program",
+                    "detail": "Store position and velocity as two numbers each. At each 1 second step, compute acceleration as minus mu times position divided by distance cubed. Add half a step of acceleration to velocity, add a full step of velocity to position, recompute acceleration and add the second half. This leapfrog method conserves energy well."
+                  },
+                  {
+                    "title": "Verify conservation",
+                    "detail": "Every hundred steps print energy (half speed squared minus mu over r) and angular momentum (x times vy minus y times vx). Both should stay nearly constant over many orbits. If energy drifts steadily, check signs and shorten the step."
+                  },
+                  {
+                    "title": "Make ellipses",
+                    "detail": "Start at the closest point with speed 5 percent above circular. The path should stretch on the far side and return to the start. At 1.414 times circular speed or more the body does not return."
+                  },
+                  {
+                    "title": "Solve position at a given time",
+                    "detail": "For eccentricity e, the mean angle M grows evenly with time. Solve E minus e sin E equals M by repeatedly improving a guess, starting with E equal to M, until the change is below one millionth. This works readily for modest e."
+                  },
+                  {
+                    "title": "Add the third dimension",
+                    "detail": "Rotate the flat orbit by the three angles, then account for Earth turning about 360.99 degrees per day to find the point on the ground beneath the satellite. Plot the track on a chart made using [[Charts]]."
+                  },
+                  {
+                    "title": "Compare with the sky",
+                    "detail": "Observe a bright satellite or the Moon, record time to the second and position against stars, and compare with prediction. Adjust the starting values and note how quickly errors grow."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never look at or near the Sun through a telescope or binoculars without a purpose-made full-aperture filter in sound condition. Instant permanent eye injury can result. Projection onto a card with an unattended instrument capped is safer."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_orbital_mechanics_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f97_orbital_mechanics_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "A circular start must give a distance that varies by less than one part in a thousand over ten orbits.",
+                  "Run the program forward then reverse the velocity and run the same time; it should return near the start.",
+                  "Halve the time step; results should change very little.",
+                  "Compare the Moon: a distance near 384400 kilometres should give a period close to 27 days."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Spiral outward",
+                    "Step too large or poor method",
+                    "Use leapfrog and shorter steps"
+                  ],
+                  [
+                    "Wrong period by large factor",
+                    "Mixed units",
+                    "Use kilometres and seconds throughout"
+                  ],
+                  [
+                    "Track shifted east or west",
+                    "Time or rotation error",
+                    "Check the clock and time zone"
+                  ],
+                  [
+                    "Prediction decays over days",
+                    "Neglected forces",
+                    "Update from new observations"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare the numerical path with the exact period formula over one, ten and one hundred orbits and tabulate the timing error against step size. This table tells later users which step is good enough for a quick look and which is needed for a careful forecast. Also test awkward inputs. A very elongated orbit needs short steps near the closest point, where motion is fastest, and the program should either shorten its step there or warn that accuracy is poor. A starting point inside the planet should produce an error message. When observations disagree with prediction, change one quantity at a time and keep each fitted version with its date, so that you can see whether the orbit is truly changing or your measurement is merely noisy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_orbital_mechanics_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f97_orbital_mechanics_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You can now plan observations of [[Satellites]], understand the paths discussed in [[Planetary Science]] and appreciate why [[Rocketry Principles]] demand such high speeds. The same step-by-step method simulates star clusters in [[Galaxies]]. Keep your hand calculations as test cases so later programs can be checked against them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Add a transfer exercise on paper. To move between circular orbits of radius 7000 and 10000 kilometres, compute the speed on each circle, then the speeds at both ends of an ellipse touching both, using the vis-viva relation. The two differences are the speed changes required, and half the ellipse's period is the travel time. Check that your time step program, given the same changes, arrives at the larger circle."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f97_orbital_mechanics_foundations",
+    "floorId": "floor_97",
+    "subjectId": "f97_orbital_mechanics",
+    "shelf": "Foundations",
+    "title": "Orbital Mechanics: Foundations",
+    "description": "The basic laws that govern orbits, why launches and transfers follow particular paths, and how small changes in speed reshape a trajectory.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f97_orbital_mechanics_foundations_c1",
+        "title": "Falling Around the Earth",
+        "pages": [
+          {
+            "id": "f97_orbital_mechanics_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An orbit is a path a spacecraft follows as it falls continuously under gravity while moving sideways fast enough to keep missing the ground. Orbits take the shape of ellipses, circles or other conic sections, and their size and shape depend on the speed and direction of the spacecraft."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Kepler's laws describe these motions, including the fact that a spacecraft moves faster when it is closer to the body it orbits. These principles were refined by Newton's theory of gravitation, which explains the forces behind the patterns."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Orbits are shaped by speed and direction",
+                  "Speed is greatest at the closest point",
+                  "Energy and angular momentum are conserved without thrust"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_orbital_mechanics_foundations_c2",
+        "title": "Transfers Between Orbits",
+        "pages": [
+          {
+            "id": "f97_orbital_mechanics_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Changing orbit requires changing speed. Burning engines at the right moment and in the right direction shifts a spacecraft onto a new path, and the change in speed needed for a transfer is measured as delta-v, a useful figure for planning missions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interplanetary transfers use the gravity of the Sun and planets to shape the route, and they are timed around planetary alignments. Such trajectories are chosen to balance travel time, fuel and the risk of the mission."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The Hohmann transfer, a low-energy path between two circular orbits, was described in the early twentieth century and remains a standard reference for mission design."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Orbital mechanics also explains why spacecraft do not simply fly straight to their destinations. Because orbits curve around the body they circle, a craft heading for a distant target often follows a long arc. Understanding this geometry is the first step in planning any route beyond Earth's immediate neighbourhood."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f97_orbital_mechanics_practice",
+    "floorId": "floor_97",
+    "subjectId": "f97_orbital_mechanics",
+    "shelf": "Practice",
+    "title": "Orbital Mechanics: Practice",
+    "description": "Mission planning: transfer windows, fuel budgets and how trajectory decisions affect crew safety and mission success.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f97_orbital_mechanics_practice_c1",
+        "title": "Windows and Budgets",
+        "pages": [
+          {
+            "id": "f97_orbital_mechanics_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Many interplanetary missions can launch only in certain windows, when the relative positions of planets allow an efficient transfer. Missing a window can mean waiting years for the next opportunity, so planners build schedules around these constraints."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fuel budgets limit what a mission can do. Each correction, manoeuvre and braking burn consumes propellant, and margins must be kept for unexpected events."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Position and velocity measurements are never exact",
+                  "Errors grow over time without correction",
+                  "Correction burns keep the spacecraft on course"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_orbital_mechanics_practice_c2",
+        "title": "Trajectory Decisions and Crew Safety",
+        "pages": [
+          {
+            "id": "f97_orbital_mechanics_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Trajectory design also affects crew safety. Routes that pass close to hazards or that leave few options for abort must be avoided, and contingency plans must show how a crew would return if a problem appeared mid-flight."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Plan launch windows with margin for delays",
+                  "Budget fuel for corrections and abort options",
+                  "Check trajectories against known hazards",
+                  "Rehearse contingency procedures before the mission"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good mission planning combines physics with cautious judgement. Every decision trades performance against risk, and the best plans make those trade-offs visible to the people who must live with them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Trajectory uncertainty must be tracked throughout a mission. Measurements of position and velocity are never perfect, and small errors grow over time. Navigation teams update their estimates regularly and plan correction burns to keep the spacecraft on course, treating every estimate as a range rather than an exact value."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Treat every position estimate as a range",
+                  "Plan correction burns well before they are needed",
+                  "Update trajectory estimates after each measurement",
+                  "Check navigation results against independent tracking",
+                  "Compare predicted and observed positions after each manoeuvre"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f97_rocketry_principles_understand",
+    "floorId": "floor_97",
+    "subjectId": "f97_rocketry_principles",
+    "shelf": "Understand",
+    "title": "How rockets work",
+    "description": "Understand how rockets produce thrust, why they are so demanding and how to stay safe around the subject.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f97_rocketry_principles_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f97_rocketry_principles_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A rocket moves by throwing mass backward. Momentum given to the exhaust is matched by momentum gained by the vehicle, so it works in empty space without pushing against air. Thrust equals roughly the mass thrown each second times the exhaust speed, with a further term from pressure at the nozzle exit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Because the rocket must carry what it throws, the gain in speed depends on the logarithm of the mass ratio: speed change equals effective exhaust speed times the natural logarithm of starting mass over final mass. Each further increase in speed demands a multiplying growth in mass. Reaching low orbit needs a speed near 7.8 kilometres per second plus losses to gravity and air, commonly totalling somewhat over 9 kilometres per second. This is why launchers are mostly consumable mass and are usually built in stages that discard empty parts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stability, guidance, structure, heat and reliability are all separate hard problems. Re-entry converts great speed into heat and requires shielding and precise control."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Effective exhaust speed is a measure of how much push each unit of expelled mass gives. Engineers often state a related figure called specific impulse. Higher values reduce the mass ratio needed, but methods giving very high values, such as electric thrusters, produce only gentle thrust and are useful once already in space, where they act for long periods. Guidance matters as much as thrust: a vehicle pushed behind its centre of mass tends to turn unless fins or active steering correct it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_rocketry_principles_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f97_rocketry_principles_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "This guide deliberately gives no propellant recipes, motor designs or construction methods. What a community needs is the ability to recognise hazards. Treat as dangerous any unknown cylinder, canister, nozzle-shaped hardware, salvaged flare, pressure vessel or container with oxidiser, flammable or toxic markings. Fallen space debris may carry poisonous residue, sharp fragments, charged batteries or pressurised tanks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Useful safe materials for learning principles are a balloon, a smooth string, a wheeled trolley, light balls to throw, spring scales, a stopwatch and measuring tape."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Warn children that an interesting piece of fallen metal may be hazardous. Teach the rule: look, mark, report, and leave it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_rocketry_principles_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f97_rocketry_principles_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "People often think rockets push against the ground or air, that doubling stored mass doubles speed, or that going high is the same as reaching orbit. A vehicle thrown straight up to 400 kilometres falls back unless it also gains great sideways speed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The central limit is energy and risk. Failures happen quickly and violently, and small errors in direction affect people far away. A recovering society should not attempt launches; serious programmes need large trained organisations, legal authority, exclusion zones and international coordination."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not make, mix, fill, alter or fire any rocket motor or improvised pressure rocket. Burns, blast and flying fragments kill and maim, including bystanders. Learn the physics with the harmless demonstrations below."
+              },
+              {
+                "kind": "paragraph",
+                "text": "There are also shared harms from upper atmosphere pollution, discarded stages and orbital debris, which belong in any honest account of the subject. Claims of cheap and simple access to space should be tested against the speed budget and the mass ratio before anyone believes them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f97_rocketry_principles_build",
+    "floorId": "floor_97",
+    "subjectId": "f97_rocketry_principles",
+    "shelf": "Build",
+    "title": "Building an understanding of rocket motion from scratch",
+    "description": "Understand how rockets produce thrust, why they are so demanding and how to stay safe around the subject.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f97_rocketry_principles_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f97_rocketry_principles_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need force and momentum from [[Forces]] and [[Motion]] (floor 44), energy from [[Energy and Work]] (floor 44), gas behaviour from [[Kinetic Theory]] (floor 63), logarithms and graphs from [[Functions and Graphs]] (floor 74), air flow from [[Aerodynamics]] (floor 71), weighing from [[Weights and Balances]] (floor 28), and [[Orbital Mechanics]] from this floor. The demonstrations use only air from lungs and thrown objects."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose an indoor hall or a calm day, clear the floor of trip hazards and assign one person to safety. Prepare a results sheet with columns for trial, thrown mass, estimated throwing speed, distance and remarks. Ask every learner to write a prediction before the first trial, because comparing prediction with result teaches more than watching."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_rocketry_principles_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f97_rocketry_principles_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Show recoil",
+                    "detail": "One person sits on a low, stable trolley on level ground with guards at both ends, and throws a soft 1 kilogram bag backward. Mark the roll distance. Repeat with 2 kilograms and with a faster toss. A helper stays beside the trolley to stop it. Distances should rise with thrown mass and speed."
+                  },
+                  {
+                    "title": "Run a balloon on a string",
+                    "detail": "Stretch 5 metres of smooth line level at waist height. Tape a straw to an inflated balloon, thread it on the line and release. Time its travel to a mark. Try three sizes, three trials each."
+                  },
+                  {
+                    "title": "Measure balloon thrust",
+                    "detail": "Rest a small inflated balloon so its open neck points upward while it sits in a very light holder on a sensitive balance. Zero the balance with the balloon held closed, release, and read the change. Expect small, wavering values; record the range."
+                  },
+                  {
+                    "title": "Account for mass",
+                    "detail": "Weigh the balloon assembly and discuss why air mass is hard to weigh in surrounding air. State this as a limit of the method."
+                  },
+                  {
+                    "title": "Work the speed equation",
+                    "detail": "Using an assumed exhaust speed of 3 kilometres per second as a classroom number, compute speed change for mass ratios of 2, 5, 10 and 20. Results are about 2.1, 4.8, 6.9 and 9.0 kilometres per second. Plot them and notice the flattening curve."
+                  },
+                  {
+                    "title": "Explore staging on paper",
+                    "detail": "Model a vehicle as two abstract blocks with usable mass and empty mass. Calculate speed gain with and without discarding the first empty block. Explain the difference in your own words."
+                  },
+                  {
+                    "title": "Simulate a vertical climb",
+                    "detail": "In a program, apply a constant upward force, subtract weight and a drag term proportional to speed squared, and reduce mass over time. Use made-up unit values. Observe that long slow climbs waste speed holding up against gravity."
+                  },
+                  {
+                    "title": "Write a debris response card",
+                    "detail": "State: keep at least a generous distance, stay upwind, do not touch, bring no flame, mark the place, record it from afar and notify whoever is trained and responsible."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Latex can trigger allergy, and balloons are a choking hazard for young children. An adult should handle and clear away all pieces."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_rocketry_principles_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f97_rocketry_principles_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Learners should predict the direction of motion before each demonstration.",
+                  "Doubling thrown mass at similar throwing speed should clearly increase recoil, though friction prevents exact doubling.",
+                  "The program must show no climb when thrust is less than weight.",
+                  "With drag and gravity set to zero, simulated speed change should match the logarithm formula within about 1 percent."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Balloon stalls on line",
+                    "Friction or slack line",
+                    "Tighten line and smooth the straw"
+                  ],
+                  [
+                    "Scattered distances",
+                    "Uneven throws or floor",
+                    "Repeat more times and average"
+                  ],
+                  ["Simulation differs from formula", "Time step too long", "Shorten the step"],
+                  [
+                    "Balance readings jump",
+                    "Drafts or tiny forces",
+                    "Shield from wind and report range"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Examine uncertainty openly. Friction, air resistance on the balloon and uneven throws are large effects here, so these demonstrations show direction and trend, not precise laws. Repeat each case at least five times, discard no result without a written reason, and plot every point. Estimate balloon speed from string distance and time, and discuss why it rises and then falls as thrust drops and friction continues. In the program, check each force separately by switching the others off: with only weight, motion should match the free fall formula from [[Motion]]; with only thrust and constant mass, acceleration should equal force divided by mass. Then allow mass to fall and confirm that acceleration rises. Have a second person read the code looking for sign mistakes and a time step that lets mass become negative."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_rocketry_principles_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f97_rocketry_principles_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You can judge claims about spaceflight realistically, understand why [[Satellites]] must be light and reliable, and explain to others why debris is hazardous. The momentum accounting also serves pump, turbine and propeller work. A community can contribute to space activity through observation, mathematics and software without ever launching anything."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Close with a discussion that links the numbers to responsibility. Using the plotted mass ratios, ask how much structure is left for engines, tanks and payload when the ratio is 10 or 20, and why a small flaw can then be disastrous. Record the conclusions and file them with the lesson so that the next teacher can repeat the same safe sequence."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f97_satellites_understand",
+    "floorId": "floor_97",
+    "subjectId": "f97_satellites",
+    "shelf": "Understand",
+    "title": "How satellites work",
+    "description": "Predict satellite passes, receive public signals and design a harmless ground-based model satellite.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f97_satellites_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f97_satellites_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A satellite is a spacecraft carrying a payload, such as a camera, radio relay or clock, supported by a bus that supplies power, temperature control, attitude control, computing and communication. Everything must work for years with no repair in vacuum, radiation and repeated heating and cooling."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Power usually comes from solar cells with batteries for shadow. Heat leaves only by radiation, so surface coatings matter. Attitude is sensed using the Sun, stars, magnetic field and spinning rotors, and corrected with reaction wheels, magnetic coils or small thrusters."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Radio links weaken with the square of distance, so directional antennas help greatly. Motion causes a Doppler shift: received frequency is higher while approaching and lower while receding. Navigation satellites broadcast time and orbit data; a receiver compares arrival times from at least four to solve for three position coordinates and its own clock error."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Computers on spacecraft are built to recover alone. A watchdog timer restarts a stuck processor, important data are stored with error-detecting codes, and a safe mode points panels towards the Sun and waits for instructions. Orbit choice follows the job: low orbits give fine detail and strong signals but brief passes, while high orbits give wide, continuous coverage with weaker signals and longer delay. At geostationary height a radio signal takes about an eighth of a second each way."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_satellites_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f97_satellites_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You may recognise passing satellites as steady points moving across the stars over a few minutes, without flashing aircraft lights, often fading as they enter Earth's shadow. Tumbling objects may brighten and dim regularly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ground equipment includes a receiver covering the needed frequency, an antenna such as a crossed dipole or hand-held multi-element antenna, shielded cable, a computer and an accurate clock. Which satellites still operate in a rebuilt world is uncertain. Verify by observation and treat old orbit data as stale."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Digital transmissions often sound like buzzing, chirping or steady hiss that begins and ends with the pass. Voice relays carry speech. Record a short sample of each new signal with its time, so another person can compare and help identify it. A signal that does not shift in frequency and stays all day is probably a ground source."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_satellites_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f97_satellites_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Frequent faults are wrong antenna polarisation, a clock off by minutes, outdated orbit data, nearby electrical noise and cables with poor joints. A satellite below the horizon cannot be heard directly, and buildings or hills block low passes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Satellites cannot be built into orbit by a small community, and uncontrolled objects add to debris that endangers others. Transmitting requires authority and discipline set out under [[Transmitters and Licensing]]. Never send commands to a spacecraft you do not own."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reception rules and privacy still apply. Listen only to broadcasts intended to be public, such as weather and amateur signals, and respect the confidentiality of anything else heard by accident. Do not rely on a satellite service for safety without a ground-based fallback."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f97_satellites_build",
+    "floorId": "floor_97",
+    "subjectId": "f97_satellites",
+    "shelf": "Build",
+    "title": "Building a satellite ground station and model satellite from scratch",
+    "description": "Predict satellite passes, receive public signals and design a harmless ground-based model satellite.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f97_satellites_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f97_satellites_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need wave and aerial theory from [[Radio Waves]] and [[Antennas]] (floor 69), receivers and amplifiers from [[Amplifiers]] (floor 76) and [[Circuit Boards]] (floor 78), a computer from [[Input and Output]] (floor 80), data networking from [[Packet Switching]] (floor 83), solar and storage knowledge from [[Solar Power]] and [[Energy Storage]] (floor 86), sensors from [[Sensors]] (floor 85) and [[Orbital Mechanics]] from this floor."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather the parts and label their sources: wire or tubing from [[Wire Drawing]], insulators and mast timber, a tested receiver, spare fuses and a log book. Name one operator and one understudy. Draw the full signal chain from antenna to recorded file and mark where you can test each stage."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_satellites_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f97_satellites_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose and clear a site",
+                    "detail": "Pick a place with open sky above 10 degrees in most directions, away from motors and power converters. Draw a horizon sketch showing obstacles every 30 degrees of compass bearing."
+                  },
+                  {
+                    "title": "Set time and position",
+                    "detail": "Compare your clock daily with the best available standard and log the drift. Determine latitude and longitude using [[Latitude and Longitude]] methods or surveyed maps."
+                  },
+                  {
+                    "title": "Make a turnstile or hand-held antenna",
+                    "detail": "Calculate element length from wavelength, which is 300 divided by frequency in megahertz, in metres. A half-wave dipole is slightly shorter than half a wavelength overall, about 95 percent. For 145 megahertz this is near 98 centimetres. Trim while measuring performance."
+                  },
+                  {
+                    "title": "Connect the receiver",
+                    "detail": "Keep cable short, seal outdoor joints against water, and test on a known ground signal first. Do not connect a transmitter during receive trials."
+                  },
+                  {
+                    "title": "Predict passes",
+                    "detail": "Use your orbit program to list rise time, highest elevation and set time. Begin with passes reaching above 40 degrees."
+                  },
+                  {
+                    "title": "Receive and log",
+                    "detail": "Start listening two minutes early, follow the bearing, rotate the antenna to reduce fading and record time, frequency and signal quality. Plot Doppler shift; its steepest change marks closest approach."
+                  },
+                  {
+                    "title": "Correct the orbit",
+                    "detail": "Compare predicted and observed times across at least five passes and adjust your stored values."
+                  },
+                  {
+                    "title": "Build a desk satellite",
+                    "detail": "In a small frame about 10 centimetres on a side, fit a low-voltage controller, temperature sensor, light sensor, a small solar panel and a protected battery or a bench supply. Send numbered data packets by cable first, each with a checksum."
+                  },
+                  {
+                    "title": "Test like flight hardware",
+                    "detail": "Run it for 48 hours, cover the panel in cycles of 55 minutes light and 35 minutes dark, unplug it unexpectedly and confirm it restarts in a safe mode and keeps its log."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Keep antennas and masts far from overhead power lines, more than the full height of the mast plus a wide margin, and take them down before thunderstorms. Contact with a line or a lightning strike can kill; see [[Protection and Earthing]]."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Rechargeable batteries can catch fire if short-circuited, crushed or charged wrongly. Use protection circuits, a fuse and a non-flammable resting place."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_satellites_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f97_satellites_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "The Doppler curve should slope from high to low smoothly during a pass.",
+                  "Rise times should agree with prediction within about a minute using recent data.",
+                  "The model satellite should reject a deliberately damaged packet and report the gap in numbering.",
+                  "A second operator should repeat a reception using your written procedure."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Nothing heard",
+                    "Satellite silent, wrong time or frequency",
+                    "Check clock and try another known signal"
+                  ],
+                  [
+                    "Signal fades rhythmically",
+                    "Spinning satellite or polarisation",
+                    "Rotate antenna"
+                  ],
+                  ["Constant noise", "Local interference", "Switch off devices one by one or move"],
+                  ["Controller resets", "Weak supply", "Measure voltage under load"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the ground station a stage at a time. Replace the antenna with a signal source of known strength, then check the receiver, recording level and software clock. Keep a baseline recording of background noise for each compass direction so that new interference is noticed quickly. For the model satellite, build a fault list: low battery, failed sensor, full memory, corrupted packet and stuck program. Cause each safely at low voltage and observe the response. A sensor that stops answering should be reported as missing, never as zero. Measure current in each operating mode and make a power budget: energy gathered per light period must exceed energy used over light and dark together, with a margin of at least one third."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_satellites_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f97_satellites_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A station provides practice in weather image reception where such broadcasts exist, supporting [[Meteorology]], and in timing and relay communication for [[Emergency Radio Nets]]. The model satellite teaches fault-tolerant design useful for remote sensors on rivers and fields."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reuse the packet format and watchdog design for a field sensor station that reports water level by cable or an authorised radio link. Run it beside manual readings for a month before trusting it. Train a second community to receive its data using only your written instructions, then correct whatever confused them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f97_planetary_science_understand",
+    "floorId": "floor_97",
+    "subjectId": "f97_planetary_science",
+    "shelf": "Understand",
+    "title": "How planetary science works",
+    "description": "Observe planets and use physical reasoning to infer what they are made of and how they behave.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f97_planetary_science_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f97_planetary_science_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Planets and smaller bodies are studied by applying earthly physics, chemistry and geology to distant places. Mass is found from the motion of moons or spacecraft, size from apparent diameter and distance, and their ratio gives average density. Water has a density of 1 tonne per cubic metre, ordinary rock about 3 and iron nearly 8, so density hints at the interior."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inner planets are small and rocky. Outer giants are large, made mostly of light elements or ices around denser interiors, and carry many moons and rings. A planet's temperature depends on distance from its star, reflectivity and greenhouse gases, as explained in [[Energy Balance]]. Small bodies keep clues about early conditions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Surfaces record history. On a surface, older areas generally collect more impact craters. A layer or crater that cuts another is younger than what it cuts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interiors are inferred indirectly. Gravity measurements show how mass is spread, magnetic fields suggest moving conducting fluid, and, where instruments have landed, ground shaking reveals layers. A small body cools quickly and its geology becomes quiet early, while a larger one holds heat longer and can keep volcanoes and moving crust. Atmospheres are retained more easily by massive and cold bodies, because their molecules less often reach escape speed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_planetary_science_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f97_planetary_science_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "With the eye, planets shine steadily compared with twinkling stars and wander along a band of sky over weeks. A small telescope shows the phases of Venus, four large moons of Jupiter, Saturn's rings and lunar craters. Detail on other planets is modest and depends on steady air."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Meteorites, which are rocks fallen from space, may have a thin dark fused skin, feel heavy and often attract a magnet. Slag, iron ore and ordinary basalt mimic them, so most suspected finds are not meteorites. Spectra from [[Spectroscopy]] identify gases and some minerals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "To test a suspected meteorite without damaging it badly, note any fusion skin, shallow thumb-like hollows and attraction to a magnet. Hollow bubbles and glassy froth usually indicate slag or volcanic rock. A streak test on unglazed pottery giving a strong red or black mark points toward common iron oxides."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_planetary_science_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f97_planetary_science_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Observers often draw what they expect. Past claims of artificial channels on Mars came from the limits of eye and instrument. Do not treat colour in a small telescope as reliable evidence of composition, because lenses and air add colour."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Remote data usually allow more than one explanation. State which alternatives remain open. Knowledge of planets around other stars rests largely on tiny dips in starlight or small wobbles, which need stable instruments."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early observers sometimes examined the Sun through smoked or tinted glass. These do not reliably block harmful radiation and must not be used."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Be especially careful with questions about life elsewhere. No confirmed example of life beyond Earth was established in the knowledge behind this guide, and later discoveries are unknown to it. An unusual chemical signal is a reason for more measurement, with non-living explanations examined first."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f97_planetary_science_build",
+    "floorId": "floor_97",
+    "subjectId": "f97_planetary_science",
+    "shelf": "Build",
+    "title": "Building a planetary observing programme from scratch",
+    "description": "Observe planets and use physical reasoning to infer what they are made of and how they behave.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f97_planetary_science_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f97_planetary_science_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a telescope from [[Telescopes]] (floor 45), star maps and positions from [[Astronomy]] (floor 43), geology from [[Reading Rocks]] (floor 33) and [[Geology]] (floor 91), density measurement from [[Measurement]] (floor 28), drawing from [[Scale Drawing]] (floor 29), orbit rules from [[Orbital Mechanics]] on this floor, and a notebook kept as in [[Experiment Records]] (floor 32)."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make a seasonal plan listing which planets are visible, when and in which direction, computed from your orbit tables or earlier logs. Prepare blank sketch circles 5 centimetres across, a sharp pencil and a covered clipboard. Dress warmly and observe in pairs at night, telling someone where you are."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_planetary_science_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f97_planetary_science_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare the site",
+                    "detail": "Choose a dark, firm place away from roofs that release heat. Set the telescope out 30 to 60 minutes early so it reaches air temperature. Allow 15 minutes for eyes to adapt, using only dim red light."
+                  },
+                  {
+                    "title": "Log conditions",
+                    "detail": "Write date, universal or stated local time, instrument, magnification, cloud, and steadiness on a scale of 1 to 5 before looking."
+                  },
+                  {
+                    "title": "Track Jupiter's moons",
+                    "detail": "Sketch their positions on a line, measured in planet diameters, each clear night for at least three weeks. Identify each by its repeating distance and period."
+                  },
+                  {
+                    "title": "Weigh Jupiter",
+                    "detail": "For one moon, estimate greatest distance and period. Use the period law with the gravity constant: M equals 4 pi squared a cubed divided by G T squared, where G is about 6.67 times ten to the minus eleven in standard units. Convert planet diameters to metres using a diameter of about 140000 kilometres. Expect an answer near 1.9 times ten to the 27 kilograms."
+                  },
+                  {
+                    "title": "Measure lunar mountain heights",
+                    "detail": "Near the day and night boundary, record shadow length relative to the Moon's diameter. Use the Sun angle from the distance to the boundary and similar triangles for a rough height, correcting for viewing angle where possible."
+                  },
+                  {
+                    "title": "Make a crater experiment",
+                    "detail": "Fill a tray 10 centimetres deep with dry flour topped with a thin layer of cocoa or dark sand. Drop marbles from 0.5, 1 and 2 metres. Measure widths and sketch thrown layers. Plot width against height."
+                  },
+                  {
+                    "title": "Count and date relatively",
+                    "detail": "Mark equal squares on a lunar sketch or photograph and count craters above one chosen size. Rank the areas from younger to older and give reasons."
+                  },
+                  {
+                    "title": "Share and compare",
+                    "detail": "Have two observers draw the same object independently, then compare before discussing."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never point optics at or near the Sun without a proper full-aperture filter. When seeking Venus or Mercury in daylight or twilight, wait until the Sun is fully below the horizon."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Flour dust can ignite near flames and may irritate lungs. Run the crater tray away from fire, drop gently and wear eye protection."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_planetary_science_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f97_planetary_science_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Moon positions should repeat with consistent periods. If not, check identifications and times.",
+                  "Your planet mass within about 20 percent is a good first result.",
+                  "Larger drop heights should give wider craters, with scatter between trials.",
+                  "Repeat measurements three times and report the spread."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Blurred image",
+                    "Warm optics or turbulent air",
+                    "Wait and observe higher in sky"
+                  ],
+                  ["Moons confused", "Gaps between nights", "Observe more often"],
+                  ["Mass off hugely", "Unit conversion error", "Recompute in metres and seconds"],
+                  ["Observers disagree", "Faint detail", "Record doubt and repeat"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Calibrate your sketches. Place a drawing of known features at a measured distance, view it through the same telescope, draw what you see and compare, which reveals which details your eye tends to invent or miss. For Jupiter's moons, plot position against date for each and fit a smooth repeating curve; the repeat time is the period. Use it to predict positions a week ahead before looking. A correct prediction is far stronger evidence than a curve drawn afterwards. For the crater trays, level and loosen the flour the same way before every drop, record the marble mass, and photograph or draw each result from directly above with a ruler in view."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, compare your density estimate for the Moon, using a mass taken from a reference on your shelf and a diameter you measured, with densities of local rocks that you determine by weighing them in air and in water. State the percentage difference and what it may suggest."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_planetary_science_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f97_planetary_science_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "These records teach inference from limited evidence, useful in [[Stars]] and [[Natural Hazards]]. Long observing series become valuable over decades, especially for rare events, and belong in the community archive. Rock and crater study also sharpens the skills used to read local ground before building."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write short reports that separate observation, calculation and interpretation. Invite another person to challenge each interpretation. Copy the logs on to paper and electronic storage, noting the instrument used, so that a reader decades later can judge their quality and combine them with new records."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f97_life_support_understand",
+    "floorId": "floor_97",
+    "subjectId": "f97_life_support",
+    "shelf": "Understand",
+    "title": "How life support works",
+    "description": "Budget and monitor the air, water, food and temperature that people need in an enclosed space.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f97_life_support_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f97_life_support_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A sealed habitat must supply oxygen, remove carbon dioxide and moisture, control temperature, provide clean water and food, handle waste and respond to emergencies. Mass and energy do not vanish; every input leaves as something that must be stored, converted or discarded."
+              },
+              {
+                "kind": "paragraph",
+                "text": "As round planning figures, which vary with body size and activity, a resting or lightly active adult uses somewhat under 1 kilogram of oxygen per day, exhales around 1 kilogram of carbon dioxide, needs a few kilograms of water for drink and food, and releases heat comparable to a 100 watt lamp."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In an enclosed room carbon dioxide usually becomes a danger long before oxygen runs short. Outdoor air holds roughly 0.04 percent. Levels around 0.1 percent suggest poor ventilation, several percent cause fast breathing, headache and confusion, and higher levels can cause collapse. Systems may be open (supplies carried in) or partly closed (water and air recovered). Full biological closure is extremely difficult."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reliability is designed with margins. Count on a second way to provide each essential, such as hand fans behind powered fans and stored water behind a purifier. Rank threats by how quickly they harm: lack of breathable air and fire act within minutes, temperature extremes within hours, water shortage within days and food shortage within weeks. Attention and spare equipment should follow that order."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_life_support_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f97_life_support_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Equipment includes fans, filters, ducts, gas sensors, thermometers, humidity gauges, water purification stages and stores with dates. Carbon dioxide cannot be reliably detected by smell or sight. Oxygen shortage often gives no warning before judgement fails."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recognise risk in cellars, wells, tanks, fermentation rooms, rooms with dry ice, tightly shut shelters and any space with combustion. Condensation, stuffiness, headache and sleepiness are signs to ventilate and leave."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Read each sensor's manual for its calibration interval, working range and lifetime. Electrochemical oxygen and carbon monoxide cells age even in storage. Mark every instrument with the date last checked, and remove from use any that fail."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_life_support_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f97_life_support_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Plants cannot quickly rescue a crowded sealed room; supporting one person's oxygen needs a large, brightly lit growing area, and plants consume oxygen in darkness. Salt-based or candle-type oxygen sources are hazardous and are not covered here."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sensors drift and fail. One reading is not proof of safety. Closed loops accumulate trace contaminants and microbes that simple designs miss."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never seal a person or animal inside an experimental habitat. Never enter an untested tank, well or pit after someone has collapsed; raise the alarm and ventilate from outside, or rescuers become further casualties."
+              },
+              {
+                "kind": "paragraph",
+                "text": "People are part of the system. Crowding, noise, poor sleep and fear cause mistakes, so privacy, routine, fair sharing and a clear leader matter, as described in [[Mental Resilience]]. Infants, older people and the ill may need more warmth, water and attention than the planning averages."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Averages hide peaks, so plan for the busiest hour."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f97_life_support_build",
+    "floorId": "floor_97",
+    "subjectId": "f97_life_support",
+    "shelf": "Build",
+    "title": "Building a life support budget and monitored model from scratch",
+    "description": "Budget and monitor the air, water, food and temperature that people need in an enclosed space.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f97_life_support_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f97_life_support_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need building ventilation from [[Building Services]] (floor 73), water treatment from [[Water Filtering]] and [[Water Disinfection]] (floor 4), human breathing from [[Circulation and Breathing]] (floor 50), nutrition from [[Balanced Diets]] (floor 22), sensors and control from [[Sensors]] and [[Feedback and Control]] (floor 85), fire design from [[Fire Protection]] (floor 73) and crops from [[Staple Crops]] (floor 12)."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Assemble the instruments before starting: calibrated carbon dioxide meter, carbon monoxide alarm, thermometer, humidity gauge, measuring tape, marked containers, scales, stopwatch and log sheets. Name a safety lead. Ask participants privately about breathing, heart and other conditions, and excuse anyone who should not take part, without requiring them to explain publicly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_life_support_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f97_life_support_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Define the scenario",
+                    "detail": "Choose, for example, four people sheltering for 72 hours with doors normally closed against a storm but with ventilation available. Write what can fail."
+                  },
+                  {
+                    "title": "Budget supplies",
+                    "detail": "For water allow at least 3 litres per person per day for drinking, more in heat, plus hygiene water. Four people for three days need at least 36 litres to drink; store about double. List food, medicines, lighting and toilet capacity with expiry dates."
+                  },
+                  {
+                    "title": "Budget air",
+                    "detail": "Measure room volume. Plan fresh air continuously; a common comfort target is roughly 7 to 10 litres per second per person. For four people that is about 30 to 40 litres per second. Provide a hand-driven or battery-backed fan path with intake placed away from exhaust and fumes."
+                  },
+                  {
+                    "title": "Measure airflow",
+                    "detail": "Hold a large bag of known volume over the outlet and time filling without squeezing it. A 100 litre bag filling in 3 seconds means about 33 litres per second."
+                  },
+                  {
+                    "title": "Log a real room",
+                    "detail": "With doors free to open, place a calibrated carbon dioxide meter at breathing height, away from faces. Record every 10 minutes with the usual number of occupants. Ventilate when readings pass about 0.1 percent and note how fast they fall. Never close the room further to obtain high values."
+                  },
+                  {
+                    "title": "Build a plant and water loop",
+                    "detail": "In an open-topped tray grow leafy greens under measured light. Weigh water added and collected for two weeks. Cover a second small tray with clear sheet to condense moisture and measure what returns. Treat the collected water as non-drinking."
+                  },
+                  {
+                    "title": "Control temperature and humidity",
+                    "detail": "Aim roughly for 18 to 27 degrees Celsius and 30 to 65 percent relative humidity. Set an alarm rather than relying on memory."
+                  },
+                  {
+                    "title": "Write emergency cards",
+                    "detail": "Cover fire, smoke, power failure, sensor alarm, contamination and illness. State the point at which everyone leaves."
+                  },
+                  {
+                    "title": "Rehearse",
+                    "detail": "Run a daytime exercise of several hours with exits unlocked and a safety person outside who may end it at any time."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Burning fuel, charcoal or generators indoors produces carbon monoxide that kills without warning. Keep them outside and fit a working carbon monoxide alarm."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Standing water and warm damp trays grow microbes and breed insects. Drain, clean and dry them weekly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_life_support_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f97_life_support_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Outdoor readings of the carbon dioxide meter should sit near the expected background; investigate large offsets.",
+                  "Water mass balance should account for most added water as harvest, drainage, condensate and evaporation.",
+                  "The ventilation fan should keep an occupied room below your chosen limit.",
+                  "Anyone should find the exit and cards in darkness."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Carbon dioxide climbs",
+                    "Airflow too low or short circuit",
+                    "Increase flow and separate vents"
+                  ],
+                  ["Mould appears", "High humidity", "Improve drying and airflow"],
+                  [
+                    "Water vanishes from budget",
+                    "Leaks or unmeasured evaporation",
+                    "Check each stage"
+                  ],
+                  [
+                    "Occupants feel unwell",
+                    "Gas, heat or contamination",
+                    "Leave first, investigate afterwards"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review results against the budget line by line. Record actual water use, food eaten, waste volume, battery charge and peak readings, then compare them with planned values and revise the plan with margins of at least one quarter. Test power failure by switching the fan to its hand or battery source and timing how long people can sustain the effort; rotate operators every few minutes. Check that alarms can be heard while people sleep and over fan noise. Confirm that the exit opens from inside without tools. Afterwards gather every complaint, including small ones about smell, light and noise, since discomfort often reveals a real fault."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare two nights with different ventilation settings and record sleep quality and morning readings. Where results differ, keep the safer setting and note the reason beside it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f97_life_support_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f97_life_support_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The same budgets protect storm shelters, crowded schools, ships, mines and storage cellars, supporting [[Disaster Preparedness]] and [[Mine Safety]]. Closed-loop thinking strengthens [[Nutrient Cycles]] and water reuse on the ground, where most of its value lies."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Post the occupancy limit, supply list and emergency cards at the entrance of any room that passed the exercise. Inspect stores every three months, rotate water and food, and repeat the drill yearly with new leaders so the knowledge does not rest with one person."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

@@ -1,0 +1,2048 @@
+[
+  {
+    "id": "f82_operating_systems_understand",
+    "floorId": "floor_82",
+    "subjectId": "f82_operating_systems",
+    "shelf": "Understand",
+    "title": "How operating systems work",
+    "description": "The software that starts the machine, manages its resources and lets programs run without interfering with each other.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f82_operating_systems_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f82_operating_systems_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An operating system sits between programs and the hardware from floor 80. It has four main duties: sharing the processor, allocating memory, controlling devices and organising stored data. Its central part is called the kernel. Everything else asks the kernel for services through a small set of defined requests, called system calls."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When power arrives, the processor begins executing at a fixed address holding a small start-up program in non-volatile memory. That program tests basic hardware, copies the kernel from storage and jumps to it. This chain is called booting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A running program, with its memory, register values and open files, is a process. One processor core runs one stream of instructions at a time, but switching between processes many times each second makes several appear to run together. The switch saves all registers of one and restores those of another."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An interrupt is a signal that makes the processor pause, run a handler and resume. A timer interrupt lets the kernel take control back from a program that never yields. Device interrupts report that a key was pressed or a transfer finished, so the processor need not keep asking."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_operating_systems_understand_c2",
+        "title": "Parts and how to recognise them",
+        "pages": [
+          {
+            "id": "f82_operating_systems_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Part", "Job", "Sign of trouble"],
+                "rows": [
+                  ["Boot loader", "load the kernel", "machine stops before any system message"],
+                  ["Scheduler", "choose the next process", "one task starves the others"],
+                  ["Memory manager", "give and reclaim memory", "available memory steadily falls"],
+                  [
+                    "Device driver",
+                    "operate one kind of device",
+                    "failure only when that device is used"
+                  ],
+                  ["File system", "names to stored blocks", "missing or damaged files"],
+                  ["Shell", "read user commands", "commands not found or misread"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Memory protection hardware, where present, stops one process reading or writing another's memory. Programs then run in a restricted mode, and only the kernel may change device settings. Without such hardware the system can still work, but any faulty program can crash all of it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A simple scheduler gives each ready process a time slice in turn, commonly somewhere between one and a few tens of milliseconds. Priority scheduling serves urgent work first. A process waiting for input is marked blocked and receives no time."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_operating_systems_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f82_operating_systems_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Concurrency is the hardest area. If two activities update the same value, one change can be lost. Protect shared data with a lock, or briefly disable interrupts on a single-core machine. If one holds lock A and waits for B while another holds B and waits for A, both stop forever; this is deadlock, prevented by always taking locks in one agreed order."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interrupt handlers must be short, preserve every register they touch and never wait for something slow. A stack that overflows into other memory produces random failures."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An ordinary operating system cannot promise exact response times. Equipment that must react within a fixed deadline needs a design that guarantees it, or independent hardware. A system also cannot protect data from physical failure of the machine."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_operating_systems_build",
+    "floorId": "floor_82",
+    "subjectId": "f82_operating_systems",
+    "shelf": "Build",
+    "title": "Building an operating system from scratch",
+    "description": "The software that starts the machine, manages its resources and lets programs run without interfering with each other.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f82_operating_systems_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f82_operating_systems_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a computer with documented processor, memory, timer, keyboard, display and storage from floor 80, including [[Processor Design]] and [[Input and Output]]. You need an assembler or compiler from [[Programming Languages]] and [[Compilers]], queues and tables from [[Data Structures]], and the practices of [[Software Testing]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather the hardware manuals, a way to load programs, spare storage media and, if possible, a second machine for editing while the first is being tested. A serial link that prints messages to another device is extremely valuable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If a working operating system is available on salvaged machines, preserve and learn it before writing your own. Copy its installation media. The exercise below builds a small single-user system suited to record keeping and control work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set out the intended users and tasks in writing. A controller that runs three fixed tasks needs far less than a shared office machine, and every omitted feature is code that cannot fail. Fix a stopping point for the first release: boot, run one program from storage, return to the prompt."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_operating_systems_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f82_operating_systems_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw the memory map",
+                    "detail": "List address ranges for start-up code, kernel, stacks, device registers and program space. Mark each as readable, writable or fixed. Overlapping ranges are a frequent cause of early failures."
+                  },
+                  {
+                    "title": "Print one character",
+                    "detail": "Write the smallest program that boots and sends a letter to the display or serial link. This proves the build and loading chain. Keep it as a hardware diagnostic."
+                  },
+                  {
+                    "title": "Add a monitor",
+                    "detail": "Provide commands to show memory, change memory, load a block and jump to an address. You will use it to examine every later fault."
+                  },
+                  {
+                    "title": "Write drivers",
+                    "detail": "Give each device the same simple interface: open, read, write, status and close. Add a time limit to every wait so a dead device produces an error and not a frozen machine."
+                  },
+                  {
+                    "title": "Set up interrupts",
+                    "detail": "Fill the handler table, start the timer at perhaps 100 ticks per second and count ticks. After one minute by an independent clock from [[Timekeeping]], the count should be near 6,000."
+                  },
+                  {
+                    "title": "Manage memory",
+                    "detail": "Divide free memory into equal pages, for example 1 to 4 kilobytes depending on the machine, and track them with one bit each. Refuse a request when none remain."
+                  },
+                  {
+                    "title": "Switch between two tasks",
+                    "detail": "Give each its own stack and saved-register record. On the timer interrupt save one and restore the other. Test with tasks printing A and B."
+                  },
+                  {
+                    "title": "Add system calls",
+                    "detail": "Define numbered requests for input, output, memory, file access, starting and ending programs. Check every address and length passed in before using it."
+                  },
+                  {
+                    "title": "Add files and a shell",
+                    "detail": "Connect the [[File Systems]] layer and write a command reader with list, copy, run, rename, delete with confirmation, and shut down."
+                  },
+                  {
+                    "title": "Write the recovery disk",
+                    "detail": "Store a minimal bootable copy with checking and copying tools on separate protected media and test booting from it."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work in this order and save a bootable copy after every step that succeeds. When something breaks, return to the last good copy and change one thing at a time. A message printed on entering and leaving each new routine, switched off later, shows exactly how far the machine got before failing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_operating_systems_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f82_operating_systems_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Boot twenty times from completely off. Every start should reach the command prompt with the same messages. Run the two printing tasks for a day and confirm that both continue and that free memory returns to its starting value after programs end."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Provoke failures deliberately on a test machine: a program in an endless loop, a request for far too much memory, removal of storage media during a read, and a divide by zero. The system should report each and keep running where the hardware permits."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "If it hangs only after random periods, check that every handler restores all registers.",
+                  "If output characters are interleaved or lost, protect the shared output buffer.",
+                  "If a driver works slowly but fails quickly, look for missing readiness checks.",
+                  "If free memory shrinks, find the path that ends a process without releasing pages."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a log of every crash with the last messages shown. Patterns across entries often locate a fault that a single event cannot."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Opening power supplies or old displays to repair a machine can expose lethal voltages that persist after unplugging. Leave those units closed unless a trained person applies the methods of [[Electrical Safety]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure how long a task switch and a block read take, using the tick counter over many repetitions. If switching consumes more than a few percent of processor time, lengthen the time slice."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_operating_systems_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f82_operating_systems_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A stable system hosts [[Databases]], [[Network Services]] and the records of clinics, stores and schools. Its scheduling and interrupt ideas lead directly to [[Industrial Controllers]]. Write an operator's page covering start, stop, backup and recovery so that daily use does not depend on the builder."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Because it hides device details, the same record program can move to a repaired or different machine after only the drivers are rewritten. This protects years of work when particular hardware wears out."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_operating_systems_foundations",
+    "floorId": "floor_82",
+    "subjectId": "f82_operating_systems",
+    "shelf": "Foundations",
+    "title": "Operating Systems: Foundations",
+    "description": "The jobs an operating system does and the ideas it uses to share one machine among many programs.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f82_operating_systems_foundations_c1",
+        "title": "The role of the kernel",
+        "pages": [
+          {
+            "id": "f82_operating_systems_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An operating system sits between programs and hardware. Its core, the kernel, controls access to the processor, memory and devices so that programs do not interfere with one another.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Scheduling decides which program runs next.",
+                  "Memory management gives each program its own address space.",
+                  "File systems organise data on storage.",
+                  "Device drivers translate general requests into device specific actions."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Early computers ran one job at a time. Multitasking systems were developed later so that the processor could switch between tasks and keep idle time low.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The operating system is also responsible for starting the machine and loading the programs that users need. The boot process moves through several stages, each checking and preparing the next. Understanding this sequence helps explain why some faults appear only at startup."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_operating_systems_foundations_c2",
+        "title": "Processes and isolation",
+        "pages": [
+          {
+            "id": "f82_operating_systems_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A process is a running program with its own memory and resources. Isolation keeps one process from reading or changing the memory of another, which protects both data and stability.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Time sharing systems of the 1960s introduced many ideas that still shape modern operating systems, including separate user accounts and protected memory. Operating systems evolved over several decades, adding features such as virtual memory, networking and graphical interfaces as hardware became more capable. Each addition brought new responsibilities, including managing security and protecting users from one another. The result is a complex layer that most people never see but depend on every day."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Modern systems add layers of protection, but the basic goal is unchanged: a fault in one program should not bring down the whole machine.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sharing a processor is a balancing act. Giving each task a short turn keeps the system responsive, but switching between tasks has a cost. Designers try to keep switches useful and infrequent, so that most of the processor time goes to real work."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_operating_systems_practice",
+    "floorId": "floor_82",
+    "subjectId": "f82_operating_systems",
+    "shelf": "Practice",
+    "title": "Operating Systems: Practice",
+    "description": "Reading the signs that a system is working well or struggling, and what to do about it.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f82_operating_systems_practice_c1",
+        "title": "Watching resources",
+        "pages": [
+          {
+            "id": "f82_operating_systems_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Tools that show processor load, memory use and disk activity help you see where a system spends its effort. A program that uses more memory over time may be leaking it.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Note the normal level of each resource when the system is idle.",
+                  "Watch how the level changes under typical work.",
+                  "Look for steady growth that never falls back.",
+                  "Compare results after each change you make."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measurements should be repeated, because a single reading can be misleading when other tasks run in the background.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A calm approach to system care starts with knowing what is normal. Note the typical memory use and disk activity over a week, then compare later readings. Gradual changes often reveal problems, such as a program that keeps growing or a disk that is filling up."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_operating_systems_practice_c2",
+        "title": "Keeping systems stable",
+        "pages": [
+          {
+            "id": "f82_operating_systems_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Regular updates fix known faults and security issues. Backups let you recover data if a change goes wrong, and they should be tested by restoring them now and then.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Changing system settings or deleting system files without a backup can make a computer unbootable. Make a full backup before any change to core settings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A well run system has a written record of what was changed and why, which helps when something stops working later.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Any change to a shared system should be planned and recorded. Write down the change, the reason for it, the time it was made and how to undo it. Clear records make it much easier to respond calmly if something unexpected occurs."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Good system care also means knowing when to ask for help. Manufacturers, administrators and community forums often hold detailed guidance for specific equipment, and checking those sources before major changes can prevent avoidable problems. Some problems only appear under load, which is why tests of the system while it is busy are often more revealing than tests when idle. Recording what was running at the time of a slowdown helps identify the cause. Careful observation turns a frustrating fault into a solvable question."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_file_systems_understand",
+    "floorId": "floor_82",
+    "subjectId": "f82_file_systems",
+    "shelf": "Understand",
+    "title": "How file systems work",
+    "description": "Organising raw storage into named files and folders that survive restarts and failures.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f82_file_systems_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f82_file_systems_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A storage device from [[Storage]] offers numbered blocks of fixed size, commonly 512 or 4,096 bytes. It knows nothing of names. A file system records which blocks belong to which named file, which blocks are free, and information such as length and date."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Data about data is called metadata. A directory is a table linking names to file records, and because a directory is itself a kind of file, directories can contain directories. A path such as stores, grain, 2027 walks this tree."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Writes are not instant or all at once. Power can fail between updating a file's contents, its length and the free-block list. A good design orders updates so that an interruption leaves either the old state or the new one, or can be repaired by a checker."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Space is handed out in whole blocks, so a file of one byte still occupies a full block. Small blocks waste less on many small files but need larger tables and more transfers for large ones. A cache keeps recently used blocks in memory to save time, at the price of data that exists only in memory until it is flushed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_file_systems_understand_c2",
+        "title": "Layouts and how to recognise them",
+        "pages": [
+          {
+            "id": "f82_file_systems_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Layout", "How blocks are found", "Strength", "Weakness"],
+                "rows": [
+                  ["Contiguous", "start and length", "simple and fast", "free space fragments"],
+                  [
+                    "Linked table",
+                    "each entry names the next block",
+                    "simple growth",
+                    "slow jumps in large files"
+                  ],
+                  [
+                    "Block index",
+                    "file record lists its blocks",
+                    "fast direct access",
+                    "more structure"
+                  ],
+                  ["Log-based", "changes appended to a log", "good crash recovery", "needs cleanup"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A superblock at a known position states block size, total blocks and where the other tables are. Keep a second copy elsewhere. A free-space map uses one bit per block; for a 1 gigabyte device with 4,096-byte blocks that is about 262,000 bits, or about 32 kilobytes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A journal is a reserved area where intended metadata changes are written first, marked complete, and only then applied. After a crash, complete entries are replayed and incomplete ones ignored."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A checksum is a number calculated from data and stored beside it. Reading the data and recalculating reveals corruption."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_file_systems_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f82_file_systems_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Removing media before buffered data is written is the classic loss. The system must flush its buffers and report completion first. Some devices report completion before data is really stored, which software cannot fully overcome."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Deleting usually only marks space free, so contents may be recoverable until overwritten. This helps accidental deletion and harms privacy. Stop writing to a device immediately after a mistake."
+              },
+              {
+                "kind": "paragraph",
+                "text": "All media fail. Flash memory wears with repeated writing and may lose charge in long unpowered storage; magnetic disks suffer mechanical faults; how long any particular salvaged device will last is uncertain. A file system with journaling is not a backup, because it faithfully records deletions and damaged edits. See [[Backups and Recovery]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Names also fail people: two files called final report, in different folders, with different contents, cause real errors. Agree on naming with dates in year, month, day order, and keep one authoritative location for each important record."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_file_systems_build",
+    "floorId": "floor_82",
+    "subjectId": "f82_file_systems",
+    "shelf": "Build",
+    "title": "Building a file system from scratch",
+    "description": "Organising raw storage into named files and folders that survive restarts and failures.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f82_file_systems_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f82_file_systems_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need block read and write routines from [[Operating Systems]], tables and trees from [[Data Structures]], binary arithmetic from [[Binary Numbers]] and the test habits of [[Software Testing]]. Work first on a file or memory area that imitates a disk, so mistakes cannot destroy a real device."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a layout notebook, at least two spare media and a block dump tool that shows any block in hexadecimal and text."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide the limits: largest device, largest file, name length and maximum number of files. A modest design with 512-byte blocks, 16-bit block numbers and 32-byte directory entries handles about 32 megabytes and is easy to check by hand."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work out the table sizes before coding. With 65,536 blocks, a free map of one bit each needs 8,192 bytes, or 16 blocks of 512 bytes. A chain table with a 2-byte entry for every block needs 131,072 bytes, or 256 blocks. Confirm that these fit comfortably, and that the table portion in use fits in memory."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_file_systems_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f82_file_systems_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Fix the layout",
+                    "detail": "Assign block 0 to boot code, block 1 to the superblock, followed by the free map, the file allocation table, the root directory and data. Write the starting block and length of each area."
+                  },
+                  {
+                    "title": "Define the directory entry",
+                    "detail": "For example name 20 bytes, type 1, first block 2, length 4, date 4 and one spare byte, totalling 32, so each block holds 16 entries."
+                  },
+                  {
+                    "title": "Write the formatter",
+                    "detail": "Clear tables, mark system blocks used, write two superblock copies and read them back to compare."
+                  },
+                  {
+                    "title": "Allocate and free blocks",
+                    "detail": "Search the map for a clear bit, set it and save. Freeing clears it. Refuse politely when the device is full."
+                  },
+                  {
+                    "title": "Create and write files",
+                    "detail": "Write data blocks first, then the block chain, then the directory entry last. An interruption then leaves at worst unused blocks that the checker can reclaim."
+                  },
+                  {
+                    "title": "Read and delete",
+                    "detail": "Follow the chain, stopping at the recorded length. For deletion, remove the directory entry first, then free blocks."
+                  },
+                  {
+                    "title": "Replace safely",
+                    "detail": "To update a file, write a complete new copy under a temporary name, flush, then change the directory entry in a single block write, and only then free the old blocks."
+                  },
+                  {
+                    "title": "Add checksums",
+                    "detail": "Store one per block or per file and report mismatches with the file name."
+                  },
+                  {
+                    "title": "Write the checker",
+                    "detail": "Walk every directory, mark each referenced block, then find blocks claimed twice, chains that loop, lengths that disagree and used blocks owned by nothing."
+                  },
+                  {
+                    "title": "Add folders and permissions",
+                    "detail": "Treat a folder as a file of entries; add a read-only flag for archives."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "As a worked case, a 1,300-byte file with 512-byte blocks needs three blocks, the last holding 276 useful bytes. If blocks 40, 41 and 57 are chosen, table entry 40 holds 41, entry 41 holds 57 and entry 57 holds the end mark. The directory records first block 40 and length 1,300. Draw this and compare it with a dump of the imitation disk."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_file_systems_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f82_file_systems_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Create files of 0 bytes, 1 byte, exactly one block, one block plus 1, and the maximum. Read each back and compare every byte. Fill the device completely, delete half, fill it again, and run the checker."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simulate power failure in the imitation disk by stopping after write number 1, then 2, and so on through an update. After each, the checker must repair the structure, and the file must show wholly old or wholly new contents."
+              },
+              {
+                "kind": "table",
+                "columns": ["Finding", "Meaning", "Action"],
+                "rows": [
+                  [
+                    "Block owned twice",
+                    "allocation not saved in order",
+                    "copy both files out, then rebuild"
+                  ],
+                  ["Orphan blocks", "interrupted write", "reclaim after inspection"],
+                  ["Unreadable superblock", "media or layout damage", "use second copy"],
+                  ["Checksum mismatch", "corrupted data", "restore from backup"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before moving real records onto the system, run it for several weeks beside another copy and compare the two weekly."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never run a formatter or repair tool on a device without first confirming its identity and, where it still reads, copying it block for block. Repair can make partial damage permanent."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Also time the loading of a large file when the device is freshly formatted and again after heavy deleting and rewriting. A large slowdown on mechanical disks points to fragmentation, which can be repaired by copying everything to a freshly formatted device and verifying it before reusing the old one."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Note each test, the device used, the date and the checker's findings in a bound log. When the layout or code changes, repeat the whole interrupted-write series, because a harmless-looking change in write order can remove the protection."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_file_systems_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f82_file_systems_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable files carry [[Databases]], [[Version Control]], the offline library itself and the services of [[Offline-First Systems]]. Publish the layout on paper alongside the media, as [[Libraries and Archives]] would advise, so future readers can recover data even without your software."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A simple, well documented layout can be read by a small recovery program written from the paper description alone. That property is worth more to an archive than speed or clever features."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_databases_understand",
+    "floorId": "floor_82",
+    "subjectId": "f82_databases",
+    "shelf": "Understand",
+    "title": "How databases work",
+    "description": "Organised, queryable stores of records that stay consistent while many changes are made.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f82_databases_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f82_databases_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A database holds structured information and a set of rules about it, with software that finds, combines and changes it. It improves on loose files when many questions are asked of the same facts or several people update them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The relational model arranges data in tables. Each row describes one thing or event, each column one attribute. A primary key uniquely identifies a row. A foreign key in one table refers to a row in another, such as a household number stored with each person."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Normalisation means storing each fact once. If a household's location is repeated on every member's row, one move requires many edits and any missed one creates a contradiction. Put households in their own table and refer to them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A transaction is a group of changes that must happen entirely or not at all, such as removing seed from the store and adding it to a farmer's loan. Reliable systems also keep rules satisfied, isolate simultaneous work and keep committed changes through crashes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_databases_understand_c2",
+        "title": "Parts and how to recognise them",
+        "pages": [
+          {
+            "id": "f82_databases_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Idea", "Purpose", "Example"],
+                "rows": [
+                  ["Table", "one kind of thing", "persons"],
+                  ["Primary key", "identify one row", "person number"],
+                  ["Foreign key", "link tables", "household number"],
+                  ["Constraint", "reject bad data", "quantity not below zero"],
+                  ["Index", "fast search", "surname order"],
+                  ["Query", "ask a question", "households with infants"],
+                  ["Log", "recover and audit", "dated list of changes"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Common query operations are selecting rows that meet a condition, choosing columns, joining tables on matching keys, grouping and totalling. An index speeds searches on its column but uses space and slows insertions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A write-ahead log records each intended change in order and forces it to storage before the main data is altered. After a failure, finished transactions are replayed and unfinished ones undone."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An unknown value differs from zero or blank text. Decide how to mark missing information, and exclude it knowingly from totals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For example, to list households with infants, the program selects persons born within the past year, joins each to its household row using the household number, and returns each household once."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_databases_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f82_databases_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Frequent errors include using names as keys although names repeat and change, storing lists inside one field, keeping calculated totals that drift from their sources, free text where a fixed choice is needed, and dates in mixed forms. Write dates as year, month, day."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Building a query by pasting user text into a command lets crafted input change its meaning. Always pass values separately from the command."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A database cannot know whether an accepted value is true. It also concentrates information that can harm people if misused. Collect only what serves a stated purpose, agree who may see it, and follow [[Digital Ethics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Performance and trust both fall when many people edit the same records without rules. A single writing program that applies changes one at a time is slower than elaborate sharing schemes but far easier to prove correct, and is enough for most village record loads."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_databases_build",
+    "floorId": "floor_82",
+    "subjectId": "f82_databases",
+    "shelf": "Build",
+    "title": "Building a database from scratch",
+    "description": "Organised, queryable stores of records that stay consistent while many changes are made.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f82_databases_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f82_databases_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need files with safe replacement from [[File Systems]], indexes from [[Data Structures]], a language from [[Programming Languages]], and the accounting discipline of [[Accounting]] on floor 30. Gather the paper forms now in use for stores, health or land."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If a tested database program exists on salvaged machines, use it and keep its manual and installer. The steps still apply to design. If not, build a modest single-writer system with fixed-length records."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree an owner for each table who decides corrections and access. Practise on invented data."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write a short data dictionary first: each table, column, unit, who supplies the value, how often it changes and how long it is kept. Settle spellings of categories, such as grain varieties, in a small reference table so that entry is by choice and not by free typing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimate size too. A movement record of 32 bytes entered 100 times a day adds 3,200 bytes daily, a little over 1 megabyte a year, which tells you how long the storage and the simple design will last."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_databases_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f82_databases_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Collect the questions",
+                    "detail": "Ask users which reports and lookups they need, such as seed in stock by variety, or children due for a check. These decide the design."
+                  },
+                  {
+                    "title": "Model things and links",
+                    "detail": "Draw a box for each kind of thing and lines marked one to many. A many-to-many link, such as persons and work teams, needs its own linking table."
+                  },
+                  {
+                    "title": "Define columns and rules",
+                    "detail": "Give every column a type, unit, permitted range and whether it may be empty. Assign numbers as keys and never reuse them."
+                  },
+                  {
+                    "title": "Store tables",
+                    "detail": "One file per table of fixed-size records. Record n starts at n times the record size. Include a deleted flag."
+                  },
+                  {
+                    "title": "Add indexes",
+                    "detail": "Keep a sorted or hashed list from key to record number. It must be rebuildable from the table at any time."
+                  },
+                  {
+                    "title": "Write the log",
+                    "detail": "For each change append transaction number, table, record, old value and new value with a checksum. Append a commit mark and flush before changing the table."
+                  },
+                  {
+                    "title": "Recover at start-up",
+                    "detail": "Replay committed entries and ignore any without a commit mark. Running recovery twice must give the same result."
+                  },
+                  {
+                    "title": "Provide queries",
+                    "detail": "Offer select by condition, sort, join on a key and totals by group. Save common reports under names."
+                  },
+                  {
+                    "title": "Control access",
+                    "detail": "Separate reading, adding, correcting and administering. Corrections add a new log entry with a reason, never erase history."
+                  },
+                  {
+                    "title": "Export in plain text",
+                    "detail": "Write each table as delimited text with a header line and a description file, so data can leave the program at any time."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "In the granary case, tables might be varieties, bins, households and movements. Every receipt or issue is one movement row with date, bin, variety, household, quantity in kilograms, direction and recorder. Stock in a bin is the total received minus the total issued, calculated from movements. Cache that figure only if reports become too slow, and check it nightly against the calculation."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_databases_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f82_databases_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Enter a known set of about 50 records and compare every report with totals worked by hand. Attempt invalid entries: negative stock, a nonexistent household, a duplicate key, an impossible date. All must be refused with a clear message."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interrupt a practice transfer between its two updates, restart, and confirm that either both or neither happened. Rebuild all indexes and check that reports are unchanged. Restore from backup onto another machine and compare record counts and control totals."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Totals that differ from paper often reveal duplicate entry or a join that counts rows twice.",
+                  "A record visible in the table but missing from search indicates a stale index.",
+                  "Slow reports usually need an index on the filtered column.",
+                  "Disagreement after recovery suggests the log was not flushed before the table."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reconcile physical stock with the database at fixed intervals. Record differences as adjustments with reasons."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not make this the sole source of medication, allergy or blood group information. Verify critical facts with the patient and a paper record, as described in [[Health Records]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Time the three most frequent queries with ten times the current number of records, generated artificially, to learn when growth will become a problem."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Print one trial report and hand it to its intended reader. Check that headings state units, the period covered and the date produced, so that an old printout cannot be mistaken for current figures."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_databases_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f82_databases_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Sound databases support [[Public Works Administration]] records, [[Logistics]], health planning, and the datasets behind [[Learning from Data]]. Combined with [[Local Networks]], several people can consult one agreed set of facts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the table descriptions and a plain-text export in the archive after each season. Historians, planners and future maintainers can then use the facts even if the database program no longer runs, which links this work to [[History and Preservation]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start with one table family that matters, run it well for a season, and only then add others. Trust earned by correct stock figures makes later health or land records far easier to introduce."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_software_design_understand",
+    "floorId": "floor_82",
+    "subjectId": "f82_software_design",
+    "shelf": "Understand",
+    "title": "How software design works",
+    "description": "Organising programs into understandable parts so they can be built, checked, changed and handed on.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f82_software_design_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f82_software_design_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Design decides how a program is divided and how the parts communicate. The chief enemy is complexity: the amount a person must keep in mind to make a safe change. Good design lets one part be understood and altered without studying all the others."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A module groups related data and operations behind an interface, a stated set of requests with their inputs, outputs and errors. Details hidden behind it can change freely. A strong module has one clear purpose and few connections to others."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Layers place general services below and specific tasks above: device driver, file system, database, stores program, report screen. Calls go downward through interfaces. This resembles interchangeable parts from [[Interchangeable Parts]], where agreed dimensions let components be replaced."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Design begins with requirements, meaning what users need and the limits such as memory, speed, safety and who will maintain it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Two measures help in discussion. Coupling is how much one module depends on the inner workings of others, and should be low. Cohesion is how closely the contents of one module belong together, and should be high. Neither needs a precise number to be useful when two people compare proposals."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_software_design_understand_c2",
+        "title": "Signs of good and poor design",
+        "pages": [
+          {
+            "id": "f82_software_design_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Good sign", "Warning sign"],
+                "rows": [
+                  ["each module explained in one sentence", "a module called miscellaneous"],
+                  ["change affects one place", "same edit needed in many places"],
+                  ["errors reported where found", "failures silently ignored"],
+                  ["data has one owner", "many parts alter shared values"],
+                  ["tests run without special hardware", "testing needs the whole system"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Useful patterns include separating calculation from input and output, so rules can be tested alone; describing varying details in data tables, not code; and representing a changing situation as a state machine, with named states and allowed moves between them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plain text formats with named, documented fields outlast the programs that wrote them. Include a format version number in each file so later software can recognise old data."
+              },
+              {
+                "kind": "paragraph",
+                "text": "As a small example, an order for seed might be in the states requested, approved, issued or cancelled. Writing the allowed moves in a table shows at once that issued cannot return to requested, and gives testers a complete list of cases to try."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_software_design_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f82_software_design_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Designing for imagined future needs adds parts that are never used and must still be maintained. The opposite error, patching without any structure, makes each change riskier than the last. Copying a block of code and altering it creates twins that drift apart."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rewriting a large working system from nothing often loses knowledge buried in its special cases. Prefer replacing one module at a time behind its interface."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No design method guarantees success. Requirements discovered in use will change earlier decisions. Software cannot solve a disagreement about rules or an unreliable data-collection habit; settle those with the people involved first."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Documentation can also mislead when it is no longer true. Keep it short, store it beside the code, and update it in the same change that alters the behaviour it describes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_software_design_build",
+    "floorId": "floor_82",
+    "subjectId": "f82_software_design",
+    "shelf": "Build",
+    "title": "Building a software design from scratch",
+    "description": "Organising programs into understandable parts so they can be built, checked, changed and handed on.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f82_software_design_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f82_software_design_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need programming from floor 81, [[Algorithms]], [[Data Structures]] and [[Software Testing]], plus [[Technical Drawing]] for clear diagrams and [[Project Planning]] for stages. You need paper, a board and people who do the task being supported."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spend time watching that work as it is done now. Collect forms, note interruptions, and ask what goes wrong. Do not start from a screen you wish to draw."
+              },
+              {
+                "kind": "paragraph",
+                "text": "As a running example, take a clinic appointment and supply program, or a granary ledger."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide who has the final word when users want conflicting things, and agree how requests for change will be recorded and ranked. Set aside time for maintenance from the start, since a program in daily use will need attention for as long as it is used."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Collect five or six real past cases, including awkward ones such as a returned loan or a spoiled sack, and keep them beside the requirements as examples every design must handle."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_software_design_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f82_software_design_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Write the purpose",
+                    "detail": "Two or three sentences saying who uses it, for what, and what is outside its job."
+                  },
+                  {
+                    "title": "List requirements and limits",
+                    "detail": "Number them. Mark essential, desirable and later. Add measurable limits, for example a stock lookup answers within 2 seconds with 10,000 records on the slowest available machine."
+                  },
+                  {
+                    "title": "Walk through scenarios",
+                    "detail": "Describe normal use, a mistake, a power cut, a full disk, an absent expert and a correction of old data. Each reveals requirements."
+                  },
+                  {
+                    "title": "Draw data and flow",
+                    "detail": "Show what information enters, where it is stored, which steps change it and what leaves."
+                  },
+                  {
+                    "title": "Divide into modules",
+                    "detail": "For each write its purpose, the data it owns and its operations. Where two modules need constant knowledge of each other, merge or redraw them."
+                  },
+                  {
+                    "title": "Specify interfaces",
+                    "detail": "For each operation state inputs, units, results, errors and what remains unchanged after an error."
+                  },
+                  {
+                    "title": "Compare two designs",
+                    "detail": "Sketch a second option and score both for simplicity, memory, speed and ease of repair. Record why you chose."
+                  },
+                  {
+                    "title": "Build a thin slice",
+                    "detail": "Make one complete path from entry to saved record to report, with crude screens. Show users within days, not months."
+                  },
+                  {
+                    "title": "Grow in small increments",
+                    "detail": "Add one requirement, test, commit it with [[Version Control]], then continue. Improve structure as part of each change."
+                  },
+                  {
+                    "title": "Write the maintainer's guide",
+                    "detail": "Overview diagram, build instructions, data formats, known faults, decisions with reasons, and how to restore service."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "For the granary ledger, possible modules are screen and keyboard handling, rules for receipts and issues, record storage, reports, and backup. The rules module takes a requested movement and current stock and returns either an approved change or a reason for refusal. It reads no keyboard and writes no files, so hundreds of cases can be tested in seconds, and the same rules serve any future screen."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before coding, act out the design. Give each module's description to one person, pass written requests between them, and see whether anyone needs information their module was not given. Missing or misplaced responsibilities show up within an hour."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_software_design_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f82_software_design_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Give the design pages to a programmer who did not help. Ask them to say where they would make three plausible changes, such as adding a new unit of measure. If each answer touches one or two modules, the division is sound."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask users to perform real tasks without coaching and note where they hesitate or err. Measure the limits you wrote with full-size data."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "If every test needs elaborate setup, calculation is tangled with devices.",
+                  "If a fix often causes a new fault elsewhere, look for hidden shared data.",
+                  "If users keep side notes on paper, the program lacks something they need.",
+                  "If nobody but the author can build it, the instructions are incomplete."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold a short review after each release: what failed, what was hard to change, and what one improvement comes next."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Where software controls anything that can injure, design the safe state first: heaters off, motion stopped, valves in the position agreed as safe. Independent mechanical or electrical protection must act even if the program freezes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count the interruptions in a week of real use: crashes, confusing messages, manual corrections and calls to the author. A falling count shows progress better than the number of features added."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When a fault is fixed, ask which design weakness allowed it. If the same weakness appears twice, schedule a structural change with its tests, keep it separate from new features, and confirm that outputs are unchanged afterwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_software_design_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f82_software_design_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good design makes large systems possible, including [[Network Services]], [[Industrial Controllers]] and later [[AI Safety]] work. The same habits of interfaces and written decisions strengthen workshops and institutions, linked to [[Systems Thinking]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep each decision record to a few lines: the date, the question, the options, the choice and what would make you reconsider. Years later this prevents a new maintainer from undoing a safeguard whose purpose was forgotten."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach one newcomer to make a small change using only the guide, and revise whatever confused them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_software_design_foundations",
+    "floorId": "floor_82",
+    "subjectId": "f82_software_design",
+    "shelf": "Foundations",
+    "title": "Software Design: Foundations",
+    "description": "Core principles that keep software manageable as it grows.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f82_software_design_foundations_c1",
+        "title": "Modules and interfaces",
+        "pages": [
+          {
+            "id": "f82_software_design_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A module groups related code and exposes a small interface to the rest of the program. Other parts depend on the interface rather than on the internal details, which allows the inside to change safely.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Information hiding, a principle described by David Parnas in the 1970s, suggests that each module should hide the decisions most likely to change.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Keep each module focused on one job.",
+                  "Expose only what other parts need.",
+                  "Name things so that their purpose is clear."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A good design makes the most common changes easy and the rarest changes possible. Ask which parts of a program are likely to change first, such as the user interface or a data format, and place them behind clear boundaries. Sensible priorities keep effort focused where it pays off."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_software_design_foundations_c2",
+        "title": "Coupling and cohesion",
+        "pages": [
+          {
+            "id": "f82_software_design_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cohesion measures how closely the parts of one module belong together. Coupling measures how much one module depends on others. Good designs aim for high cohesion and low coupling.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "These terms were popularised in structured design work of the 1970s and remain a common way to judge a design. Design ideas have been refined through decades of experience with large projects, including failed attempts at very ambitious systems. Many teams now favour simple, well tested structures over elaborate frameworks that are hard to understand. Clarity has repeatedly proved more valuable than cleverness in long lived software."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Design principles are guides rather than laws. A small program may not need many layers, and adding them early can make it harder to change.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interfaces are a contract between parts of a program. When the contract is clear, one team can improve its module without breaking others. Documenting what each function promises, including the inputs it accepts and the errors it may report, makes that contract visible."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_software_design_practice",
+    "floorId": "floor_82",
+    "subjectId": "f82_software_design",
+    "shelf": "Practice",
+    "title": "Software Design: Practice",
+    "description": "Applying design principles to a small project from the planning stage onward.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f82_software_design_practice_c1",
+        "title": "Planning the parts",
+        "pages": [
+          {
+            "id": "f82_software_design_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Before writing code, sketch the main parts and the data that moves between them. A simple diagram or list of responsibilities often reveals problems early.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "List the main tasks the program must perform.",
+                  "Group tasks that change for the same reason.",
+                  "Define the data each part receives and returns."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write the interfaces first and check them with a small example before filling in the details.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Small design exercises help build skill. Choose a simple task, such as a program that tracks expenses, and split it into three or four modules. Write down what each module does before coding, then review whether the split feels natural when the code is complete."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_software_design_practice_c2",
+        "title": "Refactoring safely",
+        "pages": [
+          {
+            "id": "f82_software_design_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Refactoring changes the structure of code without changing what it does. Tests give confidence that behaviour stays the same after each small change.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make one change at a time, run the tests, and keep the change small enough to review. Large rewrites are harder to check and often introduce new faults.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Many long lived software projects were rescued by steady refactoring rather than by a single large rebuild. Patterns are useful tools for organising code, but they should be applied to real problems rather than added in advance. A design that uses one pattern for a clear purpose is usually easier to maintain than one that uses many patterns with weak reasons."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good names, short functions and clear comments help the next reader, who may be you in a year's time.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Design choices are easier to defend when they are written down. A short record of the main decisions, their reasons and the alternatives considered helps future readers. Such a record also reminds the team why an unusual choice was made."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_version_control_understand",
+    "floorId": "floor_82",
+    "subjectId": "f82_version_control",
+    "shelf": "Understand",
+    "title": "How version control works",
+    "description": "Recording every change to files so that history can be examined, restored and combined.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f82_version_control_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f82_version_control_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Version control keeps a history of a set of files as a series of saved states, often called commits or revisions. Each records the content, who made it, when, which earlier state it came from and a message explaining why."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It answers practical questions: what changed since yesterday, who altered this rule and for what reason, what did the system look like when it last worked, and how to combine two people's edits."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Storage can be saved as full copies, as differences between versions, or as content identified by a fingerprint. A cryptographic hash, a short value computed from content, changes if even one character changes, so it can name a file's content and detect damage. Identical files then need storing only once."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A branch is a separate line of development. Merging brings its changes back. A conflict occurs when two lines changed the same place differently, and a person must decide."
+              },
+              {
+                "kind": "paragraph",
+                "text": "History is most valuable when each saved state is a working one. A reader looking for the change that introduced a fault can then test earlier versions, halving the range each time as in binary search, and arrive at the responsible change in a few steps."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_version_control_understand_c2",
+        "title": "Forms and how to recognise them",
+        "pages": [
+          {
+            "id": "f82_version_control_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Form", "Description", "Suits"],
+                "rows": [
+                  ["Dated copies", "folders named by date", "one person, no tools"],
+                  ["Central store", "one shared master history", "small team on one network"],
+                  ["Distributed", "every copy holds full history", "teams often disconnected"],
+                  ["Paper register", "numbered revisions and notes", "drawings, procedures"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Line-by-line comparison works well for program source and plain text. Images, sound and other binary files can be stored but not meaningfully merged, so only one person should edit such a file at a time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Distributed history fits offline communities, since two villages can work separately and exchange changes later on carried storage."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tags are fixed names attached to particular states, used for releases. Unlike a branch, a tag should never move, so that the name printed on an installed system always leads back to exactly the same sources."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_version_control_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f82_version_control_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Large commits that mix unrelated changes are hard to review or reverse. Messages such as fixed stuff are useless later. Keeping generated files in history wastes space and causes conflicts; store the sources and build instructions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Secrets such as passwords or private keys must never be committed, because history keeps them even after removal from the latest version. If one slips in, treat it as exposed and replace it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A merge that succeeds without conflict can still be wrong: one person renames an idea while another adds a use of the old meaning. Test after every merge. A single repository on one device is not a backup, and rewriting shared history can destroy colleagues' work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The method also depends on people. A group must agree when to share work, how to resolve disagreements and who may change released versions, much as in [[Councils and Voting]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_version_control_build",
+    "floorId": "floor_82",
+    "subjectId": "f82_version_control",
+    "shelf": "Build",
+    "title": "Building version control from scratch",
+    "description": "Recording every change to files so that history can be examined, restored and combined.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f82_version_control_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f82_version_control_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need files and safe replacement from [[File Systems]], hash tables and graphs from [[Data Structures]], a language from [[Programming Languages]], and automated checks from [[Software Testing]]. Archive practice from [[Libraries and Archives]] helps with naming and storage."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather at least two storage devices kept in different buildings. Decide who may approve changes to the master line."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If an established version control tool survives on your machines, use it and copy its documentation. Otherwise start with disciplined dated copies today, then build the tool below."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write a one-page agreement on commit messages. A useful form is a short summary line, then the reason, the tests run and anything a later reader should watch. Decide how often copies are exchanged between buildings, for example every week and before any risky change."
+              },
+              {
+                "kind": "paragraph",
+                "text": "List what would hurt most to lose, and place it under control first. For many communities this is controller programs, build instructions and the database layout, each of which may exist in a single copy today."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_version_control_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f82_version_control_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Start with copies",
+                    "detail": "Make a folder holding the project. At each working stage copy it to a new folder named number and date, and append one line to a log: number, author, reason, tests passed. Never edit an old copy."
+                  },
+                  {
+                    "title": "Choose what to include",
+                    "detail": "Include source, test inputs, expected outputs, documents and build instructions. Exclude temporary files, generated programs and secrets."
+                  },
+                  {
+                    "title": "Compare files",
+                    "detail": "Write a difference tool that finds the longest common sequence of lines between two files and prints removed and added lines. Test it on tiny files by hand."
+                  },
+                  {
+                    "title": "Store content by fingerprint",
+                    "detail": "Use a well documented cryptographic hash from your archive; do not invent one for protection against tampering. Save each file once under its value."
+                  },
+                  {
+                    "title": "Record commits",
+                    "detail": "Each commit lists file names with fingerprints, parent commit, author, date and message. Name it by the hash of that text."
+                  },
+                  {
+                    "title": "Restore and inspect",
+                    "detail": "Add commands to list history, show differences and rebuild any commit into an empty folder."
+                  },
+                  {
+                    "title": "Add branches",
+                    "detail": "A branch is a named pointer to a commit that moves forward with new work."
+                  },
+                  {
+                    "title": "Merge three ways",
+                    "detail": "Compare both branch tips with their common ancestor. Take a change made on only one side; mark places changed on both for a person to resolve."
+                  },
+                  {
+                    "title": "Exchange offline",
+                    "detail": "Export missing commits and file objects to carried media, verify every hash on arrival, then merge."
+                  },
+                  {
+                    "title": "Tag releases",
+                    "detail": "Name each version put into use and keep its built program and instructions."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A worked three-way merge: the ancestor has the line limit equals 10. One branch changes it to 12 and the other leaves it, so the result is 12. If one chooses 12 and the other 15, the tool shows ancestor and both versions, and the two authors must decide from the reasons in their messages. After resolving, run all tests and commit the merge with an explanation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When adding the exchange command, never overwrite the receiving history automatically. Import into a separately named branch, inspect the list of changes, and merge deliberately. If verification fails, discard the carried copy and ask for a fresh one."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_version_control_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f82_version_control_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Commit ten small changes, delete the working folder on a practice copy, and restore versions 1, 5 and 10. Compare byte by byte with saved references. Alter one byte in a stored object and confirm that the verification command reports it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Create a deliberate conflict with two people editing the same line, and another where edits are in different places. Only the first should demand a decision."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Response"],
+                "rows": [
+                  ["Cannot tell why a line changed", "require reasons in messages"],
+                  ["Frequent painful conflicts", "merge smaller changes more often"],
+                  ["Release cannot be rebuilt", "record tool versions with the tag"],
+                  [
+                    "Missing history after device failure",
+                    "synchronise to a second location regularly"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Monthly, have someone rebuild the current release from the second copy using only written instructions."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Before any command or script that removes history or overwrites a folder, make a separate copy and read the target name aloud to a second person. Most losses of history come from hurried cleanup."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run the verification of every stored fingerprint before and after each exchange. Record the latest commit identifier on paper at each release; it provides an independent check that the history received elsewhere is the one intended."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the paper log too. Pick a dated entry and confirm that the named folder exists, builds and passes the tests recorded for it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_version_control_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f82_version_control_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Versioned work lets many contributors improve [[Operating Systems]], [[Compilers]], controller programs and the library's own guides. It supports [[Backups and Recovery]], accountability in [[Digital Ethics]] and long-term [[Knowledge Organisation]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The same habit suits procedures, maps and engineering drawings. A workshop that can say which revision of a boiler drawing was used, and why it changed, can investigate failures honestly and avoid building from an obsolete sheet."
+              },
+              {
+                "kind": "paragraph",
+                "text": "History also credits contributors and shows newcomers how a system grew, one small reasoned step at a time."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_version_control_foundations",
+    "floorId": "floor_82",
+    "subjectId": "f82_version_control",
+    "shelf": "Foundations",
+    "title": "Version Control: Foundations",
+    "description": "Why version control matters and how changes are stored as a history.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f82_version_control_foundations_c1",
+        "title": "Why track changes",
+        "pages": [
+          {
+            "id": "f82_version_control_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Version control records each change to a set of files along with a message explaining it. This makes it possible to see who changed what, compare versions and return to an earlier state.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Early systems locked files so that only one person could edit at a time. Distributed systems later let every copy of a project hold the full history.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "A commit is a saved snapshot of the changes.",
+                  "A branch is a separate line of work.",
+                  "A merge brings the changes of one line into another."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Version history is also a tool for learning. Reading the history of a project shows how a problem was found, discussed and solved. Newcomers often learn more from a clear sequence of commits than from a long document describing the code."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_version_control_foundations_c2",
+        "title": "Histories and conflicts",
+        "pages": [
+          {
+            "id": "f82_version_control_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "When two people change the same lines, the system reports a conflict. A person must then decide which version to keep, or combine them sensibly.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Conflicts are a normal part of shared work. They signal that two people need to talk about a shared piece of code. Early version control tools were slow and often hard to use, which discouraged frequent commits. Newer tools made branching fast and inexpensive, and that change encouraged smaller and more frequent updates to shared code. The habits built around these tools now shape how most software teams work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A clear history with small, well described commits is easier to search than a few large commits with vague messages.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teams often agree on a main line that is always kept in a working state. Changes are merged into it only after they have been reviewed and tested. This simple rule protects everyone from being blocked by someone else's unfinished work."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f82_version_control_practice",
+    "floorId": "floor_82",
+    "subjectId": "f82_version_control",
+    "shelf": "Practice",
+    "title": "Version Control: Practice",
+    "description": "Good habits for committing, branching and reviewing changes in a team.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f82_version_control_practice_c1",
+        "title": "Writing good commits",
+        "pages": [
+          {
+            "id": "f82_version_control_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Each commit should do one thing and have a short message that explains why the change was made, not only what changed.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Make small, focused changes.",
+                  "Test before committing.",
+                  "Describe the reason in the message.",
+                  "Avoid committing generated files or secrets."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reviewing a commit before sharing it often catches mistakes that the author has become blind to.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A practical habit is to commit often while working and then tidy the history before sharing. Combining small temporary commits into a few meaningful ones makes the story clearer. Care at this stage saves reviewers time and makes later searches easier."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f82_version_control_practice_c2",
+        "title": "Working with branches",
+        "pages": [
+          {
+            "id": "f82_version_control_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Create a branch for each task so that the main line stays stable. When the task is complete, merge the branch after review and tests pass.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep branches short-lived. Long branches drift from the main line and produce large, hard merges.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Many teams adopted short branch workflows in the 2000s as continuous integration became common. Some teams keep a short written guide to their workflow, covering naming rules, review expectations and how to resolve conflicts. A guide like this saves time for new members and reduces friction during busy periods."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree on a simple team convention for names and reviews, and write it down so that newcomers can follow it.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review is one of the most useful parts of version control. A reviewer reads the change, checks it against the goal, and asks questions when something seems unclear. Constructive review improves the code and spreads knowledge about the project across the team."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

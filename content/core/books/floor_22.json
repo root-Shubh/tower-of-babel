@@ -1,0 +1,1633 @@
+[
+  {
+    "id": "f22_baking_and_ovens_understand",
+    "floorId": "floor_22",
+    "subjectId": "f22_baking_and_ovens",
+    "shelf": "Understand",
+    "title": "How baking and ovens work",
+    "description": "Build a retained-heat oven and bake reliable bread.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f22_baking_and_ovens_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f22_baking_and_ovens_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A retained-heat oven is a thick, domed chamber. A fire burns inside it, the walls absorb heat, the ashes are raked out and food cooks from the stored warmth radiating from floor and dome. Thick mass holds heat longer but needs more fuel and time to warm. An insulating outer layer slows heat loss."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Bread rises because gas becomes trapped in dough. Wheat contains proteins that form gluten, a stretchy network, when flour is wetted and worked. Yeasts ferment sugars and release carbon dioxide, which inflates the network. In the oven the gas expands, starch sets and the surface browns. Barley, oats, maize and millet form little gluten, so they make flatbreads or are mixed with wheat."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A sourdough starter is a flour and water mixture holding wild yeasts and acid-forming bacteria. Its acid helps protect it from spoilage and improves keeping quality. Flatbreads need no starter and cook quickly on a hot stone or pan, which saves fuel."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat reaches the loaf in three ways. The hot floor conducts heat into the base, the glowing dome radiates onto the top, and hot moist air circulates around it. Steam from the dough, trapped by a closed door, keeps the crust soft long enough for the loaf to expand before it hardens. A very leaky oven therefore gives small, thick-crusted bread."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_baking_and_ovens_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f22_baking_and_ovens_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Oven materials come from [[Finding Clay]] and [[Earth Building]]. Clay mixed with sand and chopped straw resists cracking. Avoid river stones and wet or layered rock in fire areas, because trapped water can burst them."
+              },
+              {
+                "kind": "table",
+                "columns": ["Material", "Good sign", "Poor sign"],
+                "rows": [
+                  [
+                    "Oven clay",
+                    "Rolls into a thin coil without breaking",
+                    "Crumbles or shrinks badly when dry"
+                  ],
+                  [
+                    "Floor tiles or flat bricks",
+                    "Dry, even, ring when tapped",
+                    "Dull sound, cracks"
+                  ],
+                  ["Flour", "Fresh nutty smell", "Rancid, musty or insect webbing"],
+                  [
+                    "Starter",
+                    "Bubbles, pleasant sour smell, rises after feeding",
+                    "Pink, orange or fuzzy growth"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Discard any starter with coloured or fuzzy growth, wash the jar in boiling water and begin again."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_baking_and_ovens_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f22_baking_and_ovens_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Firing a new oven hard before it is dry causes cracks and steam bursts. Putting bread in too soon after raking out coals burns the crust while the middle stays raw. Too little salt or very warm dough gives sour, collapsing loaves."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Temperature judged by hand or flour is approximate, and every oven differs. Learn your own by keeping notes. Baking is fuel hungry, so share firings between households and use the falling heat for stews, drying and so on. Grain stored damp can grow moulds whose poisons survive baking; never bake with mouldy flour or grain."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Ergot, a dark horn-shaped growth replacing grains in rye and some other cereals, is poisonous and baking does not make it safe. Remove it by hand and screening, and reject badly affected grain."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An oven is not a precision instrument. The first loaves from any new oven are usually uneven, so treat them as tests and change only one thing at a time. A small dome loses heat quickly, while a very large one wastes fuel for a small household."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f22_baking_and_ovens_build",
+    "floorId": "floor_22",
+    "subjectId": "f22_baking_and_ovens",
+    "shelf": "Build",
+    "title": "Building a clay bread oven from scratch",
+    "description": "Build a retained-heat oven and bake reliable bread.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f22_baking_and_ovens_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f22_baking_and_ovens_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need clay, sand and chopped straw from [[Preparing Clay]] (floor 18), fired bricks or tiles from [[Bricks and Tiles]] (floor 18), a stone or earth base as in [[Foundations and Drainage]] (floor 19), dry fuel from [[Firewood and Fuel]] (floor 3), flour from [[Threshing and Milling]] (floor 16) and salt from stores or trade."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A waist-high level base about 120 cm across, under a roof but well clear of thatch (at least 3 m if possible)",
+                  "Floor space for an oven 70 to 80 cm internal diameter",
+                  "About 150 to 200 litres of clay mix and 80 to 100 litres of moist sand for a temporary dome form",
+                  "A long wooden peel, a metal or wooden rake and a damp mop of cloth on a pole"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "To begin a starter, mix equal weights of whole flour and cooled boiled water in a clean pot, cover loosely and keep it comfortably warm. Each day discard half and feed it again with fresh flour and water. It is usually ready after about one to two weeks, when it reliably doubles within several hours of feeding. Timing varies with temperature and flour."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_baking_and_ovens_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f22_baking_and_ovens_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Lay the floor",
+                    "detail": "Bed flat dense bricks or tiles tightly on a 5 to 10 cm layer of sand over an insulating bed of ash or dry broken pottery. Check that no edge catches a sliding stick."
+                  },
+                  {
+                    "title": "Form the dome",
+                    "detail": "Heap damp sand into a dome about 40 cm high on the floor. Smooth it and cover it with wet leaves or cloth as a separator. Mark the door width on the front."
+                  },
+                  {
+                    "title": "Apply the inner layer",
+                    "detail": "Mix roughly one part clay to two or three parts sand, adding only enough water to bind. Press handfuls into a layer 8 to 10 cm thick, working upward and compacting without smearing. Test bricks of the mix beforehand and choose the one that cracks least."
+                  },
+                  {
+                    "title": "Cut the door",
+                    "detail": "After several hours, when the shell holds firmly, cut an arched opening about 25 cm high, near 60 to 65 percent of the dome height. Carefully scoop out the sand."
+                  },
+                  {
+                    "title": "Insulate and cover",
+                    "detail": "After a few days add 8 to 10 cm of clay mixed with plenty of straw, then a thin sand and clay plaster. Let it dry for one to three weeks under cover."
+                  },
+                  {
+                    "title": "Cure with small fires",
+                    "detail": "Light small fires for an hour, increasing size over several days. Fill minor cracks with the inner mix. Heavy steam means it is still damp."
+                  },
+                  {
+                    "title": "Make the dough",
+                    "detail": "For two loaves mix 1 kg wheat flour, 650 to 700 g water, 20 g salt and about 200 g active starter. Knead 10 minutes until smooth and stretchy. Let rise until roughly doubled, often 4 to 8 hours depending on warmth, shape, and rest 1 to 2 hours."
+                  },
+                  {
+                    "title": "Heat and bake",
+                    "detail": "Burn a brisk fire for 1.5 to 2.5 hours until soot on the dome burns off pale. Rake out, mop the floor, and close the door for 10 to 15 minutes to even the heat. A pinch of flour on the floor should brown in about 20 to 30 seconds; instant blackening means wait. Load, close and bake 30 to 45 minutes."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never close a door on burning wood or coals inside a building, and never bring live charcoal indoors. Carbon monoxide has no smell and kills sleepers. Operate the oven outdoors or in a very open shelter."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_baking_and_ovens_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f22_baking_and_ovens_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A baked loaf is deep brown, sounds hollow when its base is tapped and has no gummy centre when cut after cooling. With a salvaged food thermometer, the middle should reach about 90 to 96 C."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Likely cause and remedy"],
+                "rows": [
+                  ["Black base, raw middle", "Floor too hot; wait longer after raking"],
+                  ["Pale crust", "Fire longer or close the door better"],
+                  ["Dense loaf", "Starter weak, dough too cold or under-risen"],
+                  ["Flat loaf", "Over-risen or too wet; shorten the rise"],
+                  ["Deep cracks in dome", "Dried or fired too fast; patch and slow down"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write down fuel weight, firing time and results for each batch. After a few weeks the notes show the smallest fire that bakes well. Use the cooling oven for slow stews, then for drying fruit as described in [[Drying and Smoking]]."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Use dry cloth pads and a long peel, since wet cloth passes burning steam to the hand. Keep children outside a marked space around the door and put hot ashes into a lidded, non-flammable container."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test heat retention by noting how long after raking out the oven can still brown flour. A well-insulated dome stays useful for hours, and the outer surface should be only warm, never too hot to touch. If the outside gets very hot or smokes, let it cool, find thin or cracked places and add insulation. Inspect the roof overhead and nearby timber after each of the first firings."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_baking_and_ovens_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f22_baking_and_ovens_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable baking turns stored grain into portable food for builders and travellers. Control of hot chambers supports [[Pottery and Kilns]] skills and later [[Furnaces and Bellows]], and the care of a starter introduces the living cultures used in [[Salting and Fermenting]] and [[Fermentation Technology]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f22_safe_food_handling_understand",
+    "floorId": "floor_22",
+    "subjectId": "f22_safe_food_handling",
+    "shelf": "Understand",
+    "title": "How food becomes unsafe",
+    "description": "Keep food safe from preparation through serving and storage.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f22_safe_food_handling_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f22_safe_food_handling_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Many germs in food cannot be seen, smelled or tasted. They multiply fastest in moist, low-acid food held warm, roughly between 5 and 60 degrees C. Within a few hours a small number can become enough to cause illness. Thorough cooking kills most of them, but some leave poisons or tough spores that survive."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Four habits prevent most trouble: keep clean, separate raw from cooked, cook thoroughly, and keep food either hot or cool, or eat it promptly. Safe water, covered in [[Water Disinfection]], underlies all four."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Contamination moves by hands, tools, cloths, flies, rodents, soil and the cook's own illness. A board used for raw meat transfers germs to bread cut on it next."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The people most at risk are infants, elderly people, pregnant women and anyone already weak or ill. A meal that gives a healthy adult mild discomfort may kill one of them. Plan kitchen standards around the most vulnerable person who will eat the food."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_safe_food_handling_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f22_safe_food_handling_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "High-risk foods include meat, poultry, fish, shellfish, eggs, milk, cooked rice and grains, beans and gravies. Lower-risk foods include dry grain, hard bread, well-dried fruit and properly made acid or salted preserves."
+              },
+              {
+                "kind": "table",
+                "columns": ["Warning sign", "What it suggests"],
+                "rows": [
+                  ["Slime, sour or putrid smell", "Bacterial spoilage"],
+                  [
+                    "Fuzzy or coloured mould",
+                    "Possible mould toxins; discard grain, nuts and soft foods"
+                  ],
+                  ["Bulging or leaking sealed container", "Gas from microbes; discard unopened"],
+                  ["Frothing in food not meant to ferment", "Spoilage"],
+                  ["Insect webbing or droppings", "Pest contamination"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Absence of these signs does not prove safety. When in doubt about high-risk food, throw it away where animals and children cannot reach it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Judge water and equipment too. A clean surface looks clean, feels free of grease and has no odour, yet may still carry germs until washed and disinfected. Cracked pots, split boards and frayed spoons hold food in places that cannot be scrubbed, so retire them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_safe_food_handling_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f22_safe_food_handling_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Leaving a large pot to cool overnight is a classic mistake, because the centre stays warm for many hours. Reheating briefly warms the food without killing what grew. Tasting to check safety can itself make someone ill. Washing raw meat spreads germs by splashing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cooking cannot rescue spoiled food or remove many natural toxins, including those in poisonous fungi and some plants described in [[Food Hazards]]. Home bottling of low-acid food without proper pressure equipment and training risks botulism, a paralysing illness. Prefer drying, salting or eating fresh."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Blurred or double vision, drooping eyelids, difficulty swallowing or breathing after preserved food needs emergency care at once. Keep the container labelled and stop anyone else eating from it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Shared feasts concentrate risk because food is cooked early, held for hours and touched by many people. Cook closer to serving time, divide the work into small batches and give each dish one named person who keeps it covered and hot. A rule that nobody can follow with the available water and fuel will be ignored, so design routines that fit real conditions and then keep them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f22_safe_food_handling_build",
+    "floorId": "floor_22",
+    "subjectId": "f22_safe_food_handling",
+    "shelf": "Build",
+    "title": "Building a safe kitchen routine from scratch",
+    "description": "Keep food safe from preparation through serving and storage.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f22_safe_food_handling_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f22_safe_food_handling_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need disinfected water from [[Water Disinfection]] (floor 4), a handwashing station from [[Handwashing and Cleanliness]] (floor 4), covered pottery from [[Forming Vessels]] (floor 18), a hearth from [[Stoves and Chimneys]] (floor 19), woven covers from [[Looms and Weaving]] (floor 21) and storage arranged as in [[Food Storage]] (floor 16)."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A raised washable work table",
+                  "Separate boards and knives marked for raw animal foods and for ready-to-eat foods",
+                  "A poured-water handwash vessel, soap or clean ash, and drying cloths washed daily",
+                  "A cool store, such as a shaded pit or a double-pot evaporative cooler",
+                  "A refuse bucket with a tight lid"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Build the evaporative cooler from two unglazed pots, one inside the other, with wet sand between them and a damp cloth over the top. Stand it in shade with moving air and keep the sand moist with clean water. It works well in dry air and poorly in humid weather. It slows spoilage of vegetables but is usually not cold enough to make meat or cooked food safe for long."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree who is responsible for water, cleaning, fire and storage on each day. Write the rules as simple pictures on the kitchen wall for those who cannot yet read."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_safe_food_handling_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f22_safe_food_handling_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Zone the kitchen",
+                    "detail": "Place raw preparation downstream of the clean serving area so that dirty items never cross it. Keep latrines far away and animals outside. Fit door and window screens where possible."
+                  },
+                  {
+                    "title": "Wash hands",
+                    "detail": "Scrub all surfaces with soap for at least 20 seconds before food work and after latrine use, nose wiping, handling raw meat, animals, refuse or sick people."
+                  },
+                  {
+                    "title": "Exclude sick cooks",
+                    "detail": "Anyone with diarrhoea, vomiting, jaundice or infected sores on the hands stays away from food. Common practice is to wait at least two full days after vomiting and diarrhoea stop; some illnesses need longer and skilled advice."
+                  },
+                  {
+                    "title": "Separate raw and cooked",
+                    "detail": "Use marked tools. After raw work, scrape, wash with hot soapy water, rinse with boiling water and dry in air or sun. Never put cooked meat back on the raw plate."
+                  },
+                  {
+                    "title": "Cook through",
+                    "detail": "Boil soups and stews with stirring. Cut the thickest part of meat: juices should run clear and no pink raw centre should remain. With a salvaged thermometer, aim for at least 75 C at the centre."
+                  },
+                  {
+                    "title": "Serve or cool quickly",
+                    "detail": "Serve within two hours. To keep leftovers, divide into shallow covered dishes no deeper than about 5 cm, stand them in cold water that you refresh, and move them to the cool store."
+                  },
+                  {
+                    "title": "Reheat once",
+                    "detail": "Bring leftovers to a full boil or steaming hot throughout, stirring, and eat them straight away. Without real refrigeration, keep high-risk leftovers only a few hours."
+                  },
+                  {
+                    "title": "Close down",
+                    "detail": "Wash, rinse and air-dry all tools, empty refuse, cover water and food, and sweep up crumbs that draw pests."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Handle eggs and milk with the same care as meat. Boil milk, bringing it to a rolling rise while stirring, before giving it to anyone, especially children. Discard cracked, dirty or foul eggs and cook others until white and yolk are firm for vulnerable people."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_safe_food_handling_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f22_safe_food_handling_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Appoint a person to walk through the kitchen daily with a short checklist, particularly at shared meals and feasts. Look for wet dirty cloths, uncovered food, flies, standing leftovers and empty soap dishes. Test the cool store morning and afternoon with a thermometer if available; otherwise compare how long fresh milk stays sweet inside and outside it, without treating that as a safety guarantee."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Several people ill after one meal: stop serving the suspect food, record who ate what and when, give fluids following [[Oral Rehydration]] and seek skilled help for severe cases",
+                  "Flies persist: cover food, empty refuse more often and find the breeding site",
+                  "Cloths smell: boil and dry them in sun, and keep spares",
+                  "Pests in store: follow [[Pest Control]] and raise containers off the floor"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the meal record for several days, so a later outbreak can be traced. Review it without blaming individuals, since people hide illness when they fear punishment."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Boiling pots and hot fat cause serious scalds. Turn handles inward, carry hot vessels along a clear path with two people if heavy, and keep young children behind a barrier. Cool burns with clean running or poured water for 20 minutes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run a short practice for new helpers: ask them to prepare a pretend meal while another watches for each time raw material touches ready food, or hands go unwashed. Soot or flour dusted lightly on hands before washing shows which parts are commonly missed, usually thumbs, fingertips and backs of hands. Praise improvements and fix the physical causes of failure, such as a water vessel placed too far from the table or a lack of spare boards. Review the checklist after each season, because heat, flies and food types change through the year."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_safe_food_handling_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f22_safe_food_handling_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "These routines protect every shared meal and make safe use of [[Dairy]] and preserved stores. They are practical groundwork for [[Disease Transmission]], [[Food and Water Microbiology]] and [[Community Nutrition]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A trusted kitchen allows large work parties to be fed without losing days to sickness. It also trains people to follow written procedures, name a responsible person and investigate failures calmly, habits that later support [[Quality Control]] and [[Worker Safety]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f22_oils_and_fats_understand",
+    "floorId": "floor_22",
+    "subjectId": "f22_oils_and_fats",
+    "shelf": "Understand",
+    "title": "How oils and fats work",
+    "description": "Obtain, clarify and store edible fats and oils.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f22_oils_and_fats_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f22_oils_and_fats_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Fats and oils are energy-dense foods, giving more than twice the energy per gram of starch or protein. They carry fat-soluble vitamins and flavour. Fats are solid at room warmth and oils are liquid. Both are also needed for lamps, leather dressing, lubrication and soap."
+              },
+              {
+                "kind": "paragraph",
+                "text": "There are two main ways to extract them. Rendering gently heats animal fat so that it melts out of the tissue. Pressing squeezes oil from seeds or fruit that have been cleaned, crushed and sometimes warmed. A third method boils crushed material in water and skims the floating oil."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fats turn rancid through contact with air, light, heat, water and metals such as copper. Cool, dark, full, dry and covered containers slow this."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Temperature controls quality. Rendering only needs to be hot enough to boil off water gently and release fat. As water leaves, the temperature can climb quickly. Fat that smokes is breaking down and is approaching the point where it may catch fire, so take heat away at the first wisp of smoke."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_oils_and_fats_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f22_oils_and_fats_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Use only identified edible sources, confirmed with [[Plant Identification]]. Yields vary widely with variety and method, so measure your own."
+              },
+              {
+                "kind": "table",
+                "columns": ["Source", "Method", "Notes"],
+                "rows": [
+                  ["Beef or mutton fat", "Rendering", "Hard, keeps relatively well"],
+                  ["Pig fat", "Rendering", "Soft lard; store cool"],
+                  ["Milk cream", "Churning, then clarifying", "Butter and ghee"],
+                  [
+                    "Sunflower, sesame, rape",
+                    "Crushing and pressing",
+                    "Choose edible varieties; some rape types are unsuitable"
+                  ],
+                  ["Olive", "Crushing, pressing, settling", "Needs ripe sound fruit"],
+                  ["Nuts and coconut", "Drying and pressing or boiling", "Discard mouldy kernels"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good fat smells mild and clean. Rancid fat smells sharp, paint-like or soapy and tastes bitter or scratchy."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Castor beans contain a deadly poison. Never press them for food or in food equipment. Leave other unfamiliar oil seeds alone until reliably identified; some, including unprocessed cottonseed, contain harmful compounds."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test a new oil seed on a very small scale and keep a labelled sample of the whole plant for checking. Good seed is dry, heavy and free of mould, insect holes and off smells. Crushed seed should leave a greasy mark on cloth or bark that remains after any water has dried."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_oils_and_fats_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f22_oils_and_fats_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Strong heat scorches fat and can ignite it. Leaving water or solids in finished fat causes rapid spoilage. Pressing mouldy seed concentrates risk. Reusing frying oil many times makes it dark, thick, foaming and unpleasant, and it should leave the kitchen."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simple presses leave much oil in the cake. That cake may feed animals if it is from a safe seed, is fresh and is given in moderation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Oil-soaked rags and cloths can heat up on their own as some oils react with air, and then burst into flame, especially drying oils such as linseed. Spread them flat outdoors to dry or keep them under water in a lidded vessel until disposed of safely. Never leave them heaped in a corner."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f22_oils_and_fats_build",
+    "floorId": "floor_22",
+    "subjectId": "f22_oils_and_fats",
+    "shelf": "Build",
+    "title": "Building a rendering and pressing station from scratch",
+    "description": "Obtain, clarify and store edible fats and oils.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f22_oils_and_fats_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f22_oils_and_fats_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need fat from healthy animals as covered by [[Animal Care]] (floor 15), edible seed from [[Staple Crops]] and [[Seed Cultivation]] (floor 12), heavy pots from [[Pottery and Kilns]] (floor 18) or salvaged metal, a controlled hearth from [[Stoves and Chimneys]] (floor 19), press timber from [[Sawing and Joinery]] (floor 8) and strong cloth from [[Looms and Weaving]] (floor 21)."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A heavy-bottomed pot and a tight lid or board ready beside the fire",
+                  "A bucket of sand, kept dry",
+                  "Mortar and pestle or quern used only for food",
+                  "A wooden box or slatted ring press with a follower block and a lever about 2 m long",
+                  "Clean, completely dry storage jars with lids"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never pour water on burning fat: it erupts into a fireball. Cover the pot with a lid, take heat away only if it is safe to do so, and let it cool covered. Render outdoors or on a stable stove, and never leave it unattended."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a site away from thatch with a clear floor, since spilled oil is slippery and flammable. Wear close-fitting natural-fibre clothing and a leather apron. Have clean water ready for burns only, kept apart from the pot. Weigh the raw material and note it so that yields can be compared."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For butter, let cream stand cool until lightly soured or use it fresh from boiled milk, then shake or beat it in a clean vessel until grains of butter separate. Drain the buttermilk, knead the butter in cold safe water until the water runs fairly clear, and use it soon."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_oils_and_fats_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f22_oils_and_fats_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare animal fat",
+                    "detail": "Work while fresh. Trim off meat, glands and dirty parts, chill if possible, and chop into 1 to 2 cm pieces."
+                  },
+                  {
+                    "title": "Render slowly",
+                    "detail": "Add a small cup of water per kilogram to stop early sticking. Heat gently and stir every few minutes for one to three hours. It is nearly done when bubbling calms, showing water has gone, and solids are golden."
+                  },
+                  {
+                    "title": "Strain",
+                    "detail": "Remove from heat, cool a few minutes, and ladle through clean dry cloth into warm dry pots. Pottery with hidden damp or cold pottery may spit or crack."
+                  },
+                  {
+                    "title": "Prepare seed",
+                    "detail": "Winnow, sort out stones and mould, dry well, dehull where possible and crush to a coarse paste. Warm it gently in a pan, stirring, until it is only hot enough to be uncomfortable to hold."
+                  },
+                  {
+                    "title": "Pack the press",
+                    "detail": "Wrap portions in cloth bags, each a flat cake about 3 to 5 cm thick, and stack with slats between to give oil a way out."
+                  },
+                  {
+                    "title": "Apply pressure gradually",
+                    "detail": "Lower the lever, hang weights in stages and wait between additions. Pressing over several hours releases more than a sudden load."
+                  },
+                  {
+                    "title": "Settle and clarify",
+                    "detail": "Stand oil covered for several days. Pour or ladle clear oil from the sediment and strain again. Use cloudy dregs soon in cooking or reserve them for [[Soap Making]]."
+                  },
+                  {
+                    "title": "Store",
+                    "detail": "Fill dry jars nearly to the top, cover, label with source and date, and keep cool and dark."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A loaded lever press stores force. Pin or support the lever, keep fingers and feet clear of the follower and weights, and never stand under a raised beam."
+              },
+              {
+                "kind": "paragraph",
+                "text": "To clarify butter into ghee, heat it gently until it foams, the foam subsides and the milk solids at the bottom turn light golden. Strain at once through clean dry cloth. Because water and most solids are removed, ghee keeps much longer than butter. Water extraction is an alternative for nuts: boil the crushed paste with several times its volume of water, cool, skim the oil and heat the skimmings gently to drive off remaining moisture."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_oils_and_fats_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f22_oils_and_fats_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A drop of rendered fat set on a cold plate should solidify or sit clear without water beads. Sample jars weekly by smell. Weigh raw material and finished oil to compare methods."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Cloudy or spitting oil: water remains; warm gently and settle again",
+                  "Brown, burnt flavour: lower the fire and stir more",
+                  "Low yield: crush finer, dry correctly and press longer",
+                  "Cloth bursts: use smaller cakes and add load more slowly",
+                  "Early rancidity: improve straining, dryness and cool storage"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Label each batch and use the oldest first. Place a small sealed sample in the same store and examine it monthly to learn how long each fat keeps in your climate. Wash presses and cloths in hot ash water or soapy water straight after use, rinse well and dry fully in the sun, because old residue turns rancid and taints the next batch. Inspect lever, pins and slats for cracks before every pressing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_oils_and_fats_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f22_oils_and_fats_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Clean fats improve diets in [[Balanced Diets]], supply [[Soap Making]], soften leather and lubricate axles in [[Wheels and Axles]]. The lever press applies [[Levers and Pulleys]] and foreshadows later screw presses described under [[Inclined Planes and Screws]] and [[Printing Presses]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A surplus of fat provides lamp fuel, which lengthens the working and study day, and waterproofing for boots and tools. Keep lamps stable, shaded from draughts and away from bedding."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f22_balanced_diets_understand",
+    "floorId": "floor_22",
+    "subjectId": "f22_balanced_diets",
+    "shelf": "Understand",
+    "title": "How a balanced diet works",
+    "description": "Plan meals that supply energy, protein and essential micronutrients.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f22_balanced_diets_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f22_balanced_diets_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The body needs energy, protein, essential fats, vitamins, minerals, fibre and water. Starchy staples supply most energy. Pulses, milk, eggs, fish and meat supply protein. Fruit and vegetables supply many vitamins and minerals. Fats add concentrated energy."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No single plant staple provides everything. Variety is the simplest protection. Grains and pulses eaten over the same day complement one another's amino acids, as introduced in [[Nutrition Basics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Needs change with age, size, work, pregnancy, breastfeeding and illness. Young children have small stomachs and need frequent, energy-rich meals. Hard labourers need much more food than people at rest. Exact figures are not necessary for good household planning, but careful observation is."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hunger is only one signal. A person can feel full on bulky starch while lacking protein, vitamins or minerals, and a child can fall behind in growth for months before anyone notices. Planning therefore looks at the whole season and the whole household, not at a single meal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_balanced_diets_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f22_balanced_diets_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Shortage", "Possible signs", "Useful foods"],
+                "rows": [
+                  [
+                    "Energy and protein",
+                    "Weight loss, wasting, swelling of feet, poor growth",
+                    "Staple plus pulses, oil, animal foods"
+                  ],
+                  [
+                    "Vitamin A",
+                    "Poor night vision, dry eyes",
+                    "Dark leaves, orange vegetables, liver in modest amounts, eggs"
+                  ],
+                  [
+                    "Vitamin C",
+                    "Bleeding gums, poor healing, aching",
+                    "Fresh fruit and vegetables, sprouts"
+                  ],
+                  ["Iron", "Tiredness, pale inner eyelids", "Meat, pulses, dark greens"],
+                  [
+                    "Iodine",
+                    "Neck swelling, development problems",
+                    "Seafood, iodised salt where obtainable"
+                  ],
+                  [
+                    "B vitamins",
+                    "Skin, nerve or heart problems",
+                    "Whole grains, pulses, varied foods"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "These signs overlap with many illnesses, so they are prompts to improve food and seek skilled assessment, not firm diagnoses. Treating maize with lime or ash water, an old process called nixtamalisation, makes its niacin more available."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Foods differ in how much nourishment they carry for their bulk. Thin watery porridge fills a small child without feeding it enough. Make it thick enough to stay on a spoon, and enrich it with oil, mashed beans, egg, milk or ground nuts where there is no allergy. Germinating or fermenting grain can make porridge softer and may improve mineral uptake."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_balanced_diets_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f22_balanced_diets_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Planning by full stomachs alone hides shortages. Boiling vegetables for a long time and discarding the water loses vitamins. Polishing grain removes useful nutrients. Giving the best food only to some household members leaves children and mothers short."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Food cannot cure every disease, and severe malnutrition is a medical emergency. Feeding a starved person large meals suddenly can be fatal, so skilled, gradual refeeding is needed."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Seek urgent care for a child who is very thin, has swelling of both feet, is unusually sleepy, cannot drink or feed, or has convulsions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Food taboos sometimes withhold eggs, meat or vegetables from pregnant women or children who need them. Discuss these respectfully, explain the reason for change and involve trusted elders. Sunlight on skin supplies vitamin D, so people kept indoors or fully covered may go short, though too much sun burns."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f22_balanced_diets_build",
+    "floorId": "floor_22",
+    "subjectId": "f22_balanced_diets",
+    "shelf": "Build",
+    "title": "Building a community meal plan from scratch",
+    "description": "Plan meals that supply energy, protein and essential micronutrients.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f22_balanced_diets_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f22_balanced_diets_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a food inventory from [[Supply Inventory]] (floor 2) and [[Shared Stores]] (floor 11), counting methods from [[Tallies and Counting]] (floor 9), a calendar from [[Seasons and Calendar]] (floor 9), safe preservation from [[Drying and Smoking]] and [[Salting and Fermenting]] (floor 16), and produce from fields, herds and foraging."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A household list with ages, pregnancy or breastfeeding status and special needs, shared only as widely as necessary",
+                  "A set of consistent measuring cups",
+                  "A board or bark ledger for stores, harvest dates and meals",
+                  "A knotted arm cord or marked growth post for following children"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide who will keep the ledger and how often it will be reviewed. Collect a few weeks of honest observations before making large changes. List local wild foods that have been reliably identified, with their months of availability, so that they can fill gaps without anyone guessing in a hungry season."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_balanced_diets_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f22_balanced_diets_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Count stores",
+                    "detail": "Record each food by weight or measure, group it as staple, pulse, animal food, vegetable or fruit and fat, and note how long it keeps."
+                  },
+                  {
+                    "title": "Estimate use",
+                    "detail": "Measure what households actually eat for one week. As a rough, uncertain planning figure, an active adult relying mainly on grain may use around half a kilogram of dry staple each day besides other foods. Adjust from your own observations."
+                  },
+                  {
+                    "title": "Budget to the next harvest",
+                    "detail": "Divide each store by daily use, add a reserve for losses, and mark the date when it will run out. Act early where there is a gap."
+                  },
+                  {
+                    "title": "Build the daily plate",
+                    "detail": "Include a staple, a pulse or animal food, at least two kinds of vegetable or fruit where available and a little fat. Rotate colours and types during the week."
+                  },
+                  {
+                    "title": "Protect vulnerable members",
+                    "detail": "Offer breast milk alone for about the first six months where possible, then add soft, safe, mashed foods several times a day while breastfeeding continues. Give small children, pregnant women and the sick extra meals."
+                  },
+                  {
+                    "title": "Fill seasonal gaps",
+                    "detail": "Plant leafy greens in staggered sowings, dry fruit and vegetables in shade, sprout seeds or pulses with clean water and cook sprouts when serving vulnerable people."
+                  },
+                  {
+                    "title": "Preserve nutrients",
+                    "detail": "Cut vegetables just before cooking, use little water with a lid, cook briefly and eat the broth."
+                  },
+                  {
+                    "title": "Review monthly",
+                    "detail": "Check stores, children's growth and complaints, then change planting and sharing plans."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "When calculating the budget, hold back seed for planting first and treat it as untouchable food. Then set aside the losses you have actually measured in storage, commonly a noticeable share, though the amount differs greatly between places. Share the remainder according to need, and publish the totals so that people trust the rationing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_balanced_diets_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f22_balanced_diets_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Weigh or measure children at regular intervals under similar conditions and compare each child with their own earlier record. Steady growth is reassuring; no gain over two or three months, or any marked loss, calls for closer care."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Frequent tiredness across households: check total food and iron-rich sources",
+                  "Poor night vision reports: increase vitamin A foods and seek advice",
+                  "Stores dropping faster than planned: measure portions and inspect for pests",
+                  "Children refusing staple porridge: add oil, mashed pulses and fruit and feed more often"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask about allergies and foods that cause illness, and label shared dishes truthfully. Review the plan with cooks and growers together."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Honey must not be given to infants under one year because of botulism risk. Cut or mash foods to prevent choking, and avoid whole nuts for small children."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Once a month, pick a few households by turns and ask what was eaten the previous day. Tick the food groups present. If vegetables, protein foods or fats are often missing, find out whether the problem is supply, fuel, labour, cost or habit, because each needs a different remedy. Compare stores on hand with the ledger and explain any difference. A plan that looks good on paper but ignores cooking fuel will fail, so check that beans and grains can actually be cooked, perhaps using soaking and a lidded pot to save wood. Celebrate gardens and cooks that widen the variety, and share their methods."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_balanced_diets_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f22_balanced_diets_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A measured meal plan guides [[Crop Rotation]], [[Livestock Improvement]] and seed choices. It supplies the records needed for [[Health Records]], [[Maternal and Child Health]] and [[Community Nutrition]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Healthy, well-fed people heal faster, learn better and work more safely. Reliable food records also give early warning of famine, allowing the community to trade, ration or sow quick crops while there is still time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The plan also shows which garden crops, animals or preservation methods would remove the worst seasonal gap, so that labour goes where it protects health most. Teach households to read their own ledger and adjust meals without waiting for a steward."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f22_disease_transmission_understand",
+    "floorId": "floor_22",
+    "subjectId": "f22_disease_transmission",
+    "shelf": "Understand",
+    "title": "How disease spreads",
+    "description": "Understand how infections spread and break their routes.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f22_disease_transmission_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f22_disease_transmission_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Many illnesses are caused by living agents too small to see, or by parasites, that pass from a source to a new person. The full explanation comes with [[Germ Theory]], but the practical pattern can be used now: a source, a route out, a way of travelling, a way in and a susceptible person. Breaking any link reduces spread."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some people carry and pass on infection while feeling well. Others fall ill days or weeks after exposure. This delay, the incubation period, means the last meal or visitor is not always the cause."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Not every illness is infectious. Poisoning, shortage of nutrients, injury and many long-term conditions do not spread. Blame, curses and stigma help nobody and discourage early reporting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dose and susceptibility matter. A single contact may not cause illness, while heavy or repeated exposure often does. Babies, the old, the hungry and people with other illnesses resist infection less well. Good food, sleep, clean air and shelter reduce harm, although they do not guarantee protection."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_disease_transmission_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f22_disease_transmission_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Route", "Typical signs of a cluster", "Main barriers"],
+                "rows": [
+                  [
+                    "Stool to mouth",
+                    "Diarrhoea, vomiting, jaundice",
+                    "Latrines, safe water, handwashing"
+                  ],
+                  [
+                    "Breath and droplets",
+                    "Cough, fever, sore throat",
+                    "Fresh air, distance, covering coughs"
+                  ],
+                  [
+                    "Direct contact",
+                    "Skin sores, itching, eye discharge",
+                    "Washing, separate cloths"
+                  ],
+                  [
+                    "Insects and ticks",
+                    "Fevers linked to season or place",
+                    "Nets, source removal, clothing"
+                  ],
+                  [
+                    "Animals",
+                    "Illness after bites, hides, births or milk",
+                    "Animal care, gloves, cooking, boiling milk"
+                  ],
+                  [
+                    "Blood and sex",
+                    "Often silent for long periods",
+                    "Never share blades or needles; protection and testing where available"
+                  ],
+                  ["Soil and wounds", "Worms, wound infection, lockjaw", "Footwear, wound cleaning"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Symptoms alone rarely identify a specific disease. Record what is seen rather than guessing a name."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use signs to choose the first barrier while keeping an open mind. Watery stool in many households suggests shared water or food. Illness spreading through people who sleep in one room suggests breath or contact. Cases that follow the rains and cluster near still water suggest insects."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_disease_transmission_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f22_disease_transmission_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Waiting for certainty before acting wastes days; begin general hygiene and care early. Isolating people without food, water, company and care is cruel and drives concealment. Relying on a single barrier, such as boiling water while hands stay unwashed, leaves other routes open."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Handwashing and clean water cannot stop every airborne or insect-borne disease. Some illnesses need medicines or vaccines that may not yet be available; see [[Vaccination Principles]] for later work. Never deliberately expose someone to an illness to give them protection."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Seek the most skilled help available for difficulty breathing, confusion, stiff neck, rash that does not fade under pressure, severe dehydration, bleeding, or fever in a young infant. Any bite from a possibly rabid animal needs washing with soap and water for 15 minutes and urgent medical care."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Memories of dates and meals become unreliable within days, so record early. A pattern seen in a few cases can arise by chance. Two events happening together do not prove that one caused the other, which is why comparing sick and well people helps."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f22_disease_transmission_build",
+    "floorId": "floor_22",
+    "subjectId": "f22_disease_transmission",
+    "shelf": "Build",
+    "title": "Building an illness watch and response system from scratch",
+    "description": "Understand how infections spread and break their routes.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f22_disease_transmission_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f22_disease_transmission_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need handwashing from [[Handwashing and Cleanliness]] (floor 4), latrines from [[Latrines and Waste]] (floor 4), record skills from [[Recording Observations]] (floor 9), care knowledge from [[Infection Warning Signs]] and [[Oral Rehydration]] (floor 10), agreed duties from [[Rules and Dispute Settlement]] (floor 11) and woven cloth from [[Looms and Weaving]] (floor 21)."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Two or three trusted health stewards with deputies",
+                  "A simple map of households, water points and latrines",
+                  "A private ledger",
+                  "A well-ventilated space for caring for sick people, with its own cup, basin and cloths",
+                  "Stores of soap or ash, clean water vessels and salt and sugar for rehydration"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold a village meeting to explain why reporting matters and how information will be protected. Choose stewards whom women, men and newcomers are all willing to approach. Prepare a care rota and a promise of food and help with chores for any household asked to stay apart."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_disease_transmission_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f22_disease_transmission_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Agree on reporting",
+                    "detail": "Ask households to report diarrhoea, fever, new cough, unusual rash, sudden deaths of animals and illness shared by several people. Promise help and privacy."
+                  },
+                  {
+                    "title": "Record each case",
+                    "detail": "Note date of first symptom, age, household, main signs, water source, recent shared meals, travel and animal contact. Use a code instead of names on any public map."
+                  },
+                  {
+                    "title": "Count and compare",
+                    "detail": "Mark cases each day. Two or more linked cases, or more than is usual for the season, deserve investigation."
+                  },
+                  {
+                    "title": "Look for the shared link",
+                    "detail": "Ask the same questions of sick and well people. Compare how many in each group used a particular well or ate a dish."
+                  },
+                  {
+                    "title": "Cut the likely route",
+                    "detail": "Close or disinfect suspect water, stop suspect food, improve ventilation for coughs, drain breeding water for insects or separate sick animals, according to the pattern."
+                  },
+                  {
+                    "title": "Care safely",
+                    "detail": "Give one or few carers the task. Wash hands before and after every contact, cover cuts, open windows, keep the sick person's items separate and dispose of stool and vomit into a latrine without splashing."
+                  },
+                  {
+                    "title": "Reduce mixing",
+                    "detail": "For spreading illness, ask the person to rest apart while symptoms last, bringing food, water and conversation. Postpone crowded gatherings if cases are rising."
+                  },
+                  {
+                    "title": "Review",
+                    "detail": "Continue counting until well after the last case, discuss what failed and repair it."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write a one-page action card for each main route, listing what to do in the first day, who does it and what supplies are needed. For a diarrhoea cluster, for example, the card names the water steward, orders boiling of all drinking water, starts rehydration for the sick and sends a person to inspect latrines and wells. Keep the cards beside the ledger."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_disease_transmission_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f22_disease_transmission_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The system works if reports arrive within a day or so, stewards can say how many people are sick now and supplies are present. Practise with an imaginary outbreak twice a year. After a real one, plot cases by day: numbers that fall after an action suggest it helped, though outbreaks can also fade naturally."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Hidden cases: improve privacy and support, remove punishments",
+                  "Cases continue: test another route and check that barriers are actually used",
+                  "Carers fall ill: add rest, clean supplies and better airflow",
+                  "Several severe cases: send for skilled help early with the written record"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A cloth face covering can reduce spray but its protection against fine airborne particles is limited and uncertain. Ventilation and fewer close contacts remain necessary. Wash coverings daily."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protect the ledger from casual reading and share only what is needed to prevent harm."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After each practice or real event, ask three questions: what was noticed first, how long it took to act, and what was missing. Write the answers and assign each repair to a named person with a date. Check supplies monthly and replace damp soap, cracked vessels and spoiled salt or sugar. Visit households that rarely report and learn why. Keep a seasonal table of ordinary illness counts, so that stewards can tell an unusual rise from the normal pattern of cold or rainy months. Teach children the basic barriers through games and daily habit, since they carry good practice home."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_disease_transmission_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f22_disease_transmission_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "This simple surveillance leads to [[Sanitation]], [[Drinking Water Protection]] and [[Insect and Rodent Control]] on the next floor, and later to [[Epidemics]], [[Quarantine and Isolation]] and [[Statistics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Shared habits of reporting, comparing and acting are the beginning of public health institutions. The same ledger discipline supports fair decisions about where to dig wells, place latrines and send scarce supplies."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clear knowledge of routes helps builders site latrines, kitchens and animal pens sensibly, and helps leaders choose proportionate measures instead of acting from fear. It prepares learners to study microbes with a practical question already in mind: which link in the chain does this action break, and how would we know?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f22_disease_transmission_foundations",
+    "floorId": "floor_22",
+    "subjectId": "f22_disease_transmission",
+    "shelf": "Foundations",
+    "title": "Disease Transmission: Foundations",
+    "description": "An introduction to the routes by which infectious agents move from one host to another.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f22_disease_transmission_foundations_c1",
+        "title": "Routes of Spread",
+        "pages": [
+          {
+            "id": "f22_disease_transmission_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An infectious agent spreads when it leaves one host and reaches another in a form that can cause infection. Common routes include direct contact, contact with contaminated surfaces, droplets from breathing, coughing or talking, and contaminated food or water.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Different agents favor different routes. Some survive well in water, others travel in small airborne particles, and some need a vector such as an insect to move between hosts. Knowing the route helps explain why a particular control measure works.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Direct contact with an infected person",
+                  "Indirect contact with contaminated objects",
+                  "Droplets from the respiratory tract",
+                  "Contaminated food or water",
+                  "Transfer by an animal or insect vector"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_disease_transmission_foundations_c2",
+        "title": "Breaking the Chain",
+        "pages": [
+          {
+            "id": "f22_disease_transmission_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Public health thinking often describes transmission as a chain with several links: the source, the route, and the susceptible person. Interrupting any link can slow or stop spread. Clean water, safe food handling and vaccination programs each target a different link.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Historians have argued about how much individual behavior, as opposed to government action or improved housing, lowered disease rates in the nineteenth and twentieth centuries. Most accounts agree that several factors worked together.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Sewage and water systems built in many cities during the nineteenth century were among the most effective early measures against waterborne illness."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The chance of infection depends on the dose of an agent, the strength of the host's defenses and how long the contact lasts. Two people exposed to the same agent may respond differently. Public health work therefore considers both the source and the setting, rather than treating infection as a single simple event.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f22_disease_transmission_practice",
+    "floorId": "floor_22",
+    "subjectId": "f22_disease_transmission",
+    "shelf": "Practice",
+    "title": "Disease Transmission: Practice",
+    "description": "Practical ways to reduce transmission in homes, schools and workplaces using everyday measures.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f22_disease_transmission_practice_c1",
+        "title": "Shared Spaces",
+        "pages": [
+          {
+            "id": "f22_disease_transmission_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Shared spaces such as classrooms, offices and buses concentrate people and surfaces. Good ventilation dilutes airborne particles, and regular cleaning of frequently touched objects reduces contact spread. Both measures are cheap compared with the cost of illness.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The effectiveness of any single step varies with the setting and the organism. Combining several moderate measures often works better than relying on one strong measure, a principle that public health planners use widely.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Open windows or improve airflow where possible",
+                  "Clean high-touch surfaces regularly",
+                  "Stay home when unwell and follow local guidance",
+                  "Keep a stock of basic supplies such as soap and tissues"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f22_disease_transmission_practice_c2",
+        "title": "Food and Water Habits",
+        "pages": [
+          {
+            "id": "f22_disease_transmission_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Raw meat, eggs and unwashed produce can carry harmful microbes. Cook foods to their safe internal temperatures, keep raw and cooked foods apart, and refrigerate perishable items promptly. Seek local guidance if water supply safety is uncertain."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Food handling habits prevent many common infections. Washing hands before preparing food, using separate cutting boards and storing leftovers quickly all reduce the chance that organisms multiply to harmful levels.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "This page is general education only. For a specific illness, outbreak or medical concern, a qualified health professional or local public health authority gives the appropriate advice.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Community measures such as spacing, ventilation and staying home when unwell aim to reduce contact across a whole group. Their effects are hard to measure precisely, but they are supported by many observations of how outbreaks spread. Planning should include clear communication so that people understand the reasons for each measure.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Records of cases, exposures and symptoms, kept with care and privacy, help local teams see where a problem is growing. Patterns found this way guide which measures to strengthen and when to lift them. Anyone handling such records should follow local data protection rules.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

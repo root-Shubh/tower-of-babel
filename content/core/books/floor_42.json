@@ -1,0 +1,1696 @@
+[
+  {
+    "id": "f42_loads_and_stresses_understand",
+    "floorId": "floor_42",
+    "subjectId": "f42_loads_and_stresses",
+    "shelf": "Understand",
+    "title": "How loads and stresses work",
+    "description": "Finding the forces a structure must carry and checking that its materials can carry them with margin.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f42_loads_and_stresses_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f42_loads_and_stresses_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Every structure must pass its loads down to the ground. Dead load is the weight of the structure itself. Live load comes from people, animals, carts and stored goods. Wind, water, snow, earth pressure, temperature change and shaking add further actions, and several may act at once."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A part at rest is in balance: forces in every direction cancel, and turning effects about any point cancel. These two facts let you find the support reactions of a beam by taking moments, as with the lever in [[Levers and Pulleys]]. A force of 1 kilogram weight is about 9.8 newtons."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stress is force divided by the area carrying it. Tension stretches, compression squashes, shear slides one face past another. Bending puts one face of a beam in compression and the other in tension, with little stress at the middle depth. Deflection, the sag under load, often limits a design before breaking does."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a rectangular beam, bending strength grows with width and with the square of depth. Stiffness grows with width and with the cube of depth. Doubling the span under the same central load doubles the bending moment and gives about eight times the sag. Slender columns fail by buckling sideways well before the material crushes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Triangles are valuable because their shape cannot change without a side changing length, while a four-sided frame with loose joints can fold flat. Adding a diagonal brace turns a weak frame into a stable one. Forces at a joint can be found by drawing arrows to scale, head to tail; for a joint in balance the arrows close into a polygon."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_loads_and_stresses_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f42_loads_and_stresses_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Material", "Strong in", "Weak in", "Signs of poor quality"],
+                "rows": [
+                  [
+                    "Timber along grain",
+                    "Tension, compression, bending",
+                    "Splitting, shear along grain",
+                    "Large knots, rot, sloping grain, splits"
+                  ],
+                  [
+                    "Stone and brick",
+                    "Compression",
+                    "Tension",
+                    "Dull ring, layers, cracks, soft crumbling"
+                  ],
+                  [
+                    "Wrought iron and mild steel",
+                    "Tension, compression",
+                    "Slender buckling, rust",
+                    "Deep pitting, cracks"
+                  ],
+                  [
+                    "Cast iron",
+                    "Compression",
+                    "Sudden tensile breakage",
+                    "Holes, cracks, dull note"
+                  ],
+                  ["Concrete", "Compression", "Tension", "Honeycombing, dusty surface"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Strength varies widely between batches. Published figures from the old world are only a guide to local materials, so test your own."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_loads_and_stresses_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f42_loads_and_stresses_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The usual errors are forgetting self weight, assuming loads sit still, overlooking joints and trusting a single test piece. Joints often fail before the members they connect. A moving or dropped load can have roughly double the effect of a gently placed one, or more."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A safety factor divides tested strength to give a working stress. Use larger factors where variation, decay or consequences are greater; values of 4 to 8 for timber and masonry are cautious starting points, not guarantees. Simple calculation does not capture fatigue, resonance, long-term creep or poor ground. These are developed in [[Strength and Failure]] and later floors."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A structure that cracks, creaks, leans or sags more each day may be about to collapse. Clear people from beneath and around it before investigating."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Units must be kept consistent throughout a calculation. Mixing millimetres with metres or weight with mass is a common source of errors by factors of ten or a thousand, so check every result against a rough mental estimate."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f42_loads_and_stresses_build",
+    "floorId": "floor_42",
+    "subjectId": "f42_loads_and_stresses",
+    "shelf": "Build",
+    "title": "Building a load testing rig and design record",
+    "description": "Finding the forces a structure must carry and checking that its materials can carry them with margin.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f42_loads_and_stresses_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f42_loads_and_stresses_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You will need the following."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Measuring rods, gauges and standard weights from [[Length and Volume Standards]] and [[Weights and Balances]]",
+                  "Arithmetic and ratios from [[Fractions and Ratios]]",
+                  "Geometry and force triangles from [[Geometry]] and [[Trigonometry Basics]]",
+                  "Seasoned, straight timber from [[Seasoning Timber]]",
+                  "Bricks and mortar from [[Bricks and Tiles]] and [[Mortar and Plaster]]",
+                  "Iron fittings from [[Forging]]",
+                  "A ruled record book kept as in [[Experiment Records]]"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare at least six test beams of one timber species, each about 40 by 40 millimetres in section and 1 metre long, cut from different boards and marked."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Test loads can fall and broken pieces can spring. Keep the load only a few centimetres above a stop block, stand to the side and never place hands or feet beneath it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "As a worked example, a footway beam spanning 3000 millimetres with a central load of 2000 newtons, 75 millimetres wide and 150 deep, has a bending stress of three times 2000 times 3000 divided by two times 75 times 150 squared, which is about 5.3 megapascals. Whether this is acceptable depends entirely on your tested timber values and chosen safety factor. For a load spread evenly along the beam, the maximum moment is half that of the same total load placed at the centre."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimate self weight before sizing. Weigh a measured offcut of each material to find mass per unit volume, then multiply by member volume. Add deck, roofing, stored goods and people. Where the first guess at size proves too small, recalculate with the new self weight."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_loads_and_stresses_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f42_loads_and_stresses_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Build the rig",
+                    "detail": "Set two rigid supports 900 millimetres apart on a firm floor, each with a rounded bearing strip. Hang a bucket platform from a saddle at midspan. Place packing beneath so the platform can drop no more than about 50 millimetres."
+                  },
+                  {
+                    "title": "Mount a sag indicator",
+                    "detail": "Fix a pointer on a pivot so that its long arm magnifies midspan movement about ten times against a scale. Check the zero with no load and confirm the supports do not move."
+                  },
+                  {
+                    "title": "Load in equal steps",
+                    "detail": "Add sand or water in steps of 5 kilograms, waiting one minute before each reading. Record load and sag. For the first half of the range the plot should be nearly a straight line."
+                  },
+                  {
+                    "title": "Check recovery",
+                    "detail": "Remove the load from the first beam at a modest stage and see whether the pointer returns to zero. A lasting set shows the working range has been exceeded."
+                  },
+                  {
+                    "title": "Load to failure",
+                    "detail": "Continue until the curve bends sharply, cracking is heard or the beam rests on the stop. Record failure load and describe the break, noting knots or grain slope."
+                  },
+                  {
+                    "title": "Calculate strength",
+                    "detail": "For a central load, bending stress is three times load times span, divided by two times width times depth squared. Use newtons and millimetres to get megapascals. Compute each beam and note the lowest value as well as the average."
+                  },
+                  {
+                    "title": "Set working values",
+                    "detail": "Divide the lowest result by a safety factor of at least 4, larger for wet conditions, long-term load or joints. Write the figure with species, moisture and date."
+                  },
+                  {
+                    "title": "Prepare a design sheet",
+                    "detail": "For each real member list span, dead load, live load, reactions, maximum moment, required section and expected sag. Limit sag to about 1 in 300 of span for floors and footways. Have a second person recalculate independently."
+                  }
+                ]
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Test joints and masonry",
+                    "detail": "Repeat the method on at least three examples of each important joint and on small brick piers or mortar prisms. Record whether the member, fastener or bond failed first, and base the working value on the weakest part."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_loads_and_stresses_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f42_loads_and_stresses_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Predict the failure load of a beam with a different depth before testing it. A prediction within about a third is reasonable for natural timber; consistent over-prediction means your working values are unsafe. Check reaction calculations by resting a beam on two weighing platforms or balances."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Likely meaning", "Response"],
+                "rows": [
+                  ["One beam far weaker", "Hidden defect", "Tighten selection rules"],
+                  [
+                    "Sag grows under constant load",
+                    "Creep or wet timber",
+                    "Lower the working load"
+                  ],
+                  ["Supports crush the wood", "Bearing area too small", "Add wider pads"],
+                  [
+                    "Beam twists",
+                    "Slender section or off-centre load",
+                    "Restrain sides and centre the load"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Proof load new structures gently to somewhat above intended service load, with nobody on or under them, and watch for sag that does not recover. Even a passed test does not excuse later inspection."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never proof test a structure by crowding people onto it. Use sacks or water containers placed from a safe position."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repeat one earlier beam type at the end of the series to confirm that the rig has not changed. Dry and wet specimens from the same board should be compared, because moisture can noticeably lower timber strength. Plot all results on one chart with the species named, and mark any specimen that broke at a visible defect rather than silently discarding it. These records show what visual grading rules are worth."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_loads_and_stresses_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f42_loads_and_stresses_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Tested values and written calculations make [[Roads and Bridges]] and [[Retaining Structures]] far safer. They also give a way to judge mixes in [[Concrete and Cement]] and provide the starting figures for [[Reinforced Concrete]] and [[Steel Frames]]. A shared table of local material strengths becomes one of the most valuable books in the archive, and should be revised whenever new tests disagree with it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach at least two people to run the rig and check each other. Over time, link measured values to simple grading marks painted on stored timber, so builders pick suitable pieces for critical members without testing every one."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f42_roads_and_bridges_understand",
+    "floorId": "floor_42",
+    "subjectId": "f42_roads_and_bridges",
+    "shelf": "Understand",
+    "title": "How roads and bridges work",
+    "description": "Building durable, well drained roads and simple engineered bridges for loaded vehicles.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f42_roads_and_bridges_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f42_roads_and_bridges_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A road is mainly a way of keeping soil dry and spreading wheel loads. Soil that is strong when dry may turn to paste when wet. A raised, cambered surface sheds rain, side ditches carry it away, and layers of stone spread each wheel load over a wider area of subgrade."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Broken angular stone locks together when compacted; rounded river pebbles roll. A strong base of larger pieces carries load, and a thinner surface of finer stone with some binding fines seals it. Wide wheels and limited loads greatly reduce damage."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Bridges differ in how they move load to supports. A beam bridge bends. A truss arranges straight members in triangles so each is mainly in tension or compression. An arch carries load in compression and pushes outward on its abutments. A suspension bridge hangs the deck from cables that need strong anchors."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Water is the chief enemy of bridges. Fast flow around a pier digs away the bed, called scour, and floating debris adds large forces. An adequate opening matters as much as strong timber."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Traffic damage rises much faster than the load on a wheel, so a few overloaded carts can do more harm than many light ones. Maintenance is therefore part of design: filling a small hole promptly costs a basket of stone, while neglect lets water reach the subgrade and ruin a whole length."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_roads_and_bridges_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f42_roads_and_bridges_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good road stone is hard, angular and does not soften after a week in water. Strike pieces together: sound stone rings and chips with sharp edges. Gravel with a modest clay content binds when damp, but too much becomes slippery; squeeze a moist handful and look for a ball that holds yet still breaks cleanly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Bridge timber should be heartwood of a durable species, free from large knots near the middle of the tension face. Masonry needs well shaped stone or hard brick and mortar suited to damp conditions. Iron bolts and straps must be protected from rust, and wrought iron or steel is far safer than cast iron in tension."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the subgrade by driving a pointed rod under the same body weight in dry and wet weather. Easy penetration marks a weak section needing deeper stone, better drainage or a different route."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_roads_and_bridges_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f42_roads_and_bridges_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common faults are building on topsoil, omitting drains, using one thick uncompacted layer and steep unbroken gradients. Bridge builders often underestimate floods, place piers where the current is fastest, trust old abutments or ignore decay inside joints."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hand calculation suits modest spans. Timber beams are practical for spans of a few metres, with trusses and arches for more. Larger spans, deep water foundations and heavy vehicles exceed this floor's methods and need experienced design, staged testing and later knowledge from [[Steel Frames]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every bridge needs a named inspector and a posted load limit that people understand, expressed in familiar terms such as number of loaded carts at once."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f42_roads_and_bridges_build",
+    "floorId": "floor_42",
+    "subjectId": "f42_roads_and_bridges",
+    "shelf": "Build",
+    "title": "Building a gravel road and short timber bridge",
+    "description": "Building durable, well drained roads and simple engineered bridges for loaded vehicles.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f42_roads_and_bridges_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f42_roads_and_bridges_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Collect the following."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Route survey, levels and drawings from [[Surveying]], [[Levelling]] and [[Scale Drawing]]",
+                  "Working stresses from [[Loads and Stresses]]",
+                  "Earlier path methods from [[Paths and Roads]] and [[Simple Bridges]]",
+                  "Broken stone from [[Quarrying Stone]]",
+                  "Seasoned beams and joints from [[Sawing and Joinery]]",
+                  "Bolts and straps from [[Nails and Rivets]] and [[Forging]]",
+                  "Cranes and tackle from [[Ropes and Cranes]]",
+                  "Carts, rollers and an agreed labour rota from [[Public Works Administration]]"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Walk the route after heavy rain. Ask residents the highest flood they remember and look for debris lines on banks."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Heavy beams, rollers and excavation edges cause crushing injuries. Appoint one signaller, keep people out from under loads and block rollers whenever they stop."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimate materials early. A road 3 metres wide with 200 millimetres of compacted stone needs about 0.6 cubic metres per metre of length, and more loose volume because compaction reduces it, so allow perhaps a quarter extra. A 100 metre section therefore needs around 75 cubic metres delivered. Measure the cart box and count loads to check output."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For the bridge, record bank heights, channel width, soil, flood marks and debris sizes. Keep the underside above the highest known flood with a clear allowance, at least half a metre where possible."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_roads_and_bridges_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f42_roads_and_bridges_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Set out the line",
+                    "detail": "Peg the centre line and edges, with a travelled width of about 3 metres and passing places. Keep gradients gentle, preferably under 1 in 12 for loaded carts."
+                  },
+                  {
+                    "title": "Strip and shape",
+                    "detail": "Remove turf and organic soil. Shape the subgrade with a crossfall of about 1 in 25 from the crown. Dig out soft spots and refill with sound material."
+                  },
+                  {
+                    "title": "Drain first",
+                    "detail": "Cut side ditches below the bottom of the stone layers, with continuous fall to outlets. Add cross drains of pipe or stone at low points and at intervals on slopes."
+                  },
+                  {
+                    "title": "Lay the base",
+                    "detail": "Spread 150 millimetres of broken stone mostly 40 to 75 millimetres across. Roll or ram from edges toward the crown until pieces no longer move underfoot or leave ruts under a cart."
+                  },
+                  {
+                    "title": "Lay the surface",
+                    "detail": "Add 50 to 100 millimetres of graded finer stone with binding fines. Dampen lightly and compact in thin passes, keeping the camber."
+                  },
+                  {
+                    "title": "Build abutments",
+                    "detail": "On firm ground set well back from the water, build masonry seats on footings below likely scour depth. If no firm base can be found, choose another site. Slope backfill drains away."
+                  },
+                  {
+                    "title": "Set the main beams",
+                    "detail": "For a span of about 4 metres, compute the number and section of beams for the heaviest loaded cart plus its animal and a margin, assuming one wheel line may load a beam heavily. Bed ends on durable plates with air around them and restrain them sideways."
+                  },
+                  {
+                    "title": "Add deck and parapets",
+                    "detail": "Fix transverse planks with small drainage gaps, a replaceable wearing layer, kerbs and a firm handrail about 1 metre high. Cap beam tops to shed water."
+                  },
+                  {
+                    "title": "Proof load and open",
+                    "detail": "Add load in stages using sacks while measuring midspan sag from a safe point. Check recovery after unloading, post the permitted load and inspect after a week of use."
+                  }
+                ]
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Plan temporary access",
+                    "detail": "Before removing any old crossing, provide a marked and safe alternative. Never launch beams from loose or undercut banks, and use ropes, rollers and stop blocks to control every movement."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_roads_and_bridges_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f42_roads_and_bridges_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Pour water on the road; it should run to the ditches without pooling. After rain no ruts deeper than a few centimetres should form. On the bridge, measured sag should be near prediction and disappear after unloading."
+              },
+              {
+                "kind": "table",
+                "columns": ["Defect", "Cause", "Repair"],
+                "rows": [
+                  ["Potholes", "Standing water", "Cut square, refill in compacted layers"],
+                  ["Corrugations", "Loose or poorly graded surface", "Reshape and compact damp"],
+                  ["Bridge sags increasingly", "Decay or overload", "Close and replace members"],
+                  ["Exposed footing", "Scour", "Close if undermined, protect with large stone"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect bridges each season and after every flood, probing timber with a spike near bearings and joints."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A bridge that has been through a flood may look sound while its footing is hollowed out. Check below water level from a safe position before reopening."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Drive the first loaded cart slowly with an observer watching from the bank, not under the deck. Listen for sharp cracking and look for rocking bearings. Mark reference points on abutments and measure them after rain and traffic. Record each inspection with date, inspector and finding, and close the bridge by a physical barrier, not only a spoken warning, if a serious defect appears."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_roads_and_bridges_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f42_roads_and_bridges_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Firm roads speed haulage and support [[Trade Networks]] and [[Logistics]]. Embankment and drainage skills transfer to [[Railways]], while bridge abutments lead to [[Retaining Structures]]. Better binders from [[Concrete and Cement]] allow stronger foundations, and motor traffic will later demand the design rules of [[Road Safety Engineering]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Standard cross sections and beam sizes let crews repair damage quickly with stored stone and seasoned timber. Counting traffic and wear along different sections shows where stronger paving, flatter gradients or a wider bridge will repay the labour."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f42_roads_and_bridges_foundations",
+    "floorId": "floor_42",
+    "subjectId": "f42_roads_and_bridges",
+    "shelf": "Foundations",
+    "title": "Roads and Bridges: Foundations",
+    "description": "A beginner's look at how roads and bridges are laid out, drained and supported. It explains the layers of a road and the main types of bridge.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f42_roads_and_bridges_foundations_c1",
+        "title": "Layers of a Road",
+        "pages": [
+          {
+            "id": "f42_roads_and_bridges_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A road is built in layers so that loads spread out before they reach the ground below. The subgrade is the natural soil, which is levelled and compacted first. Each layer above it adds strength and protects the one beneath.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Subgrade: the prepared natural ground",
+                  "Sub-base: coarse granular material for drainage and support",
+                  "Base: a stronger layer of crushed stone",
+                  "Surface: the wearing course that carries traffic"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Water is the main enemy of a road. If it cannot drain away, it softens the subgrade and causes potholes and cracks. Camber, which is a gentle crown in the surface, and ditches help carry water off the road.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early roads in many regions were made from packed earth or simple stone paving with little drainage, and they often became impassable in wet seasons."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_roads_and_bridges_foundations_c2",
+        "title": "How Bridges Carry Loads",
+        "pages": [
+          {
+            "id": "f42_roads_and_bridges_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A bridge transfers the weight of traffic and its own mass to supports at its ends or along its length. Beam bridges carry loads in bending, while arch bridges carry them mostly in compression. Suspension and cable-stayed bridges use tension in cables to hold a deck up.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Foundations are the part of a bridge that reaches the ground. Piers and abutments must be placed on ground that can bear the load without sinking or sliding.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choosing a bridge type depends on the width of the gap, the soil, the cost and the expected traffic. Many modern bridges combine more than one system.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Roads and bridges are dangerous to stand on or near while traffic moves. Work zones should be marked and separated from traffic by trained staff."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f42_roads_and_bridges_practice",
+    "floorId": "floor_42",
+    "subjectId": "f42_roads_and_bridges",
+    "shelf": "Practice",
+    "title": "Roads and Bridges: Practice",
+    "description": "Practical checks for drainage, surface condition and bridge inspection. It gives a student a structured way to record what a road or bridge shows.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f42_roads_and_bridges_practice_c1",
+        "title": "Inspecting a Road Surface",
+        "pages": [
+          {
+            "id": "f42_roads_and_bridges_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Walk the length",
+                    "detail": "Note the surface type, its age and any visible wear."
+                  },
+                  {
+                    "title": "Check the crown",
+                    "detail": "Look for flat or puddled areas that hold water."
+                  },
+                  {
+                    "title": "Record cracks",
+                    "detail": "Mark their length, width and whether they are linked in a pattern."
+                  },
+                  {
+                    "title": "Test the drains",
+                    "detail": "Confirm that gullies and ditches are clear and flowing."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Alligator cracking, a web-like pattern, often points to a weak base rather than a worn surface. Single longitudinal cracks may come from ground movement or joints that have opened.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A good inspection record uses the same format each time, so changes can be compared over the years. Photographs with a measuring scale help.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_roads_and_bridges_practice_c2",
+        "title": "Bridge Inspection Basics",
+        "pages": [
+          {
+            "id": "f42_roads_and_bridges_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Check bearings and expansion joints for movement or damage",
+                  "Look for corrosion on steel and rot in timber",
+                  "Inspect piers for scour, which is erosion of soil around the base",
+                  "Note any cracks in concrete and whether they are wet or stained"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Scour is one of the most common causes of bridge failure because it can undermine foundations without showing on the deck. Divers or sonar are often used to check underwater supports.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspectors can rate a bridge's condition, but a rating is only a summary. A detailed assessment by a qualified engineer is needed before any load limits are changed.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not climb on bridge structures or enter water near piers without training and protective equipment. Report unsafe bridges to the responsible authority immediately."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f42_retaining_structures_understand",
+    "floorId": "floor_42",
+    "subjectId": "f42_retaining_structures",
+    "shelf": "Understand",
+    "title": "How retaining structures work",
+    "description": "Holding back earth and water on slopes, cuttings and banks without sliding or overturning.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f42_retaining_structures_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f42_retaining_structures_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Soil behind a wall pushes sideways. The push grows with depth, so a wall twice as high receives about four times the total force and about eight times the overturning moment. Water in the soil adds its own pressure and can more than double the load, so drainage is often more important than thickness."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A wall can fail by overturning about its front edge, sliding forward, crushing or sinking the ground at the toe, breaking within itself, or being carried away when a whole slope slips beneath it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gravity walls resist by weight and a wide base. Leaning the face back into the slope, called batter, improves stability. Gabions are baskets filled with stone that drain freely and bend without breaking. Timber cribs are stacked frames filled with stone or soil. Walls tied back into the fill with layers of strong material use the soil's own weight, but depend on that material lasting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Loose dry material stands at an angle of repose, commonly about 30 to 35 degrees for sand and gravel. Clay may stand steeply for days and then collapse as water enters it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Friction between soil grains and between the wall base and ground provides much of the resistance, and water reduces it. A safe design compares the overturning effect of soil about the toe with the restoring effect of wall weight, aiming for the restoring effect to be at least about twice as great, and also checks that sliding resistance has a margin."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_retaining_structures_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f42_retaining_structures_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Free draining backfill is clean gravel or coarse sand that lets poured water vanish quickly. Clay rolls into long threads, holds water and swells; keep it away from the back of walls where possible. Organic soil settles and rots."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wall stone should be large, flat bedded and frost resistant. Gabion wire must be strong and protected against rust. Crib timber needs durable species, and its life is limited in damp ground. A filter layer of graded sand or tightly woven natural material stops fine soil washing into drains, although plant fibre decays with time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Signs of an unstable slope include cracks across the top, tilted trees or posts, bulges at the bottom, new springs and doors that begin to stick in nearby buildings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "To compare soils, squeeze a damp sample, roll it between the palms and watch how quickly water drains from a perforated pot filled with it. Record the results beside your test pit sketches."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_retaining_structures_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f42_retaining_structures_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The frequent errors are no drainage, thin base, footings on topsoil, loading the ground just behind the wall and backfilling with clay all at once. Builders also treat a mortared wall as stronger while blocking the water that a dry stone wall would release."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The methods here suit walls of about 1 to 1.5 metres in ordinary ground with no building or road load close behind. Higher walls, soft clay, flood banks, dams and any slope that has moved before need expert analysis and are beyond simple proportions."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A failing earth bank or water-retaining wall can release tonnes of material within seconds. If cracks widen or muddy seepage appears, evacuate downhill areas and keep people away."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f42_retaining_structures_build",
+    "floorId": "floor_42",
+    "subjectId": "f42_retaining_structures",
+    "shelf": "Build",
+    "title": "Building a drained gravity retaining wall",
+    "description": "Holding back earth and water on slopes, cuttings and banks without sliding or overturning.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f42_retaining_structures_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f42_retaining_structures_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Assemble these items."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Site levels from [[Levelling]]",
+                  "Pressure ideas and loading checks from [[Loads and Stresses]]",
+                  "Stone from [[Dressing Stone]] and walling skill from [[Walls]]",
+                  "Excavation support from [[Digging and Shoring]]",
+                  "Drain pipe from [[Pipes and Valves]]",
+                  "Gravel, rammers, string lines and a timber batter template",
+                  "Water control knowledge from [[Drainage]]"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a dry stone wall 1 metre high, plan a base about 0.5 to 0.7 metres wide, a top at least 0.3 metres wide and a face batter near 1 in 6. Treat these as starting proportions and be more generous in weak or wet ground."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Cutting the foot of a slope removes its support. Work in short bays of 1 to 2 metres, finish each before opening the next and stop work in heavy rain."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Often the best choice is no wall at all. A gentler slope, held with vegetation and drained above, is cheaper to maintain and fails less suddenly. Where space allows, replace one high wall with two low terraces set far enough apart that the upper does not load the lower; a horizontal gap of at least twice the lower wall height is a cautious starting rule."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree land boundaries and drain outlets with neighbours. Stack stone where it will not load the top of the cut, and set aside a clear escape route at both ends of each working bay."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_retaining_structures_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f42_retaining_structures_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Investigate the ground",
+                    "detail": "Dig small test pits and note soil layers and water level. Look for old slip signs. If you find soft clay, springs or past movement, stop and redesign or avoid the site."
+                  },
+                  {
+                    "title": "Set out",
+                    "detail": "Peg the face line and fix batter frames with strings at both ends. Record the intended height and drain outlet level."
+                  },
+                  {
+                    "title": "Excavate the footing",
+                    "detail": "Remove topsoil and dig to firm ground, at least 0.2 to 0.3 metres down. Slope the base slightly back into the hill to resist sliding."
+                  },
+                  {
+                    "title": "Lay foundation stones",
+                    "detail": "Use the largest flat stones, bedded firmly without rocking. Run their long axis into the wall rather than along the face."
+                  },
+                  {
+                    "title": "Build in courses",
+                    "detail": "Place each stone across two below, pack hearting tightly with small angular pieces and put through stones about every metre along and at mid height. Check the string every course."
+                  },
+                  {
+                    "title": "Place drainage",
+                    "detail": "As the wall rises, set a vertical zone of clean gravel at least 0.3 metres thick behind it. Lay a pipe or stone drain at the bottom with fall to a clear outlet. Protect the gravel from fine soil with a filter layer."
+                  },
+                  {
+                    "title": "Backfill in layers",
+                    "detail": "Add soil in layers of 150 to 200 millimetres and ram by hand. Heavy machines or carts must stay back at least a distance equal to wall height."
+                  },
+                  {
+                    "title": "Cap and divert water",
+                    "detail": "Fit heavy cope stones. Shape the ground above so runoff flows into a cut-off channel and does not soak down behind the wall."
+                  },
+                  {
+                    "title": "Mark for monitoring",
+                    "detail": "Drive reference pegs on stable ground and paint points on the wall. Measure their positions and write them down."
+                  }
+                ]
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Inspect each stage",
+                    "detail": "Before backfilling each half metre, check batter, bonding, hearting and drain continuity. Have the inspector sign the diary, since faults hidden behind fill cannot be seen later."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_retaining_structures_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f42_retaining_structures_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Pour several buckets behind the wall; water should emerge at the drain outlet, initially perhaps cloudy and then clear. Hang a plumb line from fixed face points and repeat monthly and after storms."
+              },
+              {
+                "kind": "table",
+                "columns": ["Sign", "Likely cause", "Response"],
+                "rows": [
+                  [
+                    "Belly in the face",
+                    "Water pressure or poor bonding",
+                    "Unload, clear drains, rebuild"
+                  ],
+                  ["Forward tilt", "Narrow base or overload", "Keep clear and redesign"],
+                  ["Muddy outflow", "Fill washing out", "Repair filter layer"],
+                  ["Settlement at toe", "Weak foundation", "Seek firmer support or widen"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a dated photograph substitute, such as a measured sketch, with the pegs so a later inspector can judge change."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not repair a bulging wall by pulling stones from its lower part. Remove load from the top first and dismantle from above."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare peg measurements against the starting values using the same tape and the same person where possible. A small change that stops may be early settlement, but movement that continues or speeds up is a warning. Clear weeds and woody roots from the face and drain outlet. After long rain, walk the ground above and fill shallow cracks only after you understand why they opened."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_retaining_structures_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f42_retaining_structures_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Stable cuttings and banks make wider roads, terraces and building platforms possible, extending [[Erosion Control]] and [[Roads and Bridges]]. The same pressure reasoning applies to canals, tanks and the structures of [[Hydroelectric Plants]]. Later, [[Reinforced Concrete]] allows thinner walls designed by calculation, and [[Hydrology]] and [[Natural Hazards]] help judge where not to build."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The monitoring habit is useful on every embankment, tank and foundation. Collecting several years of readings, rainfall and repairs shows which soils and proportions behave well locally and which sites should be left as open slopes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f42_concrete_and_cement_understand",
+    "floorId": "floor_42",
+    "subjectId": "f42_concrete_and_cement",
+    "shelf": "Understand",
+    "title": "How cement and concrete work",
+    "description": "Making hydraulic binders, proportioning concrete and curing it into a strong, durable material.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f42_concrete_and_cement_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f42_concrete_and_cement_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Concrete is a mixture of binder, water, sand and coarse stone. The binder paste coats the grains, fills spaces and hardens by chemical reaction with water, called hydration. It does not harden by drying, and it needs to stay damp while strength develops."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pure lime sets mainly by slowly taking carbon dioxide from air. Hydraulic binders also set under water. They can be made by mixing lime with reactive volcanic ash or finely ground lightly fired clay, by burning limestone that contains clay, or by firing a controlled blend of limestone and clay at high temperature. The last route, Portland-type cement, needs about 1400 to 1450 degrees Celsius, followed by fine grinding with a small amount of gypsum to slow the set. Reaching and controlling this is difficult and your first results will be variable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The ratio of water to cement by weight strongly controls strength. Values around 0.45 to 0.6 are typical. Extra water makes pouring easy but leaves pores. Well graded aggregate leaves fewer gaps and needs less paste. Concrete is strong in compression and weak in tension."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Strength grows quickly at first and then slowly, often for months. Warm conditions speed the reaction, while near freezing it almost stops and ice can destroy fresh work. The reaction also releases heat, which matters in very thick pours that can crack as they cool."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_concrete_and_cement_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f42_concrete_and_cement_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Sand and gravel should be clean, hard and graded from fine to coarse. Shake a sample with water in a jar and let it settle; a silt layer more than a small fraction of the sand depth, roughly a twentieth, calls for washing. Avoid soil, salt, rotting matter, soft shale and gypsum lumps. Mixing water should be water fit to drink where possible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Burned clay for reactive additive is fired at moderate heat, roughly 600 to 800 degrees Celsius, then ground very fine; suitability depends on the clay and must be tested. Good cement is a fine powder without hard lumps. Lumps show it has already taken up moisture."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Wet cement and lime are strongly alkaline and can cause deep burns with little early pain, and can blind. Wear eye protection, waterproof gloves and boots, wash skin promptly, remove soaked clothing and flush eyes with clean water for a long time while seeking skilled care. Kiln fumes and fine dust also harm lungs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_concrete_and_cement_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f42_concrete_and_cement_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Adding water at the mixer, using dirty sand, poor compaction, rapid drying, freezing and early loading all weaken concrete. Cracks come from shrinkage, settlement and tension. Plain concrete should not be used as a spanning beam or floor, since it can break without warning. Steel reinforcement requires proper design, covered much later in [[Reinforced Concrete]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Strong material cannot compensate for poor support. A slab on settling fill will crack whatever its mix, so spend as much care on the base as on the batch."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f42_concrete_and_cement_build",
+    "floorId": "floor_42",
+    "subjectId": "f42_concrete_and_cement",
+    "shelf": "Build",
+    "title": "Building trial mixes and a concrete slab",
+    "description": "Making hydraulic binders, proportioning concrete and curing it into a strong, durable material.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f42_concrete_and_cement_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f42_concrete_and_cement_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Gather the following."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Lime from [[Lime Burning]] with kiln practice from [[Kiln Safety]]",
+                  "Clay from [[Finding Clay]] and firing from [[Pottery and Kilns]]",
+                  "Furnace and air blast knowledge from [[Furnaces and Bellows]]",
+                  "Grinding mill driven as in [[Powered Mills]]",
+                  "Measuring boxes and balances from [[Weights and Balances]]",
+                  "Timber moulds, rammers, a screed board and damp coverings",
+                  "Load testing records from [[Loads and Stresses]]"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start with lime and pozzolan, which is easier and safer to produce than high-fired cement. Keep every batch labelled."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Allow kilns to cool fully before entry or raking, work upwind, and never burn fuel in an enclosed space. Grind dry binder in a closed or damped arrangement and wear a close-fitting cloth cover, which reduces but does not remove dust exposure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimate quantities from volume. A slab 2 by 2 metres and 100 millimetres thick holds 0.4 cubic metres. Because dry ingredients lose volume when mixed, provide roughly one and a half times the finished volume in total dry loose materials, and confirm the figure with a small measured batch. Have enough crew, water and covering ready to finish a bay without stopping."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_concrete_and_cement_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f42_concrete_and_cement_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare aggregates",
+                    "detail": "Wash and sieve into sand below about 5 millimetres and stone from 5 to about 20 or 40 millimetres. Pile on a clean hard floor and protect from mud."
+                  },
+                  {
+                    "title": "Make trial binders",
+                    "detail": "Blend slaked lime and finely ground burned clay in several volume ratios, for example 1 to 1, 1 to 2 and 1 to 3. If you have cement, label it separately."
+                  },
+                  {
+                    "title": "Test setting",
+                    "detail": "Make small pats of paste. Keep them damp for one day, then place some under water. A hydraulic binder stays firm and grows harder over the following week or weeks; poor binder softens or crumbles."
+                  },
+                  {
+                    "title": "Proportion concrete",
+                    "detail": "For a cement trial use 1 part cement, 2 sand and 4 stone by volume. For lime blends begin near 1 binder, 2 sand and 3 stone and compare. Add water gradually until the mix is plastic and holds a mound without running."
+                  },
+                  {
+                    "title": "Mix thoroughly",
+                    "detail": "Turn dry ingredients on a clean platform at least three times until colour is even, then add water and turn three more times. Use cement mixes within about one hour."
+                  },
+                  {
+                    "title": "Cast test pieces",
+                    "detail": "Fill at least three identical cube or beam moulds for each mix in layers, rodding each layer to expel air. Cure all under wet cover. Crush or bend them at 7 and 28 days; lime blends may need 90 days."
+                  },
+                  {
+                    "title": "Prepare the slab base",
+                    "detail": "Compact firm ground, add 100 millimetres of gravel, set level forms and dampen the base. For a footway or floor, a thickness around 100 millimetres is a common start, in bays no larger than about 2 to 3 metres."
+                  },
+                  {
+                    "title": "Place and finish",
+                    "detail": "Deposit close to final position without dropping from height. Tamp, draw a screed across the forms, wait until surface water goes, then finish without sprinkling dry cement or water."
+                  },
+                  {
+                    "title": "Cure",
+                    "detail": "Cover and keep damp for at least 7 days for cement and longer for lime blends. Shade from sun and protect from frost. Avoid heavy loads for several weeks."
+                  }
+                ]
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Record the batch",
+                    "detail": "Write material sources, box counts, water added, mixing time, temperature and the location of the bay. Mark test pieces with the same number so a later fault can be traced."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_concrete_and_cement_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f42_concrete_and_cement_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A good slab has a uniform surface, rings when tapped, resists scratching with a nail and sheds water to the intended side. Broken test pieces should show paste tightly gripping the stones."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Cause", "Remedy next time"],
+                "rows": [
+                  ["Honeycomb voids", "Poor compaction", "Rod more, improve grading"],
+                  ["Dusty surface", "Excess water or early drying", "Stiffer mix, longer curing"],
+                  ["Wide cracks", "Large bays or settlement", "Add joints, compact base"],
+                  ["Never hardens", "Weak binder or dirty sand", "Retest binder, wash aggregate"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record mix, weather, curing and test load. Only mixes that perform consistently in several batches should be used for public works."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not remove supporting forms from overhead or earth-retaining work on a guessed schedule. Rely on test pieces cured beside the structure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare the mixes by load at failure divided by loaded area, using the same mould size and test method each time. Use the lowest of three results for cautious decisions, and repeat on different days before trusting a recipe. Discard binder that has caked, and retest whenever a clay pit, limestone bed or kiln routine changes. A lever press for crushing must have guards, since fragments can fly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_concrete_and_cement_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f42_concrete_and_cement_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Hydraulic concrete improves foundations, tanks, drains and bridge piers used in [[Water Works]] and [[Roads and Bridges]]. Consistent testing opens the way to [[Reinforced Concrete]] and deeper study in [[Glass and Ceramic Chemistry]]. High-temperature kiln control also supports [[Glassmaking]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A documented recipe lets different crews produce comparable work. Next experiments may improve grinding fineness, firing control and aggregate grading one variable at a time, always against a control batch."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f42_project_planning_understand",
+    "floorId": "floor_42",
+    "subjectId": "f42_project_planning",
+    "shelf": "Understand",
+    "title": "How project planning works",
+    "description": "Turning a need into an ordered, resourced, inspected and maintained public work.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f42_project_planning_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f42_project_planning_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A project has a defined result, a start, an end, limited people and materials, and risks. Planning decides what must be done, in what order, by whom, with what and how success will be judged. Changing a drawing is cheap; changing finished masonry is not."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Break the result into tasks small enough to estimate, a few days each. Some tasks depend on others: a footing must cure before a wall rises. Draw these dependencies as a network. The longest chain from start to finish is the critical path, and delay on it delays the whole project. Tasks off that path have some spare time, called float."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Labour estimates come from quantity divided by measured output. A group's output falls when it is crowded, tired or waiting for materials. Seasons control much of civil work: harvest takes labour, rain stops earthwork and frost harms mortar."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every plan balances scope, time, cost and quality, with safety as a limit that is not traded. Clear authority to stop dangerous work belongs to every worker."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Risk can be ranked by asking how likely an event is and how severe its effect would be. Severe risks to life deserve a design change even when they seem unlikely. Each significant risk should have an owner, a warning sign and a response agreed before work begins."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Communication is part of the system. The same current drawing, task board and stop signal must be understood by everyone, including people who do not read, so use sketches, spoken briefings and visible markers alongside written records."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_project_planning_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f42_project_planning_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Planning tools are simple: survey drawings, quantity lists, a task board, a calendar, a store ledger, a daily diary and agreed inspection points. A good drawing states scale, datum, dimensions, materials, date and version. A good task description names one responsible person and a visible finished condition."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recognise a weak plan by vague entries such as \"fix bridge\", missing owners, no allowance for tool making or curing, no maintenance duty and no record of land users affected. Recognise a strong estimate by its stated assumptions and by evidence from earlier similar work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Store records should show quantity received, issued, damaged and remaining. A physical count is the evidence; a promise of future delivery is not stock."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_project_planning_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f42_project_planning_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common failures are optimism, starting before materials arrive, ignoring those who disagree, changing scope informally and treating inspection as blame. People may report progress as nearly complete for weeks, so count finished, checked units instead."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plans cannot remove uncertainty. Ground conditions, weather, illness and supply failures will surprise you. Add contingency, often a quarter or more on unfamiliar work, and show it openly. Stop and redesign when a key assumption proves false. Do not let effort already spent justify finishing an unsafe or useless structure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Maintenance is often left out because it falls after the celebration. A structure with no assigned upkeep has not been fully planned."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f42_project_planning_build",
+    "floorId": "floor_42",
+    "subjectId": "f42_project_planning",
+    "shelf": "Build",
+    "title": "Building a project plan for a public work",
+    "description": "Turning a need into an ordered, resourced, inspected and maintained public work.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f42_project_planning_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f42_project_planning_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Choose a modest real project such as a culvert, road repair or storage tank."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Maps and levels from [[Mapping the Area]] and [[Surveying]]",
+                  "Drawings from [[Scale Drawing]]",
+                  "Cost and store records from [[Accounting]]",
+                  "Decision and labour rules from [[Public Works Administration]] and [[Councils and Voting]]",
+                  "Design checks from [[Loads and Stresses]]",
+                  "Daily records following [[Experiment Records]]",
+                  "Safety roles and first aid cover drawing on [[Wound Care]]",
+                  "A calendar from [[Seasons and Calendar]]"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set aside a public place where the plan and progress can be seen and questioned."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A worked estimate shows the method. If a trial crew of four digs 3 cubic metres in a day and a drain needs 36 cubic metres, the base estimate is 12 working days. With a quarter allowance for roots, rain and shoring, plan 15 days. Doubling the crew will not necessarily halve the time if the trench has room for only a few workers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree also how food, childcare and farm duties will be covered for those on the work, since an unfair burden quickly undermines attendance and trust."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide in advance the conditions that will pause or cancel the work, such as an unsafe excavation, a failed test or food stores falling below an agreed level."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_project_planning_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f42_project_planning_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "State the need",
+                    "detail": "Write the problem, who is affected and a measurable aim, for example a crossing usable by one loaded cart in ordinary floods. Include doing nothing and a smaller repair among the options."
+                  },
+                  {
+                    "title": "Consult and survey",
+                    "detail": "Ask users, landholders, maintainers and people downstream. Map levels, soil, water, access and materials. Record objections and how they are answered."
+                  },
+                  {
+                    "title": "Design and review",
+                    "detail": "Draw the chosen option and calculate loads. Ask a competent second person to check it. List hazards and the design change or control for each."
+                  },
+                  {
+                    "title": "List quantities",
+                    "detail": "Compute volumes, lengths and numbers, then add allowance for waste, commonly 5 to 15 percent depending on material. Include tools, food, drinking water, shoring and spares."
+                  },
+                  {
+                    "title": "Break down tasks",
+                    "detail": "Write each task with output, owner, crew, duration, predecessors and inspection. Estimate duration from a timed trial where possible."
+                  },
+                  {
+                    "title": "Schedule",
+                    "detail": "Arrange tasks on a calendar in dependency order and mark the critical path. Check that no person or cart is booked twice and avoid peak farm seasons."
+                  },
+                  {
+                    "title": "Agree resources and authority",
+                    "detail": "Obtain approval, labour pledges, material reserves and compensation. Name who may spend, change drawings and halt work."
+                  },
+                  {
+                    "title": "Run daily",
+                    "detail": "Hold a short briefing on tasks and hazards. Count people in and out of dangerous areas. Record weather, finished quantities, deliveries, incidents and changes."
+                  },
+                  {
+                    "title": "Inspect at hold points",
+                    "detail": "Do not cover foundations, drains or joints until the named inspector accepts them in writing. Rejected work is repaired without hiding it."
+                  },
+                  {
+                    "title": "Hand over",
+                    "detail": "Test the finished work, give maintainers drawings and a schedule, settle accounts and write what should change next time."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Production pressure is a common cause of collapse and crush injuries. Never skip shoring, curing or proof testing to recover lost time."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Control changes",
+                    "detail": "When conditions differ from the drawing, write the proposed change, its reason, safety effect, material and time cost, and who approves it. Issue a new dated drawing and withdraw the old one."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_project_planning_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f42_project_planning_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Each week compare planned and completed quantities, material use and the finish forecast. Ask a worker to explain today's task and its main hazard; confusion means the briefing failed."
+              },
+              {
+                "kind": "table",
+                "columns": ["Warning sign", "Meaning", "Action"],
+                "rows": [
+                  [
+                    "Critical task slipping",
+                    "Finish date at risk",
+                    "Add safe resources or revise date"
+                  ],
+                  ["Stores run short", "Estimate or loss problem", "Recount and reorder early"],
+                  ["Repeated rework", "Unclear drawing or skill gap", "Clarify and train"],
+                  [
+                    "Volunteers dropping away",
+                    "Unfair or unrealistic rota",
+                    "Consult and rebalance"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "At completion, check the original measurable aim after a full season, including a wet period."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Keep a short incident and near-miss log without punishing honest reports, or hazards will remain hidden until someone is hurt."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Walk the site with the diary and verify a sample of recorded quantities by measurement. Check that every hold point has an acceptance entry and every incident has a response. Review money, labour and stores together, since spending that runs ahead of finished work indicates waste, loss or a poor estimate. Report honestly to the council, including revised dates and the options to reduce scope without reducing safety."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f42_project_planning_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f42_project_planning_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Organised planning lets a community attempt [[Factory Layout]], [[Hydroelectric Plants]] and [[Railways]] without exhausting its food or labour. It strengthens accountability described in [[Institutions and Accountability]] and later becomes [[Process Design]] in industry. Saved plans and actual outputs make each new estimate better than the last."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A final review meeting turns experience into rules: record actual output rates, weather days, tool breakage and design changes. Store these with the drawings in the archive and use them to price, schedule and staff the next project. Train an assistant planner on each job so that this knowledge does not rest with one person."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

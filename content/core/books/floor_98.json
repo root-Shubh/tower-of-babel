@@ -1,0 +1,1705 @@
+[
+  {
+    "id": "f98_stars_understand",
+    "floorId": "floor_98",
+    "subjectId": "f98_stars",
+    "shelf": "Understand",
+    "title": "How stars work",
+    "description": "Measure starlight and use it to infer temperature, composition, distance and life history.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f98_stars_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f98_stars_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A star is a ball of hot gas held together by its own gravity and supported by pressure from its heat. In the core, light nuclei fuse into heavier ones, and a small loss of mass becomes a large release of energy. A star on the long stable stage, called the main sequence, balances energy made inside with light escaping from the surface."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mass largely decides a star's life. Massive stars are far brighter and exhaust their fuel quickly, in millions of years. Small cool red stars can last far longer than the present age of the universe. A star like the Sun is expected to swell into a red giant and end as a dense cooling white dwarf. Very massive stars can explode as supernovae, leaving a neutron star or black hole and scattering heavy elements."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Colour reveals surface temperature: red is cooler, blue-white hotter. The wavelength of peak thermal emission in metres is about 0.0029 divided by temperature in kelvin. Total power grows with surface area and with the fourth power of temperature. Apparent brightness falls with the square of distance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pressure and gravity form a self-correcting balance. If a main sequence core produced too much energy it would expand and cool, slowing fusion; if it produced too little it would shrink and heat. Energy made at the centre of a star like the Sun takes a very long time, many thousands of years or more, to work its way outward, while neutrinos from the same reactions escape almost at once. Pairs of stars orbiting each other are especially valuable, because their motion reveals their masses."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_stars_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f98_stars_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The evidence is light. Compare stars by eye for colour and brightness. A prism or diffraction grating spreads light into a spectrum crossed by dark absorption lines that identify elements, as in [[Spectroscopy]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Astronomers use a magnitude scale in which smaller numbers are brighter and a difference of 5 magnitudes equals a factor of 100 in received light. Distance to near stars comes from parallax, the tiny yearly shift against far stars: distance in parsecs is 1 divided by parallax in arcseconds. One parsec is about 3.26 light years. Variable stars change brightness on regular or irregular cycles, and certain pulsating types obey a relation between period and true brightness."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Absorption lines arise when cooler outer gas removes particular colours from light made deeper down. The strength of a line depends on temperature as well as on how much of the element is present, so a missing line does not prove a missing element."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_stars_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f98_stars_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A bright-looking star may be near rather than powerful. Twinkling is caused by Earth's air. Air also reddens objects near the horizon, so compare stars at similar height. Cameras and eyes respond differently to colours."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No one watches a single star through its whole life. The life story is built from many stars at different stages, joined to physical models. Parallax of all but nearby stars needs precision beyond ordinary ground equipment, so a small observatory must rely partly on stored catalogues and should say when it does."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dust between stars dims and reddens light, which can make a hot distant star look cool and faint. Selection also misleads: the stars visible to the eye are mostly unusually luminous ones, while the commonest faint red stars are hardly seen."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f98_stars_build",
+    "floorId": "floor_98",
+    "subjectId": "f98_stars",
+    "shelf": "Build",
+    "title": "Building a stellar observing programme from scratch",
+    "description": "Measure starlight and use it to infer temperature, composition, distance and life history.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f98_stars_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f98_stars_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need telescopes and lenses from [[Telescopes]] and [[Lenses and Mirrors]] (floor 45), sky coordinates from [[Astronomy]] (floor 43), spectrum methods from [[Spectroscopy]] (floor 77), light sensors and electronics from [[Sensors]] (floor 85) and [[Circuit Boards]] (floor 78), statistics from [[Statistics]] (floor 74), accurate time from [[Timekeeping]] (floor 28) and computing from [[Programming]] (floor 81). Eyes, a notebook and a grating are enough to begin."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a standard log sheet with columns for date, time, target, comparison stars, estimate, instrument, sky quality and observer. Collect a red lamp, warm clothing, a seat and a firm tripod. Agree on one time standard and note your site's position once at the front of the book."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_stars_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f98_stars_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Learn a field",
+                    "detail": "Choose a patch of sky visible for several months. Draw its stars to the faintest you can reliably see and give each a label. Identify them from stored charts where available."
+                  },
+                  {
+                    "title": "Estimate brightness by eye",
+                    "detail": "For a variable star, pick one comparison star slightly brighter and one slightly fainter. Judge where the target lies between them in tenths. Record date, time, comparisons and sky quality."
+                  },
+                  {
+                    "title": "Observe repeatedly",
+                    "detail": "Make at most one independent estimate per night for slow variables and every 15 to 30 minutes for short eclipsing stars. Do not look at your earlier value before estimating. Continue for several cycles."
+                  },
+                  {
+                    "title": "Build a simple spectroscope",
+                    "detail": "Mount a narrow slit about 0.1 to 0.3 millimetres wide, a grating and a viewing tube in a blackened box. Test on a daylight cloud, never the Sun itself, and on a lamp with known lines to set the wavelength scale."
+                  },
+                  {
+                    "title": "View star spectra",
+                    "detail": "Place a grating before a camera lens or at the telescope. Use long exposures on bright stars. Sketch or record where dark lines fall and compare blue and red stars."
+                  },
+                  {
+                    "title": "Calibrate wavelength",
+                    "detail": "Plot position against known wavelength for at least three lamp lines. Fit a line or gentle curve and note leftover errors."
+                  },
+                  {
+                    "title": "Process images",
+                    "detail": "Take several frames with the cap on to measure sensor dark signal and frames of an evenly lit surface to correct uneven response. Subtract dark, divide by the flat frame, then sum counts inside a circle around each star and subtract nearby sky."
+                  },
+                  {
+                    "title": "Make a light curve",
+                    "detail": "Compare target with at least two steady stars in the same image. Plot the difference against time. Fold repeating data by dividing time by a trial period and keeping the fraction, then adjust the period until points form one clean curve."
+                  },
+                  {
+                    "title": "Plot colour and brightness",
+                    "detail": "For a cluster, whose stars lie at about one distance, measure each through red and blue filters. Plot colour difference across and brightness upward. Look for the main sequence band and any giants."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never view the Sun or its spectrum through a telescope, camera finder, slit instrument or grating without proper full-aperture protection. Permanent blindness can occur before you feel pain."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Night work brings falls, cold and isolation. Prepare the ground in daylight, work in pairs and keep warm."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_stars_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f98_stars_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "A constant comparison star should show scatter much smaller than the variation you claim.",
+                  "Two observers should agree to within a few tenths of a magnitude by eye, often better with practice.",
+                  "Lamp lines not used in fitting should appear near their known wavelengths.",
+                  "Hotter blue stars should show spectra brighter toward the blue end than red stars, after allowing for the instrument's response."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Jumpy light curve",
+                    "Thin cloud or moving star on sensor",
+                    "Use comparison stars and reject only by written rule"
+                  ],
+                  ["No spectral lines", "Slit too wide or poor focus", "Narrow and refocus"],
+                  ["Period fits several values", "Gaps in coverage", "Observe at different hours"],
+                  [
+                    "Colours drift through night",
+                    "Changing air path",
+                    "Compare at similar altitude and correct"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure your own noise before claiming a discovery. Observe a star believed constant for a full night, process it exactly like the target and compute the standard deviation; changes smaller than about three times this figure should not be announced. Check that the brightest stars have not saturated the sensor by looking for flat-topped star images and shortening the exposure. Repeat the spectroscope calibration at the start and end of each session, since parts shift with handling and temperature. Where a value disagrees with a stored catalogue, first recheck identification, time and processing, then record both values and your explanation or lack of one. Keep the original images unaltered and work on copies, so that a better method can be applied later."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_stars_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f98_stars_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Period and brightness measurements support distance estimates in [[Galaxies]] and [[Cosmology]]. The same calibration and noise habits serve [[Precision Sensing]]. Years of consistent observations, stored with their methods, become a gift that later astronomers cannot recreate."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Organise a small observing circle with a shared target list. Several observers spread across neighbouring settlements can cover cloudy gaps, provided they use the same comparison stars and record their equipment. Hold a meeting each season to combine results, find systematic differences between people and decide which stars to follow next."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f98_galaxies_understand",
+    "floorId": "floor_98",
+    "subjectId": "f98_galaxies",
+    "shelf": "Understand",
+    "title": "How galaxies work",
+    "description": "Map the structure of our galaxy and understand how other galaxies are measured and compared.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f98_galaxies_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f98_galaxies_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A galaxy is a vast collection of stars, gas, dust and unseen mass held together by gravity. Our own contains on the order of a hundred billion stars or more and is a flattened disc with spiral arms, a central bulge and bar, and a thin surrounding halo. We see it from inside as the Milky Way band. The Sun lies roughly 26000 light years from the centre."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stars and gas orbit the centre. Orbital speed at a radius reflects the mass inside that radius, much as in [[Orbital Mechanics]]: enclosed mass is roughly speed squared times radius divided by the gravity constant, for a spread of mass that is close to round. In many spiral galaxies speeds stay high far beyond the bright stars. The usual explanation is dark matter, mass that neither emits nor absorbs light noticeably. Its nature is unknown, and some researchers study changes to gravity as an alternative."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Galaxies come as spirals, smooth ellipticals and irregular shapes. They grow and change by gathering gas and merging."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Space between the stars is not empty. Thin gas and dust feed the birth of new stars in cold dense clouds, and dying stars return enriched material. The disc holds most gas and young blue stars, while the halo holds old stars and tight globular clusters. At the centre lies a compact object of about four million solar masses, understood to be a black hole from the motions of nearby stars. Most large galaxies appear to host such a central object. Galaxies themselves gather in groups and clusters, where galaxy motions and light bending again indicate more mass than is seen."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_galaxies_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f98_galaxies_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "From a dark site the Milky Way appears as a cloudy band with dark rifts where dust blocks light. Binoculars resolve parts into countless stars. The Andromeda galaxy appears to the eye as a faint oval smudge from dark northern and many tropical locations."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cool hydrogen emits radio waves at about 1420 megahertz, a wavelength near 21 centimetres. These pass through dust, and their Doppler shifts show gas moving toward or away from us. A modest horn or dish with a sensitive receiver can detect this line."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Radio spectra are plots of received power against frequency. A broad or double-peaked hydrogen line along one direction means several gas clouds with different speeds lie along that sight line."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_galaxies_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f98_galaxies_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Faint smudges may be clouds, clusters, nebulae or lens reflections. The eye sees little colour in faint objects, while long photographs show much more. Dust can mimic gaps in star numbers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Distances are built as a ladder: parallax calibrates pulsating stars, which calibrate brighter markers farther out. An error low on the ladder carries upward. Small amateur instruments cannot reproduce rotation curves of distant galaxies without much skill, so distinguish what you measured from what you learned from records."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Radio noise from ordinary electronics is usually far stronger than anything from the sky, so patience and shielding matter more than size. Respect rules protecting quiet radio bands, and do not transmit near the hydrogen frequency."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f98_galaxies_build",
+    "floorId": "floor_98",
+    "subjectId": "f98_galaxies",
+    "shelf": "Build",
+    "title": "Building a galaxy mapping project from scratch",
+    "description": "Map the structure of our galaxy and understand how other galaxies are measured and compared.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f98_galaxies_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f98_galaxies_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need star observing from [[Stars]] on this floor, radio theory and aerials from [[Radio Waves]] and [[Antennas]] (floor 69), amplifiers from [[Amplifiers]] (floor 76), solid-state circuits from [[Transistors]] (floor 78), trigonometry from [[Trigonometry Basics]] (floor 29), data handling from [[Data Structures]] (floor 81) and graphs from [[Functions and Graphs]] (floor 74)."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan the work over a season and assign roles: aerial builder, receiver tester, observer and record keeper. List the sky directions in galactic coordinates, with the local times each is well placed. Do the visual counts first, since they need nothing but a dark site and teach the geometry you will use later."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_galaxies_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f98_galaxies_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Count stars across the sky",
+                    "detail": "Make a tube that limits view to a fixed circle. Count stars seen through it in at least 10 directions near the band and 10 far from it. Repeat on two nights and average."
+                  },
+                  {
+                    "title": "Draw the visual map",
+                    "detail": "Sketch the band, bright clouds and dark rifts against known constellations over a season. Note moonlight and haze."
+                  },
+                  {
+                    "title": "Build a horn aerial",
+                    "detail": "Make a pyramidal horn of metal sheet or foil-covered board with a mouth of roughly 75 by 60 centimetres and depth near 70 centimetres, feeding a short rectangular guide with a probe. These are starting dimensions; test and adjust the probe for best signal."
+                  },
+                  {
+                    "title": "Assemble the receiver chain",
+                    "detail": "Place a low noise amplifier close to the probe, add a band filter near 1420 megahertz, and feed a tunable digital receiver. Shield the electronics and power them from a quiet supply."
+                  },
+                  {
+                    "title": "Measure baselines",
+                    "detail": "Point at a patch far from the band and at an absorbing surface or the ground. Average spectra for several minutes. These show the instrument's own shape."
+                  },
+                  {
+                    "title": "Observe along the galactic band",
+                    "detail": "Move in steps of about 10 degrees. Average 2 to 5 minutes at each position, then divide by or subtract the baseline. Record pointing, time and temperature."
+                  },
+                  {
+                    "title": "Convert shift to speed",
+                    "detail": "Speed toward or away equals the speed of light times frequency shift divided by 1420.4 megahertz. A shift of 100 kilohertz is about 21 kilometres per second. Apply corrections for Earth's motion if your tables or program allow, and state if not."
+                  },
+                  {
+                    "title": "Estimate rotation",
+                    "detail": "For directions between the centre and 90 degrees from it, take the largest approaching or receding speed, add the Sun's assumed speed times the sine of the angle, and assign it to a radius equal to the Sun's distance times that sine. This assumes circular motion; use about 220 to 240 kilometres per second for the Sun and treat it as an adopted value."
+                  },
+                  {
+                    "title": "Compare with visible matter",
+                    "detail": "Plot speed against radius, then draw what would be expected if almost all mass lay near the centre, falling as one over the square root of radius."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Raising a dish or horn near power lines or in storms can kill. Mount low, brace against wind, and disconnect before lightning."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_galaxies_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f98_galaxies_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "A hydrogen bump should appear near the expected frequency and change shape with direction. A spike that never changes is probably interference.",
+                  "Covering the horn with metal should remove the sky signal.",
+                  "Repeating a position on another day should give a similar shape after Earth motion corrections.",
+                  "Star counts should be generally higher near the band, with exceptions in dusty rifts."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  ["No bump", "Excess noise or wrong tuning", "Test amplifier and average longer"],
+                  ["Sharp narrow spikes", "Local electronics", "Switch devices off and shield"],
+                  ["Sloping baseline", "Receiver response", "Subtract a nearby reference spectrum"],
+                  [
+                    "Rotation points scatter",
+                    "Real gas motions or pointing error",
+                    "Check aim and report spread"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test sensitivity with a known change: point the horn at warm ground and then at cold sky. Total received power should rise noticeably toward the ground. From the two readings and the approximate temperatures, about 290 kelvin for ground and a few tens of kelvin or less for the sky and surroundings, you can estimate how much noise your own receiver adds; treat the figure as rough. Check the frequency scale against a stable known oscillator, because an error of 10 kilohertz shifts speeds by about 2 kilometres per second. Have a second person process one night of raw files independently and compare peak positions. Log every rejected record with the reason, such as a passing vehicle or a switching supply."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_galaxies_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f98_galaxies_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The map shows how physical law is applied to objects no one can visit and prepares the ground for [[Cosmology]]. The low noise receiver skills improve weak-signal communication and instrument design. Publish raw spectra with processing steps so others can redo the analysis."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Extend the project by measuring more directions and combining seasons into a contour picture of speed against direction along the band. Write a plain explanation of what the curve suggests, listing the assumptions of circular motion, adopted solar speed and adopted solar distance. Show how the inferred mass changes if each assumed value changes by 10 percent."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f98_cosmology_understand",
+    "floorId": "floor_98",
+    "subjectId": "f98_cosmology",
+    "shelf": "Understand",
+    "title": "How cosmology works",
+    "description": "Weigh the evidence about the history and large-scale structure of the universe.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f98_cosmology_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f98_cosmology_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cosmology studies the universe as a whole. Its working assumption is that on very large scales matter is spread evenly and looks similar in every direction. Observation supports this approximately."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Light from most distant galaxies is shifted to longer wavelengths, called redshift, and the shift grows with distance. For nearby galaxies, recession speed is about a constant times distance. Measured values of this Hubble constant have clustered around 70 kilometres per second per megaparsec, and different methods have disagreed by several units; treat the exact value as unsettled. The pattern is explained by space itself expanding, so observers in any galaxy see others receding."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Running expansion backward gives an early hot dense state. As it cooled, hydrogen and helium nuclei formed, and later atoms formed, releasing light now seen as a faint microwave background from all directions at about 2.7 kelvin. The leading model gives an age near 13.8 billion years and includes ordinary matter, dark matter and dark energy, a name for the cause of the speeding up of expansion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Theory links these observations through general relativity applied to a smooth universe. The balance among matter, radiation and dark energy sets how the expansion rate changes over time. Many cosmologists also propose a very early burst of extremely rapid expansion, called inflation, to explain why the universe looks so uniform. It fits several observations, but its cause is not established. Because light travels at a finite speed, looking far away is looking into the past, and there is a horizon beyond which no signal has yet had time to reach us."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_cosmology_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f98_cosmology_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The main lines of evidence are the redshift and distance relation, the microwave background and its small ripples, the proportions of light elements in old gas, the changing look of galaxies at greater distance (and so earlier times), and the web-like pattern of galaxy clustering."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A redshifted spectrum shows a familiar pattern of lines all stretched by the same fraction. Redshift z equals observed wavelength minus emitted wavelength, divided by emitted wavelength. Matching a whole pattern is far safer than matching one line."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The microwave background has a thermal spectrum of great precision and is uniform to about one part in a hundred thousand after our own motion is removed. Measuring it needs specialised cooled receivers, often above most of the atmosphere, so rely on preserved results and say so."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_cosmology_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f98_cosmology_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The Big Bang was not an explosion from one point into empty room. Atoms, planets and bound galaxy groups do not expand with space. The simple speed formula fails at large redshift."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Physics at the very earliest moments is untested. What dark matter and dark energy are, whether the universe is infinite and what, if anything, preceded the hot state are open questions. There is only one observable universe, so some experiments can never be repeated."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Numbers quoted here come from knowledge preserved at the time of writing and may have been revised. Teach the methods along with the values so that later observers can correct them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f98_cosmology_build",
+    "floorId": "floor_98",
+    "subjectId": "f98_cosmology",
+    "shelf": "Build",
+    "title": "Building a cosmology evidence course from scratch",
+    "description": "Weigh the evidence about the history and large-scale structure of the universe.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f98_cosmology_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f98_cosmology_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need spectra and distance ideas from [[Stars]] and galaxy structure from [[Galaxies]] on this floor, spectral lines from [[Spectroscopy]] (floor 77), waves from [[Waves and Sound]] (floor 44), gases from [[Kinetic Theory]] (floor 63), curve fitting from [[Statistics]] (floor 74), logic from [[Logic and Reasoning]] (floor 32) and library access from [[Libraries and Archives]] (floor 26). Local equipment cannot gather most of this evidence, so preserved data with stated sources are essential."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather a strong uniform elastic strip, ruler, marker, printed or hand-drawn spectrum cards, graph paper and the observing logs. Search the library for any surviving tables of galaxy distances and redshifts, and write down where each came from and how reliable it seems. A teacher should work every calculation once before the class meets."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_cosmology_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f98_cosmology_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Model expansion with elastic",
+                    "detail": "Mark dots every 5 centimetres on a 30 centimetre elastic strip. Measure distances from one chosen dot. Stretch to 45 centimetres and measure again. Plot change against original distance."
+                  },
+                  {
+                    "title": "Change the viewpoint",
+                    "detail": "Repeat the analysis from two other dots. Each gives a straight proportional trend, showing no special centre among the dots. Discuss that the strip has ends while the model universe need not."
+                  },
+                  {
+                    "title": "Practise redshift",
+                    "detail": "Prepare cards showing line patterns shifted by hidden amounts. Learners identify at least three lines and compute z for each; the values must agree."
+                  },
+                  {
+                    "title": "Estimate distances",
+                    "detail": "Use period and brightness examples from your records. Convert true and apparent magnitude difference m minus M to distance in parsecs as 10 to the power of (m minus M plus 5) divided by 5."
+                  },
+                  {
+                    "title": "Fit the relation",
+                    "detail": "Take a stored table of galaxy distances and speeds. If none survives, use an invented table clearly labelled as practice. Fit a line through the origin and record slope and scatter."
+                  },
+                  {
+                    "title": "Compute a time scale",
+                    "detail": "One megaparsec is about 3.09 times ten to the 19 kilometres. Divide by the Hubble constant to get seconds, then by about 3.16 times ten to the 7 to get years. For 70 this is near 14 billion. Explain why this is a time scale, not a precise age."
+                  },
+                  {
+                    "title": "Examine thermal radiation",
+                    "detail": "Use the peak formula 0.0029 divided by temperature to find the peak near 1 millimetre for 2.7 kelvin."
+                  },
+                  {
+                    "title": "Make an evidence table",
+                    "detail": "For each claim write the observation, who could check it, the alternative explanations, and a confidence of strong, moderate or open."
+                  },
+                  {
+                    "title": "Debate fairly",
+                    "detail": "Assign someone to argue for another explanation and require both sides to name an observation that would change their view."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not stretch elastic towards faces. Wear eye protection and discard cracked strips."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_cosmology_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f98_cosmology_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Elastic data should give a slope near the stretch fraction, here 0.5.",
+                  "Independent learners should obtain the same z from a card within measuring error.",
+                  "Doubling the Hubble constant in the calculation should halve the time scale.",
+                  "Each strong claim in the table should rest on more than one kind of evidence."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Dot plot curves",
+                    "Uneven elastic or reading error",
+                    "Use a longer uniform strip"
+                  ],
+                  ["Lines give different z", "Misidentified line", "Re-match the whole pattern"],
+                  ["Time scale off by thousands", "Unit slip", "Write units at every step"],
+                  [
+                    "Claims blur with guesses",
+                    "No labels",
+                    "Mark measured, inferred and speculative"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test understanding with questions that expose common errors. Ask where the centre of the expansion is, whether the room is growing, and whether a galaxy with twice the distance must show about twice the speed. Learners should answer from the evidence table, not from memory. Include one deliberately faulty data set, for example with two speeds copied wrongly or distances in mixed units, and see whether the class detects it from the plot. Refit the practice table after removing the farthest point and then the nearest, and report how much the slope changes. If a single point controls the answer, the data are too thin for a firm statement. Check all unit conversions with a second method, such as working in years and light years."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_cosmology_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f98_cosmology_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The course trains careful reasoning from distant evidence, valuable wherever experiments are impossible, such as reconstructing past climate in [[Climate Systems]]. It also raises questions handled by [[Gravity and Spacetime]] and [[Particle Physics]]. Keep the evidence table open to revision and date every change."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the evidence table as a living document in the library, with a column for date of last review. Invite people who disagree to add testable objections. Use the same format for other large questions, such as the age of local rock layers or past floods, so that learners see one method of weighing evidence applied across fields."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f98_cosmology_foundations",
+    "floorId": "floor_98",
+    "subjectId": "f98_cosmology",
+    "shelf": "Foundations",
+    "title": "Cosmology: Foundations",
+    "description": "The large-scale history of the universe, from the expansion of space to the hot early phase whose faint light is still detectable.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f98_cosmology_foundations_c1",
+        "title": "An Expanding Universe",
+        "pages": [
+          {
+            "id": "f98_cosmology_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Observations of distant galaxies show that most of them are moving away from us, and the farther they are, the faster they recede. This pattern is consistent with the universe expanding.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Edwin Hubble published the relationship between distance and speed in 1929, and it is now called Hubble's law. Measuring the rate of expansion links distance and speed.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Redshift shows how light stretches as space expands",
+                  "Galaxy distances come from several measurement methods",
+                  "The expansion rate is still refined by new data"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Astronomers measure distances using a ladder of methods, each calibrated against the one before. Errors at one rung can spread to the rest, which is why distance estimates are revised over time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each generation of telescopes has revealed features that earlier instruments could not see. Progress often comes from improving the measurement as much as from new ideas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_cosmology_foundations_c2",
+        "title": "The Early Universe",
+        "pages": [
+          {
+            "id": "f98_cosmology_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The standard model of cosmology describes a hot, dense early phase followed by expansion and cooling. Relic radiation from roughly 380,000 years after the start was detected in 1964 as the cosmic microwave background.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The abundances of light elements such as hydrogen and helium match predictions from the early hot phase, which supports the model.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dark matter and dark energy are inferred from their gravitational effects, and their true nature remains an open question.",
+                "evidence": "uncertain"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The early universe is not directly visible, so cosmologists rely on theory and on indirect evidence. Each new observation either supports the picture or forces it to change."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f98_cosmology_practice",
+    "floorId": "floor_98",
+    "subjectId": "f98_cosmology",
+    "shelf": "Practice",
+    "title": "Cosmology: Practice",
+    "description": "Reasoning with scale, light travel times and simple models to understand what astronomers actually observe.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f98_cosmology_practice_c1",
+        "title": "Thinking About Scale",
+        "pages": [
+          {
+            "id": "f98_cosmology_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Light travels about 300,000 kilometres per second, so light from the Sun takes about eight minutes to reach Earth. Looking at distant objects means looking back in time.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Pick a distance",
+                    "detail": "Use a distance in kilometres or light-years."
+                  },
+                  {
+                    "title": "Divide by the speed of light",
+                    "detail": "Distance divided by speed gives the travel time."
+                  },
+                  {
+                    "title": "Convert to a clear unit",
+                    "detail": "Express the time in minutes, years or billions of years."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Scale calculations become easier when you use familiar reference points. Comparing a distance to the Earth's radius or to the Sun's distance often gives a useful sense of size."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Working in consistent units prevents many errors. Write the units beside every number, and check that the final answer has the units you expected. Estimates like these are rough, but they show the scale of the universe clearly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_cosmology_practice_c2",
+        "title": "Models and Uncertainty",
+        "pages": [
+          {
+            "id": "f98_cosmology_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A model is useful when its predictions can be compared with observations. When predictions and data disagree, the model needs revising or its assumptions need checking."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early astronomers often assumed the universe was static, a view later replaced once the expansion of space was established by observation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Error bars show the range within which a value is likely to lie. A result without an error estimate cannot be compared fairly with another result."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simple models can be surprisingly informative. A model that gets the broad trend right is a good starting point, even when it misses finer details. Checking that an answer is reasonable is a skill worth practising alongside the arithmetic."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f98_particle_physics_understand",
+    "floorId": "floor_98",
+    "subjectId": "f98_particle_physics",
+    "shelf": "Understand",
+    "title": "How particle physics works",
+    "description": "Detect natural particles safely and understand the current account of matter and forces.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f98_particle_physics_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f98_particle_physics_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Atoms consist of electrons around a nucleus of protons and neutrons. Protons and neutrons are made of quarks held by the strong interaction. The current Standard Model describes six kinds of quark, six leptons (the electron and its relatives plus three neutrinos), force carriers including the photon, gluons and the W and Z bosons, and the Higgs boson. Each kind of matter particle has an antiparticle."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Four interactions are recognised: gravity, electromagnetism, strong and weak. The Standard Model covers the last three. Energy, momentum and electric charge are conserved in every observed reaction. Energy can become particle mass according to energy equals mass times the speed of light squared."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Particle behaviour is probabilistic. A single decay time cannot be predicted, but the average lifetime of many can. The model does not explain gravity, dark matter, or why matter greatly outnumbers antimatter, and neutrino masses require extending its original form."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Forces act through the exchange of carrier particles. The strong interaction has the odd property that quarks are never seen alone: pulling them apart supplies enough energy to create new pairs, producing sprays of composite particles. The weak interaction can change one kind of quark into another, which allows a neutron to decay into a proton, an electron and an antineutrino. The Higgs field gives mass to the W and Z bosons and to fundamental matter particles, though most of the mass of ordinary things comes from the energy bound inside protons and neutrons."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_particle_physics_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f98_particle_physics_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cosmic rays striking the upper air produce showers; at ground level many arrivals are muons, roughly one per square centimetre per minute through a flat surface. A cloud chamber makes charged tracks visible as thin droplet trails. Short thick tracks usually come from alpha particles, often from natural radon. Long thin straight tracks suggest muons or energetic electrons. Wiggly faint tracks suggest slower electrons."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Other detectors are Geiger tubes and scintillating material viewed by a light sensor. Two detectors firing together indicate one particle passing through both."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A magnetic field bends charged tracks, with direction showing the sign of charge and curvature relating to momentum. Slow, light particles bend noticeably; fast cosmic muons barely bend with ordinary magnets."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_particle_physics_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f98_particle_physics_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Convection streaks and falling droplets look like tracks. Detector noise creates false counts, and counting for a short time gives large random scatter: with N counts the typical spread is about the square root of N."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Most particles in the model are produced only in large accelerators beyond local means. Their existence must be taught from preserved evidence. A chamber cannot identify every track with certainty."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Discovery claims need strong statistics, because searching many places makes chance bumps likely. Decide what you will count, and for how long, before looking."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f98_particle_physics_build",
+    "floorId": "floor_98",
+    "subjectId": "f98_particle_physics",
+    "shelf": "Build",
+    "title": "Building a particle detector from scratch",
+    "description": "Detect natural particles safely and understand the current account of matter and forces.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f98_particle_physics_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f98_particle_physics_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need radiation safety from [[Radiation Protection]] (floor 87) and [[Radioactivity and Protection]] (floor 77), radiation behaviour from [[Radiation Physics]] (floor 87), cooling from [[Refrigeration]] (floor 63), electronics from [[Circuit Boards]] (floor 78) and [[Logic Gates]] (floor 79), electrical safety from [[Electrical Safety]] (floor 64) and counting statistics from [[Probability]] (floor 74). Use only natural background; no radioactive source is needed or recommended."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a draught-free bench in a darkened, ventilated room away from stoves. Gather the tank, plate, felt, alcohol in a small capped bottle, lamp, thermometer, absorbent cloth, fire sand and a log book. Brief everyone on what to do for a spill or fire: remove ignition sources, cover and ventilate, and never use the lamp to warm the chamber."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_particle_physics_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f98_particle_physics_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make the chamber",
+                    "detail": "Use a clear glass or sturdy plastic tank about 25 by 15 centimetres and 15 deep that tolerates alcohol and cold. Fix felt to the inside top. Fit a flat black-painted metal base that seals the opening."
+                  },
+                  {
+                    "title": "Provide cooling",
+                    "detail": "Aim to hold the base near minus 30 degrees Celsius or lower. A multistage refrigeration plate or stacked solid-state coolers with a good heat sink can serve. Dry ice also works where it is safely available, handled with insulated gloves in a ventilated room."
+                  },
+                  {
+                    "title": "Add vapour",
+                    "detail": "Dampen the felt with a small amount of isopropyl alcohol of high strength, enough to wet it without dripping. Close the lid and seal the edges."
+                  },
+                  {
+                    "title": "Light the base",
+                    "detail": "Shine a narrow bright lamp from the side, just above the cold plate. Wait 10 to 20 minutes for a sensitive layer a few centimetres deep and a fine mist of droplets."
+                  },
+                  {
+                    "title": "Observe and classify",
+                    "detail": "Count tracks crossing a marked area for 5 minute periods. Classify as short thick, long straight, wiggly or unsure. Photograph or film for a second reader."
+                  },
+                  {
+                    "title": "Build a coincidence counter",
+                    "detail": "Place two Geiger or scintillator detectors one above the other. Shape each pulse to a short equal length and combine with an AND gate. Count single and joint pulses."
+                  },
+                  {
+                    "title": "Measure accidental coincidences",
+                    "detail": "Move the detectors far apart side by side or delay one signal, and count. The expected accidental rate is about the two single rates times twice the pulse length."
+                  },
+                  {
+                    "title": "Compare angles",
+                    "detail": "Count pairs with the stack vertical and tilted to 45 and about 80 degrees, long enough for at least 400 counts where practical. Muon rate should fall toward the horizon."
+                  },
+                  {
+                    "title": "Test shielding cautiously",
+                    "detail": "Add thin boards or stable stacked masonry above and compare rates over long equal times. Differences may be small."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Isopropyl alcohol vapour burns readily. Keep flames, sparks and hot lamps away, use small amounts, ventilate and have a fire extinguisher or sand ready."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Geiger tubes and photomultipliers need high voltage that can kill or give a dangerous shock. Use enclosed supplies with current limiting, discharge capacitors, and let only trained people open them."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Dry ice causes cold burns and releases carbon dioxide that can suffocate in small rooms or closed vehicles. Never seal it in a tight container, which may burst."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_particle_physics_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f98_particle_physics_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Tracks should appear suddenly, then spread and fall within a second or so.",
+                  "Joint counts should far exceed the accidental estimate when stacked.",
+                  "Repeated equal counting periods should scatter by about the square root of the mean.",
+                  "Have two people classify the same video and compare."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  ["General fog only", "Base too warm or leaks", "Improve cooling and sealing"],
+                  ["Rain of droplets", "Too much alcohol or dust", "Use less and let settle"],
+                  ["No coincidences", "Timing or dead detector", "Test each channel"],
+                  [
+                    "Huge count rate",
+                    "Electrical noise or light leak",
+                    "Shield, cover and check threshold"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record background conditions with every run: base temperature, room temperature, air pressure, start and stop times. Test the coincidence electronics with an electrical test pulse at low voltage fed into both channels, which should count together every time, then delay one by more than the pulse length, which should end the joint counts. Measure dead time by feeding faster pulses until counts fall behind. For rates, state both the number counted and the duration, with uncertainty equal to the square root of the count divided by the time. For example, 400 counts in 100 minutes is 4.0 plus or minus 0.2 per minute. Differences smaller than about twice the combined uncertainty should be described as unconfirmed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_particle_physics_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f98_particle_physics_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You now have radiation counting and fast electronic logic useful in safety monitoring and [[Precision Sensing]]. Long logs of count rate with air pressure make a genuine research series. The lesson that rare events need long counting applies throughout measurement."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run the stacked counter daily for a month and plot rate against air pressure; higher pressure usually means a little fewer muons at ground level, though the effect is small and needs steady equipment. Use the chamber for public demonstrations with a trained supervisor, and explain which tracks you cannot identify."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f98_particle_physics_foundations",
+    "floorId": "floor_98",
+    "subjectId": "f98_particle_physics",
+    "shelf": "Foundations",
+    "title": "Particle Physics: Foundations",
+    "description": "The basic particles that make up matter, the forces between them, and how physicists test these ideas with experiments.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f98_particle_physics_foundations_c1",
+        "title": "Matter and Forces",
+        "pages": [
+          {
+            "id": "f98_particle_physics_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Matter is built from fermions, including quarks that form protons and neutrons, and leptons such as the electron. Force carriers, called bosons, transmit interactions between particles.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Electromagnetism acts on charged particles",
+                  "The strong force binds quarks together",
+                  "The weak force drives some radioactive decays",
+                  "Gravity is not part of the Standard Model"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The Standard Model describes these particles and three of the four forces with great precision.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Most of the mass of ordinary matter comes from the energy of the strong force binding quarks, rather than from the quarks' own small masses. This surprising fact is still studied actively."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Many discoveries in particle physics come from precise measurements of tiny deviations from predictions. Careful comparison with theory is what makes such deviations meaningful. The Standard Model is one of the most tested theories in science, yet it is not considered the final word."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_particle_physics_foundations_c2",
+        "title": "Testing the Model",
+        "pages": [
+          {
+            "id": "f98_particle_physics_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The Higgs boson, predicted in the 1960s, was observed at CERN in 2012. Its discovery supported the mechanism that gives many particles their mass.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Accelerators collide beams at high energy, and detectors record the debris. Physicists then compare the results with predictions to see whether new effects appear.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dark matter and the reason neutrinos have mass remain open questions.",
+                "evidence": "uncertain"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Particle physics requires very large machines and international teams. Results are checked independently before they are accepted by the wider community. Physicists continue to search for signs of physics beyond it, using both large machines and careful analysis."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f98_particle_physics_practice",
+    "floorId": "floor_98",
+    "subjectId": "f98_particle_physics",
+    "shelf": "Practice",
+    "title": "Particle Physics: Practice",
+    "description": "Reasoning with energy units, conservation laws and detector data, along with the safety rules for radiation in laboratories.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f98_particle_physics_practice_c1",
+        "title": "Energy and Mass",
+        "pages": [
+          {
+            "id": "f98_particle_physics_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In particle physics, energy and mass are often measured in electronvolts, where one electronvolt is a tiny amount of energy. Mass and energy are linked by Einstein's relation, E equals mc squared.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Convert energy units",
+                    "detail": "Use prefixes such as mega for millions of electronvolts."
+                  },
+                  {
+                    "title": "Compare masses",
+                    "detail": "Express particle masses as energy divided by c squared."
+                  },
+                  {
+                    "title": "Check conservation",
+                    "detail": "Total energy and momentum must match before and after a reaction."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Radioactive sources and high-energy beams can cause serious radiation exposure. Work only under the supervision of trained staff, with the shielding and dosimeters they require."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimating an answer before calculating it helps catch mistakes. If a reaction seems to create more energy than it started with, recheck the units and the conservation steps."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plot your results with error bars, so that a reader can judge whether two values differ in a meaningful way. A plot without uncertainties can suggest false certainty."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_particle_physics_practice_c2",
+        "title": "Reading Detector Data",
+        "pages": [
+          {
+            "id": "f98_particle_physics_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Detectors record particle tracks and energy deposits, and software reconstructs what was produced. A single recorded event is not a conclusive proof on its own.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Collect events",
+                  "Apply selection cuts",
+                  "Fit a signal and background model",
+                  "Report significance with uncertainty"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Statistical significance describes how unlikely a fluctuation would be if no new effect existed. Physicists require strong evidence before claiming a discovery.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Detectors have finite resolution and efficiency, so the raw count of events is not the whole story. Corrections for these effects are part of every published measurement."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f98_gravity_and_spacetime_understand",
+    "floorId": "floor_98",
+    "subjectId": "f98_gravity_and_spacetime",
+    "shelf": "Understand",
+    "title": "How gravity and spacetime work",
+    "description": "Measure gravity locally and understand when Einstein's theory is needed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f98_gravity_and_spacetime_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f98_gravity_and_spacetime_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Newton's law says two masses attract with force equal to G times their masses divided by distance squared. It explains falling bodies, tides and most orbits extremely well. G is about 6.67 times ten to the minus eleven in standard units, and its smallness makes gravity between everyday objects very weak."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Special relativity rests on two principles: the laws of physics are the same for observers in steady relative motion, and all measure the same speed of light in vacuum. It follows that moving clocks run slow, lengths shorten along the motion, and simultaneity depends on the observer. The stretch factor is 1 divided by the square root of (1 minus speed squared over light speed squared)."
+              },
+              {
+                "kind": "paragraph",
+                "text": "General relativity treats gravity as curvature of spacetime produced by mass and energy. Freely falling bodies follow the straightest possible paths. Clocks deeper in a gravity field run slower. The theory predicts light bending, extra turning of Mercury's orbit, black holes and gravitational waves, all supported by observation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gravity can be described as a field with strength in newtons per kilogram at every place. A uniform spherical shell attracts outside bodies as if all its mass were at the centre. Tides arise because gravity differs across an extended body, stretching it along the line to the attracting mass. The principle of equivalence, that a small freely falling laboratory cannot detect uniform gravity by local mechanical tests, was the starting idea of general relativity."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_gravity_and_spacetime_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f98_gravity_and_spacetime_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Local tools are a pendulum, a long measuring rule, accurate timers, a spirit level and a torsion balance made from a fine fibre carrying a light rod. Tides provide a daily visible effect of the Moon and Sun."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Relativistic effects show up where speeds are high, gravity is strong or timing is very precise. Satellite navigation clocks, left uncorrected relative to ground clocks, would differ by about 38 microseconds each day, enough to cause position errors of kilometres per day. Muons reaching the ground in numbers illustrate time dilation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A black hole forms where mass is so compact that light cannot escape from within a boundary called the horizon, whose radius for a simple nonrotating body is 2 G M divided by light speed squared. For the Sun's mass this is about 3 kilometres."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_gravity_and_spacetime_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f98_gravity_and_spacetime_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Astronauts in orbit are in free fall; gravity there is still most of its surface strength. Mass bending a rubber sheet is only a picture, since it relies on ordinary gravity and shows no time effect."
+              },
+              {
+                "kind": "paragraph",
+                "text": "General relativity has not been joined with quantum theory. It breaks down in its predictions at singularities. Detecting gravitational waves requires extraordinary instruments that a small community cannot expect to build."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Experimental tests of small effects are dominated by disturbances. Draughts, temperature differences, magnetism and vibration can each exceed the force between laboratory masses many times over."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f98_gravity_and_spacetime_build",
+    "floorId": "floor_98",
+    "subjectId": "f98_gravity_and_spacetime",
+    "shelf": "Build",
+    "title": "Building gravity experiments from scratch",
+    "description": "Measure gravity locally and understand when Einstein's theory is needed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f98_gravity_and_spacetime_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f98_gravity_and_spacetime_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need motion and forces from [[Motion]] and [[Forces]] (floor 44), timekeeping from [[Timekeeping]] (floor 28), error treatment from [[Error and Repeatability]] (floor 28), calculus from [[Calculus]] (floor 74), optical levers from [[Lenses and Mirrors]] (floor 45), orbit rules from [[Orbital Mechanics]] (floor 97) and particle counting from [[Particle Physics]] on this floor."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Select a rigid support on a masonry wall or heavy beam, away from doors and footsteps. Gather cord, bobs, a steel tape checked against your length standard, timers, fibre, light rod, mirror, lamp, paper scale and a closed box with a viewing window. Prepare tables before measuring, with a column for estimated uncertainty."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_gravity_and_spacetime_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f98_gravity_and_spacetime_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Build a long pendulum",
+                    "detail": "Hang a dense bob of about 1 kilogram on thin strong cord from a rigid support. Measure length from pivot to bob centre, ideally 2 metres, to the nearest millimetre."
+                  },
+                  {
+                    "title": "Time many swings",
+                    "detail": "Pull aside less than 5 degrees, release without pushing and time 50 complete swings, counting from zero as it passes the centre. Repeat five times."
+                  },
+                  {
+                    "title": "Compute g",
+                    "detail": "Use g equals 4 pi squared times length divided by period squared. A 2 metre pendulum has a period near 2.84 seconds, and results near 9.8 metres per second squared are expected."
+                  },
+                  {
+                    "title": "Vary length and mass",
+                    "detail": "Test four lengths and two bob masses. Period squared against length should be a straight line, with no meaningful change with mass."
+                  },
+                  {
+                    "title": "Observe tides",
+                    "detail": "At a coast or large tidal river, record water level hourly from a safe fixed point for two weeks and compare high ranges with Moon phase."
+                  },
+                  {
+                    "title": "Set up a torsion balance",
+                    "detail": "In a draught-free closed room hang a 60 centimetre light rod with a 50 gram nonmagnetic mass at each end from a fine fibre, with a small mirror reflecting a light spot onto a distant scale. Let it settle for a day and time its slow swing."
+                  },
+                  {
+                    "title": "Move large masses",
+                    "detail": "Place two equal heavy nonmagnetic masses of several kilograms near the small ones, then switch them to opposite sides without touching the case. Look for a shift of the rest position over many repeats. Success is difficult; a null or noisy result is acceptable if reported honestly."
+                  },
+                  {
+                    "title": "Calculate relativity numbers",
+                    "detail": "Compute the stretch factor for speeds of 0.1, 0.5, 0.9 and 0.99 of light, giving about 1.005, 1.15, 2.29 and 7.09. For gravity near Earth, the fractional clock rate difference for height h is about g h divided by light speed squared."
+                  },
+                  {
+                    "title": "Link to navigation",
+                    "detail": "Estimate the daily clock offset from the two satellite effects: motion slows by about 7 microseconds, weaker gravity speeds by about 45, leaving about 38 fast."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Support heavy masses on stable low stands and move them with two hands. A falling weight can crush feet. Use a fibre and frame strong enough, with a catch below."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Tidal flats and sea walls can flood quickly. Never stand where a rising tide or wave could cut you off."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_gravity_and_spacetime_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f98_gravity_and_spacetime_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Five pendulum values of g should agree within about 1 percent.",
+                  "Period should change with the square root of length.",
+                  "The torsion shift must reverse when masses are reversed, and vanish on average with them removed. Check that heat from bodies or lamps is not the cause.",
+                  "Your relativity program should return 1 at zero speed."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "g consistently low or high",
+                    "Length measured to wrong point",
+                    "Measure to bob centre"
+                  ],
+                  ["Pendulum traces ellipse", "Sideways release", "Release with a held thread"],
+                  [
+                    "Balance wanders",
+                    "Air currents, heat or vibration",
+                    "Enclose, wait and average"
+                  ],
+                  [
+                    "Large calculation errors",
+                    "Rounding of tiny differences",
+                    "Use the small speed approximation"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Combine uncertainties. A length error of 2 millimetres in 2 metres is 0.1 percent. A reaction time error of 0.2 second spread over 50 swings of 2.84 seconds is about 0.14 percent in period, which doubles to about 0.28 percent in g. Together these give roughly 0.3 percent, so a disagreement of 3 percent points to a real mistake. For the torsion balance, record the spot position at equal intervals through several full swings and average successive turning points to find the rest position. Run blind trials in which a helper decides mass positions and tells the reader only afterwards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_gravity_and_spacetime_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f98_gravity_and_spacetime_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A reliable value of local g improves force standards in [[Weights and Balances]] and engineering work. Understanding clock effects underpins [[Satellites]] and [[Precision Sensing]]. The torsion balance is an excellent school in patience and in separating a tiny signal from disturbance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use the pendulum as a class standard, repeating it each year and comparing results across places and altitudes. Keep the raw timings. With experience, try a reversible pendulum, which avoids the need to locate the centre of mass, and compare the two methods."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

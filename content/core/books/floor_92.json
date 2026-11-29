@@ -1,0 +1,1823 @@
+[
+  {
+    "id": "f92_energy_balance_understand",
+    "floorId": "floor_92",
+    "subjectId": "f92_energy_balance",
+    "shelf": "Understand",
+    "title": "How energy balance works",
+    "description": "How sunlight absorbed and heat radiated away set the temperature of the ground and of the whole planet.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f92_energy_balance_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f92_energy_balance_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The Earth receives energy as sunlight and loses it as invisible infrared radiation. When the two match over the whole planet and a long period, average temperature stays roughly steady. If more arrives than leaves, the system warms until the warmer surface and air radiate enough to restore balance. This is conservation of energy, introduced in [[Energy and Work]] and sharpened in [[Laws of Thermodynamics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sunlight at the top of the atmosphere carries about 1360 watts per square metre facing the Sun. Because a sphere has four times the area of the disc that intercepts light, the planetary average is about 340. Roughly 30 percent is reflected by cloud, air, ice and bright ground, a fraction called albedo. The remainder is absorbed, mostly at the surface."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Warm objects radiate more strongly, in proportion to the fourth power of absolute temperature. A bare planet absorbing what Earth absorbs would average near minus 18 degrees Celsius. The actual surface averages about 15 degrees because water vapour, carbon dioxide, methane and other gases absorb outgoing infrared and radiate part of it downward. This greenhouse effect is natural, and adding such gases strengthens it. Cloud both reflects sunlight and traps heat, so its net effect depends on height and thickness."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_energy_balance_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f92_energy_balance_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Surfaces differ in what they reflect and how they store heat. Values below are rough and vary with moisture, angle and age."
+              },
+              {
+                "kind": "table",
+                "columns": ["Surface", "Approximate share of sunlight reflected", "Behaviour"],
+                "rows": [
+                  ["Fresh snow", "0.8 or more", "Stays cold, melts slowly until dirty"],
+                  ["Dry sand", "0.3 to 0.4", "Hot surface, fast night cooling"],
+                  ["Grass and crops", "0.15 to 0.25", "Cools by evaporation"],
+                  ["Forest", "0.1 to 0.2", "Dark but strongly transpiring"],
+                  ["Dark roofing or asphalt", "0.05 to 0.15", "Very hot by day"],
+                  ["Calm water, high Sun", "Below 0.1", "Stores much heat"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Water needs a lot of energy to warm and still more to evaporate, which is why coasts have gentler temperatures than inland plains. A black painted plate under glass shows trapping directly, though a glass box warms mainly because it stops moving air carrying heat away, so it is only a loose analogy for the atmosphere. The behaviour of infrared and visible light is treated in [[Light and Quanta]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_energy_balance_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f92_energy_balance_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Do not confuse a single cold week with the planetary balance; local weather moves heat from place to place without changing the global total much. Do not treat a back yard experiment as a measure of global warming. It teaches mechanisms, not magnitudes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simple one-layer calculations omit convection, overlapping absorption bands, cloud changes and ocean heat uptake. The response also involves feedbacks: melting ice darkens the surface and warmer air holds more vapour. The size of the total response to doubled carbon dioxide is known only within a range, commonly given as a few degrees, so state it as a range. Home instruments cannot measure the small global imbalance, which needs long ocean and satellite records."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Concentrating mirrors and lenses can ignite material and permanently damage eyes within moments. Never look at the Sun or its focused reflection, and cover optical apparatus when unattended."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f92_energy_balance_build",
+    "floorId": "floor_92",
+    "subjectId": "f92_energy_balance",
+    "shelf": "Build",
+    "title": "Building energy balance from scratch",
+    "description": "How sunlight absorbed and heat radiated away set the temperature of the ground and of the whole planet.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f92_energy_balance_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f92_energy_balance_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Thermometers and weather screen from [[Meteorology]] (floor 91)",
+                  "Glass panes from [[Glassmaking]] (floor 45) and insulated wooden boxes from [[Sawing and Joinery]] (floor 8)",
+                  "Black and white paint from [[Paints and Pigments]] (floor 62)",
+                  "Voltmeter from [[Electrical Measurement]] (floor 64), clocks from [[Timekeeping]] (floor 28)",
+                  "Measured containers from [[Length and Volume Standards]] and balance from [[Weights and Balances]]",
+                  "Algebra and graphs from [[Functions and Graphs]] (floor 74)",
+                  "Shade for the observers, drinking water and a cloth to cover glass"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose days with a cloudless sky and little wind for comparisons, and rehearse reading instruments quickly so that opening a box or leaning over a pan does not shade it or change its temperature. Draw the recording table before starting, with columns for time, temperature, sky condition and remarks."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_energy_balance_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f92_energy_balance_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Measure sunlight with water",
+                    "detail": "Blacken a shallow metal pan, insulate sides and base, and add exactly 1 litre of water starting a few degrees below air temperature. Face it level to a clear midday sky. Record temperature each minute for 15 minutes, stirring gently. Energy in joules is about 4200 times litres times degrees risen."
+                  },
+                  {
+                    "title": "Convert to power",
+                    "detail": "Divide energy by seconds and by the pan area in square metres. Expect perhaps half to three quarters of the true sunlight, since heat leaks. Starting below air temperature and stopping equally far above helps cancel leakage."
+                  },
+                  {
+                    "title": "Compare surfaces",
+                    "detail": "Fix identical metal plates painted black, white and left bare on insulating blocks. Read their temperatures every 5 minutes for 30 minutes, then shade them and record cooling."
+                  },
+                  {
+                    "title": "Test glazing",
+                    "detail": "Build two identical insulated boxes with black floors, one covered with glass and one open, then one covered with a second pane. Note temperatures and interpret the role of trapped air and trapped radiation cautiously."
+                  },
+                  {
+                    "title": "Watch night cooling",
+                    "detail": "On a clear calm night and a cloudy night, read minimum thermometers laid on grass and in the screen. The clear night ground reading usually falls further, showing radiation to the sky."
+                  },
+                  {
+                    "title": "Map the settlement",
+                    "detail": "At one afternoon hour and one pre-dawn hour, walk a fixed route with a shaded thermometer, ventilated by swinging, and mark readings at streets, gardens, water and woods."
+                  },
+                  {
+                    "title": "Write a budget",
+                    "detail": "For one square metre of a field or roof, list estimated incoming sunlight, reflected part, evaporation, conduction into ground and heat to air. Mark which terms were measured and which assumed."
+                  },
+                  {
+                    "title": "Calculate the planet",
+                    "detail": "Set absorbed power, 1360 times 0.7 divided by 4, equal to the radiation law with constant 5.67 times ten to the minus eight, and solve for temperature. Repeat with albedo 0.25 and 0.35 and compare."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Dark metal in full sun can burn skin, and sealed vessels of water can build pressure. Leave containers open to the air, handle plates with cloth and watch observers for heat illness."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Control one thing at a time. Plates differ only in colour; boxes differ only in glazing; pans hold identical volumes. Swap thermometers between samples and repeat, which exposes an instrument that always reads high. Write a prediction before each trial, then compare it honestly with the result, as set out in [[Scientific Method]]. For the sunlight measurement, note the height of the Sun using the shadow of a vertical stick, because a low Sun sends its energy through more air and gives a smaller reading on a horizontal surface."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_energy_balance_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f92_energy_balance_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Repeat the pan test on three clear days; results within about 15 percent of each other show a consistent method. A result higher than the sunlight at the top of the atmosphere proves an error in area, volume, time or starting temperature."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Possible cause", "Fix"],
+                "rows": [
+                  [
+                    "Temperature rises then stalls early",
+                    "Heat losses equal gains",
+                    "Shorten run, add insulation"
+                  ],
+                  ["Results vary widely", "Thin cloud or haze", "Choose clearer days and note sky"],
+                  [
+                    "White plate hotter than black",
+                    "Mislabelled or contact with ground",
+                    "Check mounting"
+                  ],
+                  [
+                    "Planet calculation gives near 0 K or thousands",
+                    "Unit or power error",
+                    "Use kelvin and fourth root"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask another person to repeat the calculation from your notes alone. If they cannot, add the missing units and assumptions to the record."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A useful check on the cooling curves is that the temperature falls fastest when the object is hottest compared with its surroundings and levels off toward air temperature. If a shaded plate settles well above air temperature, it is still receiving reflected light or heat from a nearby wall. For the street map, repeat the walk on at least three days before calling any spot a heat pocket, and finish each walk within about half an hour so that the daily temperature change does not distort the comparison."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_energy_balance_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f92_energy_balance_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You can now judge why white roofs, shade trees and open water change local temperatures, and apply that in [[Building Services]] and [[Adaptation Planning]]. The budget approach underlies [[Climate Systems]], improves siting of panels in [[Solar Power]], and informs choices about fuels in [[Energy Efficiency]]. It also shows why emissions from burning, tracked under [[Pollution Control]], are a shared long-term concern that single households cannot judge from one season's weather."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Householders can see the results directly: a shaded wall, a pale roof and a well watered tree bed are measurably cooler. Demonstrations like these are good lessons for [[Schooling Children]], because they link an everyday sensation to a quantity that can be measured, argued over and calculated."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f92_energy_balance_foundations",
+    "floorId": "floor_92",
+    "subjectId": "f92_energy_balance",
+    "shelf": "Foundations",
+    "title": "Energy Balance: Foundations",
+    "description": "How incoming sunlight and outgoing heat set planetary temperature.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f92_energy_balance_foundations_c1",
+        "title": "Energy In and Out",
+        "pages": [
+          {
+            "id": "f92_energy_balance_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Earth receives energy from the Sun, mostly as visible light, and loses energy by emitting infrared radiation to space. The planet temperature adjusts until these two flows roughly balance over long periods. This simple idea underlies much of climate science."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some incoming sunlight is reflected by clouds, ice and the surface. The fraction reflected is called albedo, and changes in it can alter the energy balance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clouds have a double role. They reflect sunlight back to space, which cools the surface, and they trap infrared radiation, which warms it. The net effect depends on cloud height, thickness and type, and this makes clouds one of the harder elements to represent."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Sunlight provides the main energy input.",
+                  "Infrared emission carries energy away.",
+                  "Temperature adjusts to restore balance.",
+                  "Albedo changes the amount absorbed."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_energy_balance_foundations_c2",
+        "title": "Greenhouse Effect",
+        "pages": [
+          {
+            "id": "f92_energy_balance_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Certain gases in the atmosphere absorb infrared radiation and re-emit it in all directions, including back toward the surface. This warms the surface more than it would be without them. The effect is well established through physics and measurement. Scientists therefore treat the energy balance as a central organizing idea, while recognizing that the detailed pathways of energy through the system remain an active field of study."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Changes in the concentration of these gases alter the balance, and scientists use models to estimate how much temperature change results."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Energy also moves within the climate system. Heat is transported by winds and ocean currents, so the global balance depends on how energy is redistributed as well as how much is absorbed."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The physical basis of the greenhouse effect was described in the nineteenth century, and modern measurements have confirmed its importance."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f92_energy_balance_practice",
+    "floorId": "floor_92",
+    "subjectId": "f92_energy_balance",
+    "shelf": "Practice",
+    "title": "Energy Balance: Practice",
+    "description": "Estimating the energy balance with simple models.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f92_energy_balance_practice_c1",
+        "title": "Zero Dimensional Model",
+        "pages": [
+          {
+            "id": "f92_energy_balance_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A simple zero dimensional model treats the planet as a single point that absorbs sunlight and emits infrared radiation. Setting the absorbed energy equal to the emitted energy gives a rough estimate of the average temperature. Students use this model to build intuition."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The model ignores geography and atmosphere, but it still shows how changes in albedo or emissivity shift the result."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the model by checking that it reproduces the observed average temperature when the parameters are set to measured values. A model that fails this basic check should not be used to study changes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record the parameter values and the sources used for each one. Traceable inputs allow others to repeat the calculation and to see which values drive the conclusion."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Set absorbed sunlight equal to emitted energy.",
+                  "Solve for the temperature.",
+                  "Vary albedo to see the effect.",
+                  "Compare with observed averages."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_energy_balance_practice_c2",
+        "title": "Interpreting Results",
+        "pages": [
+          {
+            "id": "f92_energy_balance_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Interpreting results requires knowing what the simple model leaves out. Clouds, ocean heat storage and the distribution of sunlight across latitudes all matter in more detailed models."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Using the simple model to explain the basic sign of a change, while leaving fine detail to better models, is a sound practice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare results with more detailed models and note where they agree and where they differ. Differences often point to processes that the simple model cannot capture."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Explore how the result changes when a single parameter is varied. Simple sensitivity tests reveal which assumption matters most and where further measurement would help."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Simple energy balance models have been used in climate education for many decades because they reveal core physical relationships."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f92_climate_systems_understand",
+    "floorId": "floor_92",
+    "subjectId": "f92_climate_systems",
+    "shelf": "Understand",
+    "title": "How climate systems works",
+    "description": "How air, ocean, ice, land and living things interact over decades, and how to detect real change in records.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f92_climate_systems_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f92_climate_systems_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Climate is the statistics of weather over a long period, conventionally about thirty years: averages, spreads, seasons and extremes. The tropics receive more sunlight than the poles, and winds and ocean currents carry the surplus poleward. Rising moist air near the equator rains heavily, descends dry in the subtropics where many deserts lie, and drives steady surface winds turned by rotation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Oceans store far more heat than the air and change slowly, so they smooth short swings and delay the response to any forcing. Some patterns, such as the periodic warming and cooling of the tropical Pacific, shift rainfall over wide regions for months. Ice and snow reflect light. Plants and soils exchange water and carbon, as described in [[Nutrient Cycles]] and [[Ecology]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Change comes from outside pushes, called forcings, and from internal variability. Forcings include variations in the Sun and in the Earth's orbit, large volcanic eruptions that cool for a few years, and changes in greenhouse gases, haze particles and land cover. Burning coal, oil and gas has substantially raised atmospheric carbon dioxide in the industrial era and warmed the climate; a rebuilding society should expect similar consequences from similar fuel use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Time scale decides what a signal means. A daily swing of ten degrees and a yearly swing of twenty are ordinary, while a shift of one or two degrees in a long-term global average changes the frequency of heat extremes, the timing of snow melt and the level of the sea. Warmer air can hold roughly seven percent more water vapour per degree, which tends to intensify heavy rain, though local results differ."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_climate_systems_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f92_climate_systems_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Record", "What it can show", "Main caution"],
+                "rows": [
+                  ["Instrument logs", "Temperature, rain, pressure", "Site and instrument changes"],
+                  [
+                    "Harvest, frost and river freeze dates",
+                    "Season timing",
+                    "Changing crops and practices"
+                  ],
+                  ["Tree rings", "Good and poor growing years", "Mixes rain, warmth and damage"],
+                  [
+                    "Lake mud and peat layers",
+                    "Long floods, fire, vegetation",
+                    "Dating uncertainty"
+                  ],
+                  [
+                    "Ice layers",
+                    "Past snowfall and trapped air",
+                    "Needs specialist drilling and analysis"
+                  ],
+                  ["Shorelines and tide gauges", "Sea level", "Land may rise or sink"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Evidence is strongest when independent records agree. A long diary of first frost, a river gauge and a tree ring series telling the same story carry more weight than any one of them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_climate_systems_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f92_climate_systems_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Short series mislead. Starting a trend line in an unusually hot year can erase or exaggerate change. A station moved from a field to a town yard will appear to warm. Extremes are rare, so changes in them are hard to establish from one place. Correlation does not show cause."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Computer models solve the physical equations on a grid and represent small processes approximately. They are more reliable for broad temperature patterns than for local rainfall. Use several scenarios and give ranges. Without large computing facilities a community can still analyse its own observations and should say plainly what they cannot reveal."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never delete or silently adjust original readings. Keep the raw ledger untouched and record corrections separately with reasons."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Local trends can differ greatly from global ones because of cities, irrigation, clearing or shifting winds. Report the scale you actually measured."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f92_climate_systems_build",
+    "floorId": "floor_92",
+    "subjectId": "f92_climate_systems",
+    "shelf": "Build",
+    "title": "Building climate systems from scratch",
+    "description": "How air, ocean, ice, land and living things interact over decades, and how to detect real change in records.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f92_climate_systems_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f92_climate_systems_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Daily observations from [[Meteorology]] and river and well records from [[Hydrology]] (floor 91)",
+                  "Archive and copying practice from [[Libraries and Archives]] (floor 26)",
+                  "Season records from [[Seasons and Calendar]] (floor 9)",
+                  "Means, spread and trends from [[Statistics]] (floor 74)",
+                  "Computer storage and databases from [[Databases]] (floor 82) and safe copies from [[Backups and Recovery]] (floor 84)",
+                  "Augers or coring tubes from [[Machine Tools]] (floor 39) for tree and sediment samples",
+                  "A small team willing to keep observations for decades"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree a file layout before typing: one row per station per day, a date written year first, a fixed unit in each column name, a clear code for missing values and a quality column. Write a short description file explaining every column."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_climate_systems_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f92_climate_systems_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Gather every series",
+                    "detail": "Collect weather ledgers, gauge books, farm diaries and festival dates. For each, record who kept it, where, with which instrument and between which years."
+                  },
+                  {
+                    "title": "Digitise twice",
+                    "detail": "Have two people type or copy each page independently, compare the two versions and resolve every difference against the original."
+                  },
+                  {
+                    "title": "Screen for errors",
+                    "detail": "Flag impossible values, minima above maxima, long runs of identical numbers and sudden steps. Mark them with a quality code and keep the originals."
+                  },
+                  {
+                    "title": "Check station history",
+                    "detail": "Compare each station with its neighbours by plotting yearly differences. A step that coincides with a move or new instrument is an artefact; overlap old and new for a full year whenever you replace equipment."
+                  },
+                  {
+                    "title": "Calculate normals",
+                    "detail": "Choose a fixed reference period, ideally thirty years, or state clearly that it is shorter and provisional. Compute monthly averages and the values exceeded in one year of ten."
+                  },
+                  {
+                    "title": "Plot departures",
+                    "detail": "For each year subtract the normal, plot the differences, add a ten-year moving average and fit a straight trend with its uncertainty. Treat a trend smaller than its uncertainty as undetected."
+                  },
+                  {
+                    "title": "Count extremes",
+                    "detail": "Tally hot days above a local threshold, dry spells, frost days, heavy rain days and peak river levels per year."
+                  },
+                  {
+                    "title": "Add natural archives",
+                    "detail": "With permission, take narrow cores from several suitable trees, plug holes only if local forestry practice advises it, and measure ring widths under a lens. Cross-match patterns between trees before dating."
+                  },
+                  {
+                    "title": "Publish yearly",
+                    "detail": "Issue a short report with graphs, gaps, methods and a plain statement of what changed, what did not and what remains unknown."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Coring and sediment work near water or on unstable banks needs a partner and a flotation aid where depth is possible. Never work on thin ice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work through one station completely before starting the next, so that mistakes in the method appear early. Keep every processing step as a saved program or written procedure under [[Version Control]], never as unrecorded hand edits. When a monthly value is built from daily ones, set a completeness rule in advance, for instance no more than a few missing days, and leave the month blank if it fails. Heavy rain months with gaps are especially misleading, because the missing days are often the stormy ones."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_climate_systems_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f92_climate_systems_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ask a second analyst to reproduce the yearly figures from the raw ledger. Results should match within rounding. Remove the first and last two years and refit the trend; if the sign changes, the trend is fragile."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely explanation", "Action"],
+                "rows": [
+                  ["One station diverges", "Site change or fault", "Inspect and annotate"],
+                  ["Sharp jump in one month for all", "Unit or observer change", "Search the log"],
+                  [
+                    "Rain total far below neighbours",
+                    "Gaps counted as zero",
+                    "Code missing values separately"
+                  ],
+                  ["Ring series disagree", "Local disturbance", "Add more trees"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plot the raw series before any statistics; the eye catches steps, spikes and gaps that averages hide. Check physical consistency between sources: very dry years should usually show low river flow and falling wells, and warm springs should show earlier flowering in farm diaries. Where sources disagree, report the disagreement and investigate it. Have an outsider to the project read the yearly report and say what they think it claims; if they take a provisional local trend for a settled global fact, rewrite the summary. Keep paper copies of the key tables in a second building."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_climate_systems_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f92_climate_systems_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Local normals set planting windows for [[Plant Breeding]], design rain and heat values for [[Resilient Infrastructure]], and trigger points for [[Adaptation Planning]]. Pooled records from many settlements, sent across [[Network Services]], reveal regional patterns that none could see alone, and give councils an evidence base that survives changes of leadership."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A long public record also teaches patience in evidence: some questions cannot be settled by this generation, but careful keeping now lets the next one settle them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach younger observers the whole chain from reading an instrument to drawing the trend. Pair each new keeper with an experienced one for a full cycle of seasons, so that habits, site quirks and the reasons behind each correction are passed on and the series survives any single person leaving."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f92_adaptation_planning_understand",
+    "floorId": "floor_92",
+    "subjectId": "f92_adaptation_planning",
+    "shelf": "Understand",
+    "title": "How adaptation planning works",
+    "description": "Preparing farms, towns and institutions for changing and uncertain climate through staged, reviewable decisions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f92_adaptation_planning_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f92_adaptation_planning_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Adaptation means adjusting to actual or expected conditions to reduce harm. It sits beside cutting the causes of change, and both matter. Vulnerability depends on exposure to a hazard, sensitivity to it and the capacity to cope. A drought of the same strength harms a village with one shallow well far more than one with storage, varied crops and savings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Because the future is uncertain, good plans do not bet everything on one forecast. Favour measures that pay off under many outcomes, such as repairing leaks, restoring soil and keeping health records. Prefer flexible steps that can be enlarged later, leave room for a higher embankment or a second reservoir, and avoid commitments that are hard to reverse, such as dense housing on a flood plain. A pathway lists actions now, the signals to watch and the next action each signal triggers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fairness is part of effectiveness. Measures can shift harm downstream or onto people without a voice, so apply [[Courts and Fairness]] and [[Rights and Duties]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Time matters in two ways. Some actions, such as clearing a channel, work within weeks, while others, such as growing shade trees or breeding a hardier crop, take years and must begin before the need is obvious. The useful life of an asset sets how far ahead to look: a seed choice may be revised each season, but a dam or a street layout will shape lives for generations."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_adaptation_planning_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f92_adaptation_planning_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Stress", "Signs of vulnerability", "Possible responses"],
+                "rows": [
+                  [
+                    "Heat",
+                    "Dark crowded rooms, outdoor labour, frail residents",
+                    "Shade, ventilation, changed work hours, checking visits"
+                  ],
+                  [
+                    "Drought",
+                    "Falling wells, single crop",
+                    "Storage, mulch, hardy varieties, shared rationing rules"
+                  ],
+                  [
+                    "Heavier rain",
+                    "Blocked drains, bare slopes",
+                    "Larger channels, planting, terraces"
+                  ],
+                  [
+                    "Higher water",
+                    "Salty wells, frequent flooding",
+                    "Raised floors, protected supply, planned relocation"
+                  ],
+                  [
+                    "Shifting pests and disease",
+                    "New insects, longer seasons",
+                    "Surveillance, drainage, crop rotation"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The raw materials of planning are records, maps, budgets and the knowledge of people who work the land and water. Interview different groups separately as well as together, since women, elders, herders and fishers may notice different changes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Capacity also counts as a material of planning. Look for skilled builders, trusted leaders, savings, spare seed, functioning records and neighbours willing to help. Where these are weak, strengthening them may protect more than any single structure."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_adaptation_planning_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f92_adaptation_planning_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Maladaptation is action that raises later risk, for example pumping ever deeper during drought or building a wall that encourages crowding behind it. Plans also fail when no one is responsible, no money is set aside or the document is never reopened."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some losses cannot be prevented, and some places may eventually need to be left. Raising that possibility early and openly allows a humane, gradual move. Local plans cannot replace wider cooperation over rivers, trade and emissions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Beware of reports that list dozens of actions with no order. A short list that is funded and finished is worth more than a long one that is admired and shelved."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f92_adaptation_planning_build",
+    "floorId": "floor_92",
+    "subjectId": "f92_adaptation_planning",
+    "shelf": "Build",
+    "title": "Building adaptation planning from scratch",
+    "description": "Preparing farms, towns and institutions for changing and uncertain climate through staged, reviewable decisions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f92_adaptation_planning_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f92_adaptation_planning_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Climate normals and trends from [[Climate Systems]] and hazard maps from [[Natural Hazards]]",
+                  "Water balance from [[Hydrology]] (floor 91)",
+                  "Decision procedures from [[Councils and Voting]] (floor 31)",
+                  "Costing from [[Accounting]] (floor 30) and scheduling from [[Project Planning]] (floor 42)",
+                  "Soil and crop options from [[Erosion Control]], [[Rain Harvesting]] and [[Seed Saving]]",
+                  "A public room, large maps and a note taker"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a one-page summary of the climate evidence in plain language, with graphs large enough to read across a room. State what is measured, what is projected and what is guessed. Translate it into the languages spoken locally and read it aloud for those who do not read."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_adaptation_planning_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f92_adaptation_planning_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Set the scope",
+                    "detail": "Name the area, time horizons such as 5, 20 and 50 years, services to protect and who decides. Write the goals in measurable terms, for example drinking water for every household through a two-season drought."
+                  },
+                  {
+                    "title": "Assess vulnerability",
+                    "detail": "For each service and group score exposure, sensitivity and coping capacity from low to high, with a written reason and evidence for each score."
+                  },
+                  {
+                    "title": "Build scenarios",
+                    "detail": "Describe at least three plausible futures, mild, middle and severe, using your records and wider estimates. Do not assign precise odds you cannot support."
+                  },
+                  {
+                    "title": "List options",
+                    "detail": "Include behaviour, rules, natural measures, structures, insurance and relocation. Always include doing nothing for comparison."
+                  },
+                  {
+                    "title": "Compare options",
+                    "detail": "For each, estimate cost, labour, time to take effect, upkeep, who gains, who loses, reversibility and performance in each scenario."
+                  },
+                  {
+                    "title": "Choose a pathway",
+                    "detail": "Start the low-regret actions this year. Define triggers, such as a well level below a marked depth in two of five years, with the next action and a named officer."
+                  },
+                  {
+                    "title": "Fund and assign",
+                    "detail": "Put upkeep in the annual budget, not only construction. Record agreements about land and water in writing."
+                  },
+                  {
+                    "title": "Monitor and report",
+                    "detail": "Check indicators each season and publish a one-page status sheet showing triggers approached."
+                  },
+                  {
+                    "title": "Revise",
+                    "detail": "Hold a full review at least every five years and after any serious event, inviting those affected to speak."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Moving people against their will causes lasting harm. Plan relocation with consent, fair replacement of land and livelihood, and a route of appeal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run the planning meetings in rounds. In the first, people describe past bad years and what they did; in the second, they mark vulnerable places on the map; in the third, they weigh options using the written criteria. Let each participant mark preferences privately before open discussion, so that the loudest voice does not set the result. Record dissent in the minutes. Pilot uncertain ideas on a few plots or one street for a full season before wide adoption, with a comparison plot treated the old way."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Worked example: if wells fail in severe dry seasons, the first stage might be leak repair, covered storage and mulching; the trigger for the second stage might be water rationing needed in two of five years; the second stage might be an additional reservoir on a site reserved from building now."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_adaptation_planning_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f92_adaptation_planning_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test the plan with a tabletop exercise: read out an imagined sequence of two dry years followed by a flood, and ask each officer what they would do and with which resources. Gaps appear quickly."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Each action has an owner, a budget, a date and a measurable indicator",
+                  "Each trigger can be observed with an instrument or record that already exists",
+                  "No measure transfers serious risk to a neighbour without agreement",
+                  "A newcomer can read the plan and find the next step"
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Failure sign", "Remedy"],
+                "rows": [
+                  ["Indicators unrecorded", "Simplify and assign a reader"],
+                  ["Works built then neglected", "Fund upkeep first, scale back new works"],
+                  ["One group bears the costs", "Reopen choice and compensate"],
+                  ["Triggers passed without action", "Require the council to answer in public"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare indicators with a baseline measured before the action began, and watch for other explanations such as an unusually kind season. A measure that seemed to work in a wet year has not yet been tested against drought. Ask the people who bear the costs whether the arrangement is being honoured. Confirm that money set aside for upkeep was spent on upkeep. When an action fails, keep its record in the plan with the reason, so it is not proposed again without new evidence. If severe-scenario results show that essential water or food cannot be secured, say so to the council and begin the harder discussion about larger changes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_adaptation_planning_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f92_adaptation_planning_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A living plan feeds the response arrangements in [[Disaster Preparedness]] and the design standards in [[Resilient Infrastructure]]. It creates a shared basis for pooling risk through [[Insurance and Risk]] and shows how [[Systems Thinking]] works in practice: actions have side effects, delays and feedbacks that a single trade rarely sees alone."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The same staged method serves any long uncertain problem, from a shrinking aquifer to an ageing workforce, because it ties promises to observable signals and named people."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f92_adaptation_planning_foundations",
+    "floorId": "floor_92",
+    "subjectId": "f92_adaptation_planning",
+    "shelf": "Foundations",
+    "title": "Adaptation Planning: Foundations",
+    "description": "How communities prepare for changes they cannot fully prevent.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f92_adaptation_planning_foundations_c1",
+        "title": "Adapting to Change",
+        "pages": [
+          {
+            "id": "f92_adaptation_planning_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Adaptation means adjusting systems to reduce harm from changing conditions. Examples include designing buildings for heat, planning water supplies for drought and protecting coasts from higher sea levels. Adaptation complements efforts to reduce emissions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good planning starts with an understanding of local hazards, exposure and vulnerability. The same hazard can affect communities very differently depending on their resources and circumstances."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Adaptation options include engineering measures, changes to land use, and social measures such as early warning systems. Each option has costs, benefits and side effects, and the best mix depends on local conditions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Vulnerability depends on social factors such as income, health and access to information, as well as on physical exposure. Plans that ignore these factors may protect buildings while leaving some people at greater risk."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Adaptation reduces harm from change.",
+                  "Local hazards differ.",
+                  "Exposure and vulnerability shape impact.",
+                  "Adaptation complements emissions reduction."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_adaptation_planning_foundations_c2",
+        "title": "Planning Together",
+        "pages": [
+          {
+            "id": "f92_adaptation_planning_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Effective adaptation involves many groups, including residents, businesses and local governments. Participation helps plans reflect real needs and builds shared ownership of decisions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plans should be reviewed regularly, because new information and changing conditions can shift priorities."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Nature based solutions, such as restoring wetlands, can provide several benefits at once. They may reduce flood risk, support wildlife and improve water quality, although their effectiveness depends on careful design."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Insurance and financial tools can spread risk, but they work best alongside physical and social measures. Planners consider how these tools fit within a wider strategy."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Community participation in planning has become more common as communities learned that top down plans often miss local needs."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f92_adaptation_planning_practice",
+    "floorId": "floor_92",
+    "subjectId": "f92_adaptation_planning",
+    "shelf": "Practice",
+    "title": "Adaptation Planning: Practice",
+    "description": "Building a practical adaptation plan.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f92_adaptation_planning_practice_c1",
+        "title": "Plan Steps",
+        "pages": [
+          {
+            "id": "f92_adaptation_planning_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A practical plan begins by listing the hazards that matter locally and the assets or people most exposed. Next, the plan sets goals, identifies options and estimates costs and benefits. Each option should be assessed for how well it works under uncertainty."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plans need owners, timelines and indicators that show whether they are working. Without these, good intentions rarely become action."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Consider how each option performs under several future conditions, not only under the most likely one. Options that remain useful across many scenarios are often more robust than those optimized for a single expectation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Engage people who will be affected by a measure before it is finalized. Early input often reveals practical problems, such as access routes or maintenance needs, that planners had not considered."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "List local hazards and exposed assets.",
+                  "Set clear goals.",
+                  "Assess options under uncertainty.",
+                  "Assign owners and track indicators."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_adaptation_planning_practice_c2",
+        "title": "Monitoring Progress",
+        "pages": [
+          {
+            "id": "f92_adaptation_planning_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Monitoring shows whether adaptation measures are delivering the expected benefits. Indicators should be simple, measurable and linked to the goals of the plan."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When monitoring reveals a gap, the plan should be adjusted rather than abandoned."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan a review date for each measure. Scheduled reviews allow planners to change direction when monitoring shows that an approach is not achieving its goals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write down the trade offs accepted in each option so that later decision makers understand the reasoning. A clear record supports continuity when staff or priorities change."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Monitoring and adjustment are recognized in many planning traditions as the way plans stay relevant over long periods."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f92_disaster_preparedness_understand",
+    "floorId": "floor_92",
+    "subjectId": "f92_disaster_preparedness",
+    "shelf": "Understand",
+    "title": "How disaster preparedness works",
+    "description": "Organising people, supplies, communication and practice so that a community survives and recovers from sudden events.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f92_disaster_preparedness_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f92_disaster_preparedness_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Disaster work forms a cycle: reduce risk, prepare, respond and recover, then learn. Preparation succeeds when many people know simple actions well, because rescuers are often delayed and the first help usually comes from neighbours."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Responses work best with a clear structure agreed beforehand: one coordinator, with leads for rescue, health, shelter, water and food, information and supplies. A common rule is that one leader directs no more than about five to seven people or teams. Roles are filled by function, with at least two deputies, and shifts are rotated so that tired people do not make decisions all night. This builds on [[Safety and Group Roles]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protect life first, then prevent further harm, then restore essential services. Rescuers who become casualties add to the load, so scene safety comes before entry."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Information has to flow upward and downward. Teams report what they see in a fixed short form, the coordinator keeps one shared status board with times, and the public hears decisions quickly. A written log of messages and decisions protects against confusion and allows honest review later."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_disaster_preparedness_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f92_disaster_preparedness_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Supplies should be modest, labelled, rotated and where people can reach them. Planning values commonly used are at least 3 litres of drinking water per person per day as a bare minimum and about 15 litres for drinking, cooking and basic washing, with more in heat and for the sick."
+              },
+              {
+                "kind": "table",
+                "columns": ["Store", "Contents", "Check interval"],
+                "rows": [
+                  [
+                    "Household bag",
+                    "Water, food, light, warm layer, medicines in use, copies of records",
+                    "Every 3 months"
+                  ],
+                  [
+                    "Neighbourhood cache",
+                    "First aid, stretchers, tools, tarps, radios",
+                    "Every 6 months"
+                  ],
+                  [
+                    "Central store",
+                    "Bulk water treatment, grain, blankets, spare parts",
+                    "Seasonal and annual"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recognise damaged stores by rust, swollen containers, insect traces, damp, perished rubber and flat batteries. Medicines need the care set out in [[Storage of Medicines]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "People are the main resource. Note who can nurse, build, drive animals or vehicles, cook in bulk, translate or calm a crowd, and revisit the list yearly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_disaster_preparedness_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f92_disaster_preparedness_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Plans that depend on one road, one radio or one person break early. Rumour spreads faster than fact, so name an information officer who posts timed, signed bulletins, including what is not yet known. Untrained rescue in collapsed buildings, floodwater, smoke or confined spaces kills helpers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stores help for days, not seasons, and cannot replace repaired water and farming. Recovery lasts far longer than rescue and includes grief; see [[Trauma Support]]."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never enter smoke, gas, floodwater or a collapsed or confined space without training, equipment and a second team watching. Never run an engine generator or burn charcoal indoors, in a tent or near openings, because carbon monoxide kills silently."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spontaneous volunteers and donated goods can overwhelm a response unless someone registers helpers and states plainly what is needed. Pre-agreed help from neighbouring settlements is far more useful than appeals made in the first confused hour."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f92_disaster_preparedness_build",
+    "floorId": "floor_92",
+    "subjectId": "f92_disaster_preparedness",
+    "shelf": "Build",
+    "title": "Building disaster preparedness from scratch",
+    "description": "Organising people, supplies, communication and practice so that a community survives and recovers from sudden events.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f92_disaster_preparedness_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f92_disaster_preparedness_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Hazard maps and warning rules from [[Natural Hazards]] (floor 91) and the plan from [[Adaptation Planning]]",
+                  "Radio net from [[Emergency Radio Nets]] (floor 69) with power from [[Batteries and Cells]]",
+                  "First aid trainers using [[Wound Care]], [[Fractures and Immobilisation]] and [[Oral Rehydration]] (floor 10)",
+                  "Safe water methods from [[Water Disinfection]] and waste control from [[Sanitation]]",
+                  "Food stores from [[Food Storage]] (floor 16)",
+                  "Household register kept privately, noting who needs help to move",
+                  "Council authority, a meeting building on safe ground and a small fixed budget"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree mutual aid with at least one settlement outside your likely damage area, naming what each side can send, how requests are made, who feeds visiting helpers and how loaned tools are returned."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_disaster_preparedness_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f92_disaster_preparedness_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Write the plan",
+                    "detail": "On a few pages state hazards, who declares an emergency, roles and deputies, meeting places, signals and how the emergency ends. Emergency powers must expire on a set date unless renewed in public."
+                  },
+                  {
+                    "title": "Register needs",
+                    "detail": "With consent, record who depends on medicines, cannot walk, hear or see well, or cares for infants. Assign each two helpers. Limit access to the list."
+                  },
+                  {
+                    "title": "Stock the caches",
+                    "detail": "Calculate people times days times daily need, starting with three days and extending as resources allow. Label dates and use the oldest first."
+                  },
+                  {
+                    "title": "Build communications",
+                    "detail": "Test radios weekly, arrange runners and signal flags as backups, and keep a paper contact list. Use short messages giving who, where, what, how many and what is needed."
+                  },
+                  {
+                    "title": "Train teams",
+                    "detail": "Teach everyone alarm actions and basic first aid. Train smaller teams in search of undamaged buildings, safe lifting with at least four carriers per stretcher, fire control of small fires and shelter registration."
+                  },
+                  {
+                    "title": "Prepare triage",
+                    "detail": "Health workers sort casualties by urgency using a written scheme learned in training. First aiders control severe bleeding, keep airways open and keep people warm, and pass them to skilled care."
+                  },
+                  {
+                    "title": "Set up shelter",
+                    "detail": "Choose safe buildings with roughly 3.5 square metres of covered floor per person as a planning guide, separate secure toilets, hand washing and a register at the door."
+                  },
+                  {
+                    "title": "Exercise",
+                    "detail": "Run one tabletop and one full drill each year. Introduce a failed radio or absent coordinator."
+                  },
+                  {
+                    "title": "Recover and learn",
+                    "detail": "Restore water, sanitation, health, power and schooling in agreed order, then publish an honest review with owners for each fix."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Keep fallen wires out of reach and assume they are live. Only trained workers restore supply, following [[Electrical Safety]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make an action card for each role: first three actions, whom to report to, what to carry and when to hand over. Keep cards in the caches so that a deputy can act without having attended every meeting. For shelters, plan toilets at roughly one for every twenty people as an early target, light the paths to them, give families space together and give unaccompanied children a named responsible adult with checks on who may collect them. Prepare food in clean conditions, following [[Safe Food Handling]]. Watch for fever, diarrhoea and cough, record cases daily and seek skilled health care promptly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Close each emergency deliberately: announce that it has ended, collect equipment, account for every helper, thank volunteers and schedule rest and a quiet follow-up for those who saw distressing things."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_disaster_preparedness_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f92_disaster_preparedness_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Time each drill: minutes from alarm to the coordinator in place, to all households accounted for and to the first accurate report. Compare with earlier drills and investigate slower figures."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem seen", "Correction"],
+                "rows": [
+                  ["Names missing from roll", "Street wardens update monthly"],
+                  ["Messages garbled", "Standard form and read-back"],
+                  ["Supplies unusable", "Assign owner and rotation date"],
+                  ["Helpers exhausted", "Fixed shifts and relief list"],
+                  ["Frail residents left late", "Practise with their helpers"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask three residents chosen at random to explain the signal, route and meeting place. If any cannot, improve teaching before adding more equipment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Open a cache unannounced twice a year and test items: light the lamps, charge and switch on radios, unroll tarpaulins and compare contents with the list. Practise handover between shifts and confirm that open tasks are not lost. After a drill, ask observers to note one thing that worked, one that failed and one that was confusing, then convert each into an action with a date. Check the privacy of the needs register and remove entries for people who have moved or withdrawn consent."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, confirm that deputies can find the plan, the cache keys and the contact list without asking the usual coordinator, since an emergency may begin while that person is away or injured."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_disaster_preparedness_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f92_disaster_preparedness_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Practised organisation shortens outages and supports [[Epidemics]] response, where the same registers, shelters and bulletins serve. It feeds priorities into [[Resilient Infrastructure]] and shows insurers and savings groups in [[Insurance and Risk]] that losses are being reduced as well as shared."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A prepared community recovers its schooling and trade sooner, and the trust built in drills makes people more willing to cooperate on long-term prevention that has no dramatic moment of success."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f92_resilient_infrastructure_understand",
+    "floorId": "floor_92",
+    "subjectId": "f92_resilient_infrastructure",
+    "shelf": "Understand",
+    "title": "How resilient infrastructure works",
+    "description": "Designing water, power, transport and buildings that withstand shocks, degrade safely and can be repaired quickly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f92_resilient_infrastructure_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f92_resilient_infrastructure_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Resilience is the ability to keep essential function during a shock and to restore it soon afterwards. Strength is only one part. Redundancy gives a second path, diversity prevents one cause from disabling both, modularity limits spread of failure, and simplicity allows local repair."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every structure has a design event, such as a flood depth, wind speed or shaking level, chosen from records with a margin. Larger events will eventually occur, so decide how the structure behaves then. A spillway lets excess water pass a dam safely; a fuse opens before wiring burns; a ductile frame bends and warns before collapse. This is safe failure. Margins and load paths come from [[Loads and Stresses]] and [[Strength and Failure]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Services depend on one another. Water pumps need power, repair crews need roads, and radios need batteries. A map of these dependencies often reveals a single weak item that would halt several services."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Think over the whole life of an asset: design, construction, inspection, repair and eventual replacement. A cheaper structure that cannot be inspected or repaired may cost far more in the end, and its failure may arrive without warning."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Maintenance is itself a protective measure. A drain at half capacity because of silt offers half the protection that the drawing promises, so condition must be checked as carefully as design."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_resilient_infrastructure_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f92_resilient_infrastructure_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Weakness", "Visible signs", "Response"],
+                "rows": [
+                  ["Corrosion", "Rust stains, flaking, thinning", "Clean, protect, replace"],
+                  [
+                    "Scour at piers",
+                    "Holes, exposed footing, tilting",
+                    "Close if unsafe, add protected foundations"
+                  ],
+                  [
+                    "Embankment seepage",
+                    "Wet patches, cloudy flow, slumps",
+                    "Treat cloudy seepage as urgent"
+                  ],
+                  [
+                    "Cracked concrete",
+                    "Widening or offset cracks, rust bleeding",
+                    "Measure, assess by builder"
+                  ],
+                  ["Rotten timber", "Soft spots, dull sound, fungi", "Replace and keep dry"],
+                  ["Overloaded wiring", "Heat, smell, discolouration", "Disconnect and repair"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Records are part of the infrastructure. Drawings that show buried pipes, cable routes, valve positions and foundation depths save days during repair. Mark what was verified on site and what is only remembered."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reports from the people who use a service are early evidence too: falling water pressure, flickering lamps, a road that floods sooner than before or a new crack beside a door should be logged, dated and followed up before the fault grows."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_resilient_infrastructure_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f92_resilient_infrastructure_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Duplicates sharing one weakness are not true backup: two pumps in the same flooded pit fail together. Hidden upkeep is neglected in favour of new works. Protection can attract development into danger. Very strong designs may be unaffordable, so balance protection of life against cost, and state the residual risk openly. No structure is disaster proof."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A dam or large embankment can fail catastrophically. Its design, inspection and any alteration need experienced engineers, and people downstream need a warning and evacuation arrangement."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Adding backups raises complexity, and a changeover device that nobody has tested may be the thing that fails. Every added item also adds upkeep, so keep only the redundancy you can maintain. Defences designed from short records may be too small, so leave room to enlarge them and review them as evidence grows."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f92_resilient_infrastructure_build",
+    "floorId": "floor_92",
+    "subjectId": "f92_resilient_infrastructure",
+    "shelf": "Build",
+    "title": "Building resilient infrastructure from scratch",
+    "description": "Designing water, power, transport and buildings that withstand shocks, degrade safely and can be repaired quickly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f92_resilient_infrastructure_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f92_resilient_infrastructure_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Design values from [[Hydrology]], [[Meteorology]] and [[Climate Systems]]",
+                  "Hazard maps from [[Natural Hazards]] and response needs from [[Disaster Preparedness]]",
+                  "Structural methods from [[Reinforced Concrete]], [[Steel Frames]] and [[Earthquake Resistance]] (floor 73)",
+                  "Roads and retaining works from [[Roads and Bridges]] and [[Retaining Structures]] (floor 42)",
+                  "Power options from [[Micro Hydro]], [[Solar Power]] and [[Energy Storage]] (floor 86)",
+                  "Routines from [[Maintenance Routines]] (floor 58)",
+                  "Survey instruments, inspection forms and a maintenance fund"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Settle in advance who may spend emergency repair money, how that spending is reported afterwards and which contractors or work crews can be called at night."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_resilient_infrastructure_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f92_resilient_infrastructure_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Inventory assets",
+                    "detail": "List each bridge, pipe, tank, pump, line and public building with location, age, material, capacity, people served and condition scored 1 to 5."
+                  },
+                  {
+                    "title": "Map dependencies",
+                    "detail": "Draw arrows from each service to what it needs. Circle any item whose loss stops two or more services."
+                  },
+                  {
+                    "title": "Set service targets",
+                    "detail": "State how long each may be out, for example drinking water restored within one day and the clinic powered continuously."
+                  },
+                  {
+                    "title": "Stress test",
+                    "detail": "For flood, quake, storm, drought, heat and fire, walk through which assets fail and what follows, including loss of staff and spare parts."
+                  },
+                  {
+                    "title": "Rank improvements",
+                    "detail": "Favour cheap actions with wide benefit: clearing drains, anchoring tanks, raising electrical gear above flood marks with margin, adding isolation valves and bypasses."
+                  },
+                  {
+                    "title": "Add alternatives",
+                    "detail": "Provide a second source or gravity-fed storage holding at least a few days of essential water, separate power for the clinic and radio, and a second route to isolated areas."
+                  },
+                  {
+                    "title": "Design for repair",
+                    "detail": "Standardise fittings, stock the parts most often broken, label valves and switches, and file drawings with a copy off site."
+                  },
+                  {
+                    "title": "Inspect",
+                    "detail": "Walk critical assets monthly and after every large event. Photograph or sketch from the same points and measure cracks and settlement against fixed marks."
+                  },
+                  {
+                    "title": "Close and fix",
+                    "detail": "Give inspectors written authority to close unsafe structures. Record the repair and recheck it."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Generators and solar systems must be isolated from public lines by a proper changeover switch fitted by a competent person. Back-feeding can kill line workers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record each asset on a single card with its design value, last inspection, defects, spare parts held and the person responsible. Multiply a condition score by a consequence score to order repairs, then check by hand that life-safety items come first. Build in isolating points so that one broken pipe or cable section can be cut off while the rest stays in use. Where ground floods or shakes, use flexible joints at entries to buildings and tanks. After construction, test each new item under realistic load before relying on it, and hand over written operating instructions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a first pass, choose just three critical chains, such as water to the clinic, power to the radio and the road to the grain store. Follow each from source to user on foot, writing down every item that could stop it, the signs of weakness seen and the quickest temporary workaround. Then practise that workaround once, with the people who would have to carry it out."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_resilient_infrastructure_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f92_resilient_infrastructure_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Once a year switch off one supply deliberately and in a planned window, after warning users, and confirm that the backup carries the essential load for the target time. Close each key valve and reopen it slowly to prevent pressure shocks."
+              },
+              {
+                "kind": "table",
+                "columns": ["Test finding", "Action"],
+                "rows": [
+                  ["Backup runs out early", "Reduce load or add storage"],
+                  ["Valve seized", "Free, replace and exercise on schedule"],
+                  ["Drain overflows below design rain", "Clear, then check slope and size"],
+                  ["Drawing disagrees with site", "Resurvey and reissue"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review actual damage after each event against predictions, and update design values when records show they are too low."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare actual restoration times with the stated targets and ask which delay dominated: finding the fault, reaching it, obtaining parts or finding a skilled worker. Fix the dominant delay first. Have a person unfamiliar with a pumping station follow the instruction sheet while a skilled operator watches without helping; confusing steps will show at once."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Look for common causes by asking of each backup whether the same flood, fire, fuel shortage or absent worker could disable both it and the main supply. Where the answer is yes, move, separate or diversify one of them. Confirm that spare parts on the list are physically present and still fit."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f92_resilient_infrastructure_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f92_resilient_infrastructure_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Dependable services let people invest in workshops, schools and clinics. The inventory and fund connect to [[Public Works Administration]] and [[Banking and Public Finance]]. Habits of mapping dependencies prepare the way for [[Grid Integration]] work and for [[Planning the Next Century]], where assets built now must serve people not yet born."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspection records gathered over years show which materials and designs last in your own conditions, improving every later standard and reducing the waste of rebuilding the same weakness again."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

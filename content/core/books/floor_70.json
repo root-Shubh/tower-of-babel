@@ -1,0 +1,1497 @@
+[
+  {
+    "id": "f70_engine_cycles_understand",
+    "floorId": "floor_70",
+    "subjectId": "f70_engine_cycles",
+    "shelf": "Understand",
+    "title": "How engine cycles work",
+    "description": "Understand how engines turn the heat of burning fuel into rotation and how to assess an engine's condition.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f70_engine_cycles_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f70_engine_cycles_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An internal combustion engine burns fuel inside a closed cylinder. The hot gas pushes a piston, a connecting rod turns a crankshaft, and a heavy flywheel carries the motion through the parts of the cycle that produce no power. The gas laws and limits taught in [[Heat Engines]] apply directly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The four-stroke cycle has intake, compression, power and exhaust strokes, taking two turns of the crankshaft. Valves driven by a camshaft at half crankshaft speed open and close the cylinder. The two-stroke cycle completes the work in one turn, using ports uncovered by the piston. It is light and simple but usually burns more fuel and emits more smoke."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spark ignition engines compress a mixture of air and fuel and light it with a spark. Compression ignition, or diesel, engines compress air alone until it is hot enough to ignite injected fuel. Higher compression ratio generally gives better efficiency but demands stronger parts and, in spark engines, fuel that resists knocking."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Bore: cylinder diameter",
+                  "Stroke: distance the piston travels",
+                  "Displacement: swept area times stroke, summed over cylinders",
+                  "Typical share of fuel energy delivered as shaft work: roughly a fifth to two fifths"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_engine_cycles_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f70_engine_cycles_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cylinder blocks are usually cast iron or aluminium with iron liners. Pistons are mostly aluminium alloy with springy iron or steel rings. Crankshafts and rods are forged or cast steel, and bearings have soft metal surfaces backed by steel. The properties of these relate to [[Cast Iron]] and [[Heat Treatment]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A four-stroke engine has valve gear, a separate oil sump and an oil filler. A two-stroke usually has no valves, has ports in the cylinder wall and receives oil mixed with the fuel or fed by a small pump. A diesel has injectors and a high pressure pump with thick metal pipes and no spark plugs."
+              },
+              {
+                "kind": "table",
+                "columns": ["Type", "Recognise by", "Strength", "Weakness"],
+                "rows": [
+                  [
+                    "Four-stroke petrol",
+                    "Spark plugs and oil sump",
+                    "Smooth and common",
+                    "Many valve parts"
+                  ],
+                  ["Two-stroke petrol", "Ports, oil in fuel", "Light", "Smoke and wear"],
+                  ["Diesel", "Injectors, no plugs", "Economical and durable", "Precise fuel parts"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_engine_cycles_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f70_engine_cycles_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A common error is assuming that an engine which turns is healthy. Worn rings, burnt valves or a leaking head gasket lose compression, making starting hard and power low. Another is running a new repair at full load before parts have bedded in and leaks have been checked."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Building a complete modern engine from raw metal requires accurate casting, boring, grinding and metallurgy as developed in [[Machine Tools]] and [[Interchangeable Parts]]. The practical path early on is to preserve and rebuild salvaged engines, then reproduce simple parts. Slow, low compression designs are the most forgiving to make."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Engine exhaust contains carbon monoxide, a colourless, odourless gas that kills. Never run an engine inside a building, garage, boat cabin or pit, even with doors open. Headache, dizziness or nausea near a running engine means get everyone into fresh air at once and seek help."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f70_engine_cycles_build",
+    "floorId": "floor_70",
+    "subjectId": "f70_engine_cycles",
+    "shelf": "Build",
+    "title": "Building an engine study and test stand from scratch",
+    "description": "Understand how engines turn the heat of burning fuel into rotation and how to assess an engine's condition.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f70_engine_cycles_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f70_engine_cycles_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Select a small salvaged single-cylinder four-stroke engine that turns by hand. You need spanners and sockets, feeler gauges and a micrometer from [[Precision Measurement]], clean trays, labels, rags and an outdoor workbench under an open roof with free air movement. Workshop habits come from [[Workshop Safety]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make a heavy timber or steel frame using [[Sawing and Joinery]] or [[Welding and Soldering]]. Keep a bucket of dry sand and a suitable fire extinguisher within reach as taught in [[Fire Safety]]."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Notebook with space for drawings and measurements",
+                  "A degree wheel marked on stiff board",
+                  "Compression gauge if one can be salvaged",
+                  "Fresh engine oil of a grade suited to the engine"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Allow several sessions for this work and do not rush reassembly at the end of a tiring day. Work in pairs, with one person reading measurements and the other writing them. Prepare a clean cloth on which parts are laid out in the order removed, and cover them whenever you leave the bench."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_engine_cycles_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f70_engine_cycles_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make it safe",
+                    "detail": "Remove the spark plug lead and earth it away from the plug hole. Drain fuel outdoors into a closed labelled can. Let the engine cool completely and disconnect any battery, negative terminal first."
+                  },
+                  {
+                    "title": "Record the outside",
+                    "detail": "Draw and photograph if possible every hose, wire and linkage. Clean off dirt before opening anything so grit does not fall inside. Note the maker's plate details."
+                  },
+                  {
+                    "title": "Test compression",
+                    "detail": "With the plug out, hold a gauge in the hole and pull or crank several times until the reading stops rising. Without a gauge, turn the flywheel slowly with a thumb over the hole; firm pressure that is hard to resist is a good sign."
+                  },
+                  {
+                    "title": "Follow the cycle",
+                    "detail": "Fix the degree wheel to the shaft and a pointer to the frame. Find top dead centre gently with a soft rod in the plug hole. Turn in the running direction and record when each valve begins to open and closes."
+                  },
+                  {
+                    "title": "Open the top",
+                    "detail": "Loosen head bolts a quarter turn at a time in a criss-cross pattern from the outside inward. Lift the head, keep the gasket as a pattern and store valve parts in order."
+                  },
+                  {
+                    "title": "Inspect and measure",
+                    "detail": "Measure the bore near the top and bottom in two directions. Look for scores, a ridge at the top of travel, pitted valve seats and play at the rod bearing. Compare with the maker's limits if known; otherwise record them as your baseline."
+                  },
+                  {
+                    "title": "Reassemble clean",
+                    "detail": "Oil moving surfaces, stagger ring gaps, fit a sound gasket and tighten in stages from the centre outward to the specified torque. If unknown, ask an experienced mechanic; overtightening cracks castings."
+                  },
+                  {
+                    "title": "Run on the stand",
+                    "detail": "Turn by hand two full revolutions to confirm nothing binds. Fill oil, connect fuel and ignition, and start outdoors with everyone clear of the flywheel. Idle for ten minutes and then stop and check for leaks."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Rotating flywheels, belts and fans can tear off fingers and catch hair or loose clothing. Fit guards before running, tie back hair, remove jewellery and never reach over a running engine."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_engine_cycles_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f70_engine_cycles_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A healthy rebuilt engine starts within a few attempts, idles evenly, produces little smoke once warm and holds oil pressure or level. Repeat the compression test and compare with the figure before dismantling."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Check"],
+                "rows": [
+                  ["No compression", "Valve held open or broken ring", "Valve clearance and rings"],
+                  ["Blue smoke", "Oil burning", "Rings, valve guides, oil level"],
+                  ["Black smoke", "Too much fuel", "Air filter and mixture"],
+                  ["Deep knocking", "Worn bearing", "Stop at once and inspect"],
+                  ["Backfiring", "Timing or valve fault", "Timing marks and valve action"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record fuel used over a measured time at a steady load, such as driving a water pump that lifts a known volume. This gives a baseline for judging later wear and comparing fuels."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure engine speed at idle and under the test load, and note how quickly it recovers when load is added. A governor, where fitted, should open the throttle smoothly to hold speed. Surging up and down suggests a sticking linkage or lean mixture, and an engine racing without control must be stopped by cutting ignition or air as its design provides."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After the first hour of running, let the engine cool and recheck oil, fasteners and valve clearance. Inspect the drained oil in a clean tray for metal flakes. Repeat at ten hours. Compare each result with the baseline and stop using the engine if compression falls or knocking appears."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask a learner to explain each of the four strokes while turning the flywheel with the plug removed and the ignition disabled. If they can point to which valve is open and why, the study stand has done its teaching work."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_engine_cycles_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f70_engine_cycles_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A documented test stand trains mechanics and gives a safe place to prove repairs before an engine goes into a boat, tractor or [[Motor Vehicles]] project. It directly supports [[Fuel Systems]] and [[Ignition and Cooling]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Engines can drive pumps, mills and the machines described in [[Farm Machinery]]. The same understanding of cycles later informs light engines in [[Aircraft Principles]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the labelled drawings, gasket patterns and measurements in a folder for each engine type. When a second engine of the same design is salvaged, these notes shorten the repair and show which parts can be exchanged between them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f70_fuel_systems_understand",
+    "floorId": "floor_70",
+    "subjectId": "f70_fuel_systems",
+    "shelf": "Understand",
+    "title": "How fuel systems work",
+    "description": "Store, filter and deliver engine fuel cleanly and safely and diagnose supply faults.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f70_fuel_systems_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f70_fuel_systems_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A fuel system stores liquid or gas, keeps it clean, moves it to the engine and meters it into air in the correct proportion. Petrol burns completely at roughly 15 parts air to 1 part fuel by mass. A mixture richer in fuel wastes it and smokes; one too lean runs hot and hesitates."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A carburettor uses air rushing through a narrow throat. The lower pressure there draws fuel through a small jet from a float chamber that holds a steady level. A throttle controls the amount of mixture, and a choke enriches it for cold starting. Pressure and flow behave as in [[Pressure and Flow]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fuel injection sprays measured amounts through nozzles. Diesel systems pressurise fuel to very high levels and time each spray precisely. Fuel may be fed by gravity from a raised tank or by a lift pump. A vent must admit air as fuel leaves."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Filters remove grit",
+                  "Water traps remove settled water",
+                  "Air cleaners remove dust, which wears cylinders quickly"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_fuel_systems_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f70_fuel_systems_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Petrol is thin, volatile, strong smelling and gives off vapour even in cold weather. Diesel is oilier and evaporates slowly. Kerosene resembles diesel but is thinner. Alcohol fuels mix with water and attack some rubbers and metals. Plant oils are thick and can foul engines unless converted or the engine is adapted. Supply is discussed in [[Petroleum Refining Principles]] and [[Biofuels]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Never identify fuels by tasting or by lighting samples near the store. Rely on labelled containers with a known source. Cloudiness, droplets at the bottom, sediment, a dark colour or a sour varnish smell indicate contamination or ageing."
+              },
+              {
+                "kind": "table",
+                "columns": ["Item", "Good sign", "Bad sign"],
+                "rows": [
+                  ["Fuel hose", "Supple and marked for fuel", "Cracked, swollen or sticky"],
+                  ["Tank", "Sound seams and clean interior", "Rust flakes or damp patches"],
+                  ["Filter", "Firm element", "Clogged or torn"],
+                  ["Sample jar", "Clear single layer", "Water layer or specks"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_fuel_systems_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f70_fuel_systems_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Putting the wrong fuel into an engine can ruin it. Petrol in a diesel destroys lubrication of the pump; diesel in a petrol engine stops it. Label every can and funnel and keep them separate."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mechanics often blame the carburettor when the cause is ignition or compression. Test in order. Enlarging jets with wire damages their calibrated size. Changing to an alternative fuel may require different jets, seals or timing, and the result should be treated as experimental until long testing proves it."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Fuel vapour is heavier than air, creeps along floors into pits and ignites from a spark or flame some distance away. Store and pour outdoors, with engine off and cool, no smoking or flames, and containers earthed or resting on the ground to avoid static sparks. Never siphon by mouth."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Water enters through poor caps, open funnels and condensation in partly filled tanks. In diesel it can also support slimy microbial growth that blocks filters. Drain traps regularly and keep stored containers sealed."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f70_fuel_systems_build",
+    "floorId": "floor_70",
+    "subjectId": "f70_fuel_systems",
+    "shelf": "Build",
+    "title": "Building a safe fuel store and supply system from scratch",
+    "description": "Store, filter and deliver engine fuel cleanly and safely and diagnose supply faults.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f70_fuel_systems_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f70_fuel_systems_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need sound metal or approved fuel containers, fuel-rated hose and clamps, a shut-off tap, a fine mesh or paper filter, funnels and a drip tray. Obtain metalwork from [[Sheet Metal]], pipe practice from [[Pipes and Valves]] and clay or masonry skills from [[Walls]] for a containment bank."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a site downhill and well away from dwellings, wells, cooking fires and workshops where sparks fly. Protect water sources as in [[Drinking Water Protection]]. A distance of 15 m or more is a sensible starting point; follow stricter local rules where they exist."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Dry sand and a fuel-rated extinguisher",
+                  "Warning signs readable by all",
+                  "Stock book for every litre in and out"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree who may draw fuel and keep the store closed to others. Brief every user on spill response: stop the source if safe, remove ignition risks, keep people upwind and uphill, soak up the liquid with sand or earth, and place contaminated material in a marked open-air holding bin away from water."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_fuel_systems_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f70_fuel_systems_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare the store",
+                    "detail": "Build an open-sided, roofed shed of non-combustible material where practical. Keep it shaded and ventilated at floor level. Allow no wiring, lamps or heaters inside."
+                  },
+                  {
+                    "title": "Make containment",
+                    "detail": "Form an impermeable floor with a raised lip able to hold at least the whole volume of the largest container plus a margin. Test it with water, then let it dry."
+                  },
+                  {
+                    "title": "Inspect containers",
+                    "detail": "Check seams, caps and seals. Leak-test empty new containers with water and dry them thoroughly before use. Never weld, solder, cut or grind a tank that has held fuel."
+                  },
+                  {
+                    "title": "Receive and test fuel",
+                    "detail": "Pour a sample into a clear glass jar outdoors, let it stand an hour and look for water and grit. Quarantine doubtful batches with a label. Return the sample to a marked waste container."
+                  },
+                  {
+                    "title": "Filter transfers",
+                    "detail": "Pass fuel through a metal funnel with a fine screen, keeping funnel and can in contact. Fill containers no more than about 95 percent to allow expansion."
+                  },
+                  {
+                    "title": "Install the engine tank",
+                    "detail": "Mount it firmly, vented, above the carburettor if gravity fed and away from exhaust parts. Place the tap where it can be reached without passing the engine."
+                  },
+                  {
+                    "title": "Route the line",
+                    "detail": "Run hose with gentle bends, clipped every 20 to 30 cm, with no contact with hot or moving parts. Fit a filter and, for diesel, a water trap at a low point."
+                  },
+                  {
+                    "title": "Leak test and prime",
+                    "detail": "Open the tap with ignition off. Wipe each joint with dry paper and watch for five minutes. Bleed air from diesel systems at the points the maker provides, never by loosening a line while a person's hand is near a high pressure joint."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "High pressure diesel spray can pierce skin and cause deep injury that looks minor. Keep hands away from leaks, search with card, and treat any injection wound as a surgical emergency."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_fuel_systems_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f70_fuel_systems_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run the engine under load and inspect all joints again when stopped. The engine should respond to the throttle without hesitation and should not drip fuel when idle for an hour."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Remedy"],
+                "rows": [
+                  ["Starts then stops", "Blocked vent", "Clear the cap vent"],
+                  ["Surging under load", "Clogged filter", "Replace or clean element"],
+                  [
+                    "Fuel drips from carburettor",
+                    "Dirty float valve or sunken float",
+                    "Clean seat and test float"
+                  ],
+                  ["White exhaust in diesel", "Water or cold engine", "Drain trap and inspect"],
+                  ["Hard starting after storage", "Stale fuel", "Drain and refill"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reconcile the stock book against measured contents monthly. An unexplained loss means leakage or removal and must be investigated."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rotate stock so that the oldest fuel is used first. Treat shelf life as variable: fuel in full sealed containers kept cool lasts much longer than fuel in half empty ones."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check the delivery rate before fitting a repaired line to a working engine. With ignition disabled and outdoors, open the tap into a clean closed measuring can for a short timed period. The flow should be steady and comfortably exceed what the engine uses at full load. A weak or pulsing stream points to a clogged strainer, a kinked hose or a blocked vent."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When cleaning a carburettor, work over a lined tray, photograph or draw the order of parts, and clear passages with clean solvent or gentle low-pressure air directed away from people. Do not push hard wire through jets. Check that the float moves freely and that the needle valve closes when the float is raised."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect the store each week for smell, staining, swollen containers, damaged signs and vegetation that has grown close. Record the inspection with a name and date, and correct defects before the next delivery."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_fuel_systems_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f70_fuel_systems_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Clean controlled supply protects engines and people, and it lets planners allocate fuel to ambulances, pumps and ploughs through [[Supply Inventory]] and [[Logistics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The skills of metering fluids feed into [[Vehicle Maintenance]] and the control systems studied later under [[Sensors]] and [[Actuators]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A trustworthy fuel record also allows fair rationing. Councils can see how much each task consumes, compare engines doing similar work and direct maintenance toward the machine that has begun to waste fuel. Publish the monthly totals so that users understand the limits."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f70_ignition_and_cooling_understand",
+    "floorId": "floor_70",
+    "subjectId": "f70_ignition_and_cooling",
+    "shelf": "Understand",
+    "title": "How ignition and cooling work",
+    "description": "Maintain the systems that light the charge at the right moment and carry away surplus heat.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f70_ignition_and_cooling_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f70_ignition_and_cooling_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A spark ignition system must deliver a high voltage spark just before the piston reaches the top of compression. It uses the induction principle of [[Coils and Transformers]]: current in a primary coil builds a magnetic field, a switch interrupts it, and the collapsing field induces many thousands of volts in a secondary winding."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Small engines often use a magneto, in which magnets on the flywheel pass a coil and supply energy without a battery. Older vehicles use contact points and a capacitor, newer ones electronic switches and sensors. Spark timing advances as speed rises because burning takes a roughly fixed time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Much of the fuel's heat does not become work. About a third commonly leaves through the cooling system and a similar share through the exhaust, though figures vary with design and load. Air cooled engines use fins and a fan. Liquid cooled engines circulate water mixtures through jackets and a radiator, with a thermostat that holds a steady working temperature."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Too early a spark: knocking and damage",
+                  "Too late: weak power and hot exhaust",
+                  "Overheating: warped heads and seized pistons"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_ignition_and_cooling_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f70_ignition_and_cooling_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A spark plug has a metal shell, a ceramic insulator and two electrodes with a small gap, often between 0.6 and 1.0 mm; use the maker's figure. A light tan or grey tip suggests good burning. Black dry soot suggests rich mixture, wet oily deposits suggest oil burning and a white blistered tip suggests overheating."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Contact points are two small hard faces; pitting and blue discolouration point to a failing capacitor. Coolant should be clear and coloured or clean water, not rusty, oily or foamy. Brown cream in oil or oil film in coolant suggests an internal leak."
+              },
+              {
+                "kind": "table",
+                "columns": ["Part", "Wear sign", "Action"],
+                "rows": [
+                  ["Plug", "Rounded electrode", "Regap or replace"],
+                  ["High voltage lead", "Cracks or glowing at night", "Replace"],
+                  ["Belt", "Fraying or glazing", "Replace and tension"],
+                  ["Radiator", "Crust or damp", "Repair leak"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Batteries, switches and stop buttons belong to the same system. A magneto engine is usually stopped by connecting its primary to earth, so a broken stop wire leaves it running, while a trapped one prevents any spark."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_ignition_and_cooling_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f70_ignition_and_cooling_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mechanics lose hours by changing many parts at once. Alter one thing and test. Plug threads in aluminium strip easily, so start them by hand and tighten modestly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plain hard water deposits scale that blocks passages. Use clean soft or distilled water, with suitable antifreeze and corrosion inhibitor where frost occurs. Removing a thermostat to cure overheating usually causes uneven temperature and extra wear."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Antifreeze containing glycol is poisonous and tastes sweet to children and animals. Store it closed and labelled, catch all drainings and mop spills at once."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A hot pressurised cooling system can erupt in scalding steam when the cap is removed. Wait until the engine is cold. Ignition high voltage can give a severe shock and ignite fuel vapour, and a flywheel can kick when an engine is turned with ignition live."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Never pour cold water suddenly into an overheated engine, since uneven shrinking can crack the head or block. Reduce load, let it idle briefly if coolant and oil are present, then stop and allow it to cool."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f70_ignition_and_cooling_build",
+    "floorId": "floor_70",
+    "subjectId": "f70_ignition_and_cooling",
+    "shelf": "Build",
+    "title": "Building a dependable ignition and cooling system from scratch",
+    "description": "Maintain the systems that light the charge at the right moment and carry away surplus heat.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f70_ignition_and_cooling_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f70_ignition_and_cooling_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need the test stand from [[Engine Cycles]], a meter from [[Electrical Measurement]], feeler gauges from [[Gauges and Jigs]], a fine contact file, spare plugs and belts, hoses, clamps, a clean drain pan and a thermometer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review [[Electrical Safety]] and [[Batteries and Cells]]. Work outdoors with the fuel tap shut during ignition tests that do not require running."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Insulated pliers",
+                  "Funnel and measuring jug",
+                  "Maker's data for gap, timing and coolant volume, if available"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write down the present condition before changing anything: how many pulls or seconds of cranking it takes to start, the temperature reached after a set load and the colour of the plug. These figures show later whether the service helped. Prepare labels so that ignition leads on multi-cylinder engines return to their correct places."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_ignition_and_cooling_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f70_ignition_and_cooling_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Inspect wiring",
+                    "detail": "With the battery disconnected, follow every ignition and earth wire. Clean connections to bright metal, repair damaged insulation and secure loose runs away from heat."
+                  },
+                  {
+                    "title": "Service the plug",
+                    "detail": "Remove it from a cold engine after brushing dirt from around it. Clean, set the gap by bending only the outer electrode and check that the insulator is not cracked."
+                  },
+                  {
+                    "title": "Check for spark",
+                    "detail": "Use a proper spark tester connected between lead and engine earth, with the plug hole closed by a spare plug and all fuel vapour cleared. Crank and look for a regular sharp blue-white spark."
+                  },
+                  {
+                    "title": "Set points and timing",
+                    "detail": "Where fitted, file lightly, turn to the widest opening and set the specified gap, commonly near 0.4 to 0.5 mm. Align the timing marks and adjust so the points just open at the mark, shown by a meter or test lamp."
+                  },
+                  {
+                    "title": "Drain and flush cooling",
+                    "detail": "When cold, drain into a pan. Flush with clean water until it runs clear. Straighten bent fins gently and brush or blow dirt out from the clean side."
+                  },
+                  {
+                    "title": "Replace worn parts",
+                    "detail": "Fit sound hoses with clamps just inside the end. Tension the belt so that moderate thumb pressure on the longest span moves it about 10 mm, unless the maker states otherwise."
+                  },
+                  {
+                    "title": "Refill and bleed",
+                    "detail": "Add coolant slowly to the marked level, open bleed points until bubbles stop and fit the cap. Squeeze hoses to release trapped air."
+                  },
+                  {
+                    "title": "Warm up and observe",
+                    "detail": "Run outdoors, watching the temperature. The upper hose should stay fairly cool and then warm quickly as the thermostat opens. Stop if temperature keeps climbing, and recheck level after cooling."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_ignition_and_cooling_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f70_ignition_and_cooling_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A good system starts readily when cold and hot, runs without misfire under load and settles at a steady temperature, often about 80 to 95 degrees Celsius in liquid cooled engines."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Check"],
+                "rows": [
+                  ["No spark", "Broken wire, switch or coil", "Continuity and stop switch"],
+                  [
+                    "Weak yellow spark",
+                    "Poor earth or capacitor",
+                    "Clean earth and replace capacitor"
+                  ],
+                  ["Misfire when damp", "Cracked insulation", "Dry and renew leads"],
+                  [
+                    "Overheats at load",
+                    "Low coolant, loose belt, blocked fins",
+                    "Level, tension, airflow"
+                  ],
+                  ["Overheats with bubbles", "Possible gasket leak", "Stop and test head"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "To check a thermostat, suspend it in water with a thermometer and heat gently; it should start to open near its stamped temperature and close again on cooling. Replace one that stays shut."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For multi-cylinder engines, compare plugs side by side. One that differs from the rest points to a fault in that cylinder, such as a weak lead, an injector or valve problem or a coolant leak. Compare like with like after the same period of running, because a recently started engine gives misleading deposits."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check charging where an alternator is fitted. Measured at the battery, voltage while running should be somewhat above the resting value, commonly about 13.5 to 14.5 volts on a twelve volt system. A much lower or higher reading means a charging fault that will drain or damage the battery."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pressure testing of a cooling system should use a proper tester and stay within the rating stamped on the cap. Without one, observe joints during and after a warm run, put clean paper under the machine overnight and mark the coolant level cold each morning for a week. A slow steady fall shows a leak even when no drip is visible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, restore every guard removed during the work and confirm that the stop control shuts the engine down at once."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_ignition_and_cooling_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f70_ignition_and_cooling_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable ignition and cooling allow engines to work long shifts at pumps and in vehicles. They are the first things to check during [[Vehicle Maintenance]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The coil and switching knowledge returns in [[Transistors]] and [[Industrial Controllers]], while heat removal informs [[Refrigeration]] and the design of generator stations."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a small service kit with each important engine: one tested plug, a belt, two clamps, a length of hose, fuses and a gauge. Note the part dimensions in the logbook so that substitutes can be found or made."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f70_gearboxes_understand",
+    "floorId": "floor_70",
+    "subjectId": "f70_gearboxes",
+    "shelf": "Understand",
+    "title": "How gearboxes work",
+    "description": "Calculate, inspect and maintain gear transmissions that match engine speed to the work.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f70_gearboxes_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f70_gearboxes_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Engines give useful power over a limited speed range, but wheels and machines need large force at low speed and higher speed under light load. Gears trade speed for turning force, called torque. The mechanics follow [[Gears and Shafts]] and [[Levers and Pulleys]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The ratio of a gear pair is the number of teeth on the driven wheel divided by that on the driver. A 15 tooth gear driving a 45 tooth gear turns the output at one third speed with about three times the torque, less friction losses. Ratios of successive pairs multiply. An idler gear between two reverses direction without changing the ratio."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A clutch disconnects engine from gearbox for starting and shifting. Sliding gear boxes require careful speed matching. Constant mesh boxes keep gears engaged and lock them to shafts with dog collars, sometimes helped by synchronising cones. A differential lets two driven wheels turn at different speeds on bends."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Low gear: starting, climbing, ploughing",
+                  "High gear: cruising on firm level ground",
+                  "Reverse: uses an extra gear"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Not every transmission uses spur gears. Helical gears run more quietly but push along the shaft. Bevel gears turn drive through a right angle. A worm and wheel gives a large reduction in one stage but loses more energy as heat and may resist being driven backwards, although this must never be relied upon as a brake."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_gearboxes_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f70_gearboxes_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good gears are hardened steel with smooth, evenly polished tooth faces. Housings are cast iron or aluminium. Bearings may be ball, roller or plain bronze. Seals are rubber or leather rings and gaskets are paper or cork."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teeth must share the same size, called module or pitch, and the same pressure angle to mesh. Count teeth, measure outside diameter and compare: module in millimetres is roughly outside diameter divided by teeth plus two for standard full depth gears."
+              },
+              {
+                "kind": "table",
+                "columns": ["Wear sign", "Meaning"],
+                "rows": [
+                  ["Small pits on faces", "Fatigue or poor oil"],
+                  ["Bright ridge", "Misalignment"],
+                  ["Rounded dog teeth", "Rough shifting or worn linkage"],
+                  ["Silvery glitter in oil", "Active metal wear"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_gearboxes_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f70_gearboxes_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Using the wrong lubricant is common. Gear oil is thicker than most engine oil, but some boxes specify thinner fluid, and some additives attack bronze. Follow the maker where known."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Replacing one gear of a worn pair gives noise and quick wear. Hammering bearings on through the balls damages them. Home-cut gears from soft iron serve slow machines but will not survive a road vehicle's loads. Cast or cut replacements need calculation, accuracy and testing at low load."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A vehicle or machine can roll or start moving while the transmission is being worked on. Chock wheels, remove the key or disconnect ignition, and never rely on a jack or gear engagement alone."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ratios cannot create power. Output power is always input power less losses, so a very low gear gives great force only at low speed. Excess torque can also break a shaft or axle that was never designed for the new ratio."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f70_gearboxes_build",
+    "floorId": "floor_70",
+    "subjectId": "f70_gearboxes",
+    "shelf": "Build",
+    "title": "Building a demonstration reduction gearbox from scratch",
+    "description": "Calculate, inspect and maintain gear transmissions that match engine speed to the work.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f70_gearboxes_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f70_gearboxes_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need two or three matched gear pairs, salvaged or made using [[Machine Tools]] and the dividing methods of [[The Lathe]]. You need steel shafts about 15 to 20 mm in diameter, bearings or bronze bushes from [[Bronze Alloys]], a rigid base and side plates, keys or pins, and drawing tools from [[Technical Drawing]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather a hand crank, a pulley and known weights for load testing, a tachometer or counted marks, and gear oil or grease."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Dial gauge or feeler gauges",
+                  "Soft mallet and bearing drivers",
+                  "Guard material to enclose the teeth"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw the whole assembly full size before cutting material, showing shafts, bearings, gear faces, collars, case clearance and how each part will be removed for repair. A design that cannot be taken apart without damage will be abandoned at its first fault."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_gearboxes_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f70_gearboxes_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose ratios",
+                    "detail": "Decide output speed and load. For a hand demonstration use 15 to 45 teeth followed by 15 to 60, giving 3 times 4, or 12 to 1 overall. Write the expected speeds before building."
+                  },
+                  {
+                    "title": "Set centre distances",
+                    "detail": "For standard gears the distance between shaft centres is module times the sum of teeth divided by two. At module 2 and 60 teeth total this is 60 mm. Add only the small clearance your gauge confirms."
+                  },
+                  {
+                    "title": "Bore the side plates",
+                    "detail": "Clamp both plates together and drill and bore all holes in one setting so shafts stay parallel. Dowel the plates to the base."
+                  },
+                  {
+                    "title": "Fit bearings and shafts",
+                    "detail": "Press on the ring that is being fitted, never through the balls. Shafts should spin freely with barely detectable play."
+                  },
+                  {
+                    "title": "Mount gears",
+                    "detail": "Secure each with a key or pin and a collar. Align faces fully and limit end float with washers to a few tenths of a millimetre."
+                  },
+                  {
+                    "title": "Set backlash",
+                    "detail": "Hold one gear and rock the other. A slight perceptible play, often about 0.1 mm at this size, is needed. No play causes heat; large play causes clatter."
+                  },
+                  {
+                    "title": "Lubricate and guard",
+                    "detail": "Grease open gears or fill an enclosed case so the lowest large gear dips about one tooth depth. Fit a breather, drain plug and complete guard."
+                  },
+                  {
+                    "title": "Load gradually",
+                    "detail": "Turn by hand for several minutes, then lift a light weight on a drum with a ratchet or stop to hold it. Increase load in small steps, inspecting contact marks after each."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A raised test weight can drop and spin the crank violently. Fit a ratchet, keep feet and heads clear, and lift loads only a short height over soft ground."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_gearboxes_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f70_gearboxes_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mark the input and output shafts. Turn the input twelve times; the output should turn exactly once. To estimate efficiency, compare weight lifted times height with crank force times distance moved. Two spur pairs in good order might return most of the work, but measure yours."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Cure"],
+                "rows": [
+                  ["Binding at one position", "Bent shaft or damaged tooth", "Inspect and replace"],
+                  ["Regular knock", "One chipped tooth", "Find by slow rotation"],
+                  ["Whine and heat", "Too little backlash or oil", "Adjust and fill"],
+                  ["Oil leak", "Worn seal or blocked breather", "Replace and clear"],
+                  ["Jumps out of gear", "Worn dogs or weak detent", "Repair selector"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use a thin coat of marking paste on several teeth. After turning, the contact patch should sit near the middle of the face, not on one edge."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run the box for fifteen minutes under a light steady load. Feel the bearing housings after stopping; warm is expected, but a spot too hot to touch indicates preload, misalignment or lack of oil. Drain the first oil into a white dish, look for chips and wipe a magnet through it before refilling."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Study a salvaged vehicle gearbox beside your model. With it clean, on the bench and disconnected from any engine, count teeth on each pair and calculate every ratio. Check the result by turning the input a known number of times in each gear and counting output turns. Record the position of selectors, thrust washers and snap rings with drawings before disturbing them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a clutch, check that there is a little free movement at the lever or pedal before it begins to release, that it disengages cleanly and that it does not slip under load. A burning smell or rising engine speed without matching road speed indicates slipping."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If contact marks sit at one end of the teeth, stop and check that shafts are parallel and that no burr or chip holds a bearing or plate out of position. Correct the cause and repeat the marking test before applying more load."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_gearboxes_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f70_gearboxes_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Gear calculation lets you match engines to pumps, mills, winches and wheels. It supports repair of [[Motor Vehicles]] and design of drives for [[Wind Turbines]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The assembly habits of alignment and measured clearance apply throughout [[Quality Testing]] and later [[Robotics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the model and its calculation sheet as a teaching aid. Apprentices can swap one pair, predict the new output speed and torque, and then test the prediction. This links arithmetic from [[Fractions and Ratios]] to a working machine."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f70_vehicle_maintenance_understand",
+    "floorId": "floor_70",
+    "subjectId": "f70_vehicle_maintenance",
+    "shelf": "Understand",
+    "title": "How vehicle maintenance works",
+    "description": "Organise inspection, servicing, records and safe repair so that vehicles remain reliable and safe.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f70_vehicle_maintenance_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f70_vehicle_maintenance_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Machines usually warn before they fail through noise, heat, leaks, smell, vibration or a change in fuel use. Preventive maintenance replaces fluids and checks parts at intervals set by distance, hours or time, before damage spreads."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A vehicle is a set of systems: engine, fuel, ignition, cooling, lubrication, transmission, brakes, steering, suspension, tyres, electrics and body. Safety systems rank first. A vehicle that cannot start is an inconvenience; one that cannot stop is a danger."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good diagnosis follows symptoms, simple checks, one change and a retest. Records reveal patterns such as slow coolant loss or a bearing that fails repeatedly because of misalignment. This applies the thinking in [[Scientific Method]] and [[Maintenance Routines]]."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Daily: walk round and fluids",
+                  "Weekly or by hours: tyres, belts, battery",
+                  "Periodic: oil, filters, brakes, bearings"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Maintenance competes with urgent work, so it must be scheduled and protected. A vehicle skipped for service during harvest may fail at the worst moment. Plan rotation so that one machine is always available while another is inspected."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_vehicle_maintenance_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f70_vehicle_maintenance_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Consumables include engine oil, gear oil, grease, brake fluid, coolant, filters, belts, hoses, bulbs and fuses. Keep them sealed and labelled. Brake fluid absorbs water from air, and mineral and glycol types must never be mixed because seals fail."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Learn to read evidence. Clear water drops may be condensation; coloured sweet-smelling drops suggest coolant; brown or black slippery drops suggest oil; thin oily fluid near wheels suggests brakes and is urgent. Tyres show wrong pressure or alignment by their wear pattern."
+              },
+              {
+                "kind": "table",
+                "columns": ["Tyre wear", "Likely cause"],
+                "rows": [
+                  ["Both edges", "Underinflation"],
+                  ["Centre", "Overinflation"],
+                  ["One edge", "Alignment or bent part"],
+                  ["Cups or patches", "Weak suspension or imbalance"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spare parts are interchangeable only when dimensions, material and rating match. Compare old and new parts side by side, and record any substitute that proves successful or unsuccessful."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_vehicle_maintenance_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f70_vehicle_maintenance_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Fitting a larger fuse to stop it blowing invites an electrical fire. Overfilling oil causes foaming and leaks. Improvised brake and steering parts, such as welded or filed components, may fail without warning; use sound matched parts and have an experienced person check the work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Airbags, pretensioners, air conditioning gas and high voltage electric drive systems need specialist knowledge. Leave them alone, mark such vehicles and ask for trained help. Asbestos may be present in old brake and clutch dust."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Vehicles falling from jacks crush and kill. Work on firm level ground, chock the wheels, use rated stands under strong points, and shake the vehicle gently to confirm stability before going under. Never trust a jack, bricks or hollow blocks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fatigued or untrained drivers also cause mechanical damage through harsh shifting, overloading and ignoring warnings. Training and a blame-free reporting habit save more parts than any repair technique."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Records are only useful if someone reads them. Set a fixed time to review each logbook and act on what it shows."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f70_vehicle_maintenance_build",
+    "floorId": "floor_70",
+    "subjectId": "f70_vehicle_maintenance",
+    "shelf": "Build",
+    "title": "Building a maintenance programme from scratch",
+    "description": "Organise inspection, servicing, records and safe repair so that vehicles remain reliable and safe.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f70_vehicle_maintenance_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f70_vehicle_maintenance_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "List every vehicle, pump engine and trailer. You need a level covered workplace open to air, rated jacks and stands or a soundly built inspection ramp, basic tools from [[Files and Chisels]], gauges, drain pans, and one bound logbook per machine as in [[Experiment Records]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a responsible mechanic and train drivers. Protect hands and eyes and provide washing facilities with soap from [[Soap Making]]."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Labelled waste containers",
+                  "Pressure gauge and tread depth gauge",
+                  "Out of service tags"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide before starting what authority the mechanic has. A written rule that unsafe vehicles may be held back, even when someone important wants to travel, protects both the mechanic and the passengers. Obtain council approval and post the rule in the workshop."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_vehicle_maintenance_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f70_vehicle_maintenance_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Open a record",
+                    "detail": "Note identification, engine type, fluids, tyre sizes and pressures, known faults and hours or distance. Mark unknown specifications as unknown and research them before guessing."
+                  },
+                  {
+                    "title": "Write the daily check",
+                    "detail": "Drivers check tyres, wheel nuts visually, leaks, oil and coolant when cold, fuel, lamps, mirrors, horn, steering play and brake pedal firmness. It should take about five minutes."
+                  },
+                  {
+                    "title": "Set intervals",
+                    "detail": "Use the maker's schedule. Lacking one, start conservatively, for example oil changes every 100 engine hours or a few thousand kilometres, shortened in dust or heavy work, and adjust as experience and oil condition show. Treat these as provisional."
+                  },
+                  {
+                    "title": "Service fluids and filters",
+                    "detail": "Drain warm, not scalding, oil. Replace the washer, fit a clean filter with an oiled seal, refill in stages to the mark, run briefly and check for leaks."
+                  },
+                  {
+                    "title": "Inspect brakes and steering",
+                    "detail": "Look for worn linings, scored drums or discs, perished hoses and loose joints. Dampen dust and wipe it into sealed bags; never blow it with air. Bleed brakes with a helper until no bubbles appear."
+                  },
+                  {
+                    "title": "Care for tyres and wheels",
+                    "detail": "Set pressures cold, remove embedded stones, reject cuts that expose cords and bulges. Tighten wheel nuts in a star pattern and recheck after a short drive."
+                  },
+                  {
+                    "title": "Maintain the battery and wiring",
+                    "detail": "Disconnect negative first and reconnect it last. Clean corrosion, grease terminals lightly, secure the battery and protect wires from rubbing."
+                  },
+                  {
+                    "title": "Road test and sign off",
+                    "detail": "Test brakes at walking pace first, then steering and gears on a clear private track. Sign the log. Tag anything unsafe out of service, with the reason."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never inflate a damaged or badly underinflated large tyre, or a split-rim wheel, without specialist equipment and training. It can burst with fatal force."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Used oil, coolant and fluids poison soil and water, and long skin contact with used oil is harmful. Collect them separately and do not pour them on the ground or burn them in open fires."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_vehicle_maintenance_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f70_vehicle_maintenance_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Audit a few vehicles each month. Compare their condition with the log, ask drivers to demonstrate the daily check and count breakdowns per thousand kilometres or hundred hours."
+              },
+              {
+                "kind": "table",
+                "columns": ["Warning", "Possible meaning", "Response"],
+                "rows": [
+                  ["Soft brake pedal", "Air or leak", "Stop using at once"],
+                  ["Steering wander", "Loose joint or tyre", "Inspect before driving"],
+                  ["Rising temperature", "Cooling fault", "Stop and cool"],
+                  ["Oil warning", "Low pressure", "Switch off immediately"],
+                  ["New vibration", "Wheel, shaft or mount", "Find before next trip"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A programme is working when breakdowns fall, faults are reported early and no repair depends on one person's memory. Review repeated failures for causes such as overloading, bad roads or poor fuel."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a defect card in every vehicle. The driver writes the date, symptom and circumstances; the mechanic writes the finding, action and test; both sign. A card left open must be visible at the start of the next shift. Brake, steering, tyre and fuel leak faults stop the vehicle immediately."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After any work on wheels, brakes or steering, have a second competent person check fasteners, split pins, hose routing and fluid level against a short written list. Independent checking catches the missing pin that the original worker no longer notices."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For stored vehicles, fill tanks to reduce condensation where fuel stocks permit, disconnect and recharge batteries on a schedule, support or move tyres, close openings against rodents and tag the date. Before returning one to use, carry out the full inspection and replace stale fluids as needed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review fuel and oil use for each machine monthly. A rise that cannot be explained by heavier loads or worse roads deserves inspection of tyre pressure, dragging brakes, air cleaner and engine condition. Record what was found, even when nothing was wrong, so that the next review has a fair comparison."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_vehicle_maintenance_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f70_vehicle_maintenance_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Maintained vehicles keep ambulances, harvest transport and relief supplies moving, strengthening [[Logistics]]. The records show which spare parts to make or salvage first through [[Material Recycling]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "This programme is the foundation for safe fleets in [[Motor Vehicles]] and for the stricter inspection culture needed in [[Aircraft Principles]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach drivers simple care through [[Apprenticeship]] so that mechanics can concentrate on harder faults, and file completed logbooks where successors can consult them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]
