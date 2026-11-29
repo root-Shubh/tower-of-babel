@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f88_normal_form_games_foundations",
+    "floorId": "floor_88",
+    "subjectId": "f88_normal_form_games",
+    "shelf": "Foundations",
+    "title": "Normal-Form Games: Foundations",
+    "description": "Normal-Form Games: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f88_normal_form_games_foundations_c1",
+        "title": "Players, Strategies and Payoffs",
+        "pages": [
+          {
+            "id": "f88_normal_form_games_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A normal-form game lists the players, the strategies available to each, and a payoff for each player for every profile of strategies. Payoff matrices present two-player games compactly.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Strategies may be pure, meaning a single choice, or mixed, meaning a probability distribution over choices. Mixed strategies let a player be unpredictable, which can be essential in games without a stable pure outcome.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dominated strategies are those always worse than another strategy regardless of what others do. Eliminating them is a simple way to reduce a game, though the order of elimination can matter.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Two drivers approaching a narrow bridge illustrate coordination. Each prefers to avoid a collision, so they must choose which one yields. The game has two equilibria in which exactly one yields, and the question is how they pick one.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Payoff tables should be checked for consistency, since a single wrong entry can change the equilibria. A second person reviewing the table is a useful safeguard.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f88_normal_form_games_foundations_c2",
+        "title": "Equilibrium Concepts",
+        "pages": [
+          {
+            "id": "f88_normal_form_games_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A Nash equilibrium is a strategy profile in which no player can gain by changing their strategy alone. It captures a notion of stable behaviour when players act on their beliefs about others.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every finite game has at least one Nash equilibrium in mixed strategies. This result is a central theorem and explains why mixed strategies are included in the analysis.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Equilibria may be multiple, inefficient or fragile. Choosing among them requires additional reasoning about focal points, communication or refinement concepts.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A payoff matrix can be filled in from a simple story. Assign numbers that reflect preferences, then check each cell for dominance and best responses. Working through the cells systematically avoids missing an equilibrium.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dominance checks should be done for each player before solving, because they simplify the game quickly. The order of elimination should be recorded.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f88_normal_form_games_practice",
+    "floorId": "floor_88",
+    "subjectId": "f88_normal_form_games",
+    "shelf": "Practice",
+    "title": "Normal-Form Games: Practice",
+    "description": "Normal-Form Games: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f88_normal_form_games_practice_c1",
+        "title": "Prisoner Dilemma and Coordination",
+        "pages": [
+          {
+            "id": "f88_normal_form_games_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In the prisoner dilemma, mutual defection is the unique equilibrium even though mutual cooperation would make both players better off. The example shows how individual incentives can produce collective losses.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Coordination games have several equilibria that players prefer to match. Communication, convention and history often determine which equilibrium is reached in practice.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "These examples illustrate why game-theoretic predictions depend on the structure of incentives. Small changes in payoffs can change the qualitative conclusion.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mixed strategies are easy to check with a matching pennies game. Each player randomises equally, and neither can gain by changing. Confirming this with a short calculation shows the role of indifference.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mixed strategy probabilities should be reported with enough decimal places to verify the indifference conditions. Rounding can otherwise hide errors.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f88_normal_form_games_practice_c2",
+        "title": "Solving Simple Games",
+        "pages": [
+          {
+            "id": "f88_normal_form_games_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "To solve a two-player zero-sum game, compute the maximin strategy for each player and check that the values match. The common value is the value of the game.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Indifference conditions give a method for finding mixed equilibria in games without pure solutions. Each player randomises so that the other is indifferent among the strategies they play.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Checking candidate solutions by verifying that no profitable deviation exists is an essential habit. Errors in algebra are common, so each answer should be tested against all deviations.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Checking equilibria by computer can catch arithmetic mistakes. Write a short script that tests every profile for profitable deviations. Comparing its output with hand calculations gives confidence in the results.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Equilibrium selection should be discussed explicitly whenever several equilibria exist. Stating the reasoning helps readers evaluate the prediction.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

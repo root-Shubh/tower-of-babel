@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f79_fault_tolerance_foundations",
+    "floorId": "floor_79",
+    "subjectId": "f79_fault_tolerance",
+    "shelf": "Foundations",
+    "title": "Fault Tolerance: Foundations",
+    "description": "Fault Tolerance: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f79_fault_tolerance_foundations_c1",
+        "title": "Failure Models",
+        "pages": [
+          {
+            "id": "f79_fault_tolerance_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Engineers reason about failures using models. A crash-stop model assumes a process halts and stays halted. A crash-recovery model allows it to restart later with some state lost, which is closer to how real machines behave.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Byzantine models allow arbitrary behaviour, including lying and inconsistent answers. These are harder to tolerate and need more replicas, so designers choose the weakest model that matches the threats they actually face.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A failure detector is a component that suspects processes have crashed based on missing heartbeats. Because delays look the same as crashes from the outside, detectors can be wrong and must be designed with that in mind.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Classifying a failure is the first step in diagnosing it. A process that has stopped responding may be crashed, overloaded, partitioned from the network or running very slowly, and each case calls for a different response. Good monitoring distinguishes these possibilities rather than treating every timeout as a crash.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teams often underestimate how long a detector takes to notice a real crash. Measuring this delay in tests shows how quickly a failover can begin under typical conditions.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_fault_tolerance_foundations_c2",
+        "title": "Replication and Redundancy",
+        "pages": [
+          {
+            "id": "f79_fault_tolerance_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Replication keeps copies of data or services on several nodes so that one failure does not lose the work. Active replication runs the same operations everywhere, while passive replication sends updates from a primary to backups.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quorums decide how many replicas must agree before an operation counts as complete. If reads and writes each need a majority of nodes, any read overlaps with the latest successful write.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Redundancy has costs in money, coordination and complexity. A system with many replicas can still fail in correlated ways if all copies share the same bug, power supply or configuration mistake.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Replicas are useful only when their failures are independent. Placing copies on the same rack, power circuit or software version can turn a single incident into a total outage. Engineers therefore spread replicas across zones and stagger software upgrades.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quorum sizes should be chosen with the number of expected failures in mind. Adding a replica without checking the quorum rule can leave the system no safer than before.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f79_fault_tolerance_practice",
+    "floorId": "floor_79",
+    "subjectId": "f79_fault_tolerance",
+    "shelf": "Practice",
+    "title": "Fault Tolerance: Practice",
+    "description": "Fault Tolerance: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f79_fault_tolerance_practice_c1",
+        "title": "Designing for Partial Failure",
+        "pages": [
+          {
+            "id": "f79_fault_tolerance_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Partial failure means some parts of a system work while others do not. Callers must handle the case where a dependency is slow rather than dead, which is harder than handling a clean error.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Bulkheads isolate resources so that one overloaded component cannot exhaust threads or connections shared with others. Circuit breakers stop calls to a failing dependency for a period, giving it room to recover.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Graceful degradation means returning a reduced but useful response, such as cached data, when the full response is unavailable. The right fallback depends on what users can safely tolerate.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Designing for partial failure starts with a list of every dependency a request touches. For each one, decide what the caller should do if the dependency is slow, returns errors or returns stale data. Writing these decisions down makes the system easier to reason about during an incident.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Graceful degradation should be tested by turning off each dependency in turn. Observing which features keep working reveals hidden couplings that a design review may have missed.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_fault_tolerance_practice_c2",
+        "title": "Recovery and Checkpoints",
+        "pages": [
+          {
+            "id": "f79_fault_tolerance_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Checkpoints save a consistent snapshot of state so that recovery can start from a known point instead of the beginning. Frequent checkpoints cost time and storage, so their interval is a trade-off.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A write-ahead log records intended changes before applying them. After a crash, the log is replayed to rebuild state, which is simple to reason about when every change is recorded in order.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recovery plans should be rehearsed. A restore procedure that has never been tested often fails at the moment it is needed most, so regular drills are part of the design.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recovery procedures should be tested under realistic conditions, including a recent backup and a realistic data size. Measure how long a restore takes and compare it with the recovery target the business needs. A gap between the two is a design problem to be fixed before an outage occurs.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Records of each drill should note the time taken, the steps that failed and the changes made afterwards. Over several drills, this log shows whether recovery is genuinely improving.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

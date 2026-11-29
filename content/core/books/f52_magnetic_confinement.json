@@ -1,0 +1,175 @@
+[
+  {
+    "id": "f52_magnetic_confinement_foundations",
+    "floorId": "floor_52",
+    "subjectId": "f52_magnetic_confinement",
+    "shelf": "Foundations",
+    "title": "Magnetic Confinement: Foundations",
+    "description": "Explains how magnetic fields constrain charged particles in fusion devices.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f52_magnetic_confinement_foundations_c1",
+        "title": "Charged Particles in Fields",
+        "pages": [
+          {
+            "id": "f52_magnetic_confinement_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A charged particle in a magnetic field moves in a spiral around the field lines. Magnetic confinement uses this property to keep hot plasma away from the walls of a vessel. The field lines form closed loops so that particles do not escape out the ends."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The most studied magnetic configuration is the tokamak, a doughnut-shaped device in which a combination of toroidal and poloidal fields confines the plasma. The tokamak concept was developed in the Soviet Union in the 1950s and has since been built worldwide."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Magnetic mirrors reflect particles at the ends of a field, but particles can still escape through gaps in the mirror. Closed configurations avoid this problem and are preferred for long confinement. Each design has its own stability challenges."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Toroidal fields run around the doughnut",
+                  "Poloidal fields are produced by plasma current or coils",
+                  "Closed field lines prevent particles escaping the ends",
+                  "Stability depends on the field shape"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_magnetic_confinement_foundations_c2",
+        "title": "Instabilities",
+        "pages": [
+          {
+            "id": "f52_magnetic_confinement_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Plasmas in magnetic fields can develop instabilities that allow heat or particles to escape quickly. Some are controlled by careful shaping of the magnetic field, while others require active feedback systems to suppress."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Confinement quality is measured by how long energy remains in the plasma, and progress over decades has come from better understanding of turbulence and better engineering of coils and walls."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heating a plasma to fusion temperatures requires several methods, such as injected beams and radio frequency waves. Each method deposits energy in a different way. Researchers combine methods to reach the required conditions."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Scholarly note: achieving sustained fusion power in a magnetic device is an open engineering challenge, and projections for future devices involve substantial uncertainty."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f52_magnetic_confinement_practice",
+    "floorId": "floor_52",
+    "subjectId": "f52_magnetic_confinement",
+    "shelf": "Practice",
+    "title": "Magnetic Confinement: Practice",
+    "description": "Engineering magnetic systems and the hazards of superconducting magnets.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f52_magnetic_confinement_practice_c1",
+        "title": "Magnet Engineering",
+        "pages": [
+          {
+            "id": "f52_magnetic_confinement_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Large fusion magnets often use superconducting coils cooled to very low temperatures. Keeping these coils superconducting requires stable cryogenic systems and careful control of heat leaks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stored magnetic energy in large coils is substantial. A sudden loss of superconductivity, called a quench, can release that energy as heat and damage components if not managed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Diagnostics for magnetically confined plasmas measure temperature, density and magnetic fluctuations. Data from many sensors must be synchronized and checked for errors. Good data handling is essential for interpreting experiments."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Monitor coil temperature and voltage continuously",
+                  "Protect coils with fast energy discharge systems",
+                  "Design structures for large electromagnetic forces",
+                  "Train staff on cryogenic and magnetic hazards"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f52_magnetic_confinement_practice_c2",
+        "title": "Maintenance and Access",
+        "pages": [
+          {
+            "id": "f52_magnetic_confinement_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Magnetic fields can affect pacemakers, metal tools and nearby equipment, so zones around magnets are marked and controlled. Access to areas near a running device requires permission and checks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Maintenance of vacuum vessels and internal components often involves remote handling, because some parts become radioactive during operation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Operating procedures define the steps for starting, running and shutting down a machine. Deviations are recorded and reviewed. Clear procedures protect both people and equipment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Records of magnet performance should be kept over the life of a device, because changes in behaviour can signal wear or damage. Trends in temperature and current are reviewed regularly. Early detection of anomalies allows planned repairs rather than emergency shutdowns. Spare parts for critical components are kept in controlled storage with their own inspection records."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Caution: strong magnetic fields can pull ferrous objects with lethal force, and people with implanted medical devices must stay outside marked zones."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

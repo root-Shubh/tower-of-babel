@@ -1,0 +1,178 @@
+[
+  {
+    "id": "f27_quantum_measurement_foundations",
+    "floorId": "floor_27",
+    "subjectId": "f27_quantum_measurement",
+    "shelf": "Foundations",
+    "title": "Quantum Measurement: Foundations",
+    "description": "An introduction to what happens when a quantum system is measured and how outcomes are described.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f27_quantum_measurement_foundations_c1",
+        "title": "Outcomes and Probabilities",
+        "pages": [
+          {
+            "id": "f27_quantum_measurement_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In quantum theory, a measurement yields one of a set of possible outcomes, each with a probability determined by the state of the system. The theory predicts these probabilities precisely, but it does not predict which single outcome will occur in one trial.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repeated measurements on identically prepared systems reveal the probability pattern. Experiments of this kind confirm the predictions of the theory to high accuracy in many settings.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Each outcome has a definite probability",
+                  "Probabilities come from the state of the system",
+                  "The same preparation can give different results",
+                  "Statistics over many trials reveal the pattern"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_quantum_measurement_foundations_c2",
+        "title": "The Measurement Problem",
+        "pages": [
+          {
+            "id": "f27_quantum_measurement_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The standard formulation describes a measurement as a process that selects one outcome from a superposition. Why and how this selection happens is not settled in the textbook formalism, and this gap is known as the measurement problem.",
+                "evidence": "disputed"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Physicists have proposed several interpretations, including ones that add new rules, ones that keep all outcomes in branching worlds, and ones that treat the wave function as information. Each interpretation predicts the same experimental results, so the choice rests on other criteria.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Debates about measurement began in the late 1920s and continued for decades, with leading physicists disagreeing about the meaning of the theory they had helped build."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A measurement can also change a system in a way that affects later measurements. Measuring one property may disturb a complementary property, which is part of why quantum experiments are designed with care. These effects are central to quantum information and to the security of certain communication methods.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f27_quantum_measurement_practice",
+    "floorId": "floor_27",
+    "subjectId": "f27_quantum_measurement",
+    "shelf": "Practice",
+    "title": "Quantum Measurement: Practice",
+    "description": "Practical rules for computing outcome probabilities and for analyzing repeated-measurement data.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f27_quantum_measurement_practice_c1",
+        "title": "Computing Probabilities",
+        "pages": [
+          {
+            "id": "f27_quantum_measurement_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "For a state written as a sum of basis states, the probability of each outcome is the squared magnitude of the corresponding coefficient, after normalization. The probabilities of all outcomes must add to one.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Checking normalization is the most common early mistake. A quick sum of the squared coefficients should always return one before any probability is reported.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Write the state in the chosen basis",
+                  "Normalize the coefficients",
+                  "Square each magnitude",
+                  "Check that the probabilities sum to one"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_quantum_measurement_practice_c2",
+        "title": "Analyzing Repeated Trials",
+        "pages": [
+          {
+            "id": "f27_quantum_measurement_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Quantum measurement labs may use lasers, vacuum chambers, cryogenic systems and radioactive sources. Follow the safety rules for each, and never bypass interlocks or shielding for faster data."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Counting outcomes over many trials gives frequencies that approach the predicted probabilities as the number of trials grows. Reporting the number of trials and the statistical uncertainty is necessary for a meaningful comparison.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Claims that a measurement reveals a hidden mind or consciousness are not supported by the physics and should be treated as speculation. Careful analysis keeps the data separate from such interpretations.",
+                "evidence": "disputed"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimating the uncertainty of a probability from repeated trials uses the binomial distribution. The uncertainty shrinks in proportion to the square root of the number of trials. Reporting this uncertainty alongside each measured frequency is essential for comparing results with theory.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Histograms of measurement outcomes are a clear way to show results. Each bin should be labeled with its count, and the expected probabilities should be overlaid for comparison. This makes deviations from theory easy to see and easy to question.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

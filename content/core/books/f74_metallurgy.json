@@ -1,0 +1,172 @@
+[
+  {
+    "id": "f74_metallurgy_foundations",
+    "floorId": "floor_74",
+    "subjectId": "f74_metallurgy",
+    "shelf": "Foundations",
+    "title": "Metallurgy: Foundations",
+    "description": "The basic idea of alloys and how adding elements changes the structure of a metal.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f74_metallurgy_foundations_c1",
+        "title": "Alloys",
+        "pages": [
+          {
+            "id": "f74_metallurgy_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An alloy is a metal mixed with one or more other elements. Adding atoms of different sizes distorts the crystal lattice and makes it harder for dislocations to move. This is one of the main reasons alloys are usually stronger than pure metals.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Alloys can be solid solutions, in which the added atoms are spread through the lattice, or they can form separate phases. The balance between these forms depends on composition and temperature, and it is shown in phase diagrams."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Alloys combine metals with other elements",
+                  "Different atoms distort the lattice",
+                  "Distortion hinders dislocation motion",
+                  "Phase diagrams show stable structures"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_metallurgy_foundations_c2",
+        "title": "Heat and Structure",
+        "pages": [
+          {
+            "id": "f74_metallurgy_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Heat treatment changes the internal structure of a metal without changing its overall composition. Heating and controlled cooling can dissolve or precipitate phases, refine grain size and relieve stresses from earlier processing.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The results depend on time and temperature together. A fast quench can trap a hard phase, while slow cooling allows softer structures to form. Many engineering specifications therefore define both the temperature and the cooling rate.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A helpful comparison is between a pure metal and a mixture of two colors of sand. The grains of the mixture interfere with one another and resist sliding, which makes the mixture harder to deform than either pure component. Alloy atoms play a similar role in a metal, making it stronger by hindering the movement of the structural features that allow it to bend."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Ancient smiths learned to control hardness by heating and cooling tools, long before the underlying atomic explanations were known."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f74_metallurgy_practice",
+    "floorId": "floor_74",
+    "subjectId": "f74_metallurgy",
+    "shelf": "Practice",
+    "title": "Metallurgy: Practice",
+    "description": "Choosing alloys for a purpose, testing mechanical properties and understanding failure.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f74_metallurgy_practice_c1",
+        "title": "Mechanical Tests",
+        "pages": [
+          {
+            "id": "f74_metallurgy_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Tensile tests pull a sample until it breaks and record how it stretches under load. The results give strength, stiffness and ductility. Hardness tests press a standard indenter into the surface, and impact tests measure how much energy a notched sample absorbs before fracture.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "No single test describes everything a part will experience. Fatigue, creep and corrosion can cause failures far below the strengths measured in short tests, so designers select tests that match the service conditions."
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Run tensile tests for strength and ductility",
+                  "Use hardness tests for surface resistance",
+                  "Use impact tests for toughness",
+                  "Match tests to service conditions"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f74_metallurgy_practice_c2",
+        "title": "Understanding Failure",
+        "pages": [
+          {
+            "id": "f74_metallurgy_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Fatigue failure begins with small cracks that grow under repeated loading until the remaining section cannot carry the load. Fracture surfaces can be examined to find the starting point and the direction of crack growth, which guides design changes.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Failure analysis is a careful investigation. Analysts review the history of the part, the material records and the loading conditions before reaching conclusions, since several causes often act together.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Specifying an alloy for an application requires matching composition and processing to the required properties, the environment and the expected service life. Engineers consult standard grades and test certificates, and they confirm that the delivered material matches the specification. Records of heat treatment and inspection are kept with the component so that its history can be traced if a problem appears later."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Non destructive testing methods, such as ultrasonic inspection and dye penetrant checks, allow parts to be examined without damage. Inspectors record their findings so that a developing flaw can be tracked across inspection intervals."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Many well known structural failures in the twentieth century led to improved fatigue design and inspection practices."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

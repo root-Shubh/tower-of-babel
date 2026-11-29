@@ -1,0 +1,162 @@
+[
+  {
+    "id": "f19_machine_tools_foundations",
+    "floorId": "floor_19",
+    "subjectId": "f19_machine_tools",
+    "shelf": "Foundations",
+    "title": "Machine Tools: Foundations",
+    "description": "An introduction to the machines that cut and shape metal, and why precision became central to manufacturing.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f19_machine_tools_foundations_c1",
+        "title": "Shaping Metal by Machine",
+        "pages": [
+          {
+            "id": "f19_machine_tools_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A machine tool is a powered device that removes material from a workpiece to give it a desired shape. Lathes turn the workpiece against a cutting edge, drills make round holes, and milling machines move a rotating cutter across a fixed block of metal. Each type performs a specific kind of cut.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before powered tools became common, skilled workers filed and scraped parts by hand. Hand fitting worked for a single item, but it was slow and produced parts that varied from one to the next. Machine tools made it possible to repeat the same cut many times with little change.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Lathe: rotates the work while a tool cuts",
+                  "Drill: makes holes with a rotating bit",
+                  "Milling machine: moves a rotating cutter across the work",
+                  "Planer or shaper: moves a cutting tool in a straight line"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f19_machine_tools_foundations_c2",
+        "title": "Tolerance and Interchange",
+        "pages": [
+          {
+            "id": "f19_machine_tools_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Tolerance is the allowed difference between a designed dimension and the dimension actually produced. A tight tolerance means the part must be very close to its specification. Good machine tools hold tight tolerances because the parts they produce must fit with other parts without individual adjustment.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interchangeable parts are the idea that any part made to a drawing can replace any other part made to the same drawing. This idea simplified repair, because a broken component could be swapped out rather than refitted. It also simplified assembly, because workers no longer had to match each piece to a specific partner.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Gauges and go/no-go checks became essential tools for inspection, since they let a worker confirm a dimension quickly without measuring every part with a scale."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f19_machine_tools_practice",
+    "floorId": "floor_19",
+    "subjectId": "f19_machine_tools",
+    "shelf": "Practice",
+    "title": "Machine Tools: Practice",
+    "description": "A practical guide to setting up, checking and running a machine tool with attention to accuracy and operator safety.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 11,
+    "chapters": [
+      {
+        "id": "f19_machine_tools_practice_c1",
+        "title": "Setup and Alignment",
+        "pages": [
+          {
+            "id": "f19_machine_tools_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Accurate cutting begins before the first pass. The workpiece must be clamped firmly, and the machine's axes must be aligned to the intended cutting direction. Misalignment produces tapered holes, uneven faces and parts that fail inspection even when the cutter is sharp.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Experienced machinists often make a trial cut on scrap material and measure the result. This habit reveals backlash, worn bearings and fixture movement before a finished part is at risk. It also gives a feel for the feed and speed that a particular material tolerates.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Clean the table and mounting surfaces",
+                  "Clamp the workpiece and check that it does not move",
+                  "Set the cutter height and zero the coordinate system",
+                  "Make a light trial cut and measure the result"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f19_machine_tools_practice_c2",
+        "title": "Guarding the Operator",
+        "pages": [
+          {
+            "id": "f19_machine_tools_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Rotating cutters, chips and loose clothing can cause severe injury. Keep guards in place, wear eye protection, tie back long hair, and never reach into a running machine to clear chips or adjust a workpiece."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Coolant and cutting fluids carry their own hazards. Some fluids irritate skin, and mist can reach the lungs, so ventilation and the use of a suitable fluid matter. Operators should read the supplier's safety information and keep containers closed when they are not in use.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Machine shops also rely on lockout procedures during maintenance. Before a technician works inside a machine, the power is switched off and locked, and the stored energy is released, so that no one can restart the equipment while a hand is in the work area. Following this order every time is what keeps maintenance routine rather than dangerous."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

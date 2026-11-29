@@ -1,0 +1,186 @@
+[
+  {
+    "id": "f98_crystal_structures_foundations",
+    "floorId": "floor_98",
+    "subjectId": "f98_crystal_structures",
+    "shelf": "Foundations",
+    "title": "Crystal Structures: Foundations",
+    "description": "How atoms arrange into repeating patterns.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f98_crystal_structures_foundations_c1",
+        "title": "Order in Solids",
+        "pages": [
+          {
+            "id": "f98_crystal_structures_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Many solid materials have atoms arranged in a repeating three-dimensional pattern called a crystal lattice. The smallest repeating unit is the unit cell, and its shape and contents define the lattice. Crystal structure strongly influences hardness, conductivity and optical behavior."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Not all solids are crystalline. Glasses lack long range order, and their properties differ accordingly. Engineers choose structures according to the behavior they need."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Defects in crystals, such as missing atoms or extra atoms in unusual places, strongly affect properties like conductivity and strength. Real materials are rarely perfect, so describing their structure includes describing the typical defects present."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Symmetry reduces the number of independent quantities needed to describe a crystal. Knowing the symmetry group therefore simplifies both measurement and calculation, which is why it is the first thing examined in a new structure."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Atoms form repeating lattices.",
+                  "The unit cell defines the pattern.",
+                  "Structure influences properties.",
+                  "Glasses lack long range order."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_crystal_structures_foundations_c2",
+        "title": "Describing Structures",
+        "pages": [
+          {
+            "id": "f98_crystal_structures_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Crystallographers describe structures using symmetry, lattice parameters and the positions of atoms within the unit cell. These descriptions allow different materials to be compared and classified."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Standard notation makes it possible to share structures clearly between researchers and software tools."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Grain boundaries separate regions of different crystal orientation within a material. These boundaries influence how a metal deforms or how a ceramic cracks, which shows why structure at larger scales matters too."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Phase transitions can change a crystal structure as temperature or pressure varies. Recognizing which phase is present is essential when comparing measurements taken under different conditions."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The study of crystal structure developed through X-ray diffraction in the early twentieth century, and it still underpins modern materials science."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f98_crystal_structures_practice",
+    "floorId": "floor_98",
+    "subjectId": "f98_crystal_structures",
+    "shelf": "Practice",
+    "title": "Crystal Structures: Practice",
+    "description": "Working with structure data in practice.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f98_crystal_structures_practice_c1",
+        "title": "Reading Structure Files",
+        "pages": [
+          {
+            "id": "f98_crystal_structures_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Structure files list lattice parameters and atomic positions. Reading them correctly requires checking units, symmetry settings and the occupancy of each site. Errors in these fields can change every later calculation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practitioners often visualize structures to confirm that the atoms look reasonable before using them in further analysis."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record the source and the method used for each structure, including whether it was measured or predicted. Provenance is essential, because two structures that look alike may have very different reliability."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check the bond lengths and angles after reading a structure. Values far outside known ranges often reveal an error in the file rather than an unusual material."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Check the units and lattice parameters.",
+                  "Confirm the symmetry setting.",
+                  "Verify atomic positions and occupancy.",
+                  "Visualize the structure before use."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f98_crystal_structures_practice_c2",
+        "title": "Comparing Structures",
+        "pages": [
+          {
+            "id": "f98_crystal_structures_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Comparing structures involves checking whether two descriptions represent the same arrangement in different coordinate choices. Standard methods for normalization make such comparisons reliable. When a structure is reused in a new study, its origin and any changes made to it should be recorded alongside the results so that the chain of custody remains clear."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparisons help identify new phases and avoid duplicate entries in databases."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check structures for atoms that are unrealistically close together. Such problems often come from transcription errors or unit mix ups, and they can distort every property calculated from the structure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Store structures in a standard format together with a note on their source and date. This practice makes it easier to update or correct entries later."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Structure comparison has long been part of crystallography, and automated tools now handle many comparisons routinely."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

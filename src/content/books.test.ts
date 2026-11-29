@@ -17,6 +17,13 @@ describe("core books", () => {
     }
   });
 
+  it("files every book under the same floor as its subject", () => {
+    const floorOf = new Map(pack.subjects.map((s) => [s.id, s.floorId]));
+    for (const book of pack.books) {
+      expect(book.floorId).toBe(floorOf.get(book.subjectId));
+    }
+  });
+
   it("keeps book ids unique", () => {
     const ids = pack.books.map((b) => b.id);
     expect(new Set(ids).size).toBe(ids.length);

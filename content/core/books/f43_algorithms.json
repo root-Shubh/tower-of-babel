@@ -1,0 +1,171 @@
+[
+  {
+    "id": "f43_algorithms_foundations",
+    "floorId": "floor_43",
+    "subjectId": "f43_algorithms",
+    "shelf": "Foundations",
+    "title": "Algorithm Design Paradigms: Foundations",
+    "description": "Explains divide and conquer, greedy methods and dynamic programming.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f43_algorithms_foundations_c1",
+        "title": "Divide and Conquer",
+        "pages": [
+          {
+            "id": "f43_algorithms_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Divide and conquer splits a problem into smaller parts, solves each part, and combines the results. Merge sort follows this pattern: it divides a list in half, sorts each half, and merges them in linear time. The total work is proportional to n log n, which is far better than simple quadratic methods for large lists."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The approach works whenever subproblems are independent and the combination step is efficient. Binary search is another example, because each comparison discards half of the remaining candidates."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Divide and conquer also appears in geometry, where algorithms split point sets by lines and combine the results. The same plan of splitting, solving and merging underlies many fast numerical methods. Recognizing the pattern makes new problems easier to approach."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Split the problem into smaller instances",
+                  "Solve each instance recursively",
+                  "Combine the partial answers",
+                  "Stop when instances are small enough to solve directly"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f43_algorithms_foundations_c2",
+        "title": "Greedy Choices",
+        "pages": [
+          {
+            "id": "f43_algorithms_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A greedy algorithm makes the locally best choice at each step and never reconsiders it. Such methods are simple and fast, and for some problems they produce optimal results. Dijkstra's shortest path method and Kruskal's minimum spanning tree method are well known examples."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Greedy methods can fail when local choices block better global options. Proving that a greedy rule is correct usually requires an argument showing that the choice can always be part of an optimal solution."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Greedy algorithms often appear in scheduling and network design. Choosing the earliest finishing task first, for example, gives an optimal schedule for a single resource. The proof of such results is a valuable skill in its own right."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Caution: a greedy rule that looks sensible may be wrong for a slightly different problem, so always test it against small cases with known answers."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f43_algorithms_practice",
+    "floorId": "floor_43",
+    "subjectId": "f43_algorithms",
+    "shelf": "Practice",
+    "title": "Algorithm Design Paradigms: Practice",
+    "description": "Building solutions with dynamic programming and tables of results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f43_algorithms_practice_c1",
+        "title": "Overlapping Subproblems",
+        "pages": [
+          {
+            "id": "f43_algorithms_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Dynamic programming solves problems whose subproblems repeat many times. Instead of recomputing the same values, the algorithm stores results in a table and reuses them. The Fibonacci sequence shows the difference clearly, because naive recursion repeats work exponentially while a table gives linear time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The method requires two properties: optimal substructure and overlapping subproblems. Once a problem is written as a recurrence, a table can be filled in a sensible order."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dynamic programming requires careful definition of the table before any code is written. A clear statement of what each entry means prevents many off-by-one errors. Writing that statement in comments helps future readers as well."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Define the meaning of each table entry",
+                  "Write the recurrence that relates entries",
+                  "Choose an order that computes dependencies first",
+                  "Record the answer and trace back the choices"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f43_algorithms_practice_c2",
+        "title": "Applications",
+        "pages": [
+          {
+            "id": "f43_algorithms_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Classic applications include the longest common subsequence problem used in comparing files, and the knapsack problem used in resource allocation. Each uses a table whose size is related to the input dimensions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In practice, developers should check memory limits, since large tables can exceed available memory. Space can sometimes be reduced by keeping only the rows needed for the next step."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When the table is large, engineers can often reduce memory by keeping only the most recent rows. This change should be tested against the full version on small inputs. Confirming equal results gives confidence in the optimization."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Practical note: write a simple recursive version first, check it on small inputs, then convert it into a table to gain speed."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

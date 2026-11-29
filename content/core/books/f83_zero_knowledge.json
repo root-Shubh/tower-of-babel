@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f83_zero_knowledge_foundations",
+    "floorId": "floor_83",
+    "subjectId": "f83_zero_knowledge",
+    "shelf": "Foundations",
+    "title": "Zero-Knowledge Proofs: Foundations",
+    "description": "Zero-Knowledge Proofs: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f83_zero_knowledge_foundations_c1",
+        "title": "Interactive Proofs",
+        "pages": [
+          {
+            "id": "f83_zero_knowledge_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An interactive proof involves a prover and a verifier exchanging messages. The verifier accepts a true statement with high probability and rejects a false one except with small probability, provided the prover follows the protocol.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Zero knowledge means that the verifier learns nothing except the validity of the statement. Formally, anything the verifier could compute after the interaction could also be computed without it.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A classic illustration uses a graph with a hidden colouring, where the prover demonstrates knowledge without showing the colouring itself. Repeating the rounds drives the cheating probability down.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The cave example is a popular way to explain the core idea. A prover claims to know a secret password for opening a door inside a ring-shaped cave. By repeatedly choosing a side at random and returning from it, the prover convinces the verifier without revealing the password.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A proof system should be described with its assumptions stated explicitly. Hidden assumptions are a frequent source of weakness in deployed systems.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_zero_knowledge_foundations_c2",
+        "title": "Properties and Guarantees",
+        "pages": [
+          {
+            "id": "f83_zero_knowledge_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Completeness requires that honest provers succeed with high probability. Soundness requires that dishonest provers fail except with negligible chance. Zero knowledge is the third core property.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Non-interactive variants use a common reference string or a random oracle model so that a single message suffices. This makes the proofs practical for publication and verification by third parties.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Proof systems differ in size, verification time, and the assumptions they require. Choosing one depends on which costs matter most for the application.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Soundness can be understood through a cheating probability. If a dishonest prover succeeds in each round with probability one half, then after twenty independent rounds the chance of success is below one in a million. Repetition is the simple tool that makes this bound practical.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simulators are a formal tool for arguing that a verifier learns nothing extra. Understanding their role helps readers follow the zero-knowledge definition.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f83_zero_knowledge_practice",
+    "floorId": "floor_83",
+    "subjectId": "f83_zero_knowledge",
+    "shelf": "Practice",
+    "title": "Zero-Knowledge Proofs: Practice",
+    "description": "Zero-Knowledge Proofs: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f83_zero_knowledge_practice_c1",
+        "title": "Applications to Privacy",
+        "pages": [
+          {
+            "id": "f83_zero_knowledge_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Zero-knowledge proofs let users prove eligibility or possession of a credential without disclosing the underlying data. This supports privacy-preserving checks in identity and access systems.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Verifiable computation is another use, where a server proves that it ran a program correctly. Clients can check results without re-executing the computation themselves.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Such uses rely on careful definitions of what is being proven. A proof that is correct but about the wrong statement offers no protection to anyone.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Designing an application of proofs begins with a precise statement. Write down exactly what the verifier must learn and what must stay hidden. Ambiguity in this statement is a common source of weak designs.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Benchmark proof generation and verification separately, since their costs usually differ. Reporting both gives a realistic picture for planning.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_zero_knowledge_practice_c2",
+        "title": "Engineering Challenges",
+        "pages": [
+          {
+            "id": "f83_zero_knowledge_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Constructing these proofs requires representing computation as arithmetic constraints. The conversion adds overhead, and proving time can be high for large computations.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Trusted setup ceremonies raise concerns when a secret parameter must be destroyed. Transparent systems avoid this at the cost of larger proofs or slower verification.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Engineers should treat proof systems as specialised components with active research. Using a reviewed library and keeping up with known vulnerabilities is essential.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Testing proof implementations involves both valid and invalid inputs. Confirm that honest proofs verify, and that proofs for false statements or tampered messages are rejected. Include edge cases such as empty inputs and maximum-size values.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keys and reference strings should be handled with the same care as other secrets. Mishandling them can break guarantees that the mathematics otherwise provides.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

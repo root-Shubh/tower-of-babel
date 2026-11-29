@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f80_fundamental_group_foundations",
+    "floorId": "floor_80",
+    "subjectId": "f80_fundamental_group",
+    "shelf": "Foundations",
+    "title": "Fundamental Group: Foundations",
+    "description": "Fundamental Group: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f80_fundamental_group_foundations_c1",
+        "title": "Paths and Homotopy",
+        "pages": [
+          {
+            "id": "f80_fundamental_group_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A path is a continuous map from the unit interval into a space. Two paths with the same endpoints are homotopic if one can be continuously deformed into the other while keeping the endpoints fixed.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Homotopy is an equivalence relation on paths. This relation is what allows us to group paths into classes, and the classes are the objects that the fundamental group will be built from.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A space is simply connected when every loop is null-homotopic. The plane and the solid ball are simply connected, while the circle is not, because a loop wrapping once around it cannot be shrunk to a point.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A helpful picture is a rubber band stretched around a peg. Pulling it tight around the peg gives a loop that cannot be removed in the plane, but lifting it off the peg in three dimensions makes it shrinkable. The difference reveals the role of holes in determining the fundamental group.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Many familiar spaces have fundamental groups that are easy to state, such as the trivial group or the integers. Learning these standard answers gives a reference point for harder examples.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_fundamental_group_foundations_c2",
+        "title": "Group Structure of Loops",
+        "pages": [
+          {
+            "id": "f80_fundamental_group_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Loops based at a chosen point can be concatenated by running one and then the other. Under homotopy, this operation is associative, has an identity given by the constant loop, and has inverses formed by reversing a loop.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The resulting group is the fundamental group. For a path-connected space it does not depend on the base point up to isomorphism, which lets us speak of the fundamental group of the space itself.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "For the circle, the fundamental group is the integers, where each integer records how many times a loop winds around. This simple answer shows how an algebraic object can count geometric behaviour.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Checking that loop concatenation is associative up to homotopy can feel abstract. It helps to draw three loops and reparameterise each step by hand, observing that the total time spent on each piece does not change the homotopy class. Such hand calculations clarify the group axioms.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The base point matters for the explicit group but not for its isomorphism class in a path-connected space. Keeping track of this subtlety avoids confusion when comparing constructions.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f80_fundamental_group_practice",
+    "floorId": "floor_80",
+    "subjectId": "f80_fundamental_group",
+    "shelf": "Practice",
+    "title": "Fundamental Group: Practice",
+    "description": "Fundamental Group: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f80_fundamental_group_practice_c1",
+        "title": "Computing Fundamental Groups",
+        "pages": [
+          {
+            "id": "f80_fundamental_group_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Van Kampen theorem computes the fundamental group of a space built from two open pieces with path-connected overlap. It expresses the answer as a free product of the groups with a relation from the overlap.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Applying the theorem to a wedge of circles gives the free group on the number of circles. Such calculations show how the fundamental group of a surface can be built from its generators and relations.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Presentations list generators and relations, and they often become hard to simplify even when the space looks simple. Recognising a known group from a presentation is an important skill in this area.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Van Kampen calculations go smoothly when the open sets and their intersection are chosen carefully. Choose sets that are path-connected and simple enough that their groups are already known. A poor choice of cover makes the bookkeeping much harder without changing the answer.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gluing two pieces with a shared point and a shared loop changes the group in a predictable way. Recognising this pattern helps solve many problems quickly.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_fundamental_group_practice_c2",
+        "title": "Covering Maps and Lifting",
+        "pages": [
+          {
+            "id": "f80_fundamental_group_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A covering map is a map where each point has a neighbourhood whose preimage is a disjoint union of copies. Lifting paths through a covering gives a way to relate the fundamental group of the base to subgroups.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The universal cover is simply connected, and its deck transformations realise the fundamental group. This gives a geometric picture of the group as symmetries of a larger space.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lifting arguments are central to proving that certain spaces are not simply connected. The obstruction to lifting a loop often reveals the winding information that the group is designed to capture.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lifting arguments can be explored with a concrete covering such as the exponential map. Lift a loop that winds twice around the circle and observe that its lift does not return to the starting point. This failure to close up is exactly the information the fundamental group records.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Explicit lifts should be checked for consistency at the endpoints, since a lift that fails to close can signal a loop with nontrivial winding. Careful bookkeeping prevents errors in these arguments.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

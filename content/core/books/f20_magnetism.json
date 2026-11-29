@@ -1,0 +1,173 @@
+[
+  {
+    "id": "f20_magnetism_foundations",
+    "floorId": "floor_20",
+    "subjectId": "f20_magnetism",
+    "shelf": "Foundations",
+    "title": "Magnetism: Foundations",
+    "description": "An introduction to magnetic fields, magnetic materials and the link between magnetism and electric current.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f20_magnetism_foundations_c1",
+        "title": "Magnets and Their Poles",
+        "pages": [
+          {
+            "id": "f20_magnetism_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A magnet has two poles, usually called north and south, and it creates a magnetic field around itself. Like poles repel and unlike poles attract. Breaking a magnet in two does not isolate a single pole; each piece still has its own north and south.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lodestone, a naturally magnetized iron ore, was known in several ancient cultures, and it was used in early navigation. The compass needle that resulted showed that the Earth itself has a magnetic field that aligns freely suspended magnets.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Magnetic field lines run from north to south outside a magnet",
+                  "Iron, nickel and cobalt are the common magnetic metals",
+                  "Heat or a strong opposing field can weaken a magnet",
+                  "The Earth's field is weak but steady over large areas"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f20_magnetism_foundations_c2",
+        "title": "Current and Magnetism",
+        "pages": [
+          {
+            "id": "f20_magnetism_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In the early nineteenth century, experiments showed that an electric current in a wire deflects a nearby compass needle. This discovery revealed that electricity and magnetism are connected rather than separate subjects.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The field around a straight wire carrying current forms circles around the wire. Coiling the wire concentrates the field inside the coil, which is why coils are used to build electromagnets. Their strength can be changed simply by adjusting the current.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The discovery of current-induced deflection spread quickly among researchers, and it encouraged further experiments on the reverse effect, in which a changing field produces current."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Magnetic materials are grouped by how they respond to a field. Ferromagnetic materials such as iron become strongly magnetized and can stay magnetized after the field is removed. Other materials are only weakly affected, and some are repelled slightly by a strong field. Understanding these groups helps explain why only certain metals are used in magnets.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f20_magnetism_practice",
+    "floorId": "floor_20",
+    "subjectId": "f20_magnetism",
+    "shelf": "Practice",
+    "title": "Magnetism: Practice",
+    "description": "Practical ideas for predicting magnetic forces and induced currents in simple devices.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f20_magnetism_practice_c1",
+        "title": "Reading Field Patterns",
+        "pages": [
+          {
+            "id": "f20_magnetism_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Magnetic field lines are a drawing aid that shows direction and relative strength. The lines are closer together where the field is stronger, and they never cross. A compass placed in the field will align its needle with the local line direction.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The right-hand rule gives the direction of the field around a current-carrying wire. Pointing the thumb along the current, the fingers curl in the direction of the field. Practicing this rule with a simple diagram helps avoid sign errors later.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Mark the direction of current",
+                  "Apply the right-hand rule",
+                  "Sketch circles around the wire",
+                  "Check how the field changes with distance"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f20_magnetism_practice_c2",
+        "title": "Induction in Practice",
+        "pages": [
+          {
+            "id": "f20_magnetism_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Electromagnetic induction produces a voltage in a conductor when the magnetic field through a loop of wire changes. Moving a magnet into a coil or changing the current in a nearby coil can both drive this effect. The induced voltage is larger when the change is faster and the coil has more turns.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Strong magnets can pinch fingers hard, can damage pacemakers and some medical devices, and can erase magnetic storage. Keep them away from sensitive equipment and never test them on yourself."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Induction is the principle behind transformers and many generators. Engineers choose core materials and coil geometry to control losses and efficiency, and they test designs under realistic loads before use.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Magnetic field strength is often given in teslas, and the field of a laboratory magnet is much stronger than the Earth's field. Measurements are usually taken with a Hall probe or a compass for rough work. Readings near iron objects can be distorted, so the measurement setup should be kept clear of nearby metal.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

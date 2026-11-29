@@ -1,0 +1,182 @@
+[
+  {
+    "id": "f33_neural_networks_foundations",
+    "floorId": "floor_33",
+    "subjectId": "f33_neural_networks",
+    "shelf": "Foundations",
+    "title": "Neural Networks: Foundations",
+    "description": "How neural networks are built from simple units and how they are trained.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f33_neural_networks_foundations_c1",
+        "title": "Units and layers",
+        "pages": [
+          {
+            "id": "f33_neural_networks_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A neural network is built from units that take weighted inputs, add them together and pass the result through a simple function. Units are arranged in layers, and each layer feeds the next.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The idea of artificial neurons dates from the 1940s, but early networks were limited until methods for training many layers became practical decades later.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Input layer receives the data.",
+                  "Hidden layers transform it.",
+                  "Output layer gives the prediction."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Neural networks have become central to tasks such as recognising speech and images. Their strength lies in learning features from raw data rather than relying on hand made rules. This flexibility comes with the need for large data sets and careful checking."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f33_neural_networks_foundations_c2",
+        "title": "Training by adjustment",
+        "pages": [
+          {
+            "id": "f33_neural_networks_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Training compares the network's output with the correct answer and adjusts the weights to reduce the error. The usual method, backpropagation, passes the error backward through the layers.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Backpropagation was widely popularised in 1986, and its practical use grew greatly once large data sets and fast processors became available. The idea of layered learning systems has a long history, with many periods of enthusiasm followed by disappointment as methods and data lagged behind expectations. Progress came from better training methods, larger data sets and faster hardware working together. This history is a reminder that technical advances often depend on several supporting developments at once."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Neural networks can learn useful patterns in images, sound and text, but the reasons behind a particular output are often hard to explain.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Training a network requires patience and careful measurement. Early in training the error may fall quickly and then level off, and the pattern can differ from one run to the next. Repeating runs with different starting values shows how stable the result really is."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f33_neural_networks_practice",
+    "floorId": "floor_33",
+    "subjectId": "f33_neural_networks",
+    "shelf": "Practice",
+    "title": "Neural Networks: Practice",
+    "description": "Understanding the key settings of a network and how to tune them sensibly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 11,
+    "chapters": [
+      {
+        "id": "f33_neural_networks_practice_c1",
+        "title": "Key settings",
+        "pages": [
+          {
+            "id": "f33_neural_networks_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The number of layers, the number of units in each layer, the learning rate and the training length are all choices the designer must make. Each affects both speed and accuracy.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "A learning rate that is too high can make training unstable.",
+                  "A learning rate that is too low can make training very slow.",
+                  "Too many parameters can lead to overfitting.",
+                  "Too few parameters can leave the model unable to learn the pattern."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start with a small network and increase its size only when the results show a clear need.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Starting with a small model is a useful discipline. A simple network is easier to debug and its behaviour is easier to explain. If the small model cannot learn even a basic pattern, adding size is unlikely to solve the problem."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f33_neural_networks_practice_c2",
+        "title": "Monitoring training",
+        "pages": [
+          {
+            "id": "f33_neural_networks_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Record the error on both the training data and the held back data at each stage. If the training error keeps falling while the test error rises, the model is beginning to overfit.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stop training when the test error stops improving, and keep the version of the model that performed best.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early stopping is one of the simplest and most widely used methods for controlling overfitting in neural networks. Many practical systems combine a neural network with simpler rules or checks, so that unusual cases are flagged for human review. Such hybrid designs can make results easier to trust and to audit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a written record of each run so that results can be reproduced and compared.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Records of each experiment are essential. Note the settings, the data version, the training length and the final error on the test data. With such records, a team can repeat a successful run and understand why an earlier one failed."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

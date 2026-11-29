@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f80_covering_spaces_foundations",
+    "floorId": "floor_80",
+    "subjectId": "f80_covering_spaces",
+    "shelf": "Foundations",
+    "title": "Covering Spaces: Foundations",
+    "description": "Covering Spaces: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f80_covering_spaces_foundations_c1",
+        "title": "Definition and Examples",
+        "pages": [
+          {
+            "id": "f80_covering_spaces_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A covering space is a continuous surjection where every point of the base has an evenly covered neighbourhood. The exponential map from the real line to the circle is the classic example, with each interval mapping onto the circle in a repeating way.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Covers can have several sheets. A map that wraps the circle twice around itself has two sheets, and the number of sheets gives a first measure of how complicated the cover is.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Not every map of this type is trivial. Some covers join sheets in a twisted fashion, and understanding such twists is part of the classification theory developed in this area.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The circle and the real line give the most accessible example. Each point of the circle has preimages spaced at regular intervals along the line, and small arcs lift to disjoint copies. Verifying this carefully once makes the definition of a covering feel natural.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Covering maps are local homeomorphisms, so any local question about the base can be studied on an evenly covered neighbourhood. This property often simplifies arguments.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_covering_spaces_foundations_c2",
+        "title": "Universal Covers",
+        "pages": [
+          {
+            "id": "f80_covering_spaces_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A universal cover is a simply connected covering space of a given space. It is unique up to isomorphism when the base is well behaved, and it gives a canonical way to see the fundamental group.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Deck transformations are homeomorphisms of the cover that commute with the projection. They form a group that is isomorphic to the fundamental group when the cover is universal.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Constructing universal covers explicitly is possible for many spaces, such as the real line over the circle or the plane over a torus. These constructions turn algebraic information into geometric pictures.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Counting sheets is a useful habit for beginners. For a map that wraps a circle around itself a fixed number of times, the number of preimages of each point equals that number. Keeping track of the count in examples prevents confusion when more complicated covers appear.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choosing a base point for the cover identifies a specific lift for each path. This choice is what makes the correspondence with subgroups precise.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f80_covering_spaces_practice",
+    "floorId": "floor_80",
+    "subjectId": "f80_covering_spaces",
+    "shelf": "Practice",
+    "title": "Covering Spaces: Practice",
+    "description": "Covering Spaces: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f80_covering_spaces_practice_c1",
+        "title": "Classification of Covers",
+        "pages": [
+          {
+            "id": "f80_covering_spaces_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Subgroups of the fundamental group correspond to connected covers of the base space. This correspondence is one-to-one under suitable hypotheses, which makes covers a dictionary between topology and group theory.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A subgroup is normal exactly when the associated cover is regular, meaning its deck group acts transitively on each fibre. Regularity is a natural condition that simplifies many computations.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The classification lets us count covers of a given degree by counting subgroups. Counting subgroups of finite index in a free group is therefore related to counting covers of a wedge of circles.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Subgroup correspondences are best practised with small finite groups where the subgroups can be listed. Matching each subgroup to a cover, and checking its degree, builds intuition. Working through one example completely is more valuable than skimming many.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Regular covers have a deck group that acts simply transitively on each fibre. Checking this action on a concrete example confirms the regularity condition.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_covering_spaces_practice_c2",
+        "title": "Applications in Group Theory",
+        "pages": [
+          {
+            "id": "f80_covering_spaces_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Covering space arguments produce proofs in pure group theory. For example, a subgroup of a free group is itself free, a fact that can be explained through the cover of a graph.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Graphs are the simplest spaces for these ideas, and their covers can be built combinatorially. This makes the connection accessible without requiring the full apparatus of algebraic topology.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Learners should check each claim by drawing examples before trusting general statements. Pictures make the lifting properties clear and often reveal the structure behind a formal argument.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Explicit universal covers can be sketched for a torus by unrolling it into the plane. The lattice of translations corresponds to the deck group, and the fundamental domain tiles the plane. Drawing this tiling shows why the torus fundamental group is the integer lattice.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Students should record the degree of each cover they construct, since degree is a simple invariant that catches many mistakes early. Comparing degrees across examples reveals patterns in the classification.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

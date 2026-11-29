@@ -1,0 +1,166 @@
+[
+  {
+    "id": "f58_qubits_foundations",
+    "floorId": "floor_58",
+    "subjectId": "f58_qubits",
+    "shelf": "Foundations",
+    "title": "Qubits and Quantum States: Foundations",
+    "description": "What a qubit is, how superposition and measurement differ from classical bits, and why quantum information is fragile.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f58_qubits_foundations_c1",
+        "title": "Beyond Classical Bits",
+        "pages": [
+          {
+            "id": "f58_qubits_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A classical bit is either zero or one. A quantum bit, or qubit, can be prepared in a superposition of both states, described by amplitudes that determine the probabilities of different outcomes when the qubit is measured. This richer description is what distinguishes quantum information from ordinary digital information."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Superposition does not mean a qubit secretly holds many answers that can be read out at once. A measurement returns a single result, and the act of measuring changes the state. Algorithms must therefore arrange amplitudes so that correct answers become more likely before the measurement is made."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Classical bits are definitely zero or one",
+                  "Qubits hold amplitudes over both states",
+                  "Measurement yields one outcome with probabilities"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_qubits_foundations_c2",
+        "title": "Entanglement and Fragility",
+        "pages": [
+          {
+            "id": "f58_qubits_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Several qubits can be entangled, so that their joint state cannot be described as a set of independent states. Entanglement gives quantum systems correlations that have no classical counterpart, and it is a key resource in quantum algorithms and communication protocols."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Qubits are fragile. Interactions with their surroundings cause decoherence, which destroys superposition and entanglement. Keeping qubits isolated and controlled is one of the central engineering challenges of the field."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The early theory of quantum information in the 1980s and 1990s showed that quantum systems could perform tasks that classical systems could not, which launched the modern field."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quantum information also raises questions about measurement and reality that remain subjects of philosophical debate. Physicists agree on the mathematics and on how to use it, while disagreeing about how best to interpret what the mathematics describes. For practical work, the agreed rules are enough, but the debate shows how unusual the quantum description is."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f58_qubits_practice",
+    "floorId": "floor_58",
+    "subjectId": "f58_qubits",
+    "shelf": "Practice",
+    "title": "Qubits and Quantum States: Practice",
+    "description": "Physical qubit platforms: how different technologies represent, control and read quantum information.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f58_qubits_practice_c1",
+        "title": "Physical Realizations",
+        "pages": [
+          {
+            "id": "f58_qubits_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Qubits can be built from superconducting circuits, trapped ions, photons, spins in solids and other systems. Each platform has strengths in speed, connectivity or stability, and each has its own methods for preparing states, applying operations and reading results."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparing platforms requires clear measures, such as coherence time, gate accuracy and the number of qubits that can be controlled together. Impressive headline numbers can hide weaknesses in other areas, so careful comparison is essential."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Superconducting circuits use microwave control",
+                  "Trapped ions use lasers and electromagnetic fields",
+                  "Photons carry information in light and suit communication"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_qubits_practice_c2",
+        "title": "Control and Readout",
+        "pages": [
+          {
+            "id": "f58_qubits_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Operations on qubits are performed with precisely timed pulses or fields, and their accuracy determines how many operations can be chained before errors dominate. Readout converts the quantum state into a classical signal, and imperfect readout limits what can be learned from each run."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Calibration keeps these operations accurate. Because physical properties drift, controllers measure and adjust parameters regularly, and the results of calibration are recorded so that experiments can be interpreted correctly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Benchmarking qubit systems requires care. Results depend on the operations tested, the averaging method and the conditions of the run. Reporting these details, along with the raw data where possible, allows other groups to reproduce performance figures and to compare platforms fairly without relying on headline claims."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Report the number of runs and how results were averaged",
+                  "State which operations were included in any benchmark",
+                  "Share raw data where possible so others can recheck figures",
+                  "Repeat benchmark runs on different days to test stability"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

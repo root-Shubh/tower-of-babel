@@ -1,0 +1,184 @@
+[
+  {
+    "id": "f64_propulsion_foundations",
+    "floorId": "floor_64",
+    "subjectId": "f64_propulsion",
+    "shelf": "Foundations",
+    "title": "Propulsion for Long Journeys: Foundations",
+    "description": "The principles of rocket propulsion, the limits imposed by propellant mass, and the research into more efficient engines for longer journeys.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f64_propulsion_foundations_c1",
+        "title": "Thrust and the Rocket Equation",
+        "pages": [
+          {
+            "id": "f64_propulsion_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Rockets produce thrust by expelling mass at high speed, following the principle that action produces an equal and opposite reaction. The amount of change in speed a rocket can achieve depends on how fast its exhaust leaves and on the ratio of its initial to final mass."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The rocket equation shows that most of a rocket's mass must be propellant for large speed changes. This is the central constraint of spaceflight and the reason efficient engines matter so much for missions beyond Earth orbit."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Higher exhaust speed gives more change in speed per unit of propellant",
+                  "Staging drops empty stages to reduce mass",
+                  "Propellant takes up most of a large rocket's mass"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_propulsion_foundations_c2",
+        "title": "Advanced Concepts",
+        "pages": [
+          {
+            "id": "f64_propulsion_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Chemical rockets offer high thrust but modest efficiency. Electric propulsion expels ions or plasma at much higher speeds, giving greater efficiency at the cost of very low thrust, which means it must run for long periods to build up speed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Nuclear thermal and nuclear electric concepts have been studied as ways to combine efficiency with strength. Each raises engineering, safety and policy questions, and none has yet flown on a crewed mission."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Electric thrusters have flown on robotic spacecraft for decades, showing that the approach works, although the scale needed for crewed travel remains a challenge."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Propellant choice also matters. Some propellants are dense and easy to store, while others offer high performance but demand cryogenic temperatures or handling precautions. Mission designers select propellants by weighing performance, storage needs, safety and the infrastructure available for fuelling."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": ["Propellant choice balances performance, storage and safety"]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f64_propulsion_practice",
+    "floorId": "floor_64",
+    "subjectId": "f64_propulsion",
+    "shelf": "Practice",
+    "title": "Propulsion for Long Journeys: Practice",
+    "description": "Comparing propulsion options for missions: efficiency, thrust, safety and realistic timelines.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f64_propulsion_practice_c1",
+        "title": "Comparing Options",
+        "pages": [
+          {
+            "id": "f64_propulsion_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Propulsion options are compared on specific impulse, thrust, mass, reliability and cost. A mission that needs a rapid transfer may prefer a high-thrust engine, while a robotic probe with time to spare may accept a slow but efficient one."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparisons should use the full mission profile, including the time spent accelerating, the power source and the heat generated by the engine."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Engines are run in facilities built to contain failure",
+                  "Test data feed design changes before crewed use",
+                  "Safety margins cover every firing"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_propulsion_practice_c2",
+        "title": "Safety and Timelines",
+        "pages": [
+          {
+            "id": "f64_propulsion_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Propulsion systems carry hazards from pressurised tanks, high temperatures and energetic reactions. Designers must manage these hazards and plan for failures that could leave a spacecraft without the thrust it needs for a safe return or correction."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Compare propellant mass and mission time together",
+                  "Account for power and heat requirements",
+                  "Plan for engine failure and safe return options",
+                  "Test engines fully before flight"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Realistic timelines matter. Many advanced concepts remain in development, so mission planners should treat them as possibilities to evaluate rather than as guaranteed options."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Propulsion testing requires strict safety procedures. Engines are run in facilities designed to contain failures, with monitoring that detects anomalies quickly. Test data feed into models and design changes, so each test contributes to a more reliable engine before it is trusted with a crew."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Run engines in facilities that contain failures",
+                  "Monitor for anomalies during every test",
+                  "Feed test data into models and design changes",
+                  "Repeat tests after each significant modification",
+                  "Review all results before any crewed use",
+                  "Log every test run and its outcome for later review",
+                  "Plan safety margins for every engine firing"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

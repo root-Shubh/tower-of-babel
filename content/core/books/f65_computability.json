@@ -1,0 +1,184 @@
+[
+  {
+    "id": "f65_computability_foundations",
+    "floorId": "floor_65",
+    "subjectId": "f65_computability",
+    "shelf": "Foundations",
+    "title": "Computability: Foundations",
+    "description": "The idea of an algorithm, the models of computation that formalize it, and the famous problems that are undecidable.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f65_computability_foundations_c1",
+        "title": "What Is an Algorithm",
+        "pages": [
+          {
+            "id": "f65_computability_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An algorithm is a finite, precise procedure that produces an output from an input by following clear steps. To study what algorithms can do, logicians defined formal models of computation, such as Turing machines, that capture the intuitive idea of mechanical calculation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Many different models were shown to be equivalent in power, which supports the view that the models describe the general concept of computation. This agreement is one reason the idea is considered robust rather than tied to a particular design."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Algorithms are finite, precise procedures",
+                  "Turing machines formalize the idea of computation",
+                  "The halting problem has no general algorithm"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_computability_foundations_c2",
+        "title": "Undecidable Problems",
+        "pages": [
+          {
+            "id": "f65_computability_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Some problems cannot be solved by any algorithm. The most famous is the halting problem, which asks whether a given program will eventually stop when run on a given input. No general procedure can answer this question correctly for every program and input."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Undecidability results do not mean that all related questions are hard. Many specific programs can be analysed, but no universal method works for all cases. Knowing where the boundary lies helps engineers avoid searching for impossible general tools."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The halting problem was shown to be undecidable in 1936, a result that followed from work on formal systems and transformed the study of computation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Computability also has philosophical consequences. Questions about the limits of mechanical reasoning touch on how minds might work and what a complete account of knowledge would require. Students of the subject often find that these questions are as important as the technical results that answer narrower problems."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Undecidability results shape what engineers should expect from tools",
+                  "Knowing limits prevents wasted effort on impossible goals"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f65_computability_practice",
+    "floorId": "floor_65",
+    "subjectId": "f65_computability",
+    "shelf": "Practice",
+    "title": "Computability: Practice",
+    "description": "Applying computability: reductions, limits of program analysis and how theory guides practical choices.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f65_computability_practice_c1",
+        "title": "Reductions",
+        "pages": [
+          {
+            "id": "f65_computability_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A reduction shows that solving one problem would allow solving another. If the second problem is known to be impossible, the first must be impossible too. Reductions are a powerful tool for classifying problems and for proving that a task has no general solution."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reductions also guide practice. When a team discovers that a verification task is equivalent to a famous undecidable problem, it knows not to expect a perfect automated checker and can plan for partial methods instead."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Reductions transfer difficulty between problems",
+                  "Each reduction step must be computable",
+                  "Answers must correspond exactly across the reduction"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f65_computability_practice_c2",
+        "title": "Limits of Program Analysis",
+        "pages": [
+          {
+            "id": "f65_computability_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Static analysis tools examine code without running it, and many are very useful. Because of undecidability, they must accept some imperfection: they may report false alarms or miss real errors, and their designers choose which errors to target."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Accept that analysis is approximate",
+                  "Decide which errors matter most",
+                  "Combine tools with testing and review",
+                  "Explain limits to users of the tool"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Understanding these limits makes tools more useful. Engineers who know what a tool cannot guarantee can use it appropriately and supplement it where its approximation is weakest."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reductions require precise definitions. A reduction is only valid if the input and output transformations are computable and if the answers correspond exactly. Careless definitions lead to mistaken conclusions, so students should check every step of a reduction as carefully as they would check a proof."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Check that each transformation in a reduction is computable",
+                  "Confirm that answers correspond exactly across the reduction",
+                  "Test the reduction on small known cases",
+                  "Explain each reduction step in plain words for reviewers"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

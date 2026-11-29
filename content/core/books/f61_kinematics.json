@@ -1,0 +1,173 @@
+[
+  {
+    "id": "f61_kinematics_foundations",
+    "floorId": "floor_61",
+    "subjectId": "f61_kinematics",
+    "shelf": "Foundations",
+    "title": "Robot Kinematics: Foundations",
+    "description": "Joints, links and coordinate frames, forward and inverse kinematics, and why reaching a position is more than a simple calculation.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f61_kinematics_foundations_c1",
+        "title": "Joints, Links and Frames",
+        "pages": [
+          {
+            "id": "f61_kinematics_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A robot arm is a chain of rigid links connected by joints, which can be rotational or sliding. Each joint's value describes the configuration of the arm, and the position of the end effector depends on all of them together. Coordinate frames attached to each link make it possible to describe these positions precisely."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Forward kinematics computes the position and orientation of the end of the chain from the joint values. The calculation is systematic and always has a single answer for a given configuration, which makes it a reliable building block for other tasks."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Revolute joints rotate about an axis",
+                  "Prismatic joints slide along an axis",
+                  "Frames describe position and orientation of each link"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f61_kinematics_foundations_c2",
+        "title": "Inverse Kinematics",
+        "pages": [
+          {
+            "id": "f61_kinematics_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Inverse kinematics solves the opposite problem: given a desired position for the tool, find joint values that achieve it. The answer may not be unique, because a redundant arm can reach the same point in several ways, and some targets may lie outside the reachable workspace."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Numerical methods are often used for inverse kinematics, adjusting joint values step by step until the error is small. Designers check that solutions avoid joint limits and collisions, since a mathematically correct solution can still be impossible in a physical cell."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The mathematical description of robot chains using matrices was developed in the mid-twentieth century and remains the basis of most industrial robot software."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Kinematics also connects to the choice of hardware. A robot with more joints can reach more positions and avoid obstacles more easily, but it is also heavier, more expensive and harder to control. Designers weigh these advantages against each other when selecting the structure that best suits a particular set of tasks."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f61_kinematics_practice",
+    "floorId": "floor_61",
+    "subjectId": "f61_kinematics",
+    "shelf": "Practice",
+    "title": "Robot Kinematics: Practice",
+    "description": "Applying kinematics to tasks: workspace analysis, singularities and planning motions that respect physical limits.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f61_kinematics_practice_c1",
+        "title": "Workspace and Singularities",
+        "pages": [
+          {
+            "id": "f61_kinematics_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The workspace of a robot is the set of positions its tool can reach, and it depends on link lengths and joint limits. Understanding the workspace early helps designers choose a robot that can actually perform the task, rather than discovering gaps after installation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Singularities are configurations where the arm loses the ability to move in some direction, usually because two joints align. Motion planners must detect and avoid them, or the arm may need very large joint speeds to pass nearby."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Check reach and joint limits for every target",
+                  "Avoid singular configurations along a path",
+                  "Smooth trajectories so motors can follow them"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f61_kinematics_practice_c2",
+        "title": "Planning Physically Feasible Motion",
+        "pages": [
+          {
+            "id": "f61_kinematics_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A motion plan must respect speed, acceleration and torque limits as well as collision avoidance. Planners sample paths and check each segment against these constraints, and they smooth the path so that the motors can follow it without jerking or overheating."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Check reach and joint limits for every target",
+                  "Avoid singular configurations along the path",
+                  "Verify collision clearance with a model of the cell",
+                  "Smooth trajectories to respect motor limits"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Calibration of a robot's geometry affects every movement it makes. Small errors in link lengths or joint offsets can accumulate into significant position errors at the tool. Periodic measurement and correction, using reference points, keeps the robot accurate and helps prevent gradual drift that might otherwise go unnoticed."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Measure reference points to check the arm's geometry regularly",
+                  "Correct drift before it becomes a position error at the tool",
+                  "Log calibration results so trends can be spotted",
+                  "Recalibrate after any collision or mechanical repair",
+                  "Check that tool positions stay within safe, verified limits"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

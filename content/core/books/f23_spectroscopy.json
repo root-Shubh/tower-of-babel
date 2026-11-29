@@ -1,0 +1,183 @@
+[
+  {
+    "id": "f23_spectroscopy_foundations",
+    "floorId": "floor_23",
+    "subjectId": "f23_spectroscopy",
+    "shelf": "Foundations",
+    "title": "Spectroscopy: Foundations",
+    "description": "An introduction to splitting light into its colors and using the resulting patterns to identify materials.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f23_spectroscopy_foundations_c1",
+        "title": "Sorting Light by Color",
+        "pages": [
+          {
+            "id": "f23_spectroscopy_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Spectroscopy studies how matter interacts with light at different wavelengths. A prism or diffraction grating spreads light into a spectrum, and the pattern of bright or dark lines in that spectrum reveals information about the source or the absorbing material.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "In the early nineteenth century, observers noticed dark lines within the spectrum of sunlight. These lines were later linked to specific elements in the Sun's outer layers, showing that spectra can identify substances from a distance.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Emission spectrum: bright lines from a hot gas",
+                  "Absorption spectrum: dark lines where light is absorbed",
+                  "Continuous spectrum: light from a hot solid",
+                  "Line pattern: a fingerprint of the element"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f23_spectroscopy_foundations_c2",
+        "title": "Why Lines Appear",
+        "pages": [
+          {
+            "id": "f23_spectroscopy_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Atoms and molecules have discrete energy levels, so they emit or absorb light only at specific energies. The difference between two levels fixes the wavelength of the line that appears in the spectrum.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Because each element has its own set of levels, its spectrum is distinctive. Scientists use this idea to identify unknown samples, to measure temperatures and to study the composition of stars and galaxies.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The discovery of a new element by its spectral lines, before it was isolated in a laboratory, was one of the dramatic early triumphs of the method."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spectroscopy is used in medicine, environmental monitoring and materials testing. Instruments measure how a sample absorbs or emits light across a range of wavelengths. The resulting pattern can identify components, estimate concentrations and reveal changes in a material over time.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Astronomers use the Doppler shift of spectral lines to measure how fast distant objects move toward or away from us. The lines shift toward longer wavelengths for receding sources, a clear example of spectroscopy giving information about motion.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f23_spectroscopy_practice",
+    "floorId": "floor_23",
+    "subjectId": "f23_spectroscopy",
+    "shelf": "Practice",
+    "title": "Spectroscopy: Practice",
+    "description": "Practical steps for calibrating a simple spectroscope and reading spectra with care.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f23_spectroscopy_practice_c1",
+        "title": "Calibrating a Spectroscope",
+        "pages": [
+          {
+            "id": "f23_spectroscopy_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Calibration links the position of a line on the scale to a known wavelength. A reference source with well-known lines, such as a sodium lamp, is used to build the calibration curve against which unknown lines are read.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Errors in calibration shift every measured wavelength, so an apparently precise measurement can be systematically wrong. Repeating the calibration at the start and end of a session helps reveal drift.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Record the reference lines and their positions",
+                  "Fit a simple relation between scale position and wavelength",
+                  "Measure the unknown line",
+                  "Compare with tabulated values"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f23_spectroscopy_practice_c2",
+        "title": "Safe Light Sources",
+        "pages": [
+          {
+            "id": "f23_spectroscopy_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Some discharge lamps contain high voltage and produce ultraviolet light. Do not look directly at a lit source, keep it in its housing, and never open a lamp or power supply while it is energized."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heated samples, flames and salt solutions can be hazardous if they are not handled correctly. Keep flammable materials away from flames, use appropriate containers, and follow the instructions for any chemical used to color a flame.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spectra of unknown materials should not be interpreted from a single line. Several lines matching a known pattern give much stronger evidence than one coincidence, and careful analysts report their uncertainty along with the result.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spectra should be recorded with a clear baseline and with the instrument settings noted. A background spectrum taken without the sample is subtracted from the measurement. Without this step, features from the instrument or the room can be mistaken for features of the sample.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparing an unknown spectrum with a library of reference spectra requires the same resolution and calibration. Peaks that differ in position or width may indicate a different compound or a different instrument setting, so both should be checked.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

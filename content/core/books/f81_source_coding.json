@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f81_source_coding_foundations",
+    "floorId": "floor_81",
+    "subjectId": "f81_source_coding",
+    "shelf": "Foundations",
+    "title": "Source Coding: Foundations",
+    "description": "Source Coding: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f81_source_coding_foundations_c1",
+        "title": "Lossless Compression",
+        "pages": [
+          {
+            "id": "f81_source_coding_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A source code assigns a string of symbols to each message. Lossless compression requires the original message to be recoverable exactly, so the code must be invertible on every message it encodes.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The entropy of a source is a lower bound on the average length of any lossless code. No scheme can beat this bound on average, although specific messages may be encoded in fewer bits.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compression works by exploiting patterns and skewed probabilities. Frequent symbols receive short codewords while rare ones receive longer codewords, which lowers the average cost of a message.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A simple example shows why prefix codes matter. If one symbol has codeword zero and another has codeword zero followed by one, a decoder reading zero cannot tell whether a message has ended. Prefix-free sets avoid this ambiguity without needing separators.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Codeword lengths can be checked against the Kraft inequality before any encoding begins. This check quickly exposes mistakes in a hand-built table.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_source_coding_foundations_c2",
+        "title": "Prefix Codes",
+        "pages": [
+          {
+            "id": "f81_source_coding_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A prefix code is one in which no codeword is the beginning of another. This property allows the decoder to read bits left to right and know exactly when each codeword ends.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The Kraft inequality gives a condition on codeword lengths that must hold for a prefix code to exist. It is a simple check that connects lengths to a budget of available code space.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Huffman coding builds an optimal prefix code for a known distribution by repeatedly merging the two least likely symbols. The resulting average length is within one bit of the entropy.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Huffman coding is best learned by working one small example. List symbols with their probabilities, repeatedly merge the two smallest, and then read off codewords from the resulting tree. Comparing the average length with the entropy shows how close the code comes to the bound.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Huffman trees are not unique when probabilities tie, but all optimal trees give the same average length. This fact is useful when comparing implementations.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_source_coding_practice",
+    "floorId": "floor_81",
+    "subjectId": "f81_source_coding",
+    "shelf": "Practice",
+    "title": "Source Coding: Practice",
+    "description": "Source Coding: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f81_source_coding_practice_c1",
+        "title": "Arithmetic Coding",
+        "pages": [
+          {
+            "id": "f81_source_coding_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Arithmetic coding represents an entire message as a single number in a shrinking interval. Each symbol narrows the interval in proportion to its probability, so fractional bits are used efficiently.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Because it does not need whole-bit codewords, arithmetic coding can approach the entropy more closely than Huffman coding for skewed sources. The cost is more complex encoding and decoding.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Implementations must handle finite precision carefully. Rounding and carry propagation are common sources of bugs and need tested routines in any serious codec.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Arithmetic coding is often easier to test than to explain. Encode a short message, decode it, and confirm the original is recovered exactly. Repeating this with many random messages catches precision errors that a single example would hide.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Precision in arithmetic coders should be tested with long messages, since small rounding errors accumulate. Long tests expose problems that short examples hide.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_source_coding_practice_c2",
+        "title": "Adaptive Models",
+        "pages": [
+          {
+            "id": "f81_source_coding_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Adaptive models update their probability estimates as data arrives. The decoder performs the same updates, so both sides stay synchronised without the model being sent explicitly.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Dictionary methods replace repeated strings with references to earlier occurrences. They work well on text and structured data, where long repeats are common and easy to find.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choosing a method depends on the data and the speed budget. Benchmarks on representative inputs are more informative than general claims about which compressor is best.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Adaptive compressors should be checked on data whose statistics change over time. A model that adapts too slowly will waste bits when the source shifts, while one that adapts too quickly will be noisy. Benchmarking on mixed inputs reveals which balance suits the application.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Adaptive models need a rule for how quickly they forget old statistics. This rule is a tuning choice that should be documented with the benchmark results.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

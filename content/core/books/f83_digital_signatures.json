@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f83_digital_signatures_foundations",
+    "floorId": "floor_83",
+    "subjectId": "f83_digital_signatures",
+    "shelf": "Foundations",
+    "title": "Digital Signatures: Foundations",
+    "description": "Digital Signatures: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f83_digital_signatures_foundations_c1",
+        "title": "Signing and Verification",
+        "pages": [
+          {
+            "id": "f83_digital_signatures_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A digital signature is produced with a private key and checked with the matching public key. A valid signature shows the message came from the key holder and was not changed since signing.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Signing usually hashes the message first and signs the digest. This keeps the signed value small and fixed in size, and it relies on the hash function resisting the finding of collisions.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Signatures provide non-repudiation only if the key is controlled by the signer. Protecting private keys, for example with hardware modules, is therefore a central part of the system design.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A handwritten signature is a helpful but imperfect analogy. A digital signature is bound to the exact bytes of the message, so changing a single character invalidates it. This binding is what makes signatures useful for detecting tampering.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Algorithm choices should be reviewed regularly against current guidance from standards bodies. A signature scheme that was acceptable years ago may no longer meet current requirements.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_digital_signatures_foundations_c2",
+        "title": "Hash-Based Foundations",
+        "pages": [
+          {
+            "id": "f83_digital_signatures_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Hash-based signatures rely only on the security of a hash function rather than on number-theoretic assumptions. Hash-based designs are studied as a hedge against breakthroughs in factoring or discrete logarithms.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "One-time signature schemes sign a single message per key pair. Practical schemes combine many one-time keys using trees so that a long-lived public key can cover many signatures.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stateful designs must never reuse an internal state, since reuse can reveal the private key. Careful bookkeeping and hardware support are required for deployment.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hashing before signing is easiest to see with a small example. Compute a digest of two nearly identical messages and observe how different the digests look. Signing the digest rather than the full message keeps the signed value compact.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Signature formats should be parsed strictly, rejecting trailing data and unexpected fields. Lenient parsing creates opportunities for confusion between components.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f83_digital_signatures_practice",
+    "floorId": "floor_83",
+    "subjectId": "f83_digital_signatures",
+    "shelf": "Practice",
+    "title": "Digital Signatures: Practice",
+    "description": "Digital Signatures: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f83_digital_signatures_practice_c1",
+        "title": "Certificates and Trust",
+        "pages": [
+          {
+            "id": "f83_digital_signatures_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A certificate binds a public key to an identity through a signature from a trusted authority. Clients verify chains of certificates from a trusted root to the leaf key.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Trust decisions depend on which roots are installed and on policies about revocation. Expired or revoked certificates must be rejected even when their signatures are otherwise valid.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Certificate transparency logs make misissued certificates easier to detect. Public auditing of logs is one way ecosystems reduce the risk of undetected mistakes.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Key protection is a practical concern from the first day. Store private keys in hardware where possible, limit who can request signatures and log every use. Regular reviews of these controls catch drift from the original design.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Key rotation schedules should be tested as well as written down. A rotation that fails in practice can leave systems without a valid key.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f83_digital_signatures_practice_c2",
+        "title": "Verification Pitfalls",
+        "pages": [
+          {
+            "id": "f83_digital_signatures_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Verifiers must check the algorithm, key length and encoding of a signature. Accepting unexpected algorithms or malformed encodings has caused real vulnerabilities in deployed software.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Signature malleability can matter when identifiers are derived from signed bytes. Protocols should bind signatures to a single canonical form to avoid such surprises.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Testing verification code with known vectors and malformed inputs is a practical defence. A verifier that fails safely is more valuable than one that is fast but permissive.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Verification code should be tested with known answer vectors published with each standard. Run the verifier on valid signatures, then on signatures with a flipped bit or a changed length. Robust handling of all these cases is a sign of a careful implementation.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Audit logs for signing operations should record who requested each signature and why. These records support investigations and build trust in the process.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

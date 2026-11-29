@@ -1,0 +1,185 @@
+[
+  {
+    "id": "f59_plasma_foundations",
+    "floorId": "floor_59",
+    "subjectId": "f59_plasma",
+    "shelf": "Foundations",
+    "title": "Plasma Physics: Foundations",
+    "description": "What a plasma is, how charged particles and fields interact in one, and why plasmas show behaviour unlike ordinary gases.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f59_plasma_foundations_c1",
+        "title": "The Fourth State of Matter",
+        "pages": [
+          {
+            "id": "f59_plasma_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A plasma is a gas in which many atoms have lost electrons, so that it contains free positive ions and negative electrons. Because these particles are charged, they respond strongly to electric and magnetic fields, and the plasma as a whole can conduct electricity and generate its own currents."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plasmas are common. Stars, lightning, neon signs and the upper atmosphere are all plasmas. Their collective behaviour differs from that of neutral gases, so physicists use separate theories and models to describe them."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Ionization creates free charged particles",
+                  "Charged particles follow magnetic field lines",
+                  "Collective motion can produce waves and instabilities"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_plasma_foundations_c2",
+        "title": "Instabilities and Turbulence",
+        "pages": [
+          {
+            "id": "f59_plasma_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Plasmas can become unstable, with small disturbances growing into large structures that carry heat and particles outwards. Such instabilities are a major concern for fusion, because they can release the energy that a reactor is trying to hold."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Turbulence in plasma is complex and multi-scale. Small eddies interact with large structures, and modelling them requires large simulations and careful experiments that measure fluctuations directly."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The study of plasma instabilities was developed during the twentieth century as researchers attempted to build controlled fusion devices."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plasma science also has many applications beyond fusion. Plasma processing is used to etch microscopic patterns on computer chips, to treat surfaces and to produce light in lamps and displays. These uses rely on the same basic physics, and they show how understanding a difficult state of matter can produce technologies that people use every day."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Plasma processing is used to etch chips and treat surfaces",
+                  "Plasmas are common in stars and lightning"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f59_plasma_practice",
+    "floorId": "floor_59",
+    "subjectId": "f59_plasma",
+    "shelf": "Practice",
+    "title": "Plasma Physics: Practice",
+    "description": "Working with plasma: diagnostics, models and the difference between measured and predicted behaviour.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f59_plasma_practice_c1",
+        "title": "Diagnosing a Plasma",
+        "pages": [
+          {
+            "id": "f59_plasma_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Plasmas are hard to measure because they are hot, fast and fragile. Diagnostics use light emission, magnetic probes, microwaves and particle detectors to infer temperature, density and magnetic structure without disturbing the plasma too much."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each diagnostic has limits, and the most reliable conclusions come from combining several. Agreement between independent methods gives more confidence than a single very precise reading."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Diagnostics measure temperature, density and magnetic structure",
+                  "Combine several methods to build confidence",
+                  "Check each instrument against known conditions"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_plasma_practice_c2",
+        "title": "Models and Their Limits",
+        "pages": [
+          {
+            "id": "f59_plasma_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Models of plasma behaviour range from simple fluid descriptions to detailed kinetic simulations. Each captures some effects and ignores others, so a model should be checked against experiments before its predictions are trusted for design decisions."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Compare predictions with independent measurements",
+                  "State which physical effects a model omits",
+                  "Test models on conditions close to the intended use"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "When predictions and measurements disagree, the discrepancy is valuable. It may reveal missing physics, an error in the input data or a limitation of the diagnostic, and resolving it moves the whole field forward."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Data from plasma experiments are large and complex, so analysis software and data management are essential. Researchers record calibration details, sampling rates and processing steps alongside the measurements, because a result that cannot be traced to its raw data cannot be trusted for design decisions or shared reliably with others."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Record calibration details alongside every measurement",
+                  "Keep raw data and processing steps linked to each result",
+                  "Document sampling rates and instrument settings",
+                  "Share analysis code so others can repeat results",
+                  "Compare each diagnostic against independent methods",
+                  "Keep processing steps documented so results can be retraced"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

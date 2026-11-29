@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f84_seismic_waves_foundations",
+    "floorId": "floor_84",
+    "subjectId": "f84_seismic_waves",
+    "shelf": "Foundations",
+    "title": "Seismic Waves: Foundations",
+    "description": "Seismic Waves: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f84_seismic_waves_foundations_c1",
+        "title": "Body Waves",
+        "pages": [
+          {
+            "id": "f84_seismic_waves_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Body waves travel through the interior of the Earth. Compressional P waves move particles back and forth along the travel direction, while shear S waves move them perpendicular to it.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "P waves travel faster and can pass through solids and liquids. S waves cannot travel through liquids, and the observed shadow of S waves behind the outer core provided key evidence that it is fluid.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Travel times depend on the speed of waves through the materials they cross. Recording arrivals at many stations lets seismologists infer structure at depth.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A slinky spring is a helpful model for seismic waves. Pushing one end creates a compression that moves along the spring, which corresponds to a P wave. Shaking the end sideways produces a transverse wave, similar to an S wave.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Timing errors in seismometer clocks can shift arrival times and distort locations. Checking timing before analysis avoids systematic mistakes.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_seismic_waves_foundations_c2",
+        "title": "Surface Waves and Recording",
+        "pages": [
+          {
+            "id": "f84_seismic_waves_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Surface waves travel along the outer layers of the Earth and often cause the strongest shaking at the ground. Love and Rayleigh waves are the two common types, with different particle motions.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Seismometers record ground motion in three directions, and networks of them provide dense coverage. Digital recording and precise timing have improved the resolution of these measurements dramatically.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interpreting seismograms requires knowing the source mechanism, the path and the instrument response. Mistakes in any of these can produce misleading conclusions about structure.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Travel-time curves can be sketched from a simple velocity model. Compute arrival times at several distances for a layered Earth and note how the first arrival changes. These sketches explain why seismologists use distance to infer depth.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Velocity models should be described with their layer boundaries and uncertainties. Readers can then judge how far the travel times are reliable.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f84_seismic_waves_practice",
+    "floorId": "floor_84",
+    "subjectId": "f84_seismic_waves",
+    "shelf": "Practice",
+    "title": "Seismic Waves: Practice",
+    "description": "Seismic Waves: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f84_seismic_waves_practice_c1",
+        "title": "Seismic Tomography",
+        "pages": [
+          {
+            "id": "f84_seismic_waves_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Seismic tomography uses travel-time or waveform data to build three-dimensional images of velocity variations. Regions of lower velocity often correspond to warmer material, though composition also plays a role.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Image resolution depends on the density and geometry of seismic paths. Gaps in coverage produce smeared features that must be interpreted with care.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tomographic models are non-unique, so results are usually presented with resolution tests. Showing what the data can and cannot constrain is an important part of the method.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Seismogram reading is a skill built by practice. Identify the first P arrival, then look for the larger S arrival and the surface waves that follow. Measuring the time between them gives an estimate of the distance to the source.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Waveform plots should be labelled with the component and the station distance. These labels make it easier to compare arrivals across records.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f84_seismic_waves_practice_c2",
+        "title": "Earthquake Hazard and Engineering",
+        "pages": [
+          {
+            "id": "f84_seismic_waves_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Earthquake hazard assessment combines the rate of past events, the ground motion they produce and local soil conditions. Probabilistic methods express these as chances over a period of years.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Building codes use ground motion estimates to set design requirements for structures. Retrofitting older buildings is an active area where engineering and policy meet.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Warning systems can give seconds of notice by detecting the faster P waves before the damaging S and surface waves arrive. Their value depends on fast detection and reliable communication.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hazard maps should be checked against the history of recorded shaking. Compare the predicted and observed ground motion in several past events. Systematic mismatches suggest that the soil or attenuation model needs updating.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hazard models should be updated when new earthquakes are recorded, since the historical data can change the estimated rates. Regular updates keep the assessment current.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

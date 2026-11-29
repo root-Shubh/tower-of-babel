@@ -1,0 +1,181 @@
+[
+  {
+    "id": "f32_software_design_foundations",
+    "floorId": "floor_32",
+    "subjectId": "f32_software_design",
+    "shelf": "Foundations",
+    "title": "Software Design: Foundations",
+    "description": "Core principles that keep software manageable as it grows.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f32_software_design_foundations_c1",
+        "title": "Modules and interfaces",
+        "pages": [
+          {
+            "id": "f32_software_design_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A module groups related code and exposes a small interface to the rest of the program. Other parts depend on the interface rather than on the internal details, which allows the inside to change safely.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Information hiding, a principle described by David Parnas in the 1970s, suggests that each module should hide the decisions most likely to change.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Keep each module focused on one job.",
+                  "Expose only what other parts need.",
+                  "Name things so that their purpose is clear."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A good design makes the most common changes easy and the rarest changes possible. Ask which parts of a program are likely to change first, such as the user interface or a data format, and place them behind clear boundaries. Sensible priorities keep effort focused where it pays off."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f32_software_design_foundations_c2",
+        "title": "Coupling and cohesion",
+        "pages": [
+          {
+            "id": "f32_software_design_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cohesion measures how closely the parts of one module belong together. Coupling measures how much one module depends on others. Good designs aim for high cohesion and low coupling.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "These terms were popularised in structured design work of the 1970s and remain a common way to judge a design. Design ideas have been refined through decades of experience with large projects, including failed attempts at very ambitious systems. Many teams now favour simple, well tested structures over elaborate frameworks that are hard to understand. Clarity has repeatedly proved more valuable than cleverness in long lived software."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Design principles are guides rather than laws. A small program may not need many layers, and adding them early can make it harder to change.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interfaces are a contract between parts of a program. When the contract is clear, one team can improve its module without breaking others. Documenting what each function promises, including the inputs it accepts and the errors it may report, makes that contract visible."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f32_software_design_practice",
+    "floorId": "floor_32",
+    "subjectId": "f32_software_design",
+    "shelf": "Practice",
+    "title": "Software Design: Practice",
+    "description": "Applying design principles to a small project from the planning stage onward.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f32_software_design_practice_c1",
+        "title": "Planning the parts",
+        "pages": [
+          {
+            "id": "f32_software_design_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Before writing code, sketch the main parts and the data that moves between them. A simple diagram or list of responsibilities often reveals problems early.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "List the main tasks the program must perform.",
+                  "Group tasks that change for the same reason.",
+                  "Define the data each part receives and returns."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write the interfaces first and check them with a small example before filling in the details.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Small design exercises help build skill. Choose a simple task, such as a program that tracks expenses, and split it into three or four modules. Write down what each module does before coding, then review whether the split feels natural when the code is complete."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f32_software_design_practice_c2",
+        "title": "Refactoring safely",
+        "pages": [
+          {
+            "id": "f32_software_design_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Refactoring changes the structure of code without changing what it does. Tests give confidence that behaviour stays the same after each small change.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make one change at a time, run the tests, and keep the change small enough to review. Large rewrites are harder to check and often introduce new faults.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Many long lived software projects were rescued by steady refactoring rather than by a single large rebuild. Patterns are useful tools for organising code, but they should be applied to real problems rather than added in advance. A design that uses one pattern for a clear purpose is usually easier to maintain than one that uses many patterns with weak reasons."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good names, short functions and clear comments help the next reader, who may be you in a year's time.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Design choices are easier to defend when they are written down. A short record of the main decisions, their reasons and the alternatives considered helps future readers. Such a record also reminds the team why an unusual choice was made."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

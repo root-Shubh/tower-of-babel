@@ -1,0 +1,166 @@
+[
+  {
+    "id": "f68_trust_protocols_foundations",
+    "floorId": "floor_68",
+    "subjectId": "f68_trust_protocols",
+    "shelf": "Foundations",
+    "title": "Trust Protocols: Foundations",
+    "description": "The problem of identity on open networks, and how certificates bind a public key to a name.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f68_trust_protocols_foundations_c1",
+        "title": "The Identity Problem",
+        "pages": [
+          {
+            "id": "f68_trust_protocols_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A secure channel protects messages from eavesdroppers, but it does not reveal who is at the other end. An attacker may set up a convincing copy of a service and receive secrets meant for the real one. Establishing identity therefore needs a separate mechanism.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Public key infrastructure addresses this by using certificates. A certificate is a signed statement that a given public key belongs to a given name. Users decide to trust a certificate by trusting the authority whose signature it carries."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Encryption hides content from observers",
+                  "Certificates bind keys to names",
+                  "Authorities sign certificates for others",
+                  "Clients check the chain before trusting"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_trust_protocols_foundations_c2",
+        "title": "Chains of Trust",
+        "pages": [
+          {
+            "id": "f68_trust_protocols_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Certificates are often arranged in chains. A root authority signs an intermediate certificate, which in turn signs the certificate of a service. A client that trusts the root can verify the whole chain by checking each signature and each validity period.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Trust is only as good as the authorities behind it. A compromised or careless authority can issue certificates for names it does not control. This is why systems keep lists of revoked certificates and why browsers and operating systems carry carefully managed sets of trusted roots."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Consider how a browser decides that a banking site is genuine. The browser checks a certificate, follows the chain to a root it already trusts and confirms that the name matches the address typed. Each of these steps protects the user against impersonation. Understanding the steps helps explain why warnings appear when a certificate is expired, mismatched or issued by an unknown authority, and why users should not ignore them."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Certificate transparency logs were developed so that issued certificates can be publicly audited, which makes misissued certificates easier to detect."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f68_trust_protocols_practice",
+    "floorId": "floor_68",
+    "subjectId": "f68_trust_protocols",
+    "shelf": "Practice",
+    "title": "Trust Protocols: Practice",
+    "description": "Validating certificates, handling revocation and designing protocols that resist downgrade attacks.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f68_trust_protocols_practice_c1",
+        "title": "Validating Certificates",
+        "pages": [
+          {
+            "id": "f68_trust_protocols_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A client validates a certificate by checking that the name matches the service, that the validity dates include the current time, that the chain leads to a trusted root and that each signature verifies. Skipping any of these checks removes the protection that the certificate was meant to provide.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Developers sometimes disable validation to make a test work and forget to restore it. Such shortcuts are among the most common sources of serious weaknesses, because the connection still appears to work while providing no real identity check."
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Match the certificate name to the service",
+                  "Check the validity period against the clock",
+                  "Build and verify the full chain",
+                  "Never disable checks in production"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_trust_protocols_practice_c2",
+        "title": "Downgrade and Revocation",
+        "pages": [
+          {
+            "id": "f68_trust_protocols_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A downgrade attack tricks two parties into using an older or weaker protocol version that has known flaws. Well designed protocols authenticate the list of offered versions so that an attacker cannot silently remove the strong options.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Revocation lets an authority withdraw a certificate before it expires, for example after a key is exposed. Revocation checks are imperfect in practice, so systems often use short certificate lifetimes as an additional defense."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Organizations that run their own services can manage certificates through automation, renewing them before expiry and monitoring for unexpected issuance. Internal authorities should be protected as carefully as any root key, with strict access controls and audit trails. Clear ownership of each certificate prevents the situation in which an expired credential silently breaks a service, and an unknown credential silently grants access it should not have."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Short lifetimes shift the burden from checking revocation lists to renewing certificates regularly, which is a trade off between operational effort and exposure time."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

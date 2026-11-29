@@ -1,0 +1,184 @@
+[
+  {
+    "id": "f58_quantum_networks_foundations",
+    "floorId": "floor_58",
+    "subjectId": "f58_quantum_networks",
+    "shelf": "Foundations",
+    "title": "Quantum Communication and Networks: Foundations",
+    "description": "How quantum communication works in principle, why it can detect eavesdropping, and the difficulties of building networks over distance.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f58_quantum_networks_foundations_c1",
+        "title": "Sending Quantum States",
+        "pages": [
+          {
+            "id": "f58_quantum_networks_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Quantum communication sends information encoded in quantum states, often carried by single photons in optical fibre or free space. Because photons interact weakly with their surroundings, they are well suited to carrying information between locations, though they are easily lost."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quantum key distribution is the best-known application. Two parties exchange photons encoded in random bases and compare a sample of their results, which allows them to detect whether anyone measured the photons in transit."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Photons carry quantum information over fibre or free space",
+                  "Eavesdropping disturbs photons and can be detected",
+                  "Losses limit how far photons travel directly"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_quantum_networks_foundations_c2",
+        "title": "Distance, Repeaters and Limits",
+        "pages": [
+          {
+            "id": "f58_quantum_networks_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Losses in optical fibre limit how far single photons can travel directly. Quantum repeaters are devices intended to extend that range, but they require quantum memories and operations that are still hard to build at useful performance levels."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Photon loss grows with distance",
+                  "Quantum states cannot be copied to boost signals",
+                  "Trusted nodes are a practical but limited alternative"
+                ]
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early quantum key distribution experiments were carried out over short distances in the 1990s, and later demonstrations extended the range step by step."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quantum networks also raise questions of standards and interoperability. Devices from different manufacturers must agree on how photons are encoded, timed and detected, and common definitions allow tests to be compared across sites. Standardisation work is slow but essential if quantum communication is to grow beyond isolated demonstrations."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Agree on how photons are encoded and detected across devices",
+                  "Compare test results from different sites using common definitions",
+                  "Publish interface standards so independent systems can interoperate",
+                  "Support standards work alongside experimental demonstrations",
+                  "Share test data between sites to confirm agreement",
+                  "Keep documentation current as hardware is upgraded"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f58_quantum_networks_practice",
+    "floorId": "floor_58",
+    "subjectId": "f58_quantum_networks",
+    "shelf": "Practice",
+    "title": "Quantum Communication and Networks: Practice",
+    "description": "Designing and assessing quantum networks: security assumptions, hybrid architectures and realistic deployment.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f58_quantum_networks_practice_c1",
+        "title": "Security Assumptions",
+        "pages": [
+          {
+            "id": "f58_quantum_networks_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Quantum key distribution security depends on assumptions about the devices and the protocol. Imperfect sources or detectors can leak information in ways the idealised theory does not cover, so practical systems require careful testing and certification."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Security claims should state which assumptions are made and which attacks have been analysed. A claim that a system is quantum-safe should be treated with caution until it has been reviewed by independent experts."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Agree on the encoding and timing used by both ends",
+                  "Check the authenticated classical channel for each exchange",
+                  "Plan how keys are stored and destroyed"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_quantum_networks_practice_c2",
+        "title": "Building Networks",
+        "pages": [
+          {
+            "id": "f58_quantum_networks_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Practical networks combine quantum links with classical infrastructure for authentication, scheduling and routing. Designers must decide where trusted nodes are acceptable, how to manage keys across many users, and how to upgrade hardware without interrupting service."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Deployment is a question of cost and value. Many current applications concern specific links between sites rather than global networks, and their success depends on integrating with existing security systems rather than replacing them overnight."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Users of quantum communication should understand what it protects and what it does not. Key distribution secures the exchange of keys, but the messages encrypted with those keys still depend on sound encryption and on the security of the devices at each end. A complete security design considers all of these parts together."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Confirm that the classical channel used for key exchange is authenticated",
+                  "Check the security of the devices at each end of the link",
+                  "Keep key storage and key use under separate controls",
+                  "Test the link under realistic losses and noise",
+                  "Plan how keys are rotated and retired across the network"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

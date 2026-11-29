@@ -1,0 +1,175 @@
+[
+  {
+    "id": "f46_gene_structure_foundations",
+    "floorId": "floor_46",
+    "subjectId": "f46_gene_structure",
+    "shelf": "Foundations",
+    "title": "Gene Structure: Foundations",
+    "description": "Describes DNA, genes, exons and introns, and the basic steps of gene expression.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f46_gene_structure_foundations_c1",
+        "title": "DNA and Genes",
+        "pages": [
+          {
+            "id": "f46_gene_structure_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "DNA is a double helix made of two complementary strands of nucleotides. The sequence of bases carries information that cells use to make proteins and functional RNA molecules. A gene is a region of DNA that encodes such a product, together with regulatory sequences that control its use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In eukaryotes, most genes are split into exons, which are sometimes kept in the final message, and introns, which are removed during processing. The same gene can therefore produce several related products."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gene density differs across genomes, and the proportion of DNA that codes for proteins is quite small in many large genomes. Much of the rest includes regulatory sequences, structural elements and repeated material whose roles are still being studied. Describing this variety requires care."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Promoter regions that help start transcription",
+                  "Exons that usually contribute to the final message",
+                  "Introns that are typically spliced out",
+                  "Terminator signals that end transcription"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_gene_structure_foundations_c2",
+        "title": "From Gene to Protein",
+        "pages": [
+          {
+            "id": "f46_gene_structure_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Transcription copies a gene into messenger RNA using an RNA polymerase enzyme. The messenger RNA is processed, transported out of the nucleus, and read by ribosomes. Each set of three bases, a codon, specifies an amino acid or a stop signal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The genetic code is nearly universal across life, which is strong evidence for common ancestry. Some organisms and organelles use small variations, but the overall mapping is shared."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Non-coding RNA molecules, such as ribosomal and transfer RNAs, are functional products that are not translated into protein. Their existence shows that the gene-to-protein description is only part of the story. Research continues to map the full range of such products."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Historical note: the idea that one gene makes one protein was refined as researchers discovered alternative splicing and other complex processing steps."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f46_gene_structure_practice",
+    "floorId": "floor_46",
+    "subjectId": "f46_gene_structure",
+    "shelf": "Practice",
+    "title": "Gene Structure: Practice",
+    "description": "Reading genetic information from sequence databases and interpreting variation.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f46_gene_structure_practice_c1",
+        "title": "Sequences and Databases",
+        "pages": [
+          {
+            "id": "f46_gene_structure_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Scientists store genome sequences in public databases where researchers can compare and annotate them. Comparing a new sequence with known ones helps identify genes and their likely functions. Such comparisons are central to modern biology."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Annotations are predictions, and they may be revised as more evidence appears. Users should record the source and version of each annotation they rely on."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Genome databases often contain several versions of the same gene model. Using the wrong version can lead to incorrect conclusions about coding regions or exon boundaries. Researchers should record the exact version used in every analysis."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Note the reference version used",
+                  "Record how each annotation was produced",
+                  "Treat predicted functions as hypotheses",
+                  "Check results against independent experiments"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f46_gene_structure_practice_c2",
+        "title": "Interpreting Variation",
+        "pages": [
+          {
+            "id": "f46_gene_structure_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Two people differ at millions of positions in their DNA, and most of these variants have little visible effect. Some variants change protein sequences or regulation, which can influence traits or disease risk. Interpreting a single variant requires careful evidence."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Genetic information is rarely decisive on its own. Environment, other genes and chance all contribute. Clinical decisions based on genetic findings should involve qualified professionals and genetic counselling."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sequencing technologies differ in read length and error patterns, and these differences affect how genes are assembled and annotated. Users should understand the limitations of their data before reaching conclusions about structure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Students and new researchers often benefit from working through a small annotated region by hand. This exercise reveals how evidence from sequence, expression and comparison fits together. Such practice builds the judgement needed to interpret larger datasets later."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Caution: consumer interpretations of genetic data are often simplified and should not replace medical advice."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

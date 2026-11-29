@@ -1,0 +1,171 @@
+[
+  {
+    "id": "f75_galaxy_formation_foundations",
+    "floorId": "floor_75",
+    "subjectId": "f75_galaxy_formation",
+    "shelf": "Foundations",
+    "title": "Galaxy Formation: Foundations",
+    "description": "The broad picture of how gravity gathers matter into galaxies and how their types differ.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f75_galaxy_formation_foundations_c1",
+        "title": "From Seeds to Galaxies",
+        "pages": [
+          {
+            "id": "f75_galaxy_formation_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The early universe was nearly uniform, but small density differences existed. Gravity amplified these differences over time, pulling gas and matter into regions that grew into halos, then into galaxies. The process is studied with computer simulations that start from observed initial conditions.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Galaxies formed by merging smaller systems as well as by accreting gas. Mergers can trigger bursts of star formation and reshape a galaxy's structure, so the history of a galaxy is often a history of its collisions."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Small density variations were amplified by gravity",
+                  "Halos of matter formed first",
+                  "Galaxies grew from gas and mergers",
+                  "Simulations test the picture"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_galaxy_formation_foundations_c2",
+        "title": "Kinds of Galaxies",
+        "pages": [
+          {
+            "id": "f75_galaxy_formation_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Galaxies come in broad types, including spirals with rotating disks, ellipticals with smooth and rounded shapes and irregular galaxies with no clear form. The type depends on history, including how gas was supplied and how often mergers occurred.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Feedback from stars and supermassive black holes can heat or expel gas and shut down star formation. Models that include these effects match more of the observed population than models that omit them.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A helpful analogy is a snowball rolling down a hill, gathering more snow as it grows. Galaxies also gather matter as they move through their environments, and larger ones often form by absorbing smaller companions. This picture helps explain why galaxies vary so much in size and why the surroundings of a galaxy affect how it grows over billions of years."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The Milky Way is a spiral galaxy, and its structure has been studied through the motions of stars and gas within it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f75_galaxy_formation_practice",
+    "floorId": "floor_75",
+    "subjectId": "f75_galaxy_formation",
+    "shelf": "Practice",
+    "title": "Galaxy Formation: Practice",
+    "description": "Surveys, redshift measurements and the methods used to trace galaxy evolution across cosmic time.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f75_galaxy_formation_practice_c1",
+        "title": "Surveys and Redshift",
+        "pages": [
+          {
+            "id": "f75_galaxy_formation_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Galaxy surveys record positions and brightnesses of large numbers of galaxies. Redshift, a stretching of light toward longer wavelengths, indicates distance in an expanding universe. Combining positions with redshifts builds a three dimensional map of the galaxy distribution.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Survey results depend on how completely galaxies are detected, which varies with brightness and distance. Astronomers correct for these selection effects before comparing surveys or testing theories."
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Detect galaxies down to a known limit",
+                  "Measure redshifts for distances",
+                  "Combine positions into a map",
+                  "Correct for selection effects"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_galaxy_formation_practice_c2",
+        "title": "Looking Back in Time",
+        "pages": [
+          {
+            "id": "f75_galaxy_formation_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Light from distant galaxies left them long ago, so observing far away means observing the past. Comparing galaxies at different distances shows how their numbers, sizes and star formation rates have changed over time.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Such comparisons are powerful but sensitive to assumptions about distance and brightness. Astronomers cross check results with multiple wavelengths and independent samples to reduce these uncertainties."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simulations of galaxy formation require choices about how gas cools, how stars form and how energy is returned to the surroundings. These choices are calibrated against observations, but several different combinations can match the same data. Comparing multiple simulation suites helps reveal which predictions are robust and which depend on the chosen implementation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Observers complement simulations by studying gas flows around galaxies and the chemical traces left by past star formation. Matching these details is a demanding test of models, and progress often comes from combining several such tests."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The most distant galaxies observed today are seen as they were when the universe was much younger, offering a direct look at early stages of formation."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

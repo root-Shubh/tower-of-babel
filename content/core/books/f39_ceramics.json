@@ -1,0 +1,182 @@
+[
+  {
+    "id": "f39_ceramics_foundations",
+    "floorId": "floor_39",
+    "subjectId": "f39_ceramics",
+    "shelf": "Foundations",
+    "title": "Ceramics: Foundations",
+    "description": "Why ceramics are hard and heat resistant but can also be brittle.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f39_ceramics_foundations_c1",
+        "title": "Bonding and structure",
+        "pages": [
+          {
+            "id": "f39_ceramics_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ceramics are made of metals or semimetals bonded to oxygen, nitrogen or carbon. Their strong ionic and covalent bonds make them hard and stable at high temperatures.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The same strong bonding makes ceramics brittle, because dislocations hardly move and cracks can spread rapidly under tension.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Pottery and bricks are traditional ceramics.",
+                  "Glasses are amorphous ceramics without an ordered crystal structure.",
+                  "Engineering ceramics include alumina and silicon carbide."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ceramics are among the oldest engineering materials. Their durability has kept many pottery pieces and buildings intact for thousands of years. Modern ceramics extend this heritage into electronics, cutting tools and medical implants."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f39_ceramics_foundations_c2",
+        "title": "Processing",
+        "pages": [
+          {
+            "id": "f39_ceramics_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ceramic parts are often formed from powders that are pressed and then sintered, a process in which heating fuses the particles together. Careful control of temperature and atmosphere is needed to avoid defects.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Ancient potters discovered that firing clay at high temperature hardened it permanently, which was one of the earliest technologies humans developed. Ceramic science has advanced from traditional craft into a precise discipline that studies crystal structure, defects and processing in detail. Modern techniques allow engineers to tailor ceramics for specific needs, such as high temperature tolerance or electrical insulation. This progress has expanded the range of places ceramics can be used."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Porosity left after sintering can weaken a ceramic, so process control is a key part of quality assurance.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Glazes on pottery are glassy layers that seal the surface and add colour. Their composition and firing temperature determine the final appearance and strength. Good glaze design balances beauty, durability and safety."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f39_ceramics_practice",
+    "floorId": "floor_39",
+    "subjectId": "f39_ceramics",
+    "shelf": "Practice",
+    "title": "Ceramics: Practice",
+    "description": "Thinking through the strength and fracture behaviour of ceramic components.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f39_ceramics_practice_c1",
+        "title": "Designing around brittleness",
+        "pages": [
+          {
+            "id": "f39_ceramics_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Because ceramics fail suddenly, designers avoid high tensile stresses and use compressive loads where possible. Smooth surfaces and generous radii reduce stress concentrations.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Keep tensile stresses low.",
+                  "Avoid sharp corners and notches.",
+                  "Allow for variation in strength between parts.",
+                  "Use statistical testing to estimate reliable strength."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Design codes for ceramics rely on probability rather than a single strength value.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A simple exercise is to observe how a fired clay sample breaks compared with a metal rod. Note the surface, the pattern of the break and any sound produced. These observations show how brittle materials behave differently from ductile ones."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f39_ceramics_practice_c2",
+        "title": "Handling and safety",
+        "pages": [
+          {
+            "id": "f39_ceramics_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Broken ceramic fragments can be sharp, and some powders used in manufacturing can be harmful if breathed in. Good ventilation and protective equipment are important.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Fine ceramic dusts and some glass fibres can damage the lungs. Use dust extraction and an appropriate mask when cutting or grinding them."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Silicosis, a lung disease caused by inhaling fine silica dust, is a long recognised occupational hazard in stone and ceramic work. Museums and heritage workers study ancient ceramics to learn about past technologies and trade. Careful analysis of fragments can reveal where clay was sourced and how pieces were fired. Quality checks on ceramic parts often include visual inspection, density measurement and sampling for strength tests. Records from each batch help identify trends, such as a rising number of small pores after a change of supplier."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Regular inspection of ceramic components helps spot cracks before they become dangerous.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quality control for ceramics relies on inspection and testing of samples from each batch. Surface cracks, pores and dimensional errors all matter. Consistent records help identify which steps in the process need adjustment."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

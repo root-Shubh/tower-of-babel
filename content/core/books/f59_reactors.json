@@ -1,0 +1,186 @@
+[
+  {
+    "id": "f59_reactors_foundations",
+    "floorId": "floor_59",
+    "subjectId": "f59_reactors",
+    "shelf": "Foundations",
+    "title": "Reactor Engineering: Foundations",
+    "description": "The engineering systems of a fusion plant, including heat extraction, tritium breeding and the need for reliable long-term operation.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f59_reactors_foundations_c1",
+        "title": "From Heat to Electricity",
+        "pages": [
+          {
+            "id": "f59_reactors_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A fusion reactor releases most of its energy as neutrons, which carry energy into a surrounding blanket. The blanket absorbs this energy as heat, which can drive a conventional steam cycle or another heat engine to generate electricity, much as in other thermal power stations."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Designers must also remove heat from the plasma-facing components, which face intense heat fluxes. Cooling systems, materials and divertor designs all influence how much power the plant can deliver reliably."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Fusion heat drives an ordinary steam cycle to make electricity",
+                  "Blankets absorb neutron energy and breed tritium",
+                  "Heat removal sets how much power a plant delivers"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_reactors_foundations_c2",
+        "title": "Breeding and Maintenance",
+        "pages": [
+          {
+            "id": "f59_reactors_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Because tritium is scarce, the blanket is designed to breed it from lithium as neutrons strike the lithium-bearing material. The tritium is extracted, purified and returned to the plasma, and a closed fuel cycle must balance production and consumption with a margin."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Tritium is a radioactive isotope of hydrogen. Plant designs require sealed systems, monitoring and trained staff, and handling must follow strict regulatory limits."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Maintenance is a major challenge because components become activated by neutrons. Remote handling and planned replacement schedules are needed to keep a plant operating safely."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reactor design is a systems problem. Choices made for the plasma affect the blanket, the heat removal and the maintenance plan, and each subsystem constrains the others. Teams therefore use integrated models and early engineering reviews to find conflicts before they become expensive to resolve."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Plasma choices affect the blanket and heat removal designs",
+                  "Integrated models help find conflicts early",
+                  "Early engineering reviews reduce costly redesign",
+                  "Design choices must be checked against each other"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f59_reactors_practice",
+    "floorId": "floor_59",
+    "subjectId": "f59_reactors",
+    "shelf": "Practice",
+    "title": "Reactor Engineering: Practice",
+    "description": "Plant-level questions: availability, maintenance strategy, safety case and how reactor designs are evaluated.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f59_reactors_practice_c1",
+        "title": "Availability and Maintenance",
+        "pages": [
+          {
+            "id": "f59_reactors_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A power plant earns its value by operating reliably. Availability depends on how often components fail, how quickly they can be replaced and how much of the plant must be shut down for each intervention. Fusion plants face demanding maintenance tasks because activated components must be handled remotely."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Maintenance planning shapes the design from the beginning. Modular components, clear access routes and proven replacement methods can reduce downtime substantially, even if they add cost to the initial build."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Explain plant risks clearly to nearby communities",
+                  "Describe how tritium and waste would be handled",
+                  "Invite independent review before construction"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f59_reactors_practice_c2",
+        "title": "Safety Case and Evaluation",
+        "pages": [
+          {
+            "id": "f59_reactors_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A fusion plant has a safety case that describes its hazards and the measures that control them. Because the reaction stops quickly if conditions are lost, the main concerns are the radioactive inventory, the handling of tritium and the activation of materials."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Identify radiological inventories and their pathways",
+                  "Design for prompt shutdown and passive cooling",
+                  "Assess waste volumes and handling options",
+                  "Review the case independently before operation"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Evaluating reactor designs requires comparison across cost, availability, safety and environmental impact. Honest comparisons acknowledge uncertainty in each estimate and avoid treating early projections as proven results."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Public engagement is part of planning a fusion plant. Communities near a site need clear information about what the plant would do, what risks it would carry and how those risks would be managed. Transparent discussion before construction builds trust, and it allows concerns to influence decisions while changes are still practical."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Explain plant risks and how they are managed in plain language",
+                  "Hold public discussions before construction begins",
+                  "Explain how waste and tritium would be handled"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

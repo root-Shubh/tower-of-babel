@@ -1,0 +1,175 @@
+[
+  {
+    "id": "f51_mechanism_design_foundations",
+    "floorId": "floor_51",
+    "subjectId": "f51_mechanism_design",
+    "shelf": "Foundations",
+    "title": "Mechanism Design: Foundations",
+    "description": "Introduces the design of rules that align private incentives with public goals.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f51_mechanism_design_foundations_c1",
+        "title": "Designing the Rules",
+        "pages": [
+          {
+            "id": "f51_mechanism_design_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mechanism design reverses the usual question of game theory. Instead of predicting what players will do under given rules, it asks which rules would produce a desired outcome when players act in their own interest. The designer chooses the game."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Designers often face private information, meaning that each participant knows something the designer does not. Good mechanisms create incentives for participants to reveal this information truthfully."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The revelation principle states that any outcome achievable by a complicated mechanism can also be achieved by a direct mechanism in which players report their private information truthfully. This simplifies analysis and guides design. It does not, however, guarantee that real participants will be truthful."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Specify the goal, such as efficiency or fairness",
+                  "Identify what each participant knows privately",
+                  "Set rules for messages and outcomes",
+                  "Check that honest behaviour is in each person's interest"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f51_mechanism_design_foundations_c2",
+        "title": "Auctions",
+        "pages": [
+          {
+            "id": "f51_mechanism_design_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Auctions are a classic application. In a sealed-bid second-price auction, the highest bidder wins and pays the second-highest bid, which gives bidders an incentive to bid their true valuations. William Vickrey analysed this kind of auction in 1961."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Real auctions can deviate from these ideal properties because bidders may collude, have budget limits or misunderstand the rules. Designers therefore test formats through simulation and experiment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Public goods present a challenge because individuals may hide their value for them to avoid paying. Mechanisms that elicit values truthfully, such as certain tax schemes, aim to solve this problem. Their practical use involves trade-offs."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Historical note: the design of spectrum auctions in the 1990s brought mechanism design into practical public policy."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f51_mechanism_design_practice",
+    "floorId": "floor_51",
+    "subjectId": "f51_mechanism_design",
+    "shelf": "Practice",
+    "title": "Mechanism Design: Practice",
+    "description": "Checking whether rules work in practice and avoiding unintended effects.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f51_mechanism_design_practice_c1",
+        "title": "Testing Mechanisms",
+        "pages": [
+          {
+            "id": "f51_mechanism_design_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A mechanism that looks elegant on paper may behave poorly when participants are confused or have limited time. Pilot programmes and controlled experiments reveal these problems early."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Designers should look for ways participants could game the rules, such as splitting accounts or coordinating false reports. Monitoring and clear penalties can discourage such behaviour."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Matching markets, such as those assigning students to schools, use mechanisms designed to give people truthful incentives. Designers test the rules with real preference data before adoption. Clear explanations help participants trust the process."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Run small pilot tests before full launch",
+                  "Look for ways to game the rules",
+                  "Publish the rules clearly to participants",
+                  "Review outcomes for unfair effects"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f51_mechanism_design_practice_c2",
+        "title": "Fairness and Access",
+        "pages": [
+          {
+            "id": "f51_mechanism_design_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mechanisms that allocate scarce goods should be checked for effects on different groups. Access barriers, such as needing technical skills to participate, can shift outcomes without anyone intending it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Public consultation helps reveal concerns that designers may overlook. Transparent reasoning builds trust in the resulting decisions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Complex auction rules can be hard for bidders to understand, which may reduce participation. Simpler formats are sometimes preferred for this reason. Designers balance theoretical properties against usability."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Designers should publish the reasons behind their choices, not only the rules themselves. Participants who understand why a rule exists are more likely to follow it in good faith. Explanations also help auditors and critics evaluate the design fairly. Good documentation also includes a short list of known weaknesses, so that users know where the rules may fail."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Caution: allocation mechanisms for essential services such as housing or health care have serious consequences, so they require careful review and appeal routes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

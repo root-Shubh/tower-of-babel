@@ -1,0 +1,177 @@
+[
+  {
+    "id": "f37_electricity_foundations",
+    "floorId": "floor_37",
+    "subjectId": "f37_electricity",
+    "shelf": "Foundations",
+    "title": "Electricity: Foundations",
+    "description": "The basic ideas of electric charge, current and voltage and how they relate.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f37_electricity_foundations_c1",
+        "title": "Charge, current and voltage",
+        "pages": [
+          {
+            "id": "f37_electricity_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Electric charge is a basic property of matter, and current is the flow of charge through a conductor. Voltage describes the energy per unit charge that drives the current between two points.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ohm's law relates voltage, current and resistance for many materials, though not all devices follow it.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Voltage is the push that drives charge.",
+                  "Current is the rate of charge flow.",
+                  "Resistance opposes the flow and turns energy into heat."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electrical systems are everywhere, from the chargers on our phones to the networks that power cities. Their basic principles are the same in each case. Understanding charge, current and voltage gives a foundation for reading many technical documents."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f37_electricity_foundations_c2",
+        "title": "Power and the grid",
+        "pages": [
+          {
+            "id": "f37_electricity_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Electrical power equals the voltage multiplied by the current. Power grids use high voltages for long distance transmission because this reduces losses in the wires.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The development of alternating current systems in the late nineteenth century made long distance transmission practical and shaped modern grids. The electrical grid is one of the largest machines ever built, linking power stations, substations and homes across wide areas. Its operation depends on constant coordination, and small failures can spread quickly if they are not contained. Engineers therefore design protection systems with great care."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Grids must match generation and demand at every moment, which requires careful planning and fast control.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Batteries and generators both produce voltage, but they do so in different ways. A battery converts stored chemical energy, while a generator converts mechanical energy. Each has strengths for different tasks, such as portable power or large scale supply."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f37_electricity_practice",
+    "floorId": "floor_37",
+    "subjectId": "f37_electricity",
+    "shelf": "Practice",
+    "title": "Electricity: Practice",
+    "description": "Thinking about electrical safety at a general level and the principles behind it.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f37_electricity_practice_c1",
+        "title": "Why electricity is dangerous",
+        "pages": [
+          {
+            "id": "f37_electricity_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The human body can be harmed by electric current, and the damage depends on the current, the path it takes and the duration. Even modest currents can disrupt the heart.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Mains voltage can cause fatal electric shock and fire. Work on wiring, fuse boxes and high voltage equipment should be done only by a qualified electrician."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protective devices such as residual current devices and fuses are designed to cut power quickly when a fault occurs.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Safety practice begins with knowing what is connected and what is live. Treat every circuit as live until you have confirmed otherwise with proper equipment. Good habits of this kind protect people who work near electrical systems."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f37_electricity_practice_c2",
+        "title": "Safe habits",
+        "pages": [
+          {
+            "id": "f37_electricity_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Keep water away from electrical equipment.",
+                  "Do not overload sockets or extension leads.",
+                  "Report damaged cables and do not use them.",
+                  "Turn off the supply before any repair work."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good electrical safety depends on sound installation, regular inspection and respect for the hazard.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Modern building codes in many countries have been shaped by decades of experience with electrical fires and injuries. Electrical training courses teach the theory alongside supervised practice in safe conditions, which is the only responsible way to build hands on skill. Learners should never attempt live work without proper instruction and supervision. Electrical hazards are not limited to the mains supply, since batteries, capacitors and static charge can also cause harm in some situations. Knowing where stored energy can remain after a device is switched off is an important part of safe handling. When in doubt, seek qualified help rather than guessing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electrical standards exist to protect people and property. Codes set requirements for wire size, insulation, earthing and protective devices. Following these rules is a central part of responsible design."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

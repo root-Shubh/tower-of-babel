@@ -1,0 +1,186 @@
+[
+  {
+    "id": "f95_logical_operations_foundations",
+    "floorId": "floor_95",
+    "subjectId": "f95_logical_operations",
+    "shelf": "Foundations",
+    "title": "Logical Operations: Foundations",
+    "description": "Performing computation on protected information.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f95_logical_operations_foundations_c1",
+        "title": "Gates on Encoded Data",
+        "pages": [
+          {
+            "id": "f95_logical_operations_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A logical operation acts on encoded information without decoding it. Designers choose operations that keep errors from spreading across the encoded qubits. Some operations are easy to perform in a given code, while others require extra steps."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Certain operations are easier than others, and combining them into a complete set requires care. The overall cost of a computation depends strongly on how expensive the hardest operations are."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some logical operations can be performed transversally, meaning qubit by qubit, which limits how errors spread within a block. Others require special states or procedures, and these extra steps add time and resources to a computation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Magic states are a resource used to perform certain operations that the code cannot apply directly. Preparing them takes effort, so their cost often dominates the resource count for a computation."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Operations act on encoded data.",
+                  "Errors must not spread between qubits.",
+                  "Some operations are easier than others.",
+                  "Hard operations dominate cost."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f95_logical_operations_foundations_c2",
+        "title": "Planning Computations",
+        "pages": [
+          {
+            "id": "f95_logical_operations_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Planning a computation means translating an algorithm into a sequence of logical operations and estimating how many errors will occur along the way. Designers then decide the code distance needed to make the whole process reliable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimates are uncertain, so planners state assumptions clearly and update them as hardware data arrive."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Designers also consider how operations are scheduled. Running independent operations in parallel can shorten a computation, but only if the hardware and the code allow the parallel steps to remain separate."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choice of code affects which operations are cheap and which are expensive. Designers therefore weigh the needs of the algorithm when selecting a code, not only the error protection it offers."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The cost of special operations has shaped many discussions of fault tolerant design, and it remains a central planning concern."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f95_logical_operations_practice",
+    "floorId": "floor_95",
+    "subjectId": "f95_logical_operations",
+    "shelf": "Practice",
+    "title": "Logical Operations: Practice",
+    "description": "Estimating the resources for a logical program.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f95_logical_operations_practice_c1",
+        "title": "Resource Estimates",
+        "pages": [
+          {
+            "id": "f95_logical_operations_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A resource estimate counts the logical operations in a program, the number of physical qubits required and the time each step takes. Planners use these counts to compare designs before building them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimates should include overheads for decoding and for operations that need special preparation. Ignoring them can make a design look far more practical than it is."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check each resource estimate by comparing it with a simple case where the answer can be worked out by hand. Agreement at small scale builds confidence that the method scales as intended."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Include the time for classical processing in the estimate, since decoding and control decisions take time that can slow the whole computation. Ignoring this cost can make a plan look faster than it will be."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Count the logical operations.",
+                  "Convert them to physical resources.",
+                  "Add decoding and preparation overhead.",
+                  "Report the assumptions beside the totals."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f95_logical_operations_practice_c2",
+        "title": "Verification Steps",
+        "pages": [
+          {
+            "id": "f95_logical_operations_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Before running a logical program on hardware, teams check it with simulations on smaller problems. These tests confirm that the encoding and operations behave as planned."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Verification also checks for subtle mistakes in how operations were ordered, since reordering can change the outcome."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record the code distance, the number of rounds and the assumed error rates in every estimate. Without them, a resource figure cannot be compared with another estimate."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Revisit the estimate whenever hardware parameters change. Estimates made with outdated numbers can mislead planners about feasibility and timing."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Careful verification of programs before execution is a long standing practice in classical software engineering, now applied to quantum computing."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f86_phase_diagrams_foundations",
+    "floorId": "floor_86",
+    "subjectId": "f86_phase_diagrams",
+    "shelf": "Foundations",
+    "title": "Phase Diagrams: Foundations",
+    "description": "Phase Diagrams: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f86_phase_diagrams_foundations_c1",
+        "title": "Single Component Systems",
+        "pages": [
+          {
+            "id": "f86_phase_diagrams_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A phase is a region of uniform physical and chemical properties, such as solid, liquid or vapour. Phase diagrams show the conditions under which each phase is stable for a given substance.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a single component, the diagram is often drawn in pressure and temperature. Boundaries between regions are lines where two phases coexist, and a triple point is where three meet.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Phase boundaries follow from minimising free energy under specified conditions. The Clausius-Clapeyron relation describes how boundaries slope in terms of volume and entropy changes.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ice, water and steam illustrate the single-component phase diagram. Heating ice at normal pressure passes through melting and boiling, and the lines between regions mark these transitions. Sketching the diagram from this everyday example makes the concept familiar.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Composition axes should be labelled by mass or atomic percent, and the choice should be stated. Mixing the two scales leads to large errors.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_phase_diagrams_foundations_c2",
+        "title": "Binary Alloys",
+        "pages": [
+          {
+            "id": "f86_phase_diagrams_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A binary alloy has two components, and its diagram is drawn in temperature and composition. Regions show single phases or mixtures, and tie lines connect coexisting phases in equilibrium.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The lever rule gives the fraction of each phase in a two-phase region. It follows from mass balance and is used to estimate microstructure before and after heat treatment.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Eutectic and peritectic reactions describe how liquids solidify into mixtures or transform on cooling. These reactions determine many of the microstructures that engineers rely on.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lever rule calculations are easiest with a worked example. Pick a composition in a two-phase region, read the compositions of the coexisting phases and compute the fractions from the distances. Checking that the fractions add to one confirms the arithmetic.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cooling curves can confirm the transition temperatures shown on a diagram. Comparing the curve with the diagram is a practical check on the data.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f86_phase_diagrams_practice",
+    "floorId": "floor_86",
+    "subjectId": "f86_phase_diagrams",
+    "shelf": "Practice",
+    "title": "Phase Diagrams: Practice",
+    "description": "Phase Diagrams: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f86_phase_diagrams_practice_c1",
+        "title": "Reading Heat Treatment Diagrams",
+        "pages": [
+          {
+            "id": "f86_phase_diagrams_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Heat treatment uses controlled heating and cooling to form desired phases. Diagrams help predict whether a given cooling rate leads to fine or coarse structures.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quenching can trap metastable phases that are not in equilibrium. Such structures often have higher hardness but may be brittle, so tempering is used to adjust the balance.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choosing a schedule requires both the diagram and kinetic data on how fast transformations occur. Equilibrium alone does not tell the whole story.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat treatment schedules can be discussed by comparing slow and fast cooling. Slow cooling tends to produce coarse structures that are softer, while rapid cooling can trap harder phases. Relating these outcomes to the diagram explains the choices made in practice.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat treatment records should list the temperature, time and cooling medium. Such records allow the process to be reproduced and investigated.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f86_phase_diagrams_practice_c2",
+        "title": "Limits of Equilibrium Diagrams",
+        "pages": [
+          {
+            "id": "f86_phase_diagrams_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Phase diagrams assume equilibrium, which real processes approach only slowly. Kinetic limits can leave materials in states that differ from what the diagram predicts.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Additional elements, impurities and pressure changes can shift boundaries. Computed diagrams using thermodynamic databases are useful but depend on the quality of their inputs.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Experimental verification remains important, especially for new compositions. Engineers often combine diagrams with microscopy and testing to confirm the expected structure.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Computed diagrams should be validated against measured samples. Prepare a specimen, heat it to the target temperature, hold until equilibrium and quench it for examination. Comparing the observed phases with the prediction reveals whether the database is suitable.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Equilibrium holds should be long enough for the sample to approach its final state. Short holds may leave a structure that differs from the diagram prediction.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

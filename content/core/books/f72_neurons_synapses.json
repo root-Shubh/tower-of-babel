@@ -1,0 +1,170 @@
+[
+  {
+    "id": "f72_neurons_synapses_foundations",
+    "floorId": "floor_72",
+    "subjectId": "f72_neurons_synapses",
+    "shelf": "Foundations",
+    "title": "Neurons and Synapses: Foundations",
+    "description": "The structure of a neuron and how it generates and transmits an electrical signal.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f72_neurons_synapses_foundations_c1",
+        "title": "Structure of a Neuron",
+        "pages": [
+          {
+            "id": "f72_neurons_synapses_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A neuron receives signals through branching extensions called dendrites, integrates them in the cell body and sends its output along a long fiber called the axon. Many neurons are connected in networks, and each may receive input from thousands of others.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Neurons differ in shape and function. Some are specialized for sensing, some for coordinating movement and others for linking distant regions. This variety is one reason the brain can perform many kinds of computation with the same basic cell type."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Dendrites receive incoming signals",
+                  "The cell body integrates inputs",
+                  "The axon carries output away",
+                  "Synapses connect one cell to the next"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_neurons_synapses_foundations_c2",
+        "title": "The Action Potential",
+        "pages": [
+          {
+            "id": "f72_neurons_synapses_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A neuron maintains a difference in electrical charge across its membrane. When input pushes the membrane past a threshold, voltage gated channels open and an action potential spreads along the axon. The signal is brief and all or nothing once triggered.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The rapid movement of sodium and potassium ions drives the action potential. Pumps and channels then restore the resting state so that the neuron can fire again. The mechanism was clarified through experiments on giant nerve fibers in the mid twentieth century."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An analogy often used for neurons compares them to logic gates that sum inputs and fire when a threshold is crossed. The analogy is useful for building intuition, but it oversimplifies the many dynamic properties of real cells, such as adaptation, timing and the influence of nearby glia. Students should treat such models as starting points that capture some behavior while leaving other features to be learned from data."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The study of squid giant axons helped establish the ionic basis of nerve signals, a discovery recognized with a Nobel Prize in 1963."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f72_neurons_synapses_practice",
+    "floorId": "floor_72",
+    "subjectId": "f72_neurons_synapses",
+    "shelf": "Practice",
+    "title": "Neurons and Synapses: Practice",
+    "description": "Chemical and electrical synapses, receptor types and how synaptic strength is adjusted.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f72_neurons_synapses_practice_c1",
+        "title": "Chemical Synapses",
+        "pages": [
+          {
+            "id": "f72_neurons_synapses_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "At a chemical synapse, the arrival of an action potential triggers release of neurotransmitter molecules from vesicles into a tiny gap. The molecules bind receptors on the receiving cell, which open channels or start internal signaling. The effect may excite or inhibit the target.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electrical synapses connect cells through channels that allow ions to pass directly. They transmit signals faster than chemical synapses but offer less room for control. Both types are present in the nervous system and serve different roles."
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "An action potential reaches the terminal",
+                  "Vesicles release neurotransmitter",
+                  "Receptors bind the molecules",
+                  "The target is excited or inhibited"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f72_neurons_synapses_practice_c2",
+        "title": "Changing Strength",
+        "pages": [
+          {
+            "id": "f72_neurons_synapses_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Synaptic strength is not fixed. Repeated activity can make a synapse stronger or weaker over time, a property known as synaptic plasticity. Such changes are widely believed to support learning and memory.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The precise rules of plasticity depend on timing, on the pattern of activity and on the cell types involved. Researchers continue to refine these rules, and many details remain under active study."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recording neural activity in experiments requires careful control of the preparation, the recording electrodes and the timing of stimuli. Researchers check that recorded signals come from single cells when possible and that stimulation does not damage the tissue. Reporting these details helps others judge whether observed differences reflect the biology under study rather than technical variation between experiments."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Analysts also use statistical models that separate the contribution of each input from the noise in recordings. Reporting how many cells and animals were studied, and how variable they were, helps readers judge how general a finding is."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The idea that connections between neurons change with experience was proposed long before the molecular details were known."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

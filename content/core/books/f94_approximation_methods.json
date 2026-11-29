@@ -1,0 +1,186 @@
+[
+  {
+    "id": "f94_approximation_methods_foundations",
+    "floorId": "floor_94",
+    "subjectId": "f94_approximation_methods",
+    "shelf": "Foundations",
+    "title": "Approximation Methods: Foundations",
+    "description": "How near optimal answers are guaranteed for hard problems.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f94_approximation_methods_foundations_c1",
+        "title": "Close Enough",
+        "pages": [
+          {
+            "id": "f94_approximation_methods_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "For many hard problems, finding the exact best solution is impractical. An approximation algorithm instead finds a solution that is guaranteed to be within a known factor of the best possible value. This guarantee is the key feature that separates approximation from heuristic guessing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Approximation ratios depend on the problem. Some problems admit methods with very good ratios, while others resist improvement beyond a certain point, which theory can sometimes prove."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Approximation ratios are often stated for worst case inputs, but many real inputs are easier. Practitioners therefore compare theoretical ratios with observed performance on realistic data, since the typical result may be much better than the guarantee."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Local search is a common approach for improving an approximate solution step by step. It can produce good results in practice, but its guarantees depend on how the search is designed and on the structure of the problem."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Exact solutions can be impractical.",
+                  "Approximations carry a guaranteed ratio.",
+                  "Some problems allow better ratios than others.",
+                  "Limits can sometimes be proven."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f94_approximation_methods_foundations_c2",
+        "title": "Trade Offs",
+        "pages": [
+          {
+            "id": "f94_approximation_methods_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Choosing an approximation involves trading solution quality against running time. A faster method with a weaker guarantee may suit a large system, while a slower one may suit a smaller problem where quality matters most."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Analysts should measure both guarantee and practical performance, since the worst case bound may be far from typical behavior."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some problems are believed to be hard to approximate beyond a certain level, and proofs of such limits guide research. Knowing a limit saves effort by showing when improvements are unlikely."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Linear programming relaxations are another widespread tool. They replace a hard problem with an easier continuous one and then round the result, a process whose quality depends on how close the relaxation is to the original."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Approximation algorithms for classic problems were developed in the late twentieth century, and they remain standard tools in optimization."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f94_approximation_methods_practice",
+    "floorId": "floor_94",
+    "subjectId": "f94_approximation_methods",
+    "shelf": "Practice",
+    "title": "Approximation Methods: Practice",
+    "description": "Evaluating approximations on real inputs.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f94_approximation_methods_practice_c1",
+        "title": "Benchmarking",
+        "pages": [
+          {
+            "id": "f94_approximation_methods_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Evaluating an approximation starts with a set of test inputs that cover typical and difficult cases. For each input, compare the approximate value with a known optimum when one is available, or with a strong baseline otherwise. Record both quality and running time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Report the results honestly, including cases where the method performs poorly. Summaries that hide weak results can mislead users who depend on the method."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use a strong baseline, such as a carefully tuned heuristic or a commercial solver where allowed, when a known optimum is not available. The baseline sets a practical reference that the approximation must match or beat to be useful."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a list of instances where the method performs worst, and study why. Understanding the failure cases is often the fastest route to improving the method or choosing a better alternative."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Choose inputs that cover many cases.",
+                  "Compare with a known optimum or baseline.",
+                  "Record quality and time together.",
+                  "Report weak cases openly."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f94_approximation_methods_practice_c2",
+        "title": "Tuning Parameters",
+        "pages": [
+          {
+            "id": "f94_approximation_methods_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Many approximations have parameters that control the balance between speed and quality. Tuning them requires a clear objective and a set of validation inputs separate from the final test set."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tuning on the test set produces overly optimistic results. Keeping validation and test data apart is a basic discipline in evaluation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record the running time on a fixed machine and report the hardware used. Timing comparisons are meaningless without a clear and consistent measurement environment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use the same random seeds across compared methods where randomness is involved. Shared seeds reduce noise in the comparison and make differences easier to interpret."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The habit of separating tuning data from evaluation data comes from statistics and has become standard across computational research."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

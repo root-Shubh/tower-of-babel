@@ -1,0 +1,175 @@
+[
+  {
+    "id": "f49_representation_foundations",
+    "floorId": "floor_49",
+    "subjectId": "f49_representation",
+    "shelf": "Foundations",
+    "title": "Learned Representations: Foundations",
+    "description": "Describes embeddings, hidden features and the idea of representation learning.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f49_representation_foundations_c1",
+        "title": "Features Inside Models",
+        "pages": [
+          {
+            "id": "f49_representation_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A learned representation is an internal description of an input that makes the task easier. A neural network transforms raw pixels or words through layers, and each layer produces features that capture increasingly abstract structure. Good representations place similar inputs close together in the internal space."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Embeddings are a common kind of representation in which each item, such as a word or product, is mapped to a vector of numbers. Distances between vectors can reflect similarity, although the meaning of each dimension is usually not interpretable on its own."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Representations learned from one task can sometimes help with another, a property called transfer. The degree of transfer depends on how related the tasks are. Researchers study this relationship to design better pretraining."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Layers transform inputs step by step",
+                  "Embeddings map items to vectors",
+                  "Similar items should lie near each other",
+                  "Dimensions are rarely individually meaningful"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f49_representation_foundations_c2",
+        "title": "Interpreting Representations",
+        "pages": [
+          {
+            "id": "f49_representation_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Researchers probe representations by training simple classifiers on them or by examining which inputs activate particular units. These methods can reveal useful structure, but they can also be misleading if the probe is too powerful."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interpretation is often incomplete, and claims about what a unit detects should be tested rather than assumed. Scientists describe such findings with careful, provisional language."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Autoencoders learn to compress inputs into a smaller code and then reconstruct them. The compressed code can serve as a representation that captures the main structure of the data. This approach is used in several areas, including anomaly detection."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Scholarly note: whether learned representations resemble human concepts is debated, and most evidence is indirect."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f49_representation_practice",
+    "floorId": "floor_49",
+    "subjectId": "f49_representation",
+    "shelf": "Practice",
+    "title": "Learned Representations: Practice",
+    "description": "Using pretrained representations responsibly in new projects.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f49_representation_practice_c1",
+        "title": "Transfer and Reuse",
+        "pages": [
+          {
+            "id": "f49_representation_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Pretrained models learn general representations from large datasets, which can then be adapted to smaller tasks. Reusing them can save data and computation, especially when labelled examples are scarce."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Transfer works best when the new task resembles the original one. When the domains differ greatly, adaptation may fail or inherit errors from the source data."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Embedding models can encode biases present in their training text. A word association that is common in the data may appear in the embedding and influence downstream decisions. Teams should test for such associations before relying on the model."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Check that the source data matches your domain",
+                  "Fine-tune with a small learning rate",
+                  "Compare against a simple baseline",
+                  "Test for biases inherited from the source"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f49_representation_practice_c2",
+        "title": "Documenting Sources",
+        "pages": [
+          {
+            "id": "f49_representation_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Teams should record which pretrained model was used, the version, the license and the data it was trained on. Such documentation helps others reproduce results and assess risks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Licences and usage terms vary between models and datasets, so legal review may be needed before commercial use. Ignoring these terms can create liability."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Vector search uses embeddings to find items similar to a query. Its quality depends on the embedding model and on how distances are computed. Evaluation should use realistic queries and human judgement where possible."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interpretability tools can help engineers examine which inputs most influence a prediction. Their output should be treated as evidence to investigate rather than as a complete explanation. Combining several tools gives a more reliable picture than any one method."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Caution: pretrained models can reproduce private or copyrighted material from their training data, so outputs should be checked before publication."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

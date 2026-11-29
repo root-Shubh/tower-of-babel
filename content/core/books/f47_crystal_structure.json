@@ -1,0 +1,174 @@
+[
+  {
+    "id": "f47_crystal_structure_foundations",
+    "floorId": "floor_47",
+    "subjectId": "f47_crystal_structure",
+    "shelf": "Foundations",
+    "title": "Crystal Structure: Foundations",
+    "description": "Covers unit cells, lattices and the way crystal defects affect properties.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f47_crystal_structure_foundations_c1",
+        "title": "Repeating Patterns",
+        "pages": [
+          {
+            "id": "f47_crystal_structure_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A crystal is a solid whose atoms form a regular, repeating arrangement extending in three dimensions. The smallest repeating block is called the unit cell, and stacking copies of it recreates the whole structure. Crystallographers classify these arrangements by their symmetry."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Many common materials, such as table salt and most metals, form crystals. Others, such as glass, lack long-range order and are called amorphous. Crystalline and amorphous solids behave differently in strength, optical properties and melting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Single crystals are grown under controlled conditions so that the lattice is continuous across a whole sample. Their properties are often more predictable than those of polycrystals. Applications such as semiconductor devices depend on this uniformity."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "A lattice defines the repeating points",
+                  "A basis is the group of atoms at each point",
+                  "Unit cells are described by edge lengths and angles",
+                  "Symmetry groups classify the arrangements"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f47_crystal_structure_foundations_c2",
+        "title": "Defects",
+        "pages": [
+          {
+            "id": "f47_crystal_structure_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Real crystals contain defects. Point defects are missing or extra atoms, and dislocations are lines along which parts of the lattice are misaligned. Grain boundaries separate regions with different orientations in polycrystalline metals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Defects often control behaviour. Dislocations allow metals to deform without breaking, which is why pure metals can be shaped by hammering or rolling. Engineers introduce or limit defects to tune strength."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Phase transitions occur when a material changes its crystal structure with temperature or pressure. Water freezing into ice is a familiar example, and many metals undergo similar transitions. These changes affect density, strength and electrical behaviour."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Historical note: X-ray diffraction, discovered in 1912, allowed scientists to see crystal lattices directly and transformed the study of materials."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f47_crystal_structure_practice",
+    "floorId": "floor_47",
+    "subjectId": "f47_crystal_structure",
+    "shelf": "Practice",
+    "title": "Crystal Structure: Practice",
+    "description": "Measuring crystal structure with diffraction and checking the results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f47_crystal_structure_practice_c1",
+        "title": "Diffraction Methods",
+        "pages": [
+          {
+            "id": "f47_crystal_structure_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "X-ray and neutron diffraction reveal crystal structure by measuring how waves scatter from the atomic lattice. The angles and intensities of the diffracted beams encode the spacing and arrangement of atoms."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electron microscopy can image small regions and detect defects directly. Each technique has limits, so researchers often combine several methods."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sample preparation can introduce strain, contamination or surface layers that differ from the bulk material. Researchers document each step and consider whether the measurement reflects the property they want. Careful preparation is often the difference between useful and misleading data."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "X-ray diffraction for bulk structure",
+                  "Electron microscopy for local imaging",
+                  "Neutron scattering for light elements and magnetism",
+                  "Spectroscopy for chemical identity"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f47_crystal_structure_practice_c2",
+        "title": "Interpreting Data",
+        "pages": [
+          {
+            "id": "f47_crystal_structure_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Diffraction patterns must be matched to candidate structures, and the best match is judged by agreement with measured intensities. Several structures can look similar, so analysts check consistency with other evidence."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Databases of known crystal structures help identify unknown materials. Entries should be compared carefully, because a small mistake in sample preparation can produce misleading patterns."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Structure determination software uses models that must be checked against the data. A good fit does not guarantee a correct structure, so analysts review residuals and consider alternative models. Peer review of structural claims helps catch errors."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reference data for crystal structures should include the temperature and pressure at which measurements were made. Without these conditions, a value may be misapplied to a different environment. Careful metadata is a small effort that prevents large errors in later design work."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Practical note: keep sample preparation records, since surface treatments and temperature can change the structure you actually measure."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

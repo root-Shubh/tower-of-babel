@@ -1,0 +1,183 @@
+[
+  {
+    "id": "f27_wave_particle_foundations",
+    "floorId": "floor_27",
+    "subjectId": "f27_wave_particle",
+    "shelf": "Foundations",
+    "title": "Wave-Particle Duality: Foundations",
+    "description": "An introduction to why light and matter both show wave-like and particle-like behavior.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f27_wave_particle_foundations_c1",
+        "title": "Light As Packets",
+        "pages": [
+          {
+            "id": "f27_wave_particle_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Around 1905, experiments on the light emitted and absorbed by metals showed that light energy arrives in discrete packets called photons. Each photon's energy is proportional to its frequency, which explained observations that classical waves could not account for.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Light also shows clear wave behavior, such as interference and diffraction. Physicists therefore accept that light has both wave and particle aspects, a combination that is hard to picture in everyday terms.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Wave aspect: interference and diffraction patterns",
+                  "Particle aspect: discrete detection events",
+                  "Energy per photon scales with frequency",
+                  "Both descriptions are needed to cover all experiments"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_wave_particle_foundations_c2",
+        "title": "Matter Has Waves Too",
+        "pages": [
+          {
+            "id": "f27_wave_particle_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In the 1920s, experiments with beams of electrons showed diffraction patterns similar to those produced by X-rays passing through a crystal. This result suggested that electrons, which were thought to be particles, also have wave properties.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The wavelength associated with a particle decreases as its momentum increases, which is why wave behavior is hard to observe for everyday objects. Interpreting what the wave itself is remains a topic of active debate among physicists and philosophers.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The idea that matter has a wave aspect was proposed in a doctoral thesis and then confirmed in experiments that earned the physicists involved a Nobel prize."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electrons striking a screen one at a time still build up an interference pattern over many events. This result shows that the wave-like behavior is a property of the whole process rather than of any single electron. It is one of the clearest demonstrations of how quantum systems combine both aspects.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Waves and particles are both descriptions of the same underlying quantum system. Which picture is more useful depends on the experiment being performed, and physicists choose the description that gives the clearest prediction for the question asked.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f27_wave_particle_practice",
+    "floorId": "floor_27",
+    "subjectId": "f27_wave_particle",
+    "shelf": "Practice",
+    "title": "Wave-Particle Duality: Practice",
+    "description": "Practical calculations of photon energy and de Broglie wavelength, with notes on laboratory safety for light sources.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f27_wave_particle_practice_c1",
+        "title": "Photon Energy Calculations",
+        "pages": [
+          {
+            "id": "f27_wave_particle_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The energy of a photon equals Planck's constant multiplied by its frequency. Equivalently, it equals Planck's constant times the speed of light divided by the wavelength. Shorter wavelengths therefore correspond to more energetic photons.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Students should keep units consistent, since converting between joules and electronvolts is a common source of error. Checking that the answer lies within the expected range for the type of radiation is a useful final step.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Identify the wavelength or frequency",
+                  "Apply E equals h times f",
+                  "Convert the energy to the units required",
+                  "Compare with the expected range"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f27_wave_particle_practice_c2",
+        "title": "Handling Light Sources",
+        "pages": [
+          {
+            "id": "f27_wave_particle_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Ultraviolet and high-power visible lasers can damage eyes and skin. Never look into a beam, wear rated eyewear, and never use high-power sources without training and supervision."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Radioactive sources used in some quantum experiments emit ionizing radiation. Only licensed users may handle them, and they must be stored, shielded and monitored under the rules of the local regulator.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interpreting diffraction or photoelectric data depends heavily on careful calibration. Repeating measurements and recording the conditions help separate real effects from instrument artifacts.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The de Broglie wavelength of a particle equals Planck's constant divided by its momentum. For a moving electron of ordinary laboratory energy, the wavelength is comparable to atomic spacing, which is why electron diffraction is useful. Heavier, faster objects have much shorter wavelengths that are too small to observe directly.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Photoelectric measurements provide a practical check on photon energy. The stopping voltage needed to halt the emitted electrons rises linearly with the frequency of the light above a threshold, and its slope is related to Planck's constant.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

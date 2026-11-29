@@ -1,0 +1,178 @@
+[
+  {
+    "id": "f96_consensus_protocols_foundations",
+    "floorId": "floor_96",
+    "subjectId": "f96_consensus_protocols",
+    "shelf": "Foundations",
+    "title": "Consensus Protocols: Foundations",
+    "description": "How distributed nodes agree on one history.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f96_consensus_protocols_foundations_c1",
+        "title": "Agreement Problem",
+        "pages": [
+          {
+            "id": "f96_consensus_protocols_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Consensus means that a group of nodes agrees on a single value or a single ordered history, even when some nodes fail or messages are delayed. Agreement is essential when the group must make decisions that cannot conflict."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Theory shows that some guarantees cannot be achieved in every situation with unbounded delays. Practical protocols therefore make assumptions about timing and about the number of faulty nodes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quorums are groups of nodes whose agreement is required for a decision. Any two quorums in a well designed system overlap, and the overlap ensures that two conflicting decisions cannot both be accepted. This simple property underpins many protocols."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Nodes must agree on one value.",
+                  "Faulty nodes complicate agreement.",
+                  "Delays limit what can be guaranteed.",
+                  "Protocols state their assumptions."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_consensus_protocols_foundations_c2",
+        "title": "Leaders and Votes",
+        "pages": [
+          {
+            "id": "f96_consensus_protocols_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Many consensus protocols select a leader that proposes values, while the other nodes vote. The protocol ensures that only one value can win a majority in a given round. This prevents two conflicting decisions from being accepted. Designers also document the exact conditions under which a decision is considered final, since that boundary determines what a client may rely on."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Leaders can fail, so protocols include ways to replace them and to recover any decisions that were partly made."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protocols also need a way to recover after a failure, so that a new leader can learn what was already decided. Recovery rules protect the history of decisions and keep the system consistent after disruption."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early protocols for reaching agreement were studied in the context of reliable databases, and they shaped later designs."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_consensus_protocols_practice",
+    "floorId": "floor_96",
+    "subjectId": "f96_consensus_protocols",
+    "shelf": "Practice",
+    "title": "Consensus Protocols: Practice",
+    "description": "Running and observing a consensus group.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f96_consensus_protocols_practice_c1",
+        "title": "Operating a Group",
+        "pages": [
+          {
+            "id": "f96_consensus_protocols_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Operating a consensus group involves choosing the number of nodes, setting timeouts and monitoring the leader. Operators watch for signs that agreement is slow, such as repeated elections or growing backlogs of pending decisions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clear dashboards and logs help operators see which nodes are healthy and which are lagging behind."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test a new deployment by stopping nodes one at a time while observing whether decisions continue. This simple procedure checks the availability guarantees that the protocol promises under the chosen cluster size."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the behavior when a minority of nodes is partitioned away from the rest. The majority side should continue to decide, and the minority should stop accepting decisions until it reconnects."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Choose an odd number of nodes.",
+                  "Set timeouts with care.",
+                  "Watch for repeated leader changes.",
+                  "Monitor lag between nodes."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_consensus_protocols_practice_c2",
+        "title": "Testing Agreement",
+        "pages": [
+          {
+            "id": "f96_consensus_protocols_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Testing consensus requires simulating message loss, delay and crashes. Tests check that no two nodes decide different values and that progress continues when enough nodes are healthy. Operators should also review logs after every incident to confirm that the group behaved as the protocol specifies, not merely that it recovered."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tests should be repeated many times, because rare interleavings can cause failures that appear only occasionally."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep clocks synchronized across nodes and monitor their drift. Timeouts depend on timing assumptions, and clock problems can cause unnecessary elections or slow progress."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Document the procedure for adding or removing nodes from a group. Membership changes are among the most delicate operations and need careful written steps."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Testing with random interleavings is now standard for distributed protocols, since hand written tests often miss rare cases."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

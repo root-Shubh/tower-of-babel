@@ -1,0 +1,166 @@
+[
+  {
+    "id": "f67_intractability_limits_foundations",
+    "floorId": "floor_67",
+    "subjectId": "f67_intractability_limits",
+    "shelf": "Foundations",
+    "title": "Intractability Limits: Foundations",
+    "description": "How researchers reason about problems that appear to resist efficient solution, and what that means in practice.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f67_intractability_limits_foundations_c1",
+        "title": "Exponential Growth",
+        "pages": [
+          {
+            "id": "f67_intractability_limits_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Exponential functions grow so quickly that a method needing two to the power n steps becomes impossible for modest inputs. Doubling the input size can square the work for some methods and multiply it by a huge factor for others. This explains why some problems are called intractable even when every instance is finite.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Intractable here means that no known method scales well to large instances, not that a single instance cannot be solved. A problem can be hard in the worst case yet easy for typical data, and careful analysis separates these situations."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Exponential time grows faster than any polynomial",
+                  "Small inputs may still be manageable",
+                  "Worst case and typical case can differ",
+                  "Good models describe the actual inputs"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_intractability_limits_foundations_c2",
+        "title": "Hardness Evidence",
+        "pages": [
+          {
+            "id": "f67_intractability_limits_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Researchers gather evidence that a problem is hard by linking it to other hard problems through reductions. If many experts have failed to find efficient methods for a family of problems, a reduction from that family strongly suggests the new problem is also hard.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "This evidence is conditional. Its strength rests on the widely believed assumption that P and NP are different, and it does not settle that question. Readers should treat hardness claims as informed judgments tied to explicit assumptions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A practical way to recognize hardness is to look for patterns in failed attempts. When many different strategies all seem to run into the same wall, that pattern is a signal worth taking seriously. Researchers then try to link the problem to a known hard family, which turns an informal impression into a structured argument. Even so, students should remember that the field's conclusions are conditional on unproven but widely believed assumptions."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Lower bounds are difficult to prove in general, and the field has few unconditional results for the most famous problems."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f67_intractability_limits_practice",
+    "floorId": "floor_67",
+    "subjectId": "f67_intractability_limits",
+    "shelf": "Practice",
+    "title": "Intractability Limits: Practice",
+    "description": "Practical responses to hard computation, from restricted inputs to randomized and parameterized methods.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f67_intractability_limits_practice_c1",
+        "title": "Restricting the Input",
+        "pages": [
+          {
+            "id": "f67_intractability_limits_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "One response to hardness is to restrict the input to a special form. Many problems become easy on trees, on graphs of bounded width or on inputs with few distinct values. Recognizing a useful restriction in real data can turn an impossible task into a routine one.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Restriction requires honesty about the data. A method that assumes a shape the data does not have may fail silently. Testing the assumption on sample inputs is part of responsible engineering, and it should be repeated whenever the data source changes."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Identify structure present in the data",
+                  "Design a method for that structure",
+                  "Test assumptions on representative samples",
+                  "Report when inputs fall outside the assumptions"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_intractability_limits_practice_c2",
+        "title": "Randomness and Parameters",
+        "pages": [
+          {
+            "id": "f67_intractability_limits_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Randomized methods can solve some hard problems quickly with high probability. Parameterized methods run efficiently when a chosen parameter stays small even if the input grows. Both approaches accept a limited form of hardness and work within it rather than against it.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each approach has trade offs. Randomized answers carry a small chance of error that repetition can reduce, and parameterized methods may still be impractical if the parameter is moderately large. A clear statement of the guarantee lets users decide whether the method fits their needs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Engineers facing a hard problem often begin by asking whether they truly need an exact answer for every possible input. Many applications accept near optimal results, need answers only for realistic data, or can tolerate occasional failures with a known probability. Clarifying these requirements early can change a seemingly impossible task into one that is entirely manageable. Documenting the trade offs chosen helps reviewers judge whether the solution fits the real need."
+              },
+              {
+                "kind": "historical-note",
+                "text": "A method that is correct with high probability is often good enough in practice, but its users must understand what the remaining risk means."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

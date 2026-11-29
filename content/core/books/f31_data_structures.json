@@ -1,0 +1,181 @@
+[
+  {
+    "id": "f31_data_structures_foundations",
+    "floorId": "floor_31",
+    "subjectId": "f31_data_structures",
+    "shelf": "Foundations",
+    "title": "Data Structures: Foundations",
+    "description": "The main structures used to hold collections of data and what each one is good at.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f31_data_structures_foundations_c1",
+        "title": "Arrays and lists",
+        "pages": [
+          {
+            "id": "f31_data_structures_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An array stores items in a row of memory, so any item can be read by its position in constant time. Inserting or removing items in the middle, however, may require moving many others.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A linked list stores each item with a pointer to the next one. Insertion is easy once you have found the position, but reaching an item means following the chain from the start.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Arrays suit fixed collections that are read often.",
+                  "Linked lists suit collections that change often.",
+                  "Both are building blocks for larger structures."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every collection of data has a shape, even when the shape is not written down. A contact list, a playlist and a family tree all hold items with different relationships. Recognising the shape of a problem is often the first step in choosing a good structure."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f31_data_structures_foundations_c2",
+        "title": "Trees and hashing",
+        "pages": [
+          {
+            "id": "f31_data_structures_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A tree arranges items in a hierarchy, with each node having child nodes. Balanced search trees keep the depth small so that lookup, insertion and deletion remain fast.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A hash table computes a number from each key and uses it to choose a storage slot. When the method works well, lookups take roughly constant time on average.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Hash tables became widely used in the twentieth century, and their performance depends on good hash functions and sensible resizing. Early programmers often had to build their own structures by hand, managing memory directly with considerable effort. Modern programming languages provide many ready made collections, which reduces errors but still leaves the choice of structure to the programmer. Knowing what each collection does well remains a valuable skill."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Memory use matters as much as speed. A structure that stores extra pointers or extra spare space can take a large share of available memory when many items are kept. Estimating the size of the data before choosing a structure prevents costly rewrites later."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f31_data_structures_practice",
+    "floorId": "floor_31",
+    "subjectId": "f31_data_structures",
+    "shelf": "Practice",
+    "title": "Data Structures: Practice",
+    "description": "Choosing a structure for a real problem and understanding the trade-offs involved.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f31_data_structures_practice_c1",
+        "title": "Choosing a structure",
+        "pages": [
+          {
+            "id": "f31_data_structures_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Start by asking which operations matter most. Do you mostly look items up, add them in order, or remove them from the ends?",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Frequent lookup by key: consider a hash table.",
+                  "Ordered reading with range queries: consider a balanced tree.",
+                  "First in, first out processing: consider a queue."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the choice simple. A plain array is often the fastest option for small collections, even when a more complex structure has better theory.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simple tests help compare structures for a given task. Load the same data into each candidate, perform the common operations and time them on a typical machine. Results from one machine may not hold on another, so repeat the test before drawing firm conclusions."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f31_data_structures_practice_c2",
+        "title": "Trade-offs in practice",
+        "pages": [
+          {
+            "id": "f31_data_structures_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Every structure trades one cost for another. A hash table uses more memory to gain speed, while a tree uses less extra memory but needs more comparisons.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure before optimising. A simple profiling run often shows that the slowest step is not the one you expected.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Many early programs chose structures by habit rather than by measurement, which led to slow software as data sets grew. A practical habit is to write down the expected size of the data, the common operations and the acceptable response time before choosing a structure. Those three notes often settle the decision in minutes, and they help others understand why the choice was made."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good structure design also makes code easier to read and test, which is a benefit that does not show up in speed figures.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Documenting the reason for a structure choice helps future maintainers. A short note explaining that lookups are frequent and order is not needed saves time when the code is changed. Clear reasons turn a technical decision into a shared understanding."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

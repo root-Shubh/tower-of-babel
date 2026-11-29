@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f79_clock_sync_foundations",
+    "floorId": "floor_79",
+    "subjectId": "f79_clock_sync",
+    "shelf": "Foundations",
+    "title": "Clock Synchronization: Foundations",
+    "description": "Clock Synchronization: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f79_clock_sync_foundations_c1",
+        "title": "Physical Clocks and Drift",
+        "pages": [
+          {
+            "id": "f79_clock_sync_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Every computer has a quartz oscillator that counts time, but no two oscillators run at exactly the same rate. Drift accumulates, so two machines that started together can disagree by milliseconds or more after hours.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Network synchronisation protocols exchange timestamps to estimate the offset and delay between a client and a server. The estimate assumes symmetric delays, and asymmetry in real networks introduces an error that cannot be fully removed.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Time sources such as satellite systems and atomic references provide accurate reference points. Local hardware still drifts between corrections, so systems must measure how confident they are in their current time.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A practical way to measure clock offset is a round trip. The client records its send time, the server records its receive and reply times, and the client records when the reply arrives. Half the round-trip time, corrected for processing at the server, estimates the offset.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Network delay is rarely symmetric, and this uncertainty limits how precise any offset estimate can be. Reporting the estimate together with its error bound makes it more honest and more useful.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_clock_sync_foundations_c2",
+        "title": "Logical Clocks",
+        "pages": [
+          {
+            "id": "f79_clock_sync_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Logical clocks avoid relying on physical time altogether. Lamport timestamps give events numbers that respect causality, meaning that if one event could have caused another, its number is smaller.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lamport clocks cannot tell whether two events are concurrent. Vector clocks keep one counter per process, which allows the system to detect that two updates were made without knowledge of each other.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hybrid logical clocks combine a physical component with a logical counter. They stay close to wall-clock time while still preserving causal order, which suits databases that expose timestamps to users.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lamport timestamps are often introduced with a message between two processes. The receiver sets its counter to one more than the larger of its own counter and the incoming timestamp. This rule ensures the send event always has a smaller number than the receive event.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lamport counters can grow large over long periods, so systems often need a way to bound or reset them safely. Designers must check that any reset preserves the causal order already recorded.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f79_clock_sync_practice",
+    "floorId": "floor_79",
+    "subjectId": "f79_clock_sync",
+    "shelf": "Practice",
+    "title": "Clock Synchronization: Practice",
+    "description": "Clock Synchronization: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f79_clock_sync_practice_c1",
+        "title": "Bounding Time Uncertainty",
+        "pages": [
+          {
+            "id": "f79_clock_sync_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Some systems represent time as an interval rather than a single value. The interval records the earliest and latest possible current time, so a transaction can wait out the uncertainty before committing.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Waiting out uncertainty trades latency for correctness. The longer the uncertainty bound, the longer a writer waits, so keeping drift low and synchronisation frequent directly improves performance.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Monitoring should track offset and drift between machines. An alert on rising uncertainty is often more useful than an alert on a fixed threshold, because the cause may be a failing time source.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "When a service depends on timestamps, begin by measuring the actual skew between its machines during a normal day and during peak load. Compare the spread with the ordering decisions the service makes. A margin far smaller than the skew is a warning sign.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Alerts on drift should include the machines involved and the time since their last synchronisation. This context helps operators decide whether the cause is a network fault or a failing clock.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_clock_sync_practice_c2",
+        "title": "Using Timestamps in Practice",
+        "pages": [
+          {
+            "id": "f79_clock_sync_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Timestamps used for ordering must be unique and monotonic on each node. Breaking ties with a node identifier keeps the order total, which helps last-writer-wins rules remain deterministic.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Relying on wall-clock time for ordering across machines can silently discard writes when clocks run behind. Designers should treat timestamps as hints unless the system has a bound on error.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Logging timestamps with their source and uncertainty makes later debugging much easier. A bare time stamp with no context often hides the very skew that caused the problem.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Logs gain value when every line includes an uncertainty estimate or at least the time source used. Operators can then judge whether two events on different machines can be ordered at all. This simple habit turns confusing incident timelines into clear sequences.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Logs from several machines should be merged using their recorded uncertainty rather than raw timestamps alone. This practice helps investigators avoid drawing firm conclusions from ambiguous times.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

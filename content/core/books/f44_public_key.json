@@ -1,0 +1,171 @@
+[
+  {
+    "id": "f44_public_key_foundations",
+    "floorId": "floor_44",
+    "subjectId": "f44_public_key",
+    "shelf": "Foundations",
+    "title": "Public Key Cryptography: Foundations",
+    "description": "Explains the idea of public and private keys and the hard problems behind them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f44_public_key_foundations_c1",
+        "title": "Two Keys",
+        "pages": [
+          {
+            "id": "f44_public_key_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "In a public key system, each person holds a private key and publishes a matching public key. A message encrypted with the public key can be decrypted only with the private key. This allows strangers to communicate securely without meeting in advance to exchange a shared secret."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Public key methods also support digital signatures. A signature made with a private key can be checked by anyone with the public key, which provides evidence that the signer holds the matching secret."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Key sizes for public key systems must be chosen with the expected lifetime of the data in mind. Information that must stay secret for decades needs stronger parameters than information that is useful only for minutes. This planning is part of responsible design."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Public key encrypts or verifies",
+                  "Private key decrypts or signs",
+                  "Keys are mathematically linked but computing one from the other is believed infeasible",
+                  "Certificates bind public keys to identities"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f44_public_key_foundations_c2",
+        "title": "Hard Problems",
+        "pages": [
+          {
+            "id": "f44_public_key_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Many public key systems rely on problems believed to be hard, such as factoring large integers or computing discrete logarithms. These tasks are easy in one direction and very difficult in the other when the numbers are large enough. The belief in their hardness is supported by decades of study but is not proven.",
+                "evidence": "disputed"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Large quantum computers would threaten some of these problems, which is why researchers are developing post-quantum schemes based on different mathematics. Migration to these schemes is a long process that must be planned carefully."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Elliptic curve systems provide similar security with much shorter keys than classical systems. Their efficiency makes them common in mobile devices and in network protocols. Their security also rests on hardness assumptions that are still actively studied."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Scholarly note: the security of public key systems is a conjecture backed by evidence, so it should be described with appropriate uncertainty."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f44_public_key_practice",
+    "floorId": "floor_44",
+    "subjectId": "f44_public_key",
+    "shelf": "Practice",
+    "title": "Public Key Cryptography: Practice",
+    "description": "Certificates and the trust that makes public keys useful.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f44_public_key_practice_c1",
+        "title": "Who Owns a Key?",
+        "pages": [
+          {
+            "id": "f44_public_key_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A public key is only useful if the reader knows whom it belongs to. Certificates are documents signed by a trusted authority that link a name to a public key. Browsers and operating systems store a list of trusted authorities so they can check these links automatically."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If a trusted authority is careless or compromised, false certificates can be issued. Revocation lists and short certificate lifetimes limit the damage from such mistakes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Organizations that issue or accept certificates should monitor expiry dates and plan renewals in advance. An expired certificate can cause outages that look like attacks to users. Automated reminders and tested renewal scripts reduce this risk."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Check the certificate chain up to a trusted root",
+                  "Confirm the name matches the server",
+                  "Check that the certificate has not expired",
+                  "Respond to revocation warnings promptly"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f44_public_key_practice_c2",
+        "title": "Practical Checks",
+        "pages": [
+          {
+            "id": "f44_public_key_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Users and administrators should treat certificate warnings as serious. Ignoring a warning can expose passwords and personal data to an impostor. Automated tools should fail closed rather than continue silently."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Key pinning and certificate transparency logs are techniques that make misissued certificates easier to detect. Each adds operational complexity, so teams weigh the benefits against the cost."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Private keys must be kept under strict control, often in hardware security modules or protected key stores. Access should be logged and limited to the smallest group that needs it. Losing control of a private key can invalidate every trust decision that depends on it."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Practical note: always check the domain in the address bar, since a valid certificate for a different domain still means the connection is not to the site you expected."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

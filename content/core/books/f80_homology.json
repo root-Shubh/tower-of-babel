@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f80_homology_foundations",
+    "floorId": "floor_80",
+    "subjectId": "f80_homology",
+    "shelf": "Foundations",
+    "title": "Homology: Foundations",
+    "description": "Homology: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f80_homology_foundations_c1",
+        "title": "Chains and Boundaries",
+        "pages": [
+          {
+            "id": "f80_homology_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A simplicial complex is a space built by gluing points, edges, triangles and their higher analogues. Each piece is a simplex, and the collection of simplices forms a combinatorial model of the shape.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A k-chain is a formal sum of k-simplices with integer coefficients. The boundary operator sends each simplex to the alternating sum of its faces, and this map has the important property that applying it twice gives zero.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cycles are chains with zero boundary, and boundaries are chains that are the boundary of something one dimension higher. Because every boundary is a cycle, the quotient of cycles by boundaries is well defined.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A small example helps fix the idea. Take a triangle with its interior filled in and compare it with a hollow triangle made of three edges. The filled version has no one-dimensional hole because its loop bounds a region, while the hollow version keeps its loop as an essential cycle.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Subdividing a complex changes its cells but not its homology, which is a useful check on any calculation. Recomputing after a subdivision is a quick way to catch arithmetic mistakes.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_homology_foundations_c2",
+        "title": "Homology Groups",
+        "pages": [
+          {
+            "id": "f80_homology_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The k-th homology group is the quotient of k-cycles by k-boundaries. Its rank counts independent k-dimensional holes, so a circle has one hole in dimension one and a sphere has one in dimension two.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Homology is a homotopy invariant, meaning spaces that can be continuously deformed into each other have the same groups. This makes it a practical tool for distinguishing shapes that look different but share topology.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Computing homology reduces to linear algebra over the integers or a field. Smith normal form and related methods extract torsion, which records subtler information than rank alone.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Homology groups are often computed from a matrix of boundary coefficients. Each row or column records how one simplex maps to its faces, and standard row reduction then reveals the rank and torsion. Working through a small complex by hand builds confidence before using software.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Exact sequences often reveal the answer before a full computation is attempted. Counting ranks through the sequence can settle a question with very little algebra.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f80_homology_practice",
+    "floorId": "floor_80",
+    "subjectId": "f80_homology",
+    "shelf": "Practice",
+    "title": "Homology: Practice",
+    "description": "Homology: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f80_homology_practice_c1",
+        "title": "Exact Sequences",
+        "pages": [
+          {
+            "id": "f80_homology_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A sequence of groups and homomorphisms is exact when the image of each map equals the kernel of the next. Exact sequences package relationships between the homology of a space, a subspace and their quotient.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The long exact sequence of a pair connects the homology of a subspace with that of the full space. Knowing some groups lets you deduce others, which often avoids direct computation.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mayer-Vietoris sequences apply when a space is covered by two open sets whose intersection is understood. This gives a way to compute the homology of spheres and other shapes built from simpler parts.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "When studying exact sequences, draw the diagram and label each map before trying to prove anything. Checking that the image of one arrow equals the kernel of the next is a concrete exercise. Many errors in homology calculations come from mislabelled maps rather than from faulty theory.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mayer-Vietoris checks should include a sanity test on a space whose homology is already known, such as a sphere. Passing this test gives confidence in the pieces used.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f80_homology_practice_c2",
+        "title": "Applications to Data Shape",
+        "pages": [
+          {
+            "id": "f80_homology_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Persistent homology tracks which holes appear and disappear as a scale parameter grows across a point cloud. Features that persist over a long range of scales are usually considered significant.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Barcodes and persistence diagrams summarise these features as intervals. They are stable under small perturbations of the data, which is why they are used in shape analysis.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Results depend on the chosen construction, such as Vietoris-Rips or Cech complexes, and on the sampling of the data. Interpreting persistence therefore requires care about what the input actually represents.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Persistence results are sensitive to how points are sampled and how scales are chosen. Repeating the computation with several random subsamples shows whether a feature is robust or an artefact. Reporting this stability alongside the diagram helps readers judge the finding.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Persistence diagrams should be compared across several random seeds or subsamples before interpretation. Features that appear in every run are more likely to reflect the underlying shape.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

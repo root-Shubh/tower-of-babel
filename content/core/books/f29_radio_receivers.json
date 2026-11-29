@@ -1,0 +1,183 @@
+[
+  {
+    "id": "f29_radio_receivers_foundations",
+    "floorId": "floor_29",
+    "subjectId": "f29_radio_receivers",
+    "shelf": "Foundations",
+    "title": "Radio Receivers: Foundations",
+    "description": "An introduction to how a receiver selects one station from many and recovers the message it carries.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f29_radio_receivers_foundations_c1",
+        "title": "Selecting a Frequency",
+        "pages": [
+          {
+            "id": "f29_radio_receivers_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A radio receiver must pick one frequency out of the many signals present at its antenna. A tuned circuit, which resonates at a chosen frequency, is the basic tool for this selection.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Early receivers used simple resonant circuits and crystal detectors, and listeners often needed careful adjustment to hear a station clearly. Later designs added amplification and more selective filters.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Antenna: collects the incoming waves",
+                  "Tuned circuit: selects the wanted frequency",
+                  "Amplifier: raises the signal level",
+                  "Detector: recovers the message from the carrier"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_radio_receivers_foundations_c2",
+        "title": "Superheterodyne Design",
+        "pages": [
+          {
+            "id": "f29_radio_receivers_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The superheterodyne design mixes the incoming signal with a local oscillator to shift it to a fixed intermediate frequency. Filters and amplifiers tuned to that single frequency can then work with high selectivity. Early receivers were often built as crystal sets that needed no battery, drawing their power from the incoming signal itself. Their output was faint, so they were usually used with headphones and close to a strong transmitter.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The design became dominant in the twentieth century because it gives good sensitivity and selectivity across a wide tuning range. Most radios, including many modern ones, still use a version of it.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Several engineers claimed credit for developing the superheterodyne idea during the First World War, and the patent history is disputed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Noise sets a practical limit on how weak a signal a receiver can detect. Every electronic component adds some random electrical noise, and the front-end amplifier largely sets the overall noise performance. Careful design keeps this added noise low so that faint stations remain audible.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Automatic gain control adjusts the amplifier so that strong and weak stations produce similar output levels. This feature makes listening more comfortable and protects later stages from overload when a powerful transmitter is close by.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f29_radio_receivers_practice",
+    "floorId": "floor_29",
+    "subjectId": "f29_radio_receivers",
+    "shelf": "Practice",
+    "title": "Radio Receivers: Practice",
+    "description": "Practical steps for tuning a receiver, checking its selectivity and keeping its electrical parts safe.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f29_radio_receivers_practice_c1",
+        "title": "Tuning and Selectivity",
+        "pages": [
+          {
+            "id": "f29_radio_receivers_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The resonant frequency of a tuned circuit depends on its inductance and capacitance. Choosing values that place resonance at the target frequency is a standard design step, and small component tolerances shift the result.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Selectivity describes how well a receiver rejects nearby unwanted signals. Narrow filters improve selectivity but may distort the message, so the right bandwidth depends on the kind of signal being received.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Compute the resonant frequency",
+                  "Adjust the tuning element",
+                  "Check the response with a known signal",
+                  "Measure the rejection of adjacent channels"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f29_radio_receivers_practice_c2",
+        "title": "Antenna and Power Safety",
+        "pages": [
+          {
+            "id": "f29_radio_receivers_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Outdoor antennas can contact overhead power lines, and a fall from a ladder or mast is a serious risk. Keep antennas well clear of power lines, use a qualified installer for rooftop or mast work, and never connect an antenna to mains-powered equipment without isolation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Receivers with mains-powered supplies contain high-voltage circuits even when switched off. Only trained people should open such equipment, and capacitors inside may remain charged.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lightning protection and proper grounding reduce the risk of damage and injury from storms. Disconnecting the antenna during thunderstorms is a simple precaution that many operators follow.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sensitivity is often quoted as the smallest signal that gives a specified quality of output. Measuring it requires a calibrated signal source and an agreed test method. Comparing receivers fairly depends on using the same bandwidth and the same test conditions for each.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Image rejection is an important figure of merit for superheterodyne receivers. It describes how well the receiver ignores a signal at the mirror frequency on the other side of the local oscillator. Measuring it requires a second generator at a known frequency.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

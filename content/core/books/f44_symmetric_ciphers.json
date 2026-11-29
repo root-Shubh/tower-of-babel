@@ -1,0 +1,171 @@
+[
+  {
+    "id": "f44_symmetric_ciphers_foundations",
+    "floorId": "floor_44",
+    "subjectId": "f44_symmetric_ciphers",
+    "shelf": "Foundations",
+    "title": "Symmetric Ciphers: Foundations",
+    "description": "Introduces block and stream ciphers and why key secrecy matters.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f44_symmetric_ciphers_foundations_c1",
+        "title": "Keys and Plain Text",
+        "pages": [
+          {
+            "id": "f44_symmetric_ciphers_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A symmetric cipher uses the same secret key for encryption and decryption. The plaintext is transformed into ciphertext that looks random to anyone who does not know the key. Security depends on the key remaining secret, not on keeping the algorithm hidden, a principle stated by Auguste Kerckhoffs in the nineteenth century."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Classic ciphers such as the Caesar shift were easy to break with frequency analysis because they preserved patterns in the text. Modern ciphers are designed to destroy statistical patterns through repeated mixing operations."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A stream cipher produces a keystream that is combined with the plaintext, often by bitwise exclusive or. If the same keystream is ever reused, the combination of two ciphertexts reveals information about the plaintexts. This is a classic and serious mistake."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Stream ciphers generate a keystream and combine it with data",
+                  "Block ciphers encrypt fixed-size groups of bits",
+                  "Modes of operation extend a block cipher to longer messages",
+                  "Keys must be generated from a strong random source"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f44_symmetric_ciphers_foundations_c2",
+        "title": "Block Cipher Modes",
+        "pages": [
+          {
+            "id": "f44_symmetric_ciphers_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A block cipher on its own encrypts one block at a time, so the mode of operation decides how blocks are chained. Electronic codebook mode reveals repeated blocks and should be avoided for most purposes. Modes that add an initialization vector or a nonce hide these patterns."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Authenticated encryption combines confidentiality with a check that the ciphertext was not altered. Using an unauthenticated mode can allow attackers to change messages without detection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Block ciphers are often described by their block size and key size. Common block sizes today are small enough to be sensitive to the amount of data encrypted under one key. Designers account for this when they choose limits for each key."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Historical note: Kerckhoffs's principle is still a useful guide because it forces designers to rely on well-studied public algorithms rather than secret ones."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f44_symmetric_ciphers_practice",
+    "floorId": "floor_44",
+    "subjectId": "f44_symmetric_ciphers",
+    "shelf": "Practice",
+    "title": "Symmetric Ciphers: Practice",
+    "description": "Using encryption correctly in applications and avoiding common errors.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f44_symmetric_ciphers_practice_c1",
+        "title": "Never Invent Your Own Scheme",
+        "pages": [
+          {
+            "id": "f44_symmetric_ciphers_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Developers should use established libraries rather than writing their own encryption routines. Subtle mistakes such as reusing a nonce or comparing secrets with timing leaks can destroy the protection of an otherwise strong algorithm. Vetted libraries have been reviewed and tested by many experts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choosing a current authenticated mode and a key of adequate length is usually the most important practical decision. The recommended choices change over time, so teams should review them regularly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Developers working with symmetric encryption should prefer high-level, authenticated interfaces offered by mature libraries. These interfaces handle nonces, padding and tag checks in a tested way. Writing custom wrappers around low-level primitives increases the chance of error."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Use a maintained cryptographic library",
+                  "Generate keys with a cryptographically secure generator",
+                  "Never reuse a nonce with the same key",
+                  "Store keys separately from the data they protect"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f44_symmetric_ciphers_practice_c2",
+        "title": "Key Management",
+        "pages": [
+          {
+            "id": "f44_symmetric_ciphers_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Most real security failures involve keys rather than algorithms. Keys copied into source code, logs or shared folders can be stolen easily. Systems should limit who can read keys and rotate them when staff or systems change."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Key rotation means replacing a key on a schedule so that a compromised key has limited value. Re-encrypting existing data after rotation may be needed for full protection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Code reviews for cryptographic changes should focus on inputs, outputs and key handling. Reviewers check where keys come from, how long they live and whether they are ever written to logs. These checks are simple but often reveal real problems."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Caution: a password or key hard-coded into a published application should be treated as already exposed and replaced."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

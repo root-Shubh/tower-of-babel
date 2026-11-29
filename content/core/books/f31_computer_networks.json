@@ -1,0 +1,182 @@
+[
+  {
+    "id": "f31_computer_networks_foundations",
+    "floorId": "floor_31",
+    "subjectId": "f31_computer_networks",
+    "shelf": "Foundations",
+    "title": "Computer Networks: Foundations",
+    "description": "The layered structure of networks and the protocols that let different machines communicate.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f31_computer_networks_foundations_c1",
+        "title": "Layers and protocols",
+        "pages": [
+          {
+            "id": "f31_computer_networks_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Networks are built in layers. Each layer offers a service to the layer above and relies on the one below, so that a web page request does not need to know how the signal travels through the wire.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A protocol is an agreed set of rules for messages, including their format, order and error handling. Shared protocols let devices from different makers work together.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Physical layer: signals on cable or radio.",
+                  "Network layer: addressing and routing between networks.",
+                  "Transport layer: reliable or fast delivery between programs."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A layered design means that a change in one layer can often be made without rewriting the others. For example, a new kind of cable can be used while the protocols above it remain the same. This separation has helped networks grow from small local groups into a global system."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f31_computer_networks_foundations_c2",
+        "title": "Packets and addresses",
+        "pages": [
+          {
+            "id": "f31_computer_networks_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Data is divided into packets, each with a header that carries the destination address. Routers read these headers and forward each packet toward its goal.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The Internet Protocol was designed in the 1970s around the idea that packets could take different routes and still arrive, and that the network did not need to remember each conversation.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The packet switching idea was developed independently by several research groups in the 1960s before it became the basis of the modern Internet. The layered model also helps with troubleshooting, because a fault can be traced upward or downward until the failing layer is found. A device that cannot reach a website may have a cable problem, an addressing error or a fault in the name lookup, and each has a different fix. Thinking in layers turns a vague problem into a sequence of simple checks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Addresses identify devices, but names make them easier to remember. The naming system translates a readable name into a numeric address, allowing people to use familiar words. When the translation fails, the request cannot reach the intended destination even though the network itself works."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f31_computer_networks_practice",
+    "floorId": "floor_31",
+    "subjectId": "f31_computer_networks",
+    "shelf": "Practice",
+    "title": "Computer Networks: Practice",
+    "description": "Understanding how a request travels across a network and what can go wrong on the way.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f31_computer_networks_practice_c1",
+        "title": "Following a request",
+        "pages": [
+          {
+            "id": "f31_computer_networks_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "When you open a web page, your device resolves a name to an address, opens a connection, sends a request and receives packets in return. Each step depends on the layers below it.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Resolve the name to an address.",
+                  "Open a connection with the server.",
+                  "Send the request and collect the response packets.",
+                  "Display the page once all parts have arrived."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Delays and losses are normal on shared links, and good protocols recover from them by resending missing packets.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Monitoring a home or office network can be done with simple tools that show which devices are connected and how much data they use. Regular checks help spot unfamiliar devices or sudden changes. Recording a baseline makes unusual activity easier to recognise."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f31_computer_networks_practice_c2",
+        "title": "Reliability and security",
+        "pages": [
+          {
+            "id": "f31_computer_networks_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Packets can be lost, duplicated or delivered out of order. Transport protocols use sequence numbers and acknowledgements to rebuild the original data in the right order.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Encryption protects the content of messages in transit, but it does not hide the fact that two devices are talking, and it does not fix weak passwords or unsafe software.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early networks trusted every machine on the link, which later made attacks such as spoofing much easier to carry out. Good network habits include changing default passwords, keeping firmware up to date and separating guest devices from important ones. Each step is small, but together they reduce the chance that a single weak device exposes the whole network. Writing the settings down makes it easier to restore them after a problem."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good network practice includes keeping software updated, using strong keys and limiting which services are open to the outside world.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Networks rely on many parties cooperating, including equipment makers, service providers and standards bodies. Agreeing on shared rules is slow, but it allows devices from many sources to communicate. This cooperation is one reason networking standards have lasted for decades."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "f70_protein_folding_foundations",
+    "floorId": "floor_70",
+    "subjectId": "f70_protein_folding",
+    "shelf": "Foundations",
+    "title": "Protein Folding: Foundations",
+    "description": "The structure of proteins and the forces that guide a chain into a stable shape.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f70_protein_folding_foundations_c1",
+        "title": "Levels of Structure",
+        "pages": [
+          {
+            "id": "f70_protein_folding_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A protein is a chain of amino acids. Its primary structure is the sequence itself. Local patterns such as helices and sheets form the secondary structure, and the whole folded chain forms the tertiary structure. Some proteins assemble several chains into a quaternary structure.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Function depends on shape. An enzyme's active site, a receptor's binding pocket and a structural fiber's stiffness all come from the way the chain has folded. A misfolded protein may lose its function or form harmful clumps."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Primary structure is the amino acid sequence",
+                  "Secondary structure includes helices and sheets",
+                  "Tertiary structure is the full folded chain",
+                  "Quaternary structure joins several chains"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_protein_folding_foundations_c2",
+        "title": "Forces in Folding",
+        "pages": [
+          {
+            "id": "f70_protein_folding_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Folding is driven by many weak interactions, including hydrogen bonds, hydrophobic effects and electrostatic attractions. Hydrophobic side chains tend to hide inside the folded protein, while polar groups tend to face the surrounding water.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The early idea that the sequence alone determines the native structure was supported by experiments in the 1960s and 1970s. Researchers still debate how much cellular machinery helps folding in crowded conditions.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A useful picture of folding is a rugged landscape in which the chain explores many shapes and tends to settle into lower energy states. The native shape is usually the deepest and most stable valley, although the path to it can be complicated. Students can explore this idea with simple simulations or diagrams, which reveal why a chain may get trapped in a shallow valley when conditions push it too quickly."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Chaperone proteins help many newly made chains fold correctly and prevent them from sticking together."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f70_protein_folding_practice",
+    "floorId": "floor_70",
+    "subjectId": "f70_protein_folding",
+    "shelf": "Practice",
+    "title": "Protein Folding: Practice",
+    "description": "Predicting structure, misfolding diseases and the cellular quality control that responds to them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f70_protein_folding_practice_c1",
+        "title": "Predicting Shape",
+        "pages": [
+          {
+            "id": "f70_protein_folding_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Predicting a protein's shape from its sequence has been a major goal for decades. Methods range from physical simulations to statistical models trained on known structures. Recent computational advances have made accurate predictions possible for many proteins.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Predicted structures are models, not measurements. Experimental methods such as X-ray crystallography and cryo electron microscopy remain essential for confirming shapes, especially for proteins that change form or bind partners."
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Use sequence and known structures as input",
+                  "Check predictions against experiments",
+                  "Note regions with low confidence",
+                  "Recognize that flexible regions vary"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f70_protein_folding_practice_c2",
+        "title": "When Folding Fails",
+        "pages": [
+          {
+            "id": "f70_protein_folding_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Misfolded proteins can aggregate into deposits that damage tissue. Several neurodegenerative conditions are associated with such deposits. Cells respond with chaperones, with degradation pathways and with stress signals that slow new protein production.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The link between particular aggregates and particular diseases is an active area of research. Some causal questions remain unresolved, and treatments are still being developed and tested.",
+                "evidence": "uncertain"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practical work on proteins often requires producing them in host cells, purifying them and confirming that the folded product is active. Conditions such as temperature, salt and the presence of partner molecules all influence the result. Experienced researchers record these conditions carefully, because a small change in buffer composition can produce a protein that looks correct but behaves differently in later experiments."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Researchers also confirm folding with several methods, such as spectroscopy that reports on shape and assays that test activity. Agreement between independent measurements gives far more confidence than any single readout."
+              },
+              {
+                "kind": "historical-note",
+                "text": "General education about these conditions should always be checked against qualified medical sources."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

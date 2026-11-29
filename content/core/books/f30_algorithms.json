@@ -1,0 +1,183 @@
+[
+  {
+    "id": "f30_algorithms_foundations",
+    "floorId": "floor_30",
+    "subjectId": "f30_algorithms",
+    "shelf": "Foundations",
+    "title": "Algorithms: Foundations",
+    "description": "An introduction to step-by-step procedures and to the idea of measuring how their cost grows with input size.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f30_algorithms_foundations_c1",
+        "title": "Procedures With Clear Steps",
+        "pages": [
+          {
+            "id": "f30_algorithms_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An algorithm is a finite, unambiguous sequence of steps that transforms an input into an output. Recipes, long division and sorting a deck of cards are everyday examples of procedures that can be written as algorithms.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The word algorithm comes from the name of a ninth-century mathematician whose writings on arithmetic spread widely. The formal study of algorithms grew much later, when computing machines made precise procedures essential.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Input: data the procedure receives",
+                  "Steps: operations that are clearly defined",
+                  "Termination: the procedure must end",
+                  "Output: the result for the given input"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f30_algorithms_foundations_c2",
+        "title": "How Cost Grows",
+        "pages": [
+          {
+            "id": "f30_algorithms_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The cost of an algorithm is often described by how its number of steps grows with the size of the input. Linear search checks items one by one, so its cost grows in proportion to the number of items.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Binary search needs a sorted list but halves the remaining range at each step, so its cost grows much more slowly. Comparing such growth rates is usually more informative than timing a single run on one machine.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early programmers often measured speed by counting machine instructions, and the more abstract measures in use today developed as the field matured."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some problems have no efficient algorithm known, and some have none at all. Computer scientists classify problems by the cost of the best known methods. Recognizing that a problem is hard is valuable, because it directs effort toward approximate methods or toward narrower versions of the task.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Greedy methods make the locally best choice at each step, and they are correct for some problems but not others. A common lesson is to prove that a greedy choice never blocks the best overall answer before relying on it in practice.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f30_algorithms_practice",
+    "floorId": "floor_30",
+    "subjectId": "f30_algorithms",
+    "shelf": "Practice",
+    "title": "Algorithms: Practice",
+    "description": "Practical steps for designing, testing and comparing simple algorithms with careful reasoning about correctness.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f30_algorithms_practice_c1",
+        "title": "Designing and Testing",
+        "pages": [
+          {
+            "id": "f30_algorithms_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A good algorithm is designed by first stating the input and output precisely, then choosing a method and checking it on small examples by hand. Edge cases such as empty input or repeated values often reveal the most errors.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Testing shows that an implementation works on the cases tested, but it cannot prove correctness for every input. Reasoning about invariants, which are conditions that stay true during the procedure, gives stronger assurance.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "State the input and output",
+                  "Work through small examples by hand",
+                  "Test edge cases such as empty input",
+                  "Reason about why each step keeps the goal in view"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f30_algorithms_practice_c2",
+        "title": "Responsible Use",
+        "pages": [
+          {
+            "id": "f30_algorithms_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Algorithms that make decisions about people, such as ranking applicants or allocating services, can encode unfair assumptions present in their data. Reviewing inputs and outcomes for such bias is part of responsible design.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Software that controls physical equipment or affects health, safety or finances must be tested and reviewed before use. Errors in such systems can cause injury or loss, so do not rely on an untested procedure in these settings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Documenting the assumptions, limits and known failure cases of an algorithm helps others use it correctly. A short note on what the procedure does not handle is often as valuable as the code itself.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Benchmarking an algorithm should use inputs of several sizes, and results should be reported with the hardware and software conditions. Timing a single run tells little about general behavior. Plotting time against input size helps reveal the growth pattern.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pseudocode allows a procedure to be described before it is implemented in a specific language. Writing it clearly, then checking it against a few hand-worked examples, often exposes missing steps before any code is typed.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

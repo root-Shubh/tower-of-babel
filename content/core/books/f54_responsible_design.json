@@ -1,0 +1,174 @@
+[
+  {
+    "id": "f54_responsible_design_foundations",
+    "floorId": "floor_54",
+    "subjectId": "f54_responsible_design",
+    "shelf": "Foundations",
+    "title": "Responsible Design: Foundations",
+    "description": "Introduces value-sensitive design and the early questions that shape technology.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f54_responsible_design_foundations_c1",
+        "title": "Values in Design",
+        "pages": [
+          {
+            "id": "f54_responsible_design_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Technologies embody choices about what they do, who they serve and what they assume about users. Value-sensitive design asks designers to identify the human values at stake, such as privacy, safety or autonomy, and to consider them from the beginning rather than after launch."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Early questions include who will use the system, who might be affected without using it, and what could go wrong. Answering these questions honestly shapes the features that are built and those that are left out."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Designers often rely on personas to represent users, but personas can hide differences in ability, language and circumstance. Including a wide range of people in research helps prevent designs that work only for a narrow group. Diverse testing is a practical safeguard."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Identify the people affected by the system",
+                  "List the values that could be harmed or advanced",
+                  "Consider misuse as well as intended use",
+                  "Revisit these questions as the system changes"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f54_responsible_design_foundations_c2",
+        "title": "From Principles to Practice",
+        "pages": [
+          {
+            "id": "f54_responsible_design_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Principles such as fairness and transparency are easy to endorse but hard to apply. Teams turn them into concrete requirements, tests and review steps, so that each principle has an owner and a way of being checked."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Trade-offs between values are often unavoidable, for example between accuracy and privacy. Making those trade-offs explicit in documentation allows later reviewers to understand and challenge them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Accessibility is a design value that benefits many users, not only those with permanent disabilities. Captions, clear contrast and simple language help people in many situations. Treating accessibility as a requirement from the start is more effective than later fixes."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Scholarly note: the relationship between stated principles and actual product behaviour is widely studied, and many organizations struggle to close that gap."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f54_responsible_design_practice",
+    "floorId": "floor_54",
+    "subjectId": "f54_responsible_design",
+    "shelf": "Practice",
+    "title": "Responsible Design: Practice",
+    "description": "Running design reviews that surface risks before release.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f54_responsible_design_practice_c1",
+        "title": "Design Reviews",
+        "pages": [
+          {
+            "id": "f54_responsible_design_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A design review brings together engineers, designers and people with domain expertise to examine a proposed system. Reviewers look for risks to users, failures under stress and assumptions that may not hold in practice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reviews are most useful when they happen early and when participants feel safe raising concerns. A review that only approves decisions already made adds little value."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teams can use checklists to prompt consideration of risks at each stage of development. Checklists work best when they are short and tied to concrete actions. Reviewing them after each release helps improve them."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Invite people who will be affected",
+                  "Record risks and decide who owns each one",
+                  "Set criteria for release and for pausing",
+                  "Follow up on actions after launch"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f54_responsible_design_practice_c2",
+        "title": "Documentation",
+        "pages": [
+          {
+            "id": "f54_responsible_design_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Clear documentation describes what the system is for, what data it uses, how it was tested and what its known limitations are. Such records help future teams maintain the system responsibly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Documentation should be updated when the system changes, since outdated descriptions can mislead people about its current behaviour."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Product metrics can encourage behaviour that conflicts with user wellbeing, such as maximizing time spent. Teams should examine which metrics they optimize and whether these metrics reflect what users actually value."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Design teams can prepare for unexpected use by writing down the situations they did not intend the product to serve. Reviewing these scenarios early can reveal safeguards that are worth building. Even a short list of foreseeable misuses can change design priorities."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Practical note: a short, honest limitations section in product documentation is often more useful than promotional claims."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

@@ -1,0 +1,181 @@
+[
+  {
+    "id": "f63_neurons_foundations",
+    "floorId": "floor_63",
+    "subjectId": "f63_neurons",
+    "shelf": "Foundations",
+    "title": "Neurons and Signalling: Foundations",
+    "description": "The structure of neurons, how electrical impulses arise across the membrane, and how synapses transmit signals between cells.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f63_neurons_foundations_c1",
+        "title": "The Neuron",
+        "pages": [
+          {
+            "id": "f63_neurons_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A neuron is a cell specialised for receiving, processing and sending signals. Its branching dendrites collect input from other cells, its cell body integrates that input, and a long axon carries the output to distant targets, often ending at many synapses."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Neurons maintain unequal distributions of ions across their membranes. These differences create a resting voltage, and changes in the membrane's permeability to ions produce brief electrical impulses called action potentials."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Dendrites receive input from other neurons",
+                  "The cell body integrates incoming signals",
+                  "The axon carries impulses to its targets"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_neurons_foundations_c2",
+        "title": "Synapses",
+        "pages": [
+          {
+            "id": "f63_neurons_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Most communication between neurons happens at synapses, where an electrical impulse triggers the release of chemical messengers called neurotransmitters. These molecules cross a tiny gap and bind to receptors on the next cell, which may excite or inhibit it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Synapses can strengthen or weaken with use, a property thought to underlie learning. Researchers study these changes in detail, though the precise mechanisms differ between brain regions and remain an active area of investigation."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The idea that neurons are separate cells connected at synapses was debated in the late nineteenth century before electron microscopy confirmed the structure of synaptic gaps."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Neuroscience also draws on comparisons across species. Many basic features of neurons, such as their electrical signalling and chemical synapses, are shared widely among animals, which allows researchers to study simpler organisms and apply the results to humans. Such comparisons must be made carefully, because differences in scale and organisation can change how a principle works in practice."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": ["Electrical signalling is shared widely across animals"]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f63_neurons_practice",
+    "floorId": "floor_63",
+    "subjectId": "f63_neurons",
+    "shelf": "Practice",
+    "title": "Neurons and Signalling: Practice",
+    "description": "Applying neuron biology: recording activity, interpreting signals and recognising the limits of current models.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f63_neurons_practice_c1",
+        "title": "Recording Neural Activity",
+        "pages": [
+          {
+            "id": "f63_neurons_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Electrical activity can be recorded with electrodes placed near or within neurons, or with surface sensors that detect summed signals from large populations. Each method trades precision, coverage and invasiveness, and the choice depends on the question being asked."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Raw recordings contain noise and artefacts, so researchers filter and check their data carefully before drawing conclusions. A pattern that appears in one recording may disappear once control conditions are added."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Electrodes record single cells or populations",
+                  "Filter and inspect recordings before analysis",
+                  "Check that results survive proper control conditions"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f63_neurons_practice_c2",
+        "title": "Interpreting Signals Carefully",
+        "pages": [
+          {
+            "id": "f63_neurons_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Spikes are not the whole story. Brain activity also includes slow waves, chemical changes and metabolic signals, and each carries information about different aspects of function. Models that treat neurons as simple switches capture some behaviour but miss much of the richness of real cells."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Control for noise and recording artefacts",
+                  "Compare conditions with matched controls",
+                  "Report the number of cells and animals or participants",
+                  "Treat simplified models as tools, not truths"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Careful interpretation builds a realistic picture of brain function. It also protects against overstated claims that can mislead the public about what neuroscience has shown."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Imaging and recording technologies continue to improve, and each new method brings its own interpretation challenges. Researchers should compare new tools against established ones and be explicit about what each can and cannot reveal. Careful validation protects the field from building conclusions on measurements that are not yet well understood."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Compare new recording tools with established methods",
+                  "State what each technique can and cannot reveal",
+                  "Validate measurements before drawing conclusions",
+                  "Report how many cells, animals or participants were studied"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

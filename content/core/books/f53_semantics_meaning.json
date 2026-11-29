@@ -1,0 +1,175 @@
+[
+  {
+    "id": "f53_semantics_meaning_foundations",
+    "floorId": "floor_53",
+    "subjectId": "f53_semantics_meaning",
+    "shelf": "Foundations",
+    "title": "Semantics: Foundations",
+    "description": "Introduces word meaning, sentence meaning and the role of context.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f53_semantics_meaning_foundations_c1",
+        "title": "What Words Mean",
+        "pages": [
+          {
+            "id": "f53_semantics_meaning_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Semantics studies how meaning is attached to words and combined into the meanings of sentences. A word may have several senses, and its meaning in a sentence depends on the words around it and on the situation in which it is used."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Meaning can be studied through reference, which links words to things in the world, and through sense, which describes how a word presents its referent. Both help explain why two expressions can refer to the same thing yet differ in meaning."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Truth conditions describe what must be the case for a sentence to be true. Knowing these conditions helps explain how we judge whether a claim matches the world. The approach is central to formal semantics."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Words can have multiple related senses",
+                  "Reference links expressions to things",
+                  "Sense describes how a referent is presented",
+                  "Context can narrow or change an interpretation"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f53_semantics_meaning_foundations_c2",
+        "title": "Compositional Meaning",
+        "pages": [
+          {
+            "id": "f53_semantics_meaning_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The principle of compositionality holds that the meaning of a sentence depends on the meanings of its parts and the way they are combined. This principle helps explain how speakers understand novel sentences."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Not all meaning seems compositional. Idioms, metaphors and implied meanings sometimes depart from the literal combination of words, and researchers continue to debate how best to describe these cases.",
+                "evidence": "disputed"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quantifiers such as every, some and most have different logical properties. Their interpretation can depend on context, as when some is used to mean at least some but not all. Linguists study these patterns closely."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Scholarly note: the boundary between semantics and pragmatics, which studies meaning in use, is itself a topic of ongoing discussion."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f53_semantics_meaning_practice",
+    "floorId": "floor_53",
+    "subjectId": "f53_semantics_meaning",
+    "shelf": "Practice",
+    "title": "Semantics: Practice",
+    "description": "Using precise meaning in technical and everyday writing.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f53_semantics_meaning_practice_c1",
+        "title": "Precise Language",
+        "pages": [
+          {
+            "id": "f53_semantics_meaning_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Precise writing chooses words whose meanings match the intended claim. Terms with overlapping senses should be defined when they are used in a technical context, so readers do not draw different conclusions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ambiguity can creep in through pronouns, qualifiers and vague quantities. Rereading a text with the question what does this mean exactly often reveals gaps."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Glossaries help teams keep technical terms consistent across documents. Each entry should give a definition, an example and a note on related terms that must not be confused. Keeping the glossary current prevents drift."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Define technical terms at first use",
+                  "Replace vague words with specific ones",
+                  "Check what pronouns refer to",
+                  "State quantities and qualifiers explicitly"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f53_semantics_meaning_practice_c2",
+        "title": "Meaning in Context",
+        "pages": [
+          {
+            "id": "f53_semantics_meaning_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Context shapes interpretation, so the same sentence may be understood differently in a legal document and in a casual conversation. Writers should consider who will read the text and what they already know."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Misunderstandings often arise from unstated assumptions. Making those assumptions explicit can save time and prevent disputes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Readers from different backgrounds may interpret the same word differently. Writers can reduce this risk by giving examples and by testing draft text with people outside their field."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Software for search and recommendation relies on how words are related, and its results depend on the meanings encoded in its data. Developers should test whether synonyms and related terms are treated sensibly. Errors here can make systems miss relevant information without any obvious warning."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Practical note: in contracts, instructions and safety information, ambiguous wording can cause serious harm, so reviewers should look for unclear terms."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

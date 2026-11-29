@@ -1,0 +1,178 @@
+[
+  {
+    "id": "f99_climate_models_foundations",
+    "floorId": "floor_99",
+    "subjectId": "f99_climate_models",
+    "shelf": "Foundations",
+    "title": "Climate Models: Foundations",
+    "description": "How equations and grids represent the climate system.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f99_climate_models_foundations_c1",
+        "title": "Grids and Equations",
+        "pages": [
+          {
+            "id": "f99_climate_models_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Climate models divide the atmosphere, ocean, ice and land into grids and solve equations describing motion, heat and moisture in each cell. Because the equations cannot be solved exactly, models use numerical methods and approximations for processes too small to resolve. Students should also appreciate that a model is judged by its usefulness for a question, and that the same model can be excellent for one purpose and weak for another."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Processes such as cloud formation occur at scales smaller than the grid, so they are represented through parameterizations. These approximations are a major source of uncertainty."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Model resolution affects what can be simulated. Finer grids capture more detail but require far more computing power, so modelers balance resolution against the number of runs they can afford. This balance shapes which questions a model can answer well."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Grids divide the planet into cells.",
+                  "Equations describe physical processes.",
+                  "Small scale processes need parameterization.",
+                  "Parameterizations add uncertainty."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_climate_models_foundations_c2",
+        "title": "Testing Models",
+        "pages": [
+          {
+            "id": "f99_climate_models_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Models are tested by how well they reproduce past observations and by how they behave under known changes. Agreement with some observations builds confidence, but it does not prove every prediction. Modelers also work to keep their codes transparent, so that colleagues can trace how each physical process is represented in the equations."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparing many independent models helps show which conclusions are robust and which depend on specific choices."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Models are also used to explore scenarios rather than to forecast a single outcome. Scenarios describe possible futures, and their differences reveal how sensitive the climate is to particular assumptions."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Climate modeling began with simple calculations and grew into large computational systems over several decades."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f99_climate_models_practice",
+    "floorId": "floor_99",
+    "subjectId": "f99_climate_models",
+    "shelf": "Practice",
+    "title": "Climate Models: Practice",
+    "description": "Interpreting model output responsibly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f99_climate_models_practice_c1",
+        "title": "Reading Model Output",
+        "pages": [
+          {
+            "id": "f99_climate_models_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Model output can be overwhelming, so analysts begin with the question they want to answer and extract only the variables that address it. They check that the model setup matches the experiment described in the documentation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ensembles of runs show the spread of possible outcomes. A single run can look precise while hiding large uncertainty."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start by reproducing a published result before making changes. Reproduction checks that your setup matches the reference, which prevents confusing differences in configuration with differences in science."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare a model with observations from several independent sources. Agreement across different data sets is a stronger check than agreement with a single record."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "State the question first.",
+                  "Check the model setup and documentation.",
+                  "Use ensembles to show spread.",
+                  "Avoid over reading a single run."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f99_climate_models_practice_c2",
+        "title": "Communicating Uncertainty",
+        "pages": [
+          {
+            "id": "f99_climate_models_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Communicating uncertainty clearly helps decision makers understand what is known and what is not. Ranges and probabilities are more honest than single values. Keeping a written list of known model limitations alongside the results helps prevent misunderstanding when figures are shared beyond the research team."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Explain the limits of each model and avoid implying more precision than the evidence supports."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Document every change to model settings and explain its purpose. A clear record allows others to understand why results differ from earlier runs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write a short summary of what the model can and cannot answer. Such a summary helps prevent the model from being used for questions it was never designed to address."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Guidance on uncertainty has been developed by many scientific bodies to help communicate complex results to the public."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

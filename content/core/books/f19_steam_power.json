@@ -1,0 +1,161 @@
+[
+  {
+    "id": "f19_steam_power_foundations",
+    "floorId": "floor_19",
+    "subjectId": "f19_steam_power",
+    "shelf": "Foundations",
+    "title": "Steam Power: Foundations",
+    "description": "An introduction to how heat turned water into mechanical motion and why that mattered for early industry.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f19_steam_power_foundations_c1",
+        "title": "Water Becomes Pressure",
+        "pages": [
+          {
+            "id": "f19_steam_power_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A steam engine uses the pressure of vapor to push a piston or turn a shaft. Water is heated in a closed boiler until it becomes steam, and the steam occupies far more volume than the liquid it came from. When that vapor is admitted into a cylinder, its pressure moves a piston back and forth.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The basic idea is older than the industrial factory. Early devices that used steam pressure were built as curiosities and demonstrations, but practical engines came later, when builders needed a reliable way to pump water out of flooded mines. Pumping was a clear and urgent problem, so it drove early experiments.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Boiler: heats water until it becomes steam",
+                  "Cylinder: converts steam pressure into piston motion",
+                  "Valve: controls when steam enters and leaves the cylinder",
+                  "Exhaust or condenser: releases or cools the spent steam"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f19_steam_power_foundations_c2",
+        "title": "Why Engines Improved",
+        "pages": [
+          {
+            "id": "f19_steam_power_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Engine designers faced a steady problem: much of the heat in the fuel escaped without doing useful work. Each generation of machines tried to reduce that loss by better insulation, better valves, and by letting steam expand in more than one stage. The goal was simply to get more motion from the same coal.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Higher pressure could also increase output, but it raised the risk of boiler failure. Boilers were built from riveted iron and later steel, and inspectors and safety valves became necessary parts of any installation. Accidents taught builders that pressure vessels need careful design and regular checking."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early engines were often rated by how much water they could lift, a practice that helped buyers compare machines in units they already understood."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f19_steam_power_practice",
+    "floorId": "floor_19",
+    "subjectId": "f19_steam_power",
+    "shelf": "Practice",
+    "title": "Steam Power: Practice",
+    "description": "A practical look at how steam systems are evaluated, operated and kept safe in an industrial setting.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 11,
+    "chapters": [
+      {
+        "id": "f19_steam_power_practice_c1",
+        "title": "Measuring Output",
+        "pages": [
+          {
+            "id": "f19_steam_power_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Judging a steam plant means looking at more than its size. Engineers compare the energy supplied in fuel with the useful work delivered at the shaft or piston. The ratio between them is a clear way to describe how much of the input becomes motion.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Operators also track steam pressure, temperature and flow rate over time. A small change in any of these can signal a leak, a blocked valve or a poorly tuned fire, and early detection usually costs less than a repair after a breakdown.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Fuel energy supplied per hour",
+                  "Work delivered at the output shaft",
+                  "Boiler pressure and water level",
+                  "Exhaust temperature and back pressure"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f19_steam_power_practice_c2",
+        "title": "Safe Operation",
+        "pages": [
+          {
+            "id": "f19_steam_power_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Pressurized steam and hot boiler surfaces can cause severe burns and explosions. Only trained personnel should operate or repair steam equipment, and every boiler must have working pressure relief valves."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good practice begins with inspection before start-up. Operators check water levels, gauges, safety valves and fittings, and they confirm that the pressure is rising at a safe rate. Shutdown follows an equally defined sequence so that metal does not cool too quickly and crack.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Records matter as much as checks. A logbook of pressures, repairs and inspections lets a maintenance team see patterns that a single reading cannot show, and it provides evidence when a regulator or insurer asks whether a machine was kept in sound condition. A useful habit is to note every change made to a boiler, including the date, the reason and the person responsible, so that later staff can understand why the plant behaves as it does."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

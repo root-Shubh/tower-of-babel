@@ -1,0 +1,194 @@
+[
+  {
+    "id": "f90_stellar_structure_foundations",
+    "floorId": "floor_90",
+    "subjectId": "f90_stellar_structure",
+    "shelf": "Foundations",
+    "title": "Stellar Structure: Foundations",
+    "description": "Stellar Structure: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f90_stellar_structure_foundations_c1",
+        "title": "Hydrostatic Equilibrium",
+        "pages": [
+          {
+            "id": "f90_stellar_structure_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A star is held together against its own gravity by pressure gradients. Hydrostatic equilibrium means that at each radius the inward pull of gravity is balanced by the outward push of pressure.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The mass of a star determines its central pressure and temperature. More massive stars have hotter cores and burn their fuel much faster than less massive ones.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Equations of stellar structure combine mass conservation, hydrostatic equilibrium, energy transport and energy generation. Solving them with suitable boundary conditions gives the internal profile of a star.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A balloon held under water shows the role of pressure balance. The outward push of the air is matched by the water pressure around it, so the balloon keeps its size. A star behaves similarly, with gravity taking the place of the water.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stellar models should state their mass, composition and age in the same table. A reader can then compare models directly.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f90_stellar_structure_foundations_c2",
+        "title": "Energy Transport",
+        "pages": [
+          {
+            "id": "f90_stellar_structure_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Energy travels outward by radiation in the deep interior, where material is dense and opaque. Photons are scattered many times, so the outward flow of energy is slow.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "In the outer layers, convection carries energy when temperature gradients become steep. Convective zones mix material and affect the star surface composition and activity.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The transition between radiative and convective regions depends on opacity, which in turn depends on temperature, density and composition. Accurate opacity tables are therefore essential.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Opacity can be explored with a comparison of glass and fog. Light passes through clear glass easily, but fog scatters it many times. The same idea explains why energy in a star interior takes a long time to escape.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Opacity tables should be cited with their version, since updates can shift predicted structures. Version information keeps results reproducible.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f90_stellar_structure_practice",
+    "floorId": "floor_90",
+    "subjectId": "f90_stellar_structure",
+    "shelf": "Practice",
+    "title": "Stellar Structure: Practice",
+    "description": "Stellar Structure: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f90_stellar_structure_practice_c1",
+        "title": "Equation of State",
+        "pages": [
+          {
+            "id": "f90_stellar_structure_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The equation of state relates pressure to density, temperature and composition. In stellar interiors, the gas is often ionised, and radiation pressure can become significant in massive stars.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Degenerate electron pressure, from quantum mechanics, supports white dwarfs and the cores of evolved stars. It does not depend on temperature in the same way as ordinary gas pressure.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choosing the right equation of state affects the predicted radius and structure. Small errors in pressure can produce large differences in the overall model.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Solving the structure equations is easiest for a simple model star. Choose a mass and radius, set boundary conditions at the centre and surface, and integrate step by step. Checking that the result makes sense for the chosen mass builds confidence.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Convergence checks should compare runs with finer grids to confirm that the solution has settled. A model that changes with the grid is not yet reliable.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f90_stellar_structure_practice_c2",
+        "title": "Modelling Stars on Computers",
+        "pages": [
+          {
+            "id": "f90_stellar_structure_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Stellar models are built by integrating the structure equations from the centre outward and matching at the surface. Iteration adjusts parameters until the solutions connect smoothly.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparing models with observed luminosity, temperature and radius tests the physics used. Discrepancies often point to missing processes such as rotation or magnetic fields.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Uncertainties in nuclear rates and opacities propagate into predictions. Good practice reports ranges rather than single values when the inputs are not well known.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparing a model with observations requires consistent definitions. Use the same radius and temperature definitions for both and note the uncertainties in each measurement. Careful matching prevents apparent disagreements that come from mismatched definitions.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Parameter sensitivity should be reported for the most uncertain inputs. This report shows which predictions depend most on assumptions.",
+                "evidence": "scholarly-interpretation"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

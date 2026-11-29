@@ -25,3 +25,5 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 - Shelves and books: each subject has shelves, and each shelf holds several books. Tap a
   book to read it: chapters and pages, with its licence and authorship at the end. The
   first 72 subjects each have two shelves with one book each (SVTOB-82).
+- The Tower now has 100 floors, from Primitive Survival to Grand Synthesis. Each floor has
+  four subjects, and each subject has two shelves with one book each (SVTOB-83).

@@ -1,0 +1,178 @@
+[
+  {
+    "id": "f28_spacetime_foundations",
+    "floorId": "floor_28",
+    "subjectId": "f28_spacetime",
+    "shelf": "Foundations",
+    "title": "Spacetime: Foundations",
+    "description": "An introduction to the idea that space and time form one four-dimensional framework.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f28_spacetime_foundations_c1",
+        "title": "Events and Coordinates",
+        "pages": [
+          {
+            "id": "f28_spacetime_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An event is something that happens at a particular place and time. Describing it requires three spatial coordinates and one time coordinate, which together locate the event in a four-dimensional structure called spacetime.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "In the early twentieth century, mathematicians and physicists realized that the special theory of relativity mixes space and time coordinates when observers move relative to one another. The combined structure made it natural to treat time as a dimension alongside space.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Three spatial dimensions",
+                  "One time dimension",
+                  "Events as points in spacetime",
+                  "Worldlines as paths of objects through spacetime"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f28_spacetime_foundations_c2",
+        "title": "The Interval",
+        "pages": [
+          {
+            "id": "f28_spacetime_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The spacetime interval between two events combines their spatial separation and time separation in a way that all inertial observers agree on. Different observers may disagree about the separate space and time values, but they agree on the interval.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Whether spacetime is a physical entity or a useful mathematical description is a question that physicists and philosophers still discuss. The working theory uses the geometry to predict measurable effects with high accuracy.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The geometric formulation was developed with help from mathematicians who had studied non-Euclidean geometry in the nineteenth century."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The geometry of spacetime is described mathematically by a metric, which tells how distances and intervals are measured. Special relativity uses a flat metric, while general relativity allows the metric to vary from place to place. This difference is the mathematical root of gravity as curvature.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Minkowski's geometric formulation, developed shortly after Einstein's special theory, showed that relativity could be expressed as a four-dimensional geometry. This framing made the invariance of the interval natural and helped prepare the ground for general relativity.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f28_spacetime_practice",
+    "floorId": "floor_28",
+    "subjectId": "f28_spacetime",
+    "shelf": "Practice",
+    "title": "Spacetime: Practice",
+    "description": "Practical diagrams and calculations for comparing events and intervals in spacetime.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f28_spacetime_practice_c1",
+        "title": "Drawing Spacetime Diagrams",
+        "pages": [
+          {
+            "id": "f28_spacetime_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A spacetime diagram plots time on one axis and position on the other. The path of a light ray appears as a line at 45 degrees when the scales are chosen so that light moves one unit of distance per unit of time.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Events that can be connected by a path slower than light are said to be timelike separated, and their order is the same for all observers. Events that are spacelike separated can have their time order reversed by different observers.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Choose units where light moves one unit per unit time",
+                  "Plot each event as a point",
+                  "Draw worldlines for moving objects",
+                  "Classify pairs of events as timelike, lightlike or spacelike"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f28_spacetime_practice_c2",
+        "title": "Common Misreadings",
+        "pages": [
+          {
+            "id": "f28_spacetime_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Relativity is often used loosely in advertising and in pseudoscientific claims. Statements that relativity allows travel backward in time or that it supports any belief system are not supported by the theory, so check claims against reliable sources."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A common mistake is to treat spacetime diagrams as photographs of what an observer sees. A diagram shows coordinates in a chosen frame, while observation involves the delay of light traveling to the eye.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Checking the sign of the interval before interpreting a diagram prevents many errors. Keeping the same convention throughout a problem makes the reasoning easier to follow.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The invariant interval can be written as the squared time separation minus the squared spatial separation, in units where light speed is one. Calculating it for pairs of events quickly sorts them into types. The result is the same for every inertial observer, which makes it a reliable check.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

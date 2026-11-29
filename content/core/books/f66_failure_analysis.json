@@ -1,0 +1,196 @@
+[
+  {
+    "id": "f66_failure_analysis_foundations",
+    "floorId": "floor_66",
+    "subjectId": "f66_failure_analysis",
+    "shelf": "Foundations",
+    "title": "Failure Analysis: Foundations",
+    "description": "The methods of failure investigation, the role of evidence and human factors, and how findings are turned into lasting improvements.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f66_failure_analysis_foundations_c1",
+        "title": "Investigating a Failure",
+        "pages": [
+          {
+            "id": "f66_failure_analysis_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A failure investigation begins by preserving evidence, documenting what happened and establishing a clear timeline. Investigators collect records, examine failed parts and interview people involved, keeping in mind that early assumptions can be wrong."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Root cause analysis looks beyond the immediate trigger to the conditions that allowed the failure to occur. A broken component may be the trigger, while a missing check, an unclear procedure or a shortage of staff may be the deeper cause."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Preserve evidence before it changes",
+                  "Build an accurate timeline from reliable records",
+                  "Look for conditions behind the trigger"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_failure_analysis_foundations_c2",
+        "title": "Human and Organisational Factors",
+        "pages": [
+          {
+            "id": "f66_failure_analysis_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Most serious failures involve people and organisations as well as technology. Pressure to meet schedules, confusing interfaces, unclear responsibilities and poor communication can all contribute, and they deserve as much attention as hardware faults."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Preserve evidence before it changes",
+                  "Build a clear timeline from reliable records",
+                  "Look for the conditions behind the trigger",
+                  "Consider people, procedures and pressures"
+                ]
+              },
+              {
+                "kind": "historical-note",
+                "text": "Investigations of major accidents in aviation and industry have often led to changes in training, procedures and design standards across entire fields."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Failure analysis also benefits from the knowledge of front-line staff. Operators who work with a system every day often notice small signs of trouble long before they appear in formal records. Encouraging them to report observations, and taking those reports seriously, improves the quality of investigations and reduces the chance of repeating errors."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Front-line staff often notice early warning signs",
+                  "Encourage reports and take them seriously",
+                  "Investigate observations before drawing conclusions",
+                  "Pressure and fatigue often shape human decisions during failures",
+                  "Good investigations record context as well as events"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f66_failure_analysis_practice",
+    "floorId": "floor_66",
+    "subjectId": "f66_failure_analysis",
+    "shelf": "Practice",
+    "title": "Failure Analysis: Practice",
+    "description": "Turning findings into improvement: recommendations, verification of fixes and measuring whether lessons stick.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f66_failure_analysis_practice_c1",
+        "title": "Writing Useful Recommendations",
+        "pages": [
+          {
+            "id": "f66_failure_analysis_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Recommendations should be specific, assigned to an owner and linked to the causes they address. Vague advice such as be more careful rarely changes behaviour, while a concrete change to a procedure or a design usually does."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each recommendation should have a measure of success, so that the organisation can tell whether it has worked after a reasonable period."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Assign each recommendation a clear owner",
+                  "Define how success will be measured",
+                  "Test fixes before closing the investigation"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f66_failure_analysis_practice_c2",
+        "title": "Verifying Fixes",
+        "pages": [
+          {
+            "id": "f66_failure_analysis_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A fix is only valuable once it has been verified. Testing the change, monitoring its effect in operation and checking for new side effects provide the evidence needed to close an investigation with confidence."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Assign each recommendation an owner",
+                  "Define how success will be measured",
+                  "Test fixes before relying on them",
+                  "Review whether lessons persist over time"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lessons learned must be kept alive. Training, shared records and periodic reviews help new staff understand past failures, so that hard-won knowledge is not lost when people move on."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Investigation reports should be shared with the organisations that could learn from them. Publishing sanitised findings, while protecting confidential details, allows others to recognise similar risks in their own systems. A culture of open learning spreads the benefits of each investigation far beyond the incident that prompted it."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Publish sanitised findings for other organisations",
+                  "Protect confidential details in shared reports",
+                  "Invite others to review recommendations",
+                  "Learn across organisations as well as within them",
+                  "Keep findings accessible to new staff",
+                  "Share findings in language that practitioners can act on",
+                  "Track whether recommendations change practice after a year"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]
