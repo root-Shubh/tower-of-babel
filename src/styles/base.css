@@ -512,3 +512,60 @@ button {
   font-size: 0.85rem;
   opacity: 0.8;
 }
+
+/* Personal notes (SVTOB-84) */
+.notes {
+  margin-top: var(--space-5);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-line);
+}
+
+.notes__form,
+.notes__item {
+  display: grid;
+  gap: var(--space-2);
+  margin-block: var(--space-3);
+}
+
+.notes__label {
+  font-weight: 600;
+}
+
+.notes__input {
+  width: 100%;
+  font: inherit;
+  padding: var(--space-2);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: inherit;
+}
+
+.notes__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.notes__item {
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+}
+
+.notes__body {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.notes__meta {
+  margin: 0;
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
+.notes__actions {
+  display: flex;
+  gap: var(--space-3);
+}

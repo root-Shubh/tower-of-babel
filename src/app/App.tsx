@@ -10,6 +10,8 @@ import {
 import { App as NativeApp } from "@capacitor/app";
 import { floorsInOrder, loadCorePack, subjectsOnFloor } from "../content/library";
 import { HomeBase } from "../homebase/HomeBase";
+import { addNote, deleteNote, editNote, loadNotes, type Note, saveNotes } from "../notes/notes";
+import { NotesPanel } from "../notes/NotesPanel";
 import { loadVisitedFloors, saveVisitedFloors } from "../progress/visitedFloors";
 import { FloorView } from "../tower/FloorView";
 import { BookView } from "../tower/BookView";
@@ -29,6 +31,11 @@ export function App() {
   const floors = useMemo(() => floorsInOrder(pack), [pack]);
   const [state, dispatch] = useReducer(navigationReducer, undefined, initialNavigation);
   const [visited, setVisited] = useState(loadVisitedFloors);
+  const [notes, setNotes] = useState<Note[]>(loadNotes);
+  const updateNotes = useCallback((next: Note[]) => {
+    setNotes(next);
+    saveNotes(next);
+  }, []);
   const mainRef = useRef<HTMLElement>(null);
   const entry = currentEntry(state);
 
@@ -155,10 +162,30 @@ export function App() {
     screen = <TowerView floors={floors} visited={visited} onEnterFloor={enterFloor} />;
   }
 
+  // Notes attach to the floor, subject or book on screen (SVTOB-84).
+  const noteTarget =
+    location.screen === "floor"
+      ? { kind: "floor" as const, id: location.floorId }
+      : location.screen === "subject"
+        ? { kind: "subject" as const, id: location.subjectId }
+        : location.screen === "book"
+          ? { kind: "book" as const, id: location.bookId }
+          : null;
+
   return (
     <div className="app" data-environment={state.active}>
       <main className="app__main" ref={mainRef}>
         {screen}
+        {noteTarget ? (
+          <NotesPanel
+            kind={noteTarget.kind}
+            targetId={noteTarget.id}
+            notes={notes}
+            onAdd={(body) => updateNotes(addNote(notes, noteTarget, body))}
+            onEdit={(id, body) => updateNotes(editNote(notes, id, body))}
+            onDelete={(id) => updateNotes(deleteNote(notes, id))}
+          />
+        ) : null}
       </main>
       <EnvironmentSwitch
         current={state.active}
