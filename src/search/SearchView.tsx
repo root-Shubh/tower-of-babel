@@ -9,7 +9,18 @@ interface Props {
   onOpen: (hit: Hit) => void;
 }
 
-const KIND_LABEL: Record<HitKind, string> = { floor: "Floors", subject: "Subjects", book: "Books" };
+const KIND_LABEL: Record<HitKind, string> = {
+  floor: "Floors",
+  subject: "Subjects",
+  book: "Books",
+  own: "Your books",
+};
+const ONE: Record<HitKind, string> = {
+  floor: "Floor",
+  subject: "Subject",
+  book: "Book",
+  own: "Your book",
+};
 
 /**
  * Search across floors, subjects and books (SVTOB-79). Results can be narrowed by kind.
@@ -34,10 +45,7 @@ export function SearchView({ index, initialQuery = "", onSearched, onOpen }: Pro
         onSubmit={(event) => {
           event.preventDefault();
           setQuery(text.trim());
-          if (text.trim() !== "") {
-            const { facets } = search(index, text.trim());
-            onSearched(text.trim(), facets.floor + facets.subject + facets.book);
-          }
+          if (text.trim() !== "") onSearched(text.trim(), total(search(index, text.trim()).facets));
         }}
       >
         <label className="notes__label" htmlFor="search-input">
@@ -62,9 +70,8 @@ export function SearchView({ index, initialQuery = "", onSearched, onOpen }: Pro
       ) : (
         <>
           <div className="search__facets" role="group" aria-label="Narrow by kind">
-            {(["all", "floor", "subject", "book"] as const).map((option) => {
-              const { floor, subject, book } = result.facets;
-              const count = option === "all" ? floor + subject + book : result.facets[option];
+            {(["all", "floor", "subject", "book", "own"] as const).map((option) => {
+              const count = option === "all" ? total(result.facets) : result.facets[option];
               return (
                 <button
                   key={option}
@@ -88,7 +95,7 @@ export function SearchView({ index, initialQuery = "", onSearched, onOpen }: Pro
               {hits.map((hit) => (
                 <li key={`${hit.doc.kind}-${hit.doc.id}`}>
                   <button type="button" className="search__hit" onClick={() => onOpen(hit)}>
-                    <span className="search__kind">{KIND_LABEL[hit.doc.kind].slice(0, -1)}</span>
+                    <span className="search__kind">{ONE[hit.doc.kind]}</span>
                     <span className="search__title">{hit.doc.title}</span>
                     <span className="search__snippet">{hit.snippet}</span>
                   </button>
@@ -100,4 +107,8 @@ export function SearchView({ index, initialQuery = "", onSearched, onOpen }: Pro
       )}
     </section>
   );
+}
+
+function total(facets: Record<HitKind, number>): number {
+  return Object.values(facets).reduce((sum, n) => sum + n, 0);
 }

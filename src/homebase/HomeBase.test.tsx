@@ -26,6 +26,17 @@ function show(props: Partial<React.ComponentProps<typeof HomeBase>> = {}) {
       explored={1}
       log={log}
       notes={[]}
+      shelf={{
+        books: [],
+        ready: true,
+        adding: null,
+        problems: [],
+        texts: new Map(),
+        add: async () => {},
+        remove: async () => {},
+        setPosition: none,
+        loadTexts: async () => {},
+      }}
       onEnterTower={none}
       onOpen={none}
       onSearchAgain={none}

@@ -19,6 +19,8 @@ import { buildLinkGraph, type LinkGraph } from "../links/graph";
 import { PlaceLinks } from "../links/PlaceLinks";
 import type { ContentPack } from "../content/schema";
 import { resolvePlace } from "./places";
+import { OwnReader } from "../shelf/OwnReader";
+import { useShelf } from "../shelf/useShelf";
 import { SearchView } from "../search/SearchView";
 import { loadVisitedFloors, saveVisitedFloors } from "../progress/visitedFloors";
 import { FloorView } from "../tower/FloorView";
@@ -42,8 +44,23 @@ export function App() {
   const [notes, setNotes] = useState<Note[]>(loadNotes);
   const [log, setLog] = useState<LogEntry[]>(loadLog);
   const [lastQuery, setLastQuery] = useState("");
+  const shelf = useShelf();
+  const { books: ownBooks, texts: ownTexts, loadTexts } = shelf;
   // Both are built on first use, so they do not slow the app's launch.
-  const index = useMemo(() => once(() => buildIndex(pack)), [pack]);
+  const index = useMemo(
+    () =>
+      once(() =>
+        buildIndex(
+          pack,
+          ownBooks.map((b) => ({
+            id: b.id,
+            title: b.title,
+            text: `${b.author} ${ownTexts.get(b.id) ?? ""}`,
+          })),
+        ),
+      ),
+    [pack, ownBooks, ownTexts],
+  );
   const graph = useMemo(() => once(() => buildLinkGraph(pack)), [pack]);
   const record = useCallback((entry: LogEntry) => {
     setLog((prev) => {
@@ -68,7 +85,7 @@ export function App() {
   // Every way of opening a place goes through here, so each one is logged.
   const open = useCallback(
     (placeId: string) => {
-      const place = resolvePlace(pack, placeId);
+      const place = resolvePlace(pack, placeId, ownBooks);
       if (!place) return;
       navigate({ type: "push", location: place.location });
       record({ type: "visit", place: placeId, label: place.label, at: new Date().toISOString() });
@@ -81,11 +98,18 @@ export function App() {
         return next;
       });
     },
-    [navigate, record, pack],
+    [navigate, record, pack, ownBooks],
   );
   const enterFloor = useCallback((floorId: string) => open("floor:" + floorId), [open]);
   const openSubject = useCallback((subjectId: string) => open("subject:" + subjectId), [open]);
   const openBook = useCallback((bookId: string) => open("book:" + bookId), [open]);
+
+  // The words of your own books are read only when you come to search them.
+  const searching = currentEntry(state).location.screen === "search";
+  const ownIds = ownBooks.map((b) => b.id).join();
+  useEffect(() => {
+    if (searching) void loadTexts();
+  }, [searching, ownIds, loadTexts]);
 
   useLayoutEffect(() => {
     if (mainRef.current) mainRef.current.scrollTop = entry.scrollTop;
@@ -116,6 +140,7 @@ export function App() {
         explored={visited.size}
         log={log}
         notes={notes}
+        shelf={shelf}
         onEnterTower={() => navigate({ type: "switch", environment: "tower" })}
         onOpen={open}
         onSearchAgain={(query) => {
@@ -123,6 +148,20 @@ export function App() {
           navigate({ type: "push", location: { screen: "search" } });
         }}
       />
+    );
+  } else if (location.screen === "own") {
+    const book = ownBooks.find((b) => b.id === location.bookId);
+    screen = book ? (
+      <OwnReader
+        key={book.id}
+        book={book}
+        onBack={() => navigate({ type: "back" })}
+        onPosition={(position) => shelf.setPosition(book.id, position)}
+      />
+    ) : (
+      <p className="floor__note">
+        {shelf.ready ? "This book is no longer on your shelf." : "Opening your bookshelf…"}
+      </p>
     );
   } else if (location.screen === "search") {
     screen = (
@@ -203,7 +242,9 @@ export function App() {
         ? { kind: "subject" as const, id: location.subjectId }
         : location.screen === "book"
           ? { kind: "book" as const, id: location.bookId }
-          : null;
+          : location.screen === "own"
+            ? { kind: "own" as const, id: location.bookId }
+            : null;
 
   return (
     <div className="app" data-environment={state.active}>

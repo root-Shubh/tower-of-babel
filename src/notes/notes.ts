@@ -7,7 +7,7 @@
  * every access is guarded and the app keeps working without it.
  */
 
-export type NoteTargetKind = "floor" | "subject" | "book";
+export type NoteTargetKind = "floor" | "subject" | "book" | "own";
 
 export interface Note {
   id: string;
@@ -87,7 +87,7 @@ function isNote(value: unknown): value is Note {
   const n = value as Record<string, unknown>;
   return (
     typeof n.id === "string" &&
-    (n.targetKind === "floor" || n.targetKind === "subject" || n.targetKind === "book") &&
+    ["floor", "subject", "book", "own"].includes(n.targetKind as string) &&
     typeof n.targetId === "string" &&
     typeof n.body === "string" &&
     typeof n.createdAt === "string" &&
