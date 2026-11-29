@@ -2024,3 +2024,27 @@ button {
   font-size: 0.8rem;
   font-weight: 700;
 }
+
+/* Many open libraries (SVTOB-103) */
+.online__choice {
+  margin-bottom: var(--space-2);
+}
+
+.online__reports {
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+  color: var(--color-ink-muted);
+}
+
+.online__reports li[data-state="failed"] {
+  color: #c4524a;
+}
+
+.online__link {
+  display: inline-block;
+  min-height: 32px;
+  font-weight: 700;
+  color: var(--color-accent);
+}

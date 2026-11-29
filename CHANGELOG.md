@@ -8,6 +8,8 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ### Added
 
+- Thirteen open libraries searched from the app, alone or together, for books and research
+  papers, and links to twenty-seven more that open in the browser (SVTOB-103).
 - A full-screen reader for your books: tap or swipe to turn pages, a slider to jump,
   contents, search, bookmarks, light, sepia and dark colours, lettering, spacing and PDF
   pinch zoom (SVTOB-102).

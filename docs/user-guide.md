@@ -72,7 +72,14 @@ Your books open full screen and remember where you stopped.
 
 On your bookshelf, tap **Find books online**.
 
-- **Internet Archive:** search, then tap **Add to bookshelf**. The app picks the smaller of
+- **Free libraries:** choose all book libraries, all research libraries, everything, or one,
+  then search and tap **Add to bookshelf**. Books: Internet Archive, Open Library, Wikisource,
+  Standard Ebooks (newest releases only), Wikibooks and Wikipedia (one page as a PDF).
+  Research: Europe PMC, PLOS, arXiv, HAL, Zenodo, OpenAlex and DOAJ. Each reports how it
+  answered; some are slow or limit how often they can be asked.
+- **In your browser:** other libraries that need a key or an email address, refuse apps or
+  offer no files open in your browser. Add what you save there from the bookshelf.
+- **Adding a book:** The app picks the smaller of
   the EPUB and PDF, shows its progress, and offers **Read** when it is there. You can leave
   the screen while it downloads. Only books published before 1930 are listed. Their advice on health, chemicals and safety may be
   wrong or dangerous, and EPUBs made from scans often contain reading errors.

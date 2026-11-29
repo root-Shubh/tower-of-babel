@@ -126,8 +126,9 @@ describe("OPDS catalogues", () => {
 });
 
 describe("the online library screen", () => {
-  const search = () => {
-    fireEvent.change(screen.getByLabelText("Search old books"), { target: { value: "bees" } });
+  const search = (choice = "archive") => {
+    fireEvent.change(screen.getByLabelText("Search in"), { target: { value: choice } });
+    fireEvent.change(screen.getByLabelText("Search free libraries"), { target: { value: "bees" } });
     fireEvent.click(screen.getByRole("button", { name: "Find" }));
   };
 
