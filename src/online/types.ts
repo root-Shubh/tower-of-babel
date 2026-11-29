@@ -22,6 +22,8 @@ export interface Listing {
   detail: string;
   /** Files ready to fetch. Empty when they must be looked up first. */
   downloads: Download[];
+  /** Looks the files up, for a library that lists them separately. */
+  lookup?: (net: import("./net").Net) => Promise<Download[]>;
   /** A further page of a catalogue this entry opens. */
   open?: string;
 }

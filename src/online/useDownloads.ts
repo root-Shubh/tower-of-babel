@@ -1,5 +1,4 @@
 import { useCallback, useRef, useState } from "react";
-import { archiveFiles } from "./archive";
 import { deviceNet, type Net, OnlineError } from "./net";
 import { checkFile, inspectPdf, type PdfInspector } from "./safety";
 import { type Download, fileName, type Listing, MAX_DOWNLOAD } from "./types";
@@ -62,7 +61,7 @@ export function useDownloads(
         set({ phase: "fetching" });
         const offered = entry.downloads.length
           ? entry.downloads
-          : await archiveFiles(net, entry.id);
+          : ((await entry.lookup?.(net)) ?? []);
         if (!offered.length) throw new OnlineError("This book has no file that can be downloaded.");
         const files = candidates(offered);
         if (!files.length) throw new OnlineError("Every file of this book is larger than 60 MB.");

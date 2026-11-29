@@ -75,6 +75,7 @@ export function readResults(text: string): Listing[] {
         detail: first(doc.date).slice(0, 4),
         source: { name: sourceName(doc.collection), host: "archive.org" },
         downloads: [],
+        lookup: (net: Net) => archiveFiles(net, id),
       },
     ];
   });

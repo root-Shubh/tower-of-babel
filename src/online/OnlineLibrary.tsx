@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { searchArchive } from "./archive";
+import { addressFor, ELSEWHERE } from "./elsewhere";
+import { chosen, PAGE, SOURCES } from "./sources";
 import { loadCatalogs, storeCatalogs } from "./catalogs";
 import { deviceNet, type Net, OnlineError, secure } from "./net";
 import { parseOpds } from "./opds";
@@ -14,12 +15,28 @@ interface Props {
   net?: Net;
 }
 
-type Source = "archive" | "catalog";
+type Tab = "search" | "catalog" | "elsewhere";
+
+interface Report {
+  name: string;
+  state: "searching" | "done" | "failed";
+  note: string;
+}
 
 interface Results {
   title: string;
   entries: Listing[];
+  /** How each searched library answered. */
+  reports?: Report[];
   next?: () => void;
+}
+
+/** The first of each list, then the second of each, and so on. */
+function interleave<T>(lists: T[][]): T[] {
+  const longest = Math.max(0, ...lists.map((list) => list.length));
+  return Array.from({ length: longest }, (_, i) =>
+    lists.flatMap((list) => list.slice(i, i + 1)),
+  ).flat();
 }
 
 /**
@@ -27,7 +44,8 @@ interface Results {
  * requested until the explorer presses a button.
  */
 export function OnlineLibrary({ downloads, onOpen, onBack, net = deviceNet }: Props) {
-  const [source, setSource] = useState<Source>("archive");
+  const [source, setSource] = useState<Tab>("search");
+  const [choice, setChoice] = useState("books");
   const [words, setWords] = useState("");
   const [address, setAddress] = useState("");
   const [catalogs, setCatalogs] = useState(loadCatalogs);
@@ -48,14 +66,41 @@ export function OnlineLibrary({ downloads, onOpen, onBack, net = deviceNet }: Pr
     }
   };
 
+  // Every chosen library is asked at once, and each one's books appear as it answers.
   const search = (query: string, page: number) =>
     run("Searching…", async () => {
-      const entries = await searchArchive(net, query, page);
-      setResults({
-        title: `Internet Archive: “${query}”, page ${page}`,
-        entries,
-        next: entries.length === 20 ? () => void search(query, page + 1) : undefined,
-      });
+      const libraries = chosen(choice);
+      const several = libraries.length > 1;
+      const found: Listing[][] = libraries.map(() => []);
+      const reports: Report[] = libraries.map((l) => ({
+        name: l.name,
+        state: "searching",
+        note: "searching…",
+      }));
+      let more = false;
+      const show = () =>
+        setResults({
+          title: `“${query}”, page ${page}`,
+          // Libraries take turns, so one long list cannot bury the others.
+          entries: interleave(found),
+          reports: [...reports],
+          next: more ? () => void search(query, page + 1) : undefined,
+        });
+      show();
+      await Promise.all(
+        libraries.map(async (library, i) => {
+          try {
+            const entries = await library.search(net, query, page);
+            found[i] = several ? entries.slice(0, 6) : entries;
+            more ||= !several && entries.length >= PAGE;
+            reports[i] = { name: library.name, state: "done", note: `${found[i]!.length} shown` };
+          } catch (error) {
+            const note = error instanceof OnlineError ? error.message : "It did not answer.";
+            reports[i] = { name: library.name, state: "failed", note };
+          }
+          show();
+        }),
+      );
     });
 
   const browse = (url: string) =>
@@ -83,7 +128,7 @@ export function OnlineLibrary({ downloads, onOpen, onBack, net = deviceNet }: Pr
     void browse(url);
   };
 
-  const choose = (next: Source) => {
+  const choose = (next: Tab) => {
     setSource(next);
     setResults(undefined);
     setProblem("");
@@ -98,8 +143,9 @@ export function OnlineLibrary({ downloads, onOpen, onBack, net = deviceNet }: Pr
         Find books online
       </h1>
       <p className="card__empty">
-        This screen uses the internet. The library you search sees your search words, the books you
-        fetch and your internet address. Nothing else is sent. Downloaded books then work offline.
+        This screen uses the internet. Every library you search sees your search words and your
+        internet address, and the one you download from sees which file. Nothing else is sent.
+        Downloaded books then work offline.
       </p>
       <details className="online__safety">
         <summary>How downloads are checked</summary>
@@ -121,10 +167,10 @@ export function OnlineLibrary({ downloads, onOpen, onBack, net = deviceNet }: Pr
         <button
           type="button"
           className="shelves__mode"
-          aria-pressed={source === "archive"}
-          onClick={() => choose("archive")}
+          aria-pressed={source === "search"}
+          onClick={() => choose("search")}
         >
-          Internet Archive
+          Free libraries
         </button>
         <button
           type="button"
@@ -134,10 +180,66 @@ export function OnlineLibrary({ downloads, onOpen, onBack, net = deviceNet }: Pr
         >
           Other catalogues
         </button>
+        <button
+          type="button"
+          className="shelves__mode"
+          aria-pressed={source === "elsewhere"}
+          onClick={() => choose("elsewhere")}
+        >
+          In your browser
+        </button>
       </div>
 
-      {source === "archive" ? (
+      {source === "elsewhere" ? (
         <>
+          <input
+            className="name-form__input reader__find"
+            type="search"
+            aria-label="Words for the browser"
+            placeholder="Search words (optional)"
+            value={words}
+            onChange={(event) => setWords(event.target.value)}
+          />
+          <p className="card__empty">
+            These open in your browser. Save an EPUB or PDF there, then add it from your bookshelf.
+            Files fetched this way are not checked by the app.
+          </p>
+          <ul className="online__results">
+            {ELSEWHERE.map((place) => (
+              <li key={place.name} className="online__book">
+                <a
+                  className="online__link"
+                  href={addressFor(place, words)}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  {place.name} ↗
+                </a>
+                <p className="online__detail">{place.why}</p>
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : source === "search" ? (
+        <>
+          <label className="view__field online__choice">
+            Search in
+            <select value={choice} onChange={(event) => setChoice(event.target.value)}>
+              <option value="books">All book libraries</option>
+              <option value="research">All research libraries</option>
+              <option value="all">Everything</option>
+              {SOURCES.map((library) => (
+                <option key={library.id} value={library.id}>
+                  {library.name}
+                </option>
+              ))}
+            </select>
+          </label>
+          {SOURCES.filter((library) => library.id === choice).map((library) => (
+            <p key={library.id} className="card__empty">
+              {library.about}
+            </p>
+          ))}
           <form
             className="name-form"
             onSubmit={(event) => {
@@ -148,7 +250,7 @@ export function OnlineLibrary({ downloads, onOpen, onBack, net = deviceNet }: Pr
             <input
               className="name-form__input"
               type="search"
-              aria-label="Search old books"
+              aria-label="Search free libraries"
               placeholder="Beekeeping, well digging…"
               value={words}
               onChange={(event) => setWords(event.target.value)}
@@ -158,8 +260,8 @@ export function OnlineLibrary({ downloads, onOpen, onBack, net = deviceNet }: Pr
             </button>
           </form>
           <p className="online__warning">
-            Only books published before 1930. Their advice on health, chemicals and safety may be
-            wrong or dangerous.
+            Nobody has checked these books and papers for this app. Old books, preprints and pages
+            anyone can edit may be wrong or dangerous, especially on health and chemicals.
           </p>
         </>
       ) : (
@@ -231,7 +333,18 @@ export function OnlineLibrary({ downloads, onOpen, onBack, net = deviceNet }: Pr
       {results ? (
         <section aria-label="Results">
           <h2 className="floor__heading">{results.title}</h2>
-          {results.entries.length === 0 ? <p className="card__empty">Nothing found.</p> : null}
+          {results.reports ? (
+            <ul className="online__reports" aria-label="Libraries searched">
+              {results.reports.map((report) => (
+                <li key={report.name} data-state={report.state}>
+                  <strong>{report.name}:</strong> {report.note}
+                </li>
+              ))}
+            </ul>
+          ) : null}
+          {results.entries.length === 0 && !busy ? (
+            <p className="card__empty">Nothing found.</p>
+          ) : null}
           <ul className="online__results">
             {results.entries.map((entry) => {
               const job = downloads.jobs[entry.id];

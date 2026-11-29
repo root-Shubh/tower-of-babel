@@ -17,7 +17,7 @@ function listFiles(path: string): string[] {
   return readdirSync(full).flatMap((name: string) => listFiles(join(path, name)));
 }
 
-// The one exception (SVTOB-98): the online library, which the explorer opens on purpose.
+// The one exception (SVTOB-98, SVTOB-103): the online libraries, which the explorer opens on purpose.
 const online = /^src[\\/]online[\\/]/;
 
 const sources = scanned
