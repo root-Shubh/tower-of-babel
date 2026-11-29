@@ -1115,3 +1115,19 @@ button {
 .rebuild {
   border-color: var(--color-accent);
 }
+
+/* Page controls keep Previous and Next on one row (SVTOB-92). */
+.turner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.turner__button:last-of-type {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.turner__jump {
+  grid-column: 1 / -1;
+  justify-content: center;
+}

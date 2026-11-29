@@ -54,5 +54,7 @@ All notable changes to The Tower of Babel are recorded here. The format follows
   the Search button (SVTOB-86).
 - Connected floors, related subjects and links inside books are styled as cards and underlined
   links instead of plain buttons (SVTOB-87).
+- PDFs can be added and read on phones with an older Android WebView, and the Previous and
+  Next buttons in your own books stay on one row (SVTOB-92).
 - One-word subject names no longer turn ordinary words into links, and the content check
   named in the contributing guide now exists and runs in CI (SVTOB-88).

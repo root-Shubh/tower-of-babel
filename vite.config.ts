@@ -7,7 +7,7 @@ import react from "@vitejs/plugin-react";
 /** Ships the PDF engine's fonts and character maps inside the app, so PDFs open offline. */
 function pdfAssets(): Plugin {
   const source = resolve("node_modules/pdfjs-dist");
-  const folders = ["cmaps", "standard_fonts", "wasm", "iccs"];
+  const folders = ["cmaps", "standard_fonts"];
   return {
     name: "pdf-assets",
     configureServer(server) {

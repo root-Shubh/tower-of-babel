@@ -12,8 +12,6 @@ export async function openPdf(data: Uint8Array) {
     cMapUrl: assets + "cmaps/",
     cMapPacked: true,
     standardFontDataUrl: assets + "standard_fonts/",
-    wasmUrl: assets + "wasm/",
-    iccUrl: assets + "iccs/",
   });
   return { document: await task.promise, close: () => task.destroy() };
 }
