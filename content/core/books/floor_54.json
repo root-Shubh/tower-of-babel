@@ -11,7 +11,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 4,
     "chapters": [
       {
         "id": "f54_nursing_care_understand_c1",
@@ -60,12 +60,12 @@
                   [
                     "Breaths per minute",
                     "About 12 to 20",
-                    "Below about 10 or above about 24, or laboured"
+                    "Below about 10, above about 20 and rising, above 24 at any time, or laboured"
                   ],
                   [
                     "Pulse per minute",
                     "About 60 to 100",
-                    "Very weak, irregular, or far outside range"
+                    "Very weak, irregular, below about 50 or above about 120"
                   ],
                   ["Temperature", "About 36 to 37.5 C", "38 C or more, or below about 35.5 C"],
                   ["Urine", "Several times a day, pale", "Little or none for 8 hours or more"],
@@ -103,8 +103,74 @@
               },
               {
                 "kind": "warning",
+                "level": "danger",
+                "text": "If a person does not respond and is not breathing normally, shout for help and start resuscitation. For an adult, press hard in the centre of the chest about 5 to 6 centimetres deep, 100 to 120 times a minute. Trained rescuers give 2 breaths after every 30 presses. Untrained rescuers give presses only. Breaths matter greatly for children and after drowning, choking or sedating substances, so seek training."
+              },
+              {
+                "kind": "warning",
                 "level": "caution",
                 "text": "Hot compresses and warmed bricks can burn a person who cannot move or feel well. Wrap them, test on your own forearm and check the skin often."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f54_nursing_care_understand_c4",
+        "title": "Reading trends",
+        "pages": [
+          {
+            "id": "f54_nursing_care_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Worked example: at 08:00 a patient breathes 18 times a minute with a pulse of 84. At noon the figures are 22 and 98. At 16:00 they are 26 and 116, and the patient seems muddled. No single early reading looked alarming, but the steady climb did. The carer should have repeated the checks and reported at noon, and must call for the most skilled help without delay at 16:00."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count breathing for a full minute while the person is unaware, for example while seeming to feel the pulse. Count the pulse at the wrist with two fingers, not the thumb. Write the time and the number at once."
+              },
+              {
+                "kind": "table",
+                "caption": "Rough resting breathing rates that signal fast breathing in children",
+                "columns": ["Age", "Fast if breaths per minute are"],
+                "rows": [
+                  ["Under 2 months", "60 or more"],
+                  ["2 months up to 12 months", "50 or more"],
+                  ["12 months up to 5 years", "40 or more"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Chest drawing in, grunting, blue lips, fits, a floppy or hard to wake child, or inability to drink need urgent care whatever the count."
+              },
+              {
+                "kind": "heading",
+                "text": "Comfort is part of treatment"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pain, thirst, fear, a wet bed and noise all use strength and disturb sleep. Ask about each at every visit. A trusted relative can help with sips, washing and company after a short lesson, but the named carer keeps responsibility for observation."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and short answers",
+                "columns": ["Question", "Answer"],
+                "rows": [
+                  [
+                    "Why is a trend more useful than one reading?",
+                    "It shows whether the person is getting better or worse."
+                  ],
+                  [
+                    "How should a drowsy but breathing person lie?",
+                    "On the side, watched continuously."
+                  ],
+                  [
+                    "What should a handover include?",
+                    "Who, why here, what changed, current signs, what is due and when to call for help."
+                  ]
+                ]
               }
             ]
           }
@@ -130,7 +196,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f54_nursing_care_build_c1",
@@ -181,7 +247,7 @@
                   },
                   {
                     "title": "Wash and protect skin",
-                    "detail": "Wash with warm water, dry folds, care for the mouth at least twice daily, change wet linen and turn immobile patients about every 2 hours."
+                    "detail": "Wash with warm water, dry folds, care for the mouth at least twice daily, change wet linen and turn immobile patients about every 2 hours, and check heels, hips, tailbone, shoulders and head each time."
                   },
                   {
                     "title": "Move safely",
@@ -236,6 +302,92 @@
         ]
       },
       {
+        "id": "f54_nursing_care_build_c5",
+        "title": "Charts, fluids and trouble",
+        "pages": [
+          {
+            "id": "f54_nursing_care_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "heading",
+                "text": "A simple observation chart"
+              },
+              {
+                "kind": "table",
+                "caption": "One row for each check",
+                "columns": ["Column", "What to write"],
+                "rows": [
+                  ["Time", "Clock time of the check"],
+                  ["Breathing and pulse", "Counts per minute"],
+                  ["Temperature", "Value and where it was taken"],
+                  ["Alertness", "Alert, answers to voice, answers only to pain, or no response"],
+                  ["In", "Drinks and food in measured amounts"],
+                  ["Out", "Urine, vomit and stool"],
+                  ["Action", "What was done, who was told and initials"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Any new fall in alertness, such as answering only to voice when the person was alert, is a reason to call for help at once."
+              },
+              {
+                "kind": "heading",
+                "text": "Fluid balance example"
+              },
+              {
+                "kind": "paragraph",
+                "text": "From morning to evening a patient drinks four cups of 200 ml and a bowl of soup of 300 ml, a total of 1100 ml in. Urine measures 250 ml and 150 ml, and one vomit is about 200 ml, a total of 600 ml out. The difference does not by itself show good or bad balance, because water is also lost by breathing and sweating. Low and dark urine is the warning. As a rough guide an adult makes at least about 0.5 ml of urine per kilogram of body weight each hour. For 60 kg over 8 hours that is about 240 ml."
+              },
+              {
+                "kind": "heading",
+                "text": "When it goes wrong"
+              },
+              {
+                "kind": "table",
+                "caption": "Problems on the ward",
+                "columns": ["Problem", "Response"],
+                "rows": [
+                  [
+                    "Night checks missed",
+                    "Shorten shifts, name one person for each patient and keep a lamp and timer ready"
+                  ],
+                  [
+                    "Patient chokes while feeding",
+                    "Stop, sit them forward, encourage coughing, give choking first aid if trained and call help"
+                  ],
+                  [
+                    "Skin broken over a bone",
+                    "Keep all weight off it, clean gently, cover and report"
+                  ],
+                  [
+                    "Patient falls",
+                    "Check breathing, injury and head before moving, then report and lower the bed"
+                  ],
+                  [
+                    "Infection spreads between beds",
+                    "Review handwashing, linen and spacing and separate the sick"
+                  ]
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Starting small"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Begin with two beds, a trained senior carer, a clear call for help and a stocked washing point. Add beds only when observations are completed on time through day and night. Hold a brief weekly review of one case: what was noticed first, how fast help came and what should change. Without a thermometer or timer, still record touch, behaviour, drinking and urine, and count breaths against a carefully made sand timer."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Protect the carer too. Wash hands, cover cuts, keep the room aired for coughing illnesses, bend the knees and not the back when lifting, and rest after long shifts."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f54_nursing_care_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -271,7 +423,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f54_surgery_understand_c1",
@@ -350,6 +502,92 @@
                 "kind": "warning",
                 "level": "danger",
                 "text": "This guide does not teach operations. Cutting into the body requires long supervised training. An untrained person should confine themselves to first aid, hygiene, preparation and nursing."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Any dirty, deep, crushed or bitten wound needs a check of tetanus protection and skilled care. Animal bites also need washing with soap and running water for at least 15 minutes because of rabies."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f54_surgery_understand_c4",
+        "title": "Judging benefit, risk and healing",
+        "pages": [
+          {
+            "id": "f54_surgery_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "heading",
+                "text": "The three kinds of urgency"
+              },
+              {
+                "kind": "table",
+                "caption": "How soon to act on referral",
+                "columns": ["Urgency", "Examples", "Aim"],
+                "rows": [
+                  [
+                    "Emergency",
+                    "Uncontrolled bleeding, rigid painful belly, blocked labour, open fracture",
+                    "Move at once"
+                  ],
+                  [
+                    "Urgent",
+                    "Spreading infection, trapped hernia with pain, deep hand wound",
+                    "Same day"
+                  ],
+                  ["Planned", "Painless long-standing lumps, mild hernia", "Arrange assessment"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A hernia that becomes painful, hard or cannot be pushed back, especially with vomiting, is an emergency. Do not force it."
+              },
+              {
+                "kind": "heading",
+                "text": "Why wounds fail"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Healing needs blood supply, food, rest and cleanliness. Poor nutrition, high blood sugar, smoking, pressure, tension on the edges, dead tissue and retained dirt all slow it. Fever, increasing pain after the first few days, widening redness, swelling, pus or a bad smell suggest infection. Pain should usually lessen day by day."
+              },
+              {
+                "kind": "heading",
+                "text": "Shock"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heavy blood or fluid loss can cause shock: pale cool clammy skin, a fast weak pulse, fast breathing, thirst, confusion or faintness. Stop any visible bleeding, lay the person flat if injuries and breathing allow, keep them warm, give nothing by mouth if surgery may be needed and arrange urgent referral."
+              },
+              {
+                "kind": "heading",
+                "text": "Check your understanding"
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and short answers",
+                "columns": ["Question", "Answer"],
+                "rows": [
+                  [
+                    "Why are some dirty wounds left open?",
+                    "Closing them can trap microbes and dead tissue and lead to severe infection."
+                  ],
+                  [
+                    "What should be done with an object stuck in a wound?",
+                    "Leave it, pad around it, hold it still and refer."
+                  ],
+                  [
+                    "Name four problems surgery must control.",
+                    "Bleeding, infection, pain and the stress response."
+                  ],
+                  [
+                    "When is an operation justified?",
+                    "When expected benefit exceeds risk with the people, equipment and aftercare available."
+                  ]
+                ]
               }
             ]
           }
@@ -375,7 +613,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f54_surgery_build_c1",
@@ -426,7 +664,7 @@
                   },
                   {
                     "title": "Control bleeding first",
-                    "detail": "Teach all helpers firm continuous pressure with clean cloth for at least 10 minutes without lifting to peek; add layers if soaked. A properly applied tourniquet is a last resort for life-threatening limb bleeding, taught by a trained person; note the time and keep it visible."
+                    "detail": "Teach all helpers firm continuous pressure with clean cloth for at least 10 minutes without lifting to peek; add layers if soaked. For life-threatening limb bleeding that pressure cannot control, a trained helper applies a wide tourniquet without delay about 5 to 7 centimetres above the wound, not on a joint, tightens it until bleeding stops, notes the time, keeps it visible and does not loosen it. Never use wire or thin cord."
                   },
                   {
                     "title": "Count in and count out",
@@ -434,7 +672,7 @@
                   },
                   {
                     "title": "Recover safely",
-                    "detail": "Lay a drowsy patient on the side, keep warm, watch breathing and dressing every 15 minutes until fully awake, then at lengthening intervals."
+                    "detail": "Lay a drowsy patient on the side and keep warm. A watcher stays with them and observes breathing continuously until they are fully awake, records signs and checks the dressing at least every 15 minutes, then at lengthening intervals."
                   },
                   {
                     "title": "Watch for later problems",
@@ -484,6 +722,104 @@
         ]
       },
       {
+        "id": "f54_surgery_build_c5",
+        "title": "Drills, lists and failures",
+        "pages": [
+          {
+            "id": "f54_surgery_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "heading",
+                "text": "A dressing set and its count"
+              },
+              {
+                "kind": "table",
+                "caption": "Example list, adjust with the senior healer",
+                "columns": ["Item", "Number", "Check"],
+                "rows": [
+                  ["Tray with cover", "1", "Clean and dry"],
+                  ["Blunt forceps", "2", "Tips meet"],
+                  ["Blunt-ended scissors", "1", "Cut cleanly"],
+                  ["Small bowl", "1", "No cracks"],
+                  ["Cloth squares", "10", "Counted before and after"],
+                  ["Sterile gloves or fresh hand covering", "1 set", "Intact"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pack each set the same way and tie a tag showing date, batch and the person who processed it. A set that is damp, torn or short of an item is not used until it has been corrected and processed again."
+              },
+              {
+                "kind": "heading",
+                "text": "Practising the bleeding drill"
+              },
+              {
+                "kind": "paragraph",
+                "text": "One learner plays the patient. Another presses on a pad over a marked spot while a third calls for help, notes the time and fetches blankets. Hold pressure for a full 10 minutes by the timer. The observer notes whether anyone lifted the pad, whether soaked cloth was topped up and not removed, and how long help took. Repeat at night with a lamp kept away from flammable liquids."
+              },
+              {
+                "kind": "heading",
+                "text": "Referral plan"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Name the receiving healer or clinic and the route in wet and dry seasons",
+                  "Keep a stretcher, blankets, light and carriers ready by rota",
+                  "Send a written note with the time of injury, signs, actions and treatments given",
+                  "Agree in advance who travels with the patient and who looks after the family"
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "When it goes wrong"
+              },
+              {
+                "kind": "table",
+                "caption": "Failures and fixes",
+                "columns": ["Failure", "Fix"],
+                "rows": [
+                  [
+                    "Count does not match",
+                    "Stop, search linen, floor and wound dressings, and tell the senior healer"
+                  ],
+                  ["Sterile cloth touched", "Say so aloud and replace it"],
+                  ["No watcher available", "Do not begin"],
+                  ["Supplies missing at night", "Keep a sealed emergency set and check it daily"]
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not practise injections, stitching or cutting on any person as part of this study. These skills need direct supervision by a qualified clinician."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f54_surgery_build_c6",
+        "title": "Aftercare handover",
+        "pages": [
+          {
+            "id": "f54_surgery_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Before a patient leaves the unit, the carer receiving them hears what was done, what is still inside such as packing or a drain, when the dressing is next due, what may be eaten and drunk, how far the person may move and which signs need an immediate call. The same points go on the chart."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Give the family a plain version: keep the dressing dry and clean, return on the agreed day, and come back at once for fever, bleeding that soaks the dressing, spreading redness, bad smell, a swollen painful calf, breathlessness or passing little urine."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f54_surgery_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -519,7 +855,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 8,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f54_surgery_foundations_c1",
@@ -604,7 +940,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 9,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f54_surgery_practice_c1",
@@ -696,7 +1032,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 4,
     "chapters": [
       {
         "id": "f54_anaesthesia_principles_understand_c1",
@@ -777,6 +1113,78 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f54_anaesthesia_principles_understand_c4",
+        "title": "Danger, recognition and response",
+        "pages": [
+          {
+            "id": "f54_anaesthesia_principles_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "heading",
+                "text": "Why breathing fails"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sedating substances act on the brain, which normally drives breathing and keeps the throat open. As awareness falls, the jaw and tongue relax and may block the airway. Noisy breathing means partial blockage. Silence with chest movement can mean total blockage. Weak, slow breathing allows carbon dioxide to build up and oxygen to fall, often before the skin changes colour."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Effects may keep deepening after the substance was taken, especially when swallowed. A person who is merely sleepy can become unrousable later. Combinations such as alcohol with sleeping medicines or strong painkillers are especially dangerous."
+              },
+              {
+                "kind": "heading",
+                "text": "First response"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Call for skilled help and try to rouse the person by voice and a firm shoulder squeeze",
+                  "If they breathe normally, place them on their side and watch without leaving",
+                  "If they do not breathe normally, begin resuscitation",
+                  "Keep the container or note what was taken and when",
+                  "Do not make them vomit, give drinks or leave them to sleep it off"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "If a person does not respond and is not breathing normally, shout for help and start resuscitation. For an adult, press hard in the centre of the chest about 5 to 6 centimetres deep, 100 to 120 times a minute. Trained rescuers give 2 breaths after every 30 presses. Untrained rescuers give presses only. Breaths matter greatly for children and after drowning, choking or sedating substances, so seek training."
+              },
+              {
+                "kind": "heading",
+                "text": "Pain still matters"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Untreated pain causes fear, shallow breathing, poor sleep and slower recovery. The safe answer is not to improvise drugs but to use comfort measures, treat causes such as a tight dressing, and seek a trained provider for medicines."
+              },
+              {
+                "kind": "heading",
+                "text": "Check your understanding"
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and short answers",
+                "columns": ["Question", "Answer"],
+                "rows": [
+                  [
+                    "What is the watcher's only task?",
+                    "To observe and support the patient from before the first dose until full recovery."
+                  ],
+                  ["Why is a full stomach risky?", "Its contents can come up and be breathed in."],
+                  [
+                    "Is snoring in a sedated person reassuring?",
+                    "No. It can mean the airway is partly blocked."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -798,7 +1206,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f54_anaesthesia_principles_build_c1",
@@ -833,7 +1241,7 @@
                   },
                   {
                     "title": "Practise airway basics",
-                    "detail": "Under qualified instruction, learn side positioning, gentle head tilt and chin lift where no neck injury is suspected, clearing visible material from the mouth without blind sweeping, and rescue breathing on a model."
+                    "detail": "Under qualified instruction, learn side positioning, gentle head tilt and chin lift, or a jaw thrust by a trained person where neck injury is suspected, clearing visible material from the mouth without blind sweeping, and rescue breathing on a model."
                   },
                   {
                     "title": "Create a chart",
@@ -871,6 +1279,11 @@
               },
               {
                 "kind": "warning",
+                "level": "danger",
+                "text": "If a person does not respond and is not breathing normally, shout for help and start resuscitation. For an adult, press hard in the centre of the chest about 5 to 6 centimetres deep, 100 to 120 times a minute. Trained rescuers give 2 breaths after every 30 presses. Untrained rescuers give presses only. Breaths matter greatly for children and after drowning, choking or sedating substances, so seek training."
+              },
+              {
+                "kind": "warning",
                 "level": "caution",
                 "text": "Cold packs, tight bindings and warmed stones can injure numb skin. Check every few minutes and stop if colour or feeling changes."
               }
@@ -902,6 +1315,107 @@
               {
                 "kind": "paragraph",
                 "text": "Pain that is sudden, severe or increasing can signal a serious problem and should never merely be masked."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f54_anaesthesia_principles_build_c5",
+        "title": "Drills and failures",
+        "pages": [
+          {
+            "id": "f54_anaesthesia_principles_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "heading",
+                "text": "A five-minute drill"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A model or volunteer lies on a mat. The watcher charts every minute for the drill. At a secret moment a helper says that breathing is slow and noisy. The watcher should say so aloud, call for help, open the airway and recount. Later the helper says breathing has stopped. The team starts resuscitation on a model only, never on a healthy person. Record the seconds to notice, to call and to begin. Repeat with different people until the response is calm."
+              },
+              {
+                "kind": "heading",
+                "text": "Chart example"
+              },
+              {
+                "kind": "table",
+                "caption": "Practice entries",
+                "columns": ["Time", "Breaths per minute", "Pulse", "Response", "Action"],
+                "rows": [
+                  ["10:00", "16", "80", "Awake", "None"],
+                  ["10:05", "12", "76", "Answers voice", "Stay close and recheck"],
+                  ["10:10", "7", "62", "Hard to rouse", "Call help and support airway"],
+                  ["10:12", "Not normal", "Weak", "None", "Start resuscitation"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The row at 10:05 already shows a change. A good watcher reports it then and does not wait for a very low number."
+              },
+              {
+                "kind": "heading",
+                "text": "Comfort kit"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Clean padding, slings and splints made without tight bindings",
+                  "Blankets and a dry mat",
+                  "A shaded lamp and a timer",
+                  "Chart sheets and the face pain scale",
+                  "A written call list for skilled help"
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "When it goes wrong"
+              },
+              {
+                "kind": "table",
+                "caption": "Problems and fixes",
+                "columns": ["Problem", "Fix"],
+                "rows": [
+                  [
+                    "Counts disagree widely",
+                    "Count for a full minute and practise on resting volunteers"
+                  ],
+                  [
+                    "Team talks over the watcher",
+                    "Agree that the watcher's call stops all other talk"
+                  ],
+                  [
+                    "Injured limb numb, pale or cold below the support",
+                    "Loosen at once and seek urgent care"
+                  ],
+                  [
+                    "Child cannot use the number scale",
+                    "Use faces and watch crying, posture and movement"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "After every drill or real event, ask what the watcher saw first, what delayed action and which item was missing. Fix one thing and drill again within a month."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f54_anaesthesia_principles_build_c6",
+        "title": "Readiness check",
+        "pages": [
+          {
+            "id": "f54_anaesthesia_principles_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Before any session with a trained provider, the watcher confirms aloud that light, chart, timer, blankets, a means of calling help and a clear route out are ready, and that the patient has been asked about last food and drink, allergies, medicines, breathing trouble and possible pregnancy. Any missing item is announced to the provider. After recovery, the watcher hands over to a named carer with the completed chart and stays until that person has repeated the key points."
               }
             ]
           }
@@ -943,7 +1457,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f54_dental_care_understand_c1",
@@ -1030,6 +1544,82 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f54_dental_care_understand_c4",
+        "title": "Timing, children and first aid",
+        "pages": [
+          {
+            "id": "f54_dental_care_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "heading",
+                "text": "Why frequency matters"
+              },
+              {
+                "kind": "paragraph",
+                "text": "After sugar is eaten, plaque makes acid for roughly half an hour or so before saliva restores balance. Six separate sweet snacks can therefore give about three hours of acid attack in a day, while the same food eaten with two meals gives far less. Sipping sweet drinks is especially harmful."
+              },
+              {
+                "kind": "heading",
+                "text": "Children and elders"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Baby teeth hold space for adult teeth and let a child eat and speak, so their decay and pain matter. Clean them as soon as they appear. Elders may have receding gums, dry mouths and difficulty holding a brush. A thick handle and help from a family member are useful."
+              },
+              {
+                "kind": "heading",
+                "text": "Bleeding after a tooth is lost"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fold a clean cloth, place it over the gap and have the person bite firmly without checking for about 20 to 30 minutes. Do not rinse hard that day. Bleeding that continues despite repeated firm pressure, or any heavy bleeding, needs urgent care."
+              },
+              {
+                "kind": "heading",
+                "text": "Check your understanding"
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and short answers",
+                "columns": ["Question", "Answer"],
+                "rows": [
+                  [
+                    "What turns sugar into tooth damage?",
+                    "Bacteria in plaque make acids that dissolve minerals."
+                  ],
+                  [
+                    "Can a cavity grow back?",
+                    "No. Early chalky patches can sometimes harden again, but a hole does not refill."
+                  ],
+                  [
+                    "What does facial swelling with fever mean?",
+                    "Possibly spreading infection, which is an emergency."
+                  ],
+                  ["Why avoid sand as tooth powder?", "It wears away enamel."]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f54_dental_care_understand_c5",
+        "title": "Looking and recording",
+        "pages": [
+          {
+            "id": "f54_dental_care_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Examine in good daylight with washed hands. Look in the same order each time: lips, cheeks, gums, the outer, chewing and inner faces of the teeth, then the tongue and floor of the mouth. Ask about pain with cold, heat, sweet food and chewing, and about sleep lost to toothache. Write what is seen rather than a guessed diagnosis, and note the date so that change can be judged at the next visit."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1051,7 +1641,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 2,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f54_dental_care_build_c1",
@@ -1094,7 +1684,7 @@
                   },
                   {
                     "title": "Use fluoride sensibly",
-                    "detail": "If salvaged toothpaste is available, use only a smear for young children and a small pea-sized amount for older ones, spit and avoid swallowing. Do not concentrate fluoride from chemicals."
+                    "detail": "If salvaged toothpaste is available, use only a rice-grain smear for children under 3 years and a pea-sized amount from 3 years upwards, spit and avoid swallowing. Do not concentrate fluoride from chemicals."
                   },
                   {
                     "title": "Change food habits",
@@ -1106,7 +1696,7 @@
                   },
                   {
                     "title": "Relieve minor pain",
-                    "detail": "Rinse with warm, not hot, salt water; remove trapped food gently with a brush or thread. A little clove oil dabbed on the cavity may ease pain briefly, but it can irritate soft tissue and should not be swallowed."
+                    "detail": "Rinse with warm, not hot, salt water; remove trapped food gently with a brush or thread. A little clove oil dabbed on the cavity may ease pain briefly, but it can irritate soft tissue and should not be swallowed or used in young children."
                   },
                   {
                     "title": "Protect a cavity temporarily",
@@ -1114,7 +1704,7 @@
                   },
                   {
                     "title": "Handle a knocked-out adult tooth",
-                    "detail": "Hold it by the crown, rinse briefly if dirty, replace it in its socket if the person is alert and it fits easily, or carry it in milk, and seek care within an hour if possible. Do not replace baby teeth."
+                    "detail": "Hold it by the crown, do not scrub or touch the root, rinse briefly in milk or clean water if dirty, replace it in its socket if the person is alert and it fits easily, or carry it in milk, and seek care at once, ideally within the hour. Do not replace baby teeth."
                   },
                   {
                     "title": "Refer",
@@ -1156,6 +1746,107 @@
         ]
       },
       {
+        "id": "f54_dental_care_build_c5",
+        "title": "Running the programme",
+        "pages": [
+          {
+            "id": "f54_dental_care_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "heading",
+                "text": "A tooth record"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw the mouth as two curved rows and mark each tooth as sound, chalky patch, cavity, filled or missing. Add gum bleeding and pain in words. Use the same marks every visit. Date and initial the sheet, and keep it private."
+              },
+              {
+                "kind": "heading",
+                "text": "Worked count"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A school examines 40 children and finds untreated cavities in 14. That is 35 in every 100. A year later it examines 40 and finds 10, or 25 in every 100. This is encouraging, but compare the same age group, ask whether the same examiner looked, and remember that a small group changes by chance."
+              },
+              {
+                "kind": "heading",
+                "text": "School routine"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Give each child a labelled brush stored upright and apart from others",
+                  "Brush together once a day under an adult, using little water",
+                  "Show the two minutes with a sand timer",
+                  "Agree on water in place of sweet drinks during school",
+                  "Send a short note home when a child needs assessment"
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "When it goes wrong"
+              },
+              {
+                "kind": "table",
+                "caption": "Common problems",
+                "columns": ["Problem", "Response"],
+                "rows": [
+                  [
+                    "No toothpaste",
+                    "Brushing with water still removes plaque. Do not add abrasives"
+                  ],
+                  ["Shared brushes", "Replace and label them, since blood can carry infection"],
+                  ["Fear of examination", "Let children watch a friend and hold the mirror"],
+                  [
+                    "No dentist for referral",
+                    "Record urgent cases and agree a travel plan before emergencies"
+                  ],
+                  [
+                    "Gums bleed and people stop brushing",
+                    "Explain that gentle continued cleaning usually helps and review in two weeks"
+                  ]
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Hygiene for the examiner"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wash hands before and after each mouth, use clean hand covering when available, and process mirrors and any tool that enters the mouth between people. Keep a used tray and a clean tray clearly apart."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never let an untrained person drill, pull or cut teeth or gums, even when pain is severe. Refer, and treat spreading swelling as an emergency."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f54_dental_care_build_c6",
+        "title": "Starting and reviewing",
+        "pages": [
+          {
+            "id": "f54_dental_care_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Begin with one group that can be reached often, such as a school class, and the families of that class. In the first month teach brushing and make brushes. In the second, examine and record, and arrange referral for urgent cases. At three months repeat the colouring test and ask which advice proved hard to follow. Common barriers are scarce water, worn brushes, sweet foods used as rewards and adults who do not brush themselves."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan supplies from real use. If a brush lasts about three months, forty children need about 160 brushes a year, plus spares. Name who makes them, who stores them dry and who checks them each month. Add family members once the first routine holds without outside prompting, and expand only as fast as the examiner can follow up urgent findings."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f54_dental_care_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -1191,7 +1882,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f54_medical_instruments_understand_c1",
@@ -1281,7 +1972,89 @@
               {
                 "kind": "warning",
                 "level": "caution",
+                "text": "Do not sweep spilled mercury with a broom. Seal contaminated cloth and tools with the beads, keep children away and never pour mercury into drains, fires or soil."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
                 "text": "Do not heat or machine salvaged items of unknown origin; some contain radioactive or toxic parts. Leave marked or suspicious sources alone."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f54_medical_instruments_understand_c4",
+        "title": "Trusting a reading",
+        "pages": [
+          {
+            "id": "f54_medical_instruments_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "heading",
+                "text": "Accuracy and repeatability"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Worked example: a reference mass is exactly 500 g. A balance reads 512, 511, 513 and 512 g. It is repeatable, because the readings agree, but not accurate, because all are about 12 g high. A known steady offset can be adjusted or subtracted. A second balance reads 488, 515, 497 and 502 g. Its average is near 500 g, yet a single reading cannot be trusted."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check instruments before use, after a fall, after repair and at a fixed interval. Attach a tag with the date, reference used, difference found and checker. Withdraw an instrument when its error is larger than the task can tolerate."
+              },
+              {
+                "kind": "heading",
+                "text": "Risk decides the standard"
+              },
+              {
+                "kind": "table",
+                "caption": "Three levels of contact",
+                "columns": ["Contact", "Examples", "Processing needed"],
+                "rows": [
+                  ["Enters tissue or cuts", "Blades, needles", "Sterile"],
+                  [
+                    "Touches mouth lining or birth passage",
+                    "Mouth mirror, vaginal instrument",
+                    "At least strong disinfection"
+                  ],
+                  [
+                    "Touches intact skin",
+                    "Listening tube, tape",
+                    "Cleaning, with disinfection if soiled"
+                  ]
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Using a listening tube"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Place the wide end flat on the chest or on the belly in late pregnancy, press your ear to the other end, then take your hand away so that finger noise stops. Work in quiet. A heartbeat of an unborn baby is commonly about 110 to 160 beats a minute. Feel the mother's pulse at the same time so the two are not confused. Rates outside that range, or no sound found, need a skilled midwife promptly."
+              },
+              {
+                "kind": "heading",
+                "text": "Check your understanding"
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and short answers",
+                "columns": ["Question", "Answer"],
+                "rows": [
+                  [
+                    "What is calibration?",
+                    "Comparing a tool with a known reference and recording the difference."
+                  ],
+                  [
+                    "Why are crevices a problem?",
+                    "They hold blood and dirt that cleaning and heat may not reach."
+                  ],
+                  [
+                    "Why not make hollow needles here?",
+                    "Safe ones cannot reliably be made or processed at this stage."
+                  ]
+                ]
               }
             ]
           }
@@ -1307,7 +2080,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f54_medical_instruments_build_c1",
@@ -1362,7 +2135,7 @@
                   },
                   {
                     "title": "Calibrate thermometers",
-                    "detail": "Compare a sealed liquid-in-glass thermometer in melting ice and boiling water, adjusting for altitude, and check near body temperature against a trusted reference if one exists. Use coloured alcohol, not mercury, sealed well away from flame, and treat self-made clinical readings as approximate."
+                    "detail": "Check a sealed liquid-in-glass thermometer in melting ice and then in warm water beside a trusted reference near body temperature. Use boiling water only for a thermometer marked to read at least 100 degrees Celsius, adjusting for altitude. Coloured alcohol boils below water and can burst a sealed tube, so never put an alcohol thermometer in water hotter than its marked range. Do not use mercury. Treat self-made clinical readings as approximate."
                   },
                   {
                     "title": "Finish and inspect",
@@ -1382,6 +2155,11 @@
                 "kind": "warning",
                 "level": "caution",
                 "text": "Filing, grinding and forging throw fragments and hot scale. Wear eye protection, clamp work and ventilate heating fires. Do not breathe flux or metal fumes."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Alcohol is highly flammable. Fill and handle thermometer liquid away from any flame, and let all vapour clear before a tube is sealed with heat by a skilled glassworker. Never heat a closed vessel of liquid."
               }
             ]
           }
@@ -1411,6 +2189,86 @@
               {
                 "kind": "paragraph",
                 "text": "Withdraw any instrument that fails and tag it so that it cannot return by accident."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f54_medical_instruments_build_c5",
+        "title": "Testing and records",
+        "pages": [
+          {
+            "id": "f54_medical_instruments_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "heading",
+                "text": "Calibrating a measuring jug"
+              },
+              {
+                "kind": "paragraph",
+                "text": "One millilitre of water has a mass of very nearly 1 g at room temperature. Weigh the dry jug, add water until the balance has gained 100 g, and mark the level seen at eye height on a flat surface. Repeat for each mark. To check, empty the jug and fill to 500 ml, then weigh. A gain within about 5 g, or 1 in 100, may suit fluid records. It does not make the jug fit for measuring medicine doses."
+              },
+              {
+                "kind": "heading",
+                "text": "Proving a design"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make three of a new item. Put them through at least twenty cycles of cleaning and heating, as a starting trial. Inspect with a lens after the first, fifth, tenth and last cycle for rust, loose joints, cracks and trapped dirt. Rub charcoal paste into joints, clean by the normal method and open them to see whether any remains."
+              },
+              {
+                "kind": "table",
+                "caption": "Instrument register",
+                "columns": ["Field", "Example entry"],
+                "rows": [
+                  ["Identifier", "F-03"],
+                  ["Item", "Blunt forceps"],
+                  ["Material", "Salvaged stainless strip"],
+                  ["Check", "Holds a thread, tips square"],
+                  ["Result and date", "Pass, with checker initials"],
+                  ["Repairs", "Rivet reset"]
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "When it goes wrong"
+              },
+              {
+                "kind": "table",
+                "caption": "Workshop faults",
+                "columns": ["Fault", "Likely cause and remedy"],
+                "rows": [
+                  [
+                    "Spring breaks when flexed",
+                    "Too hard or notched. Smooth marks and temper further on a test piece"
+                  ],
+                  ["Basin seam leaks", "Poor fold. Remake the seam without lead"],
+                  ["Listening tube sounds faint", "Bore blocked, crack or poor ear seal"],
+                  ["Jug marks rub off", "Scribe or fire the mark into the surface"],
+                  ["Balance disagrees day to day", "Draughts, dirt on pivots or uneven stand"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Where steel is scarce, use well-smoothed hardwood for splints, depressors and listening tubes, and keep scarce good steel for tools that must grip or cut. Ask users after a month what failed in real work and change the drawing, noting its new version number."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f54_medical_instruments_build_c6",
+        "title": "Release checklist",
+        "pages": [
+          {
+            "id": "f54_medical_instruments_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Before an instrument enters use, a second person confirms that it matches the written requirement, has no burrs or traps, has passed cleaning and heat trials, carries an identifier and has a completed register entry. The user is shown how to handle, clean and check it, and what fault means it must be withdrawn."
               }
             ]
           }

@@ -8,6 +8,24 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ### Added
 
+- 25 floors on survival, health, hazardous crafts, energy and thin technical subjects were
+  checked by AI, corrected and enlarged, with more hazard warnings, worked examples,
+  troubleshooting and self-check questions. Not checked by human experts (SVTOB-95).
+- Urgent help on the Home Base, saving guides for later, larger or smaller reading text, and
+  jumping to any era of the Tower (SVTOB-94).
+- Search and the era jump share one bar at the top instead of floating over the screen
+  (SVTOB-96).
+- Reading times now match the length of every book (SVTOB-95).
+- Links inside guides no longer spread the lines of text apart (SVTOB-94).
+
+### Changed
+
+- The bookshelf has its own screen, opened from the Home Base. You can make your own shelves,
+  add many genres to each and move books between them, and every uploaded file stands as a
+  book spine (SVTOB-93).
+
+### Added
+
 - Repository set-up: licence, contributing guide, pull request template (SVTOB-9).
 - App skeleton: Capacitor 8, React 19 and TypeScript 6 for Android and iOS. Opens in the
   Home Base and switches to the Tower at any time. No network permission (SVTOB-10).

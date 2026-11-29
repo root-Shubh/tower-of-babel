@@ -26,7 +26,8 @@ function tinyPdf(): Uint8Array {
 }
 
 describe("PDF engine on an older WebView", () => {
-  it("reads a PDF without Promise.withResolvers", async () => {
+  // Loading the engine the first time took 13 s on a Windows CI runner.
+  it("reads a PDF without Promise.withResolvers", { timeout: 30_000 }, async () => {
     const holder = Promise as unknown as { withResolvers?: unknown };
     const original = holder.withResolvers;
     delete holder.withResolvers;

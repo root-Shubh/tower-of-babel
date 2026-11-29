@@ -18,6 +18,7 @@ export type Location =
   | { screen: "subject"; floorId: string; subjectId: string }
   | { screen: "book"; floorId: string; subjectId: string; bookId: string }
   | { screen: "search" }
+  | { screen: "bookshelf" }
   | { screen: "own"; bookId: string };
 
 export interface Entry {
@@ -69,10 +70,11 @@ export function currentEntry(state: NavigationState): Entry {
   return top;
 }
 
-/** Search and your own books belong to the Home Base, and open from either environment. */
+/** Search, your bookshelf and your own books belong to the Home Base, and open from either environment. */
 function environmentOf(location: Location): Environment {
   const { screen } = location;
-  return screen === "home" || screen === "search" || screen === "own" ? "home" : "tower";
+  const home = ["home", "search", "bookshelf", "own"];
+  return home.includes(screen) ? "home" : "tower";
 }
 
 function sameLocation(a: Location, b: Location): boolean {

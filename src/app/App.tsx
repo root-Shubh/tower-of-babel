@@ -19,16 +19,21 @@ import { buildLinkGraph, type LinkGraph } from "../links/graph";
 import { PlaceLinks } from "../links/PlaceLinks";
 import type { ContentPack } from "../content/schema";
 import { resolvePlace } from "./places";
+import { BookshelfScreen } from "../shelf/BookshelfScreen";
+import { loadLayout, saveLayout, type ShelfLayout } from "../shelf/layout";
 import { OwnReader } from "../shelf/OwnReader";
 import { doneSections, guidePath, loadDone, neighbours, saveDone } from "../progress/path";
 import { useShelf } from "../shelf/useShelf";
+import { loadSaved, storeSaved, toggleSaved } from "../progress/saved";
 import { SearchView } from "../search/SearchView";
 import { loadVisitedFloors, saveVisitedFloors } from "../progress/visitedFloors";
 import { FloorView } from "../tower/FloorView";
 import { BookView } from "../tower/BookView";
 import { SubjectView } from "../tower/SubjectView";
 import { TowerView } from "../tower/TowerView";
+import { EraJump } from "../tower/EraJump";
 import { EnvironmentSwitch } from "./EnvironmentSwitch";
+import { TopBar } from "./TopBar";
 import {
   currentEntry,
   initialNavigation,
@@ -56,8 +61,24 @@ export function App() {
       return next;
     });
   }, []);
+  const [saved, setSaved] = useState(loadSaved);
+  const toggleSave = useCallback((id: string) => {
+    setSaved((prev) => {
+      const next = toggleSaved(prev, id);
+      storeSaved(next);
+      return next;
+    });
+  }, []);
   const shelf = useShelf();
   const { books: ownBooks, texts: ownTexts, loadTexts } = shelf;
+  const [layout, setLayout] = useState(loadLayout);
+  const changeLayout = useCallback((change: (layout: ShelfLayout) => ShelfLayout) => {
+    setLayout((prev) => {
+      const next = change(prev);
+      if (next !== prev) saveLayout(next);
+      return next;
+    });
+  }, []);
   // Both are built on first use, so they do not slow the app's launch.
   const index = useMemo(
     () =>
@@ -152,14 +173,27 @@ export function App() {
         explored={visited.size}
         log={log}
         notes={notes}
-        shelf={shelf}
+        books={shelf.books}
         done={done}
+        saved={saved}
+        onUnsave={toggleSave}
+        onOpenShelf={() => navigate({ type: "push", location: { screen: "bookshelf" } })}
         onEnterTower={() => navigate({ type: "switch", environment: "tower" })}
         onOpen={open}
         onSearchAgain={(query) => {
           setLastQuery(query);
           navigate({ type: "push", location: { screen: "search" } });
         }}
+      />
+    );
+  } else if (location.screen === "bookshelf") {
+    screen = (
+      <BookshelfScreen
+        shelf={shelf}
+        layout={layout}
+        onLayout={changeLayout}
+        onOpen={open}
+        onBack={() => navigate({ type: "back" })}
       />
     );
   } else if (location.screen === "own") {
@@ -202,6 +236,7 @@ export function App() {
           graph={graph()}
           onBack={() => navigate({ type: "back" })}
           onOpen={open}
+          saved={{ is: saved.includes(book.id), onToggle: () => toggleSave(book.id) }}
           progress={
             guides.some((g) => g.id === book.id)
               ? {
@@ -272,13 +307,11 @@ export function App() {
 
   return (
     <div className="app" data-environment={state.active}>
-      <button
-        type="button"
-        className="search-button"
-        onClick={() => navigate({ type: "push", location: { screen: "search" } })}
-      >
-        Search
-      </button>
+      {location.screen === "search" ? null : (
+        <TopBar onSearch={() => navigate({ type: "push", location: { screen: "search" } })}>
+          {location.screen === "tower" ? <EraJump floors={floors} /> : null}
+        </TopBar>
+      )}
       <main className="app__main" ref={mainRef}>
         {screen}
         {noteTarget ? (

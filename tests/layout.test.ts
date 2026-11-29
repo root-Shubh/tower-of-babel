@@ -16,9 +16,24 @@ function declarationsFor(selector: string): string {
 }
 
 describe("screen gutters", () => {
-  for (const selector of [".home", ".floor__body", ".subject", ".book", ".search", ".notes"]) {
+  for (const selector of [
+    ".home",
+    ".floor__body",
+    ".subject",
+    ".book",
+    ".search",
+    ".notes",
+    ".shelves",
+  ]) {
     it(`pads ${selector} away from the screen edges`, () => {
       expect(declarationsFor(selector)).toMatch(/padding(-inline)?:[^;]*var\(--space-/);
     });
   }
+});
+
+// Links in running text must not take the tap height of a button, which spread the lines apart.
+describe("links in text", () => {
+  it("keep the line spacing of the paragraph", () => {
+    expect(declarationsFor(".wiki-link")).toMatch(/min-height:\s*0/);
+  });
 });

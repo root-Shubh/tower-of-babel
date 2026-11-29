@@ -12,7 +12,8 @@ export interface Shelf {
   problems: string[];
   /** The text of every book, by id, for search. */
   texts: ReadonlyMap<string, string>;
-  add: (files: File[]) => Promise<void>;
+  /** Adds the files it can read and returns the new books' ids. */
+  add: (files: File[]) => Promise<string[]>;
   remove: (id: string) => Promise<void>;
   setPosition: (id: string, position: number) => void;
   loadTexts: () => Promise<void>;
@@ -47,11 +48,14 @@ export function useShelf(): Shelf {
   const add = useCallback(
     async (files: File[]) => {
       const failed: string[] = [];
+      const added: string[] = [];
       setProblems([]);
       for (const file of files) {
         setAdding(file.name);
         try {
-          await addBook(await importFile(file));
+          const book = await importFile(file);
+          await addBook(book);
+          added.push(book.meta.id);
         } catch (error) {
           failed.push(`${file.name}: ${reason(error)}`);
         }
@@ -59,6 +63,7 @@ export function useShelf(): Shelf {
       setAdding(null);
       await refresh();
       setProblems(failed);
+      return added;
     },
     [refresh],
   );
