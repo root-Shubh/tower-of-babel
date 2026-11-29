@@ -14,6 +14,17 @@ Your study. The window shows the Tower, and its windows light up as you explore.
 
 The log keeps the latest 500 entries on this device.
 
+## Urgent help, saving and reading
+
+- **Urgent help** on the Home Base lists the most pressing troubles (bleeding, unsafe water,
+  cold, birth and more). Tap one to open its step-by-step guide. Get trained help first
+  whenever it exists.
+- In any guide, **Save for later** puts it under **Saved for later** on the Home Base.
+- **A−** and **A+** change the size of the words in guides and in your own books. PDF pages
+  have their own enlargement.
+- **Search** is in the bar at the top of every screen. On the Tower, **Jump to era** beside
+  it takes you straight to an era.
+
 ## Your bookshelf
 
 On the Home Base, tap **Open your bookshelf**. Tap **Add books or guides** and choose one or

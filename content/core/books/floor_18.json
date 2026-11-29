@@ -11,7 +11,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f18_finding_clay_understand_c1",
@@ -87,6 +87,42 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f18_finding_clay_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f18_finding_clay_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A worked shrinkage example. You press two marks 100 mm apart into a wet bar. After drying they are 94 mm apart. The change is 6 mm, so drying shrinkage is 6 percent. After firing they measure 92 mm. Total shrinkage from the wet state is 8 percent. A potter who wants a finished width of 200 mm should shape it about 200 divided by 0.92, or 217 mm."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Water uptake is another useful number. A fired sample weighs 200 g dry. After soaking for a day and wiping its surface it weighs 230 g. It took up 30 g, which is 15 percent of its dry weight. A lower figure means a denser body. Compare samples fired in the same place, since heat changes the result."
+              },
+              {
+                "kind": "heading",
+                "text": "Questions and answers"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Why is clay plastic? Water lets its tiny flat particles slide while they still cling.",
+                  "What does a settling jar show? Rough shares of sand, silt and clay. Very fine clay may stay cloudy for more than a day, so read it again later.",
+                  "Why fire a sample before digging much? Only firing shows bursting, melting or lime faults.",
+                  "A grey clay fires red. Is that a fault? No. Raw colour often differs from fired colour.",
+                  "Why avoid ground near old industry? Poisons may be present that no hand test can find.",
+                  "How would you compare two settling jars? Use the same volume of dry crumbled soil and water, shake both equally and measure the layers at the same time."
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -108,7 +144,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f18_finding_clay_build_c1",
@@ -138,8 +174,9 @@
                 "text": "Clay banks and pits collapse without warning and a cubic metre of earth weighs well over a tonne. Never undercut a face or stand beneath an overhang. Keep pits shallow, no deeper than waist height without engineered support, step the sides back, work in pairs and stay out after heavy rain."
               },
               {
-                "kind": "paragraph",
-                "text": "! Wet ground can hold disease organisms. Cover cuts, wash after digging and keep tetanus-prone wounds clean with early skilled care where possible."
+                "kind": "warning",
+                "level": "caution",
+                "text": "Wet ground can hold disease organisms. Cover cuts, wash after digging and keep tetanus-prone wounds clean with early skilled care where possible."
               }
             ]
           }
@@ -199,8 +236,9 @@
                 ]
               },
               {
-                "kind": "paragraph",
-                "text": "! Warm test pieces up slowly and stand behind a barrier or well back. Damp or lime-bearing samples can burst and throw sharp fragments."
+                "kind": "warning",
+                "level": "danger",
+                "text": "Warm test pieces up slowly and stand behind a barrier or well back. Damp or lime-bearing samples can burst and throw sharp fragments."
               }
             ]
           }
@@ -235,6 +273,64 @@
               {
                 "kind": "paragraph",
                 "text": "Backfill unused pits, replace topsoil and fence open workings so that people and animals do not fall in."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f18_finding_clay_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f18_finding_clay_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "heading",
+                "text": "Worked site comparison"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test every site the same way: same bar size, same drying place and same firing. The figures below are invented to show how to choose."
+              },
+              {
+                "kind": "table",
+                "columns": ["Site", "Drying change on 100 mm", "After firing", "Choice"],
+                "rows": [
+                  ["River bank", "4 mm, crumbly coil", "Weak, dull", "Too sandy alone"],
+                  ["Old lake bed", "10 mm, one crack", "Rings well", "Needs temper"],
+                  ["Ditch layer", "6 mm, flat", "Rings, white pits burst later", "Reject for lime"],
+                  ["Blend of first two, equal parts", "6 mm, flat", "Rings", "Make trial pots"]
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Diagnosing a failed test"
+              },
+              {
+                "kind": "paragraph",
+                "text": "If all bars crack, check drying before blaming the clay: turn them, shade them and keep them out of draughts. If bars from one hole differ widely, you have mixed two layers, so sample each separately. If a fired bar crumbles, it may be too sandy or may not have been heated enough. Refire a second bar in a hotter spot to tell the two apart."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wait at least two weeks before passing a clay. Lime nodules can swell slowly and push flakes off the surface long after firing."
+              },
+              {
+                "kind": "heading",
+                "text": "If the bank or pit fails"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Leave at the first falling crumbs, new crack or seep of water. If someone is buried, call for help, keep others off the edge and watch for a second fall. Uncover the head and chest first, without standing under loose ground. Use hands near the person. Start rescue breathing or chest compressions if trained and needed, and get urgent care even if they seem well."
+              },
+              {
+                "kind": "heading",
+                "text": "Record for each deposit"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Note the place, depth, thickness of the useful layer, depth of topsoil, test results and who owns or uses the land. Estimate the volume by multiplying length, width and thickness of the proven layer. A patch 5 m by 4 m with 0.5 m of good clay holds about 10 cubic metres in the ground. Count only what your test holes have shown, and stop short of paths, buildings and wells."
               }
             ]
           }
@@ -276,7 +372,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 1,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f18_preparing_clay_understand_c1",
@@ -348,6 +444,64 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f18_preparing_clay_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f18_preparing_clay_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A worked recipe. You want one part temper in five parts of finished mix. Measure four level buckets of damp clay and one of dry temper. The mixed volume will be less than five buckets, because fine material fills gaps. This does not matter if you always measure the same way. Make three trials, for example one in ten, one in five and one in three, and fire them together."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Particle size matters as much as amount. Very fine temper behaves much like silt and may do little. Very coarse pieces leave weak spots and a rough surface. For ordinary pots, grog or sand that passes a screen with openings of about 1 to 2 mm is a sensible first trial."
+              },
+              {
+                "kind": "heading",
+                "text": "Questions and answers"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Why remove stones? They expand and shrink differently from clay and start cracks.",
+                  "Why age clay? Water spreads evenly and the clay usually handles better.",
+                  "What does a layered or streaked cut face mean? Mixing is not finished.",
+                  "Why does grog help a cooking pot? It has already been fired, adds little shrinkage and opens the body to sudden heat.",
+                  "Why keep silica dust down? Damage builds up unseen over years and cannot be repaired."
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Judging moisture"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Working clay should be soft enough to shape with gentle pressure yet firm enough to stand. If a rolled coil cracks, the clay may be too dry or too lean. If it sags and coats your hands, it is too wet. Adjust slowly. Sprinkle water on slices and knead it in, or spread wet clay on a porous surface and turn it."
+              },
+              {
+                "kind": "heading",
+                "text": "A simple comparison"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Change one thing in each trial. If you alter both temper and ageing time, you cannot tell which caused the result. Mark each bar before firing, keep one unfired reference, and write the proportions down while measuring, not from memory afterwards. Fire at least three bars of each recipe, because a single bar may crack by chance."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Can too much temper be corrected? Yes, blend in more plain plastic clay and wedge again."
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -369,7 +523,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f18_preparing_clay_build_c1",
@@ -395,12 +549,14 @@
                 ]
               },
               {
-                "kind": "paragraph",
-                "text": "! Dust from dry clay, sand and crushed pottery contains silica that causes permanent lung disease. Crush and sweep damp, work outdoors, cover nose and mouth with a close cloth, which gives only partial protection, and wash dusty clothes away from living areas."
+                "kind": "warning",
+                "level": "caution",
+                "text": "Dust from dry clay, sand and crushed pottery contains silica that causes permanent lung disease. Crush and sweep damp, work outdoors, cover nose and mouth with a close cloth, which gives only partial protection, and wash dusty clothes away from living areas."
               },
               {
-                "kind": "paragraph",
-                "text": "! Lifting wet clay strains backs. Carry small loads, bend the knees and set kneading surfaces at hip height."
+                "kind": "warning",
+                "level": "caution",
+                "text": "Lifting wet clay strains backs. Carry small loads, bend the knees and set kneading surfaces at hip height."
               }
             ]
           }
@@ -460,8 +616,9 @@
                 ]
               },
               {
-                "kind": "paragraph",
-                "text": "! Keep soaking pits covered or fenced. Small children can drown in shallow slurry and may not be able to pull free."
+                "kind": "warning",
+                "level": "danger",
+                "text": "Keep soaking pits covered or fenced. Small children can drown in shallow slurry and may not be able to pull free."
               }
             ]
           }
@@ -496,6 +653,91 @@
               {
                 "kind": "paragraph",
                 "text": "Store scraps damp and return them to the soaking tub; unfired clay is endlessly reusable."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f18_preparing_clay_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f18_preparing_clay_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "heading",
+                "text": "Worked batch record"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write the date, clay pit, buckets of clay, buckets and kind of temper, days aged and results. For example: lake clay 8 buckets, sieved grog 2 buckets, aged 14 days, three bars shrank 6 mm per 100 mm, no cracks. When a later batch fails, compare lines and look for the single change."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "What to try"],
+                "rows": [
+                  [
+                    "Slip will not settle",
+                    "Very fine clay",
+                    "Wait longer and decant a little at a time"
+                  ],
+                  [
+                    "Hard lumps in soft clay",
+                    "Poor soaking",
+                    "Return to tub and dry lumps fully before soaking"
+                  ],
+                  [
+                    "Sour smell and dark patches",
+                    "Plant matter during ageing",
+                    "Remove debris and wedge; this alone may be harmless"
+                  ],
+                  [
+                    "Surface mould",
+                    "Long damp storage",
+                    "Scrape off, wedge outdoors and wash hands"
+                  ],
+                  ["Clay tears when rolled", "Short clay", "Age longer or blend in plastic clay"]
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Without ideal equipment"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without a fine screen, settle the slurry briefly, let grit drop for a short count, then pour the upper cream into another tub. Without cloth, spread slip in a shallow bed lined with clean sand or an old porous sherd tray. Without a cutting wire, use a twisted cord with a stick handle at each end."
+              },
+              {
+                "kind": "heading",
+                "text": "Hygiene and injury"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wear footwear when treading if the clay may hide sharp fragments. Rinse and cover any cut at once. Deep or dirty punctures need skilled care, including advice on tetanus protection. Wet floors are slippery, so keep paths clear and drained. If someone is found in a slurry pit, pull them out without entering deep mud, check breathing and begin rescue breaths and chest compressions if needed."
+              },
+              {
+                "kind": "heading",
+                "text": "Planning quantities"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Allow for waste and shrinkage. For an illustration, ten small pots of 1 kg each need 10 kg of ready clay. Preparing about 13 kg leaves a reserve for repairs, test bars and failures. Weigh your own losses and revise the allowance."
+              },
+              {
+                "kind": "heading",
+                "text": "Check your understanding"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Why leave soaking clay unstirred at first? Dry lumps take in water and fall apart on their own, and stirring early can leave pasty lumps with dry centres.",
+                  "Why wet-sieve? It removes grit and lime without raising dust.",
+                  "A recipe worked last year but cracks now. What do you check? Whether the pit layer, temper source, measure or drying weather has changed.",
+                  "Where does the sieve waste go? To a marked waste heap away from fields, paths and drains."
+                ]
               }
             ]
           }
@@ -537,7 +779,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 1,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f18_forming_vessels_understand_c1",
@@ -608,6 +850,62 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f18_forming_vessels_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f18_forming_vessels_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A worked sizing example. Your clay shrinks about 10 percent in total. You want a jar 200 mm wide and 250 mm tall after firing. Shape it about 200 divided by 0.90, or 222 mm wide, and 250 divided by 0.90, or 278 mm tall. Capacity shrinks more than width, because every direction shrinks: 0.9 times 0.9 times 0.9 is about 0.73, so the fired jar holds roughly a quarter less than the wet one."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose the method by the task. Pinching teaches the feel of wall thickness. Coiling needs patience but little equipment. Slabs make tiles and boxes quickly, yet their corners are common places for cracks, so press an extra thin coil into each inside corner."
+              },
+              {
+                "kind": "heading",
+                "text": "Questions and answers"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Why score and slip a joint? It mixes the two surfaces so they act as one body.",
+                  "Why dry rims slowly? Rims lose water fastest and shrink before the base.",
+                  "Why avoid trapping air in a hollow handle or lid knob? Expanding gas can burst it, so leave a small hole.",
+                  "Can bone dry scraps be used again? Yes, soak them and prepare them again before use."
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Shape and strength"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gentle curves spread strain, while sharp angles concentrate it. A rounded base heats and cools more evenly than a thick flat one with a hard corner. A narrow neck reduces spills and keeps pests out, but it is harder to clean. A wide mouth is easy to scrub and suits porridge and fermenting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Handles carry the whole weight of a full vessel at two small joints. For heavy jars, pierced lugs for cord or thick handles low on the shoulder are more dependable than thin high loops. Always support a large filled pot from underneath as well."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "How much does 5 litres of water add to the load? About 5 kg, plus the weight of the pot.",
+                  "Why must a lid dry on its pot or beside it? Matching shrinkage keeps the fit.",
+                  "Why practise on small bowls first? Faults show quickly and little clay or fuel is lost.",
+                  "What should you note for a pot that failed? Its clay, shape, wall thickness, drying place and where the crack began."
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -629,7 +927,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f18_forming_vessels_build_c1",
@@ -654,8 +952,9 @@
                 ]
               },
               {
-                "kind": "paragraph",
-                "text": "! Keep skin cracks covered, wash hands after work and do not eat or drink at the bench, because raw clay can carry soil organisms."
+                "kind": "warning",
+                "level": "caution",
+                "text": "Keep skin cracks covered, wash hands after work and do not eat or drink at the bench, because raw clay can carry soil organisms."
               }
             ]
           }
@@ -715,8 +1014,9 @@
                 ]
               },
               {
-                "kind": "paragraph",
-                "text": "! Never force-dry a pot beside a hot fire. Hidden moisture causes cracking and later explosive bursting in the kiln."
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never force-dry a pot beside a hot fire. Hidden moisture causes cracking and later explosive bursting in the kiln."
               }
             ]
           }
@@ -751,6 +1051,74 @@
               {
                 "kind": "paragraph",
                 "text": "Keep a record of clay recipe, size, drying days and outcome. A knotted cord marked with rim diameter helps reproduce successful shapes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f18_forming_vessels_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f18_forming_vessels_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "heading",
+                "text": "Worked making plan"
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a first set, make three bowls about 150 mm wide, two cooking pots with rounded bases and one storage jar with a lid. Make spares, since some may fail in drying or firing. Number every piece underneath."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Day one: form bases and lower walls, then cover loosely. Same day or next day: add upper coils when the lower wall bears a gentle touch without moving. Next stage: trim and burnish at leather hard. Then dry slowly. These times change greatly with heat and damp, so let the clay decide."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem seen", "Repair now or recycle"],
+                "rows": [
+                  [
+                    "Small crack in soft clay",
+                    "Open it slightly, score, fill with the same clay and compress"
+                  ],
+                  ["Crack in leather hard rim", "Try a repair, mark the pot and watch it"],
+                  ["Crack in bone dry pot", "Recycle; surface patches usually reopen"],
+                  ["Thick base found early", "Trim at leather hard, working from outside"],
+                  ["Collapsed wall", "Stiffen the clay and rebuild"]
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Using the finished pot"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Season expectations by testing. Fill a fired pot with water outdoors and look for leaks and damp patches. Warm a cooking pot slowly beside gentle coals before setting it over them. Never pour cold water into a very hot pot or set it on a cold wet stone. Lift hot pots with dry padding, and discard cracked cooking pots before they break with boiling liquid inside. Unglazed pots absorb food, so keep separate pots for drinking water and wash and dry others thoroughly."
+              },
+              {
+                "kind": "heading",
+                "text": "Check your understanding"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Why offset coil ends? Joints stacked above each other make a line of weakness.",
+                  "Why let lower walls stiffen? Soft clay cannot carry the weight of more coils.",
+                  "How do you find a hidden thick spot? Compare the wall between finger and thumb all round, and cut an early practice pot.",
+                  "A pot looks dry after two days. May it be fired? Not yet unless tests and records show it is dry through. Thick bases hold water longest."
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "A drying shelf"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Place new pots on slats or sand so that air reaches them and they can shrink without sticking. Group pots by date. Keep the shelf stable, away from doors, children and animals. Check morning and evening for rim cracks, and slow the drying at the first sign by covering the whole group loosely."
               }
             ]
           }
@@ -792,7 +1160,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 1,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f18_pottery_and_kilns_understand_c1",
@@ -859,6 +1227,61 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f18_pottery_and_kilns_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f18_pottery_and_kilns_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A worked firing outline for small earthenware: gentle warming for two to four hours or longer, a steady climb over several hours, a hold of 30 to 60 minutes at the chosen glow, then at least a day of cooling. Thick or large pieces need more time. These are starting guides, and your records should replace them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test rings are small clay loops fired with the load. Draw one with a long hook when the glow looks right. When cold, soak and tap it and compare it with rings from earlier firings. The best ring from a good firing becomes your reference. This judges the effect of time and heat together, which colour alone cannot do."
+              },
+              {
+                "kind": "heading",
+                "text": "Questions and answers"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Why can a dry looking pot still burst? Moisture remains inside thick parts and bound within the clay.",
+                  "Why is quartz change important? A sudden change in size can crack ware if one part is much hotter than another.",
+                  "Why is grey ware not always underfired? Lack of air changes iron colour.",
+                  "Why do kilns have hot and cool zones? Flame and gas do not flow evenly.",
+                  "Why is carbon monoxide a risk during cooling? Embers keep burning with little air."
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Pit or kiln"
+              },
+              {
+                "kind": "paragraph",
+                "text": "In a pit or open fire, fuel surrounds the ware. Preheat the pots beside the fire, turn them from a distance with long tools, bed them on dry fuel and cover them so that flame reaches all sides. The heat rises quickly and unevenly, so use a body with plenty of temper. An updraught kiln separates fire from ware. Heat climbs through the floor, passes between the pots and leaves at the top, so the climb can be controlled by the size of the fire."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fuel size also sets the pace. Thin dry brush flares fast and gives short bursts of heat. Thicker split wood burns more steadily. Wet fuel cools the fire and adds smoke. Sort fuel by size before lighting and keep the store well away from sparks."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Why start with thick-walled tests slowly? Water takes longer to escape from thick clay.",
+                  "What should be learned from breakage? Where each broken pot sat, how it was made and when the sound of cracking came."
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -880,7 +1303,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f18_pottery_and_kilns_build_c1",
@@ -911,8 +1334,9 @@
                 "text": "Kilns release carbon monoxide throughout firing and cooling. Fire only outdoors with free airflow. Never lean into or climb into a warm kiln, and never use it to heat a shelter."
               },
               {
-                "kind": "paragraph",
-                "text": "! Burns and bursting pots are the usual injuries. Stand to the side of the firebox and spy holes, wear eye protection and natural fibre clothing, and keep children outside the marked zone."
+                "kind": "warning",
+                "level": "caution",
+                "text": "Burns and bursting pots are the usual injuries. Stand to the side of the firebox and spy holes, wear eye protection and natural fibre clothing, and keep children outside the marked zone."
               }
             ]
           }
@@ -972,8 +1396,9 @@
                 ]
               },
               {
-                "kind": "paragraph",
-                "text": "! Draw hot trial pieces with a long hooked rod and place them on dry sand. Do not drop them into water near your face, because they can shatter."
+                "kind": "warning",
+                "level": "caution",
+                "text": "Draw hot trial pieces with a long hooked rod and place them on dry sand. Do not drop them into water near your face, because they can shatter."
               }
             ]
           }
@@ -1008,6 +1433,95 @@
               {
                 "kind": "paragraph",
                 "text": "Log loading, fuel, hours, glow colour and losses for every firing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f18_pottery_and_kilns_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f18_pottery_and_kilns_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "heading",
+                "text": "Worked log"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record time from lighting, fuel bundles used, glow colour at the spy hole, wind and what you saw. Example: hour 0 tiny fire; hour 3 no mist on the cool test object; hour 5 faint red low in the chamber; hour 7 cherry red throughout; hour 8 stop stoking. This is an illustration, not a schedule to copy."
+              },
+              {
+                "kind": "table",
+                "columns": ["During firing", "Meaning", "Action"],
+                "rows": [
+                  [
+                    "Sharp cracks early",
+                    "Ware heating too fast or damp",
+                    "Lower the fire and hold"
+                  ],
+                  [
+                    "Flame at one side only",
+                    "Blocked channels or wind",
+                    "Stoke the cool side if possible and screen wind at a safe distance"
+                  ],
+                  [
+                    "Glow will not rise",
+                    "Wet or large fuel, poor draught",
+                    "Add small dry fuel and clear ash with a long tool"
+                  ],
+                  [
+                    "Kiln wall cracks widely",
+                    "Overheating or damp wall",
+                    "Stop stoking, stay clear and let cool"
+                  ],
+                  [
+                    "Floor sags or pots drop",
+                    "Support failing",
+                    "Stop stoking and never reach inside"
+                  ]
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "After cooling"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Unload from the top and group pots by position. If the lower pots are overfired and upper ones soft, lengthen the hold with a smaller fire, or move ware to suit each zone. Check the floor and arches before the next load."
+              },
+              {
+                "kind": "heading",
+                "text": "Burns"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cool a burn with clean running or poured water for about 20 minutes. Remove rings and loose clothing, but leave anything stuck. Cover loosely. Large, deep, facial, hand or child burns need skilled care."
+              },
+              {
+                "kind": "heading",
+                "text": "Check your understanding"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Mist still forms on the test object after three hours. What now? Continue gentle warming until it stops.",
+                  "A trial piece is dull and soft but the glow looked right. What do you trust? The trial. Extend the hold or raise the heat a little next time.",
+                  "Rain starts during cooling. What now? Keep water off the hot kiln using the shelter set up beforehand, without climbing on or leaning over it.",
+                  "Can the cooling be hurried by pulling off the cover? No. Cold air cracks ware, and hot gas and sherds can injure you."
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Readiness list"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Confirm dry ware, cured walls, sound floor, graded fuel, water, sand, long tools, two watchers, calm weather and a clear boundary before lighting."
               }
             ]
           }
@@ -1049,7 +1563,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 7,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f18_pottery_and_kilns_foundations_c1",
@@ -1134,7 +1648,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 8,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f18_pottery_and_kilns_practice_c1",
@@ -1231,7 +1745,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 1,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f18_bricks_and_tiles_understand_c1",
@@ -1306,6 +1820,67 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f18_bricks_and_tiles_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f18_bricks_and_tiles_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A worked mould size. You want a fired brick 230 by 110 by 70 mm and your mix shrinks 8 percent in total. Divide each by 0.92. The mould inside should be about 250 by 120 by 76 mm. Measure again after the first firing and correct the mould."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A worked wall count. With a 10 mm joint, each brick face covers about 240 by 80 mm, or 0.0192 square metres. A wall one brick width thick needs about 52 bricks per square metre. Make about a tenth more to cover breakage, and expect to need even more while learning."
+              },
+              {
+                "kind": "heading",
+                "text": "Questions and answers"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Why must bricks match in size? Even courses and overlaps depend on it.",
+                  "Why overlap joints? A straight vertical joint through many courses splits easily.",
+                  "Where must unfired brick not go? Anywhere that stays wet or may flood, since it softens and can collapse.",
+                  "Why are fired outer bricks of a clamp often soft? They lose heat to the open air.",
+                  "Why check roof strength before tiling? Tiles weigh far more than thatch, especially when wet."
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Sun-dried work"
+              },
+              {
+                "kind": "paragraph",
+                "text": "An unfired earth wall lasts when water is kept away from it. Builders give it a raised base of stone or fired brick, a roof with wide eaves and a drained site. Renew surface plaster where rain has worn it. Heavy unreinforced brick walls can fall in earthquakes, so keep them low and thick, and seek experienced advice where tremors occur."
+              },
+              {
+                "kind": "heading",
+                "text": "Judging output"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Grade fired bricks by test and by use. Hard bricks with a clear ring suit wet places, once a soaking trial confirms it. Softer sound bricks suit sheltered inner walls. Cracked or crumbling ones become broken filling or grog. A dark colour alone does not prove strength."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Why mix sand into rich clay? It reduces shrinkage and cracking.",
+                  "Why dry tiles flat and slowly? Uneven drying bends thin pieces.",
+                  "Why keep a master mould? New moulds can be checked against it, so worn or copied moulds do not slowly drift in size.",
+                  "Why trial a few units first? A hidden clay fault then costs little labour and fuel."
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1327,7 +1902,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 2,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f18_bricks_and_tiles_build_c1",
@@ -1353,8 +1928,9 @@
                 ]
               },
               {
-                "kind": "paragraph",
-                "text": "! Brickmaking is heavy repetitive labour. Raise the moulding bench, share tasks, rest in shade and drink clean water. Protect hands and feet from sharp stones in the treading pit."
+                "kind": "warning",
+                "level": "caution",
+                "text": "Brickmaking is heavy repetitive labour. Raise the moulding bench, share tasks, rest in shade and drink clean water. Protect hands and feet from sharp stones in the treading pit."
               },
               {
                 "kind": "warning",
@@ -1419,8 +1995,9 @@
                 ]
               },
               {
-                "kind": "paragraph",
-                "text": "! Warm or fresh stacks can shift. Dismantle from the top down, never pulling from the base, and wear footwear and gloves."
+                "kind": "warning",
+                "level": "caution",
+                "text": "Warm or fresh stacks can shift. Dismantle from the top down, never pulling from the base, and wear footwear and gloves."
               }
             ]
           }
@@ -1451,6 +2028,99 @@
                   "Black glassy distorted pieces: too close to fire",
                   "Surface salts: change water or clay source"
                 ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f18_bricks_and_tiles_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f18_bricks_and_tiles_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "heading",
+                "text": "Worked production record"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count bricks at every stage. Suppose 500 are moulded, 460 survive drying and 390 come out usable from firing. Drying lost 40, or 8 percent. Firing lost 70 of 460, about 15 percent. Overall yield is 390 of 500, or 78 percent. The record shows which stage to improve first. These numbers are only an example."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Remedy"],
+                "rows": [
+                  [
+                    "Brick sticks in mould",
+                    "Dry or unsanded mould",
+                    "Soak and sand between bricks"
+                  ],
+                  [
+                    "Cracks on drying floor",
+                    "Fast drying or too little sand in mix",
+                    "Shade, turn and adjust a test batch"
+                  ],
+                  ["Hollow corners", "Poor filling", "Throw one lump firmly and press corners"],
+                  [
+                    "Black soft core",
+                    "Fired too fast or too little air",
+                    "Dry longer and warm more slowly"
+                  ],
+                  [
+                    "Cracked fired bricks",
+                    "Cooled too fast or damp load",
+                    "Seal and leave longer; dry fully"
+                  ]
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Clamp safety plan"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Build on dry mineral ground, clear a wide firebreak and set the clamp far from homes, downwind of them. Keep water and sand ready. Use at least two watchers in shifts who rest well away and upwind. Nobody sleeps beside the clamp for warmth. If a side bulges or slumps, clear everyone and do not prop it. Treat headache, dizziness or confusion as possible gas poisoning and move to fresh air at once."
+              },
+              {
+                "kind": "heading",
+                "text": "Before building"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reject soft, cracked or distorted bricks for walls that carry roofs. Crush them for grog or use them for paths. Test a short trial wall in rain before committing a whole house."
+              },
+              {
+                "kind": "heading",
+                "text": "Check your understanding"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Bricks measure 222 mm but the standard is 230 mm. How should the mould change? Multiply its inside length by 230 divided by 222, about 1.036.",
+                  "Rain threatens the drying floor. What now? Cover bricks without letting heavy mats rest on soft faces, and drain water away.",
+                  "A brick breaks with a damp centre after two weeks. What does that mean? It is not ready to stack for firing.",
+                  "Why start with a small clamp? Mistakes then cost little fuel and the collapse hazard is smaller."
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Sharing the work"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set stations for digging, treading, moulding, turning and carrying. Rotate people every hour or two. Carry few bricks at a time, and stack dry ones on firm level ground no higher than the chest."
+              },
+              {
+                "kind": "heading",
+                "text": "Tile trials"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make ten tiles before making a hundred. Press the clay well into the frame, smooth one face and form any hanging lug at the same time. Turn tiles gently as they firm and stack them only when flat and stiff. After firing, reject those that rock on a level board. Never walk on a tile roof to test it. Check the roof frame from a sound support and keep people clear below while tiles are laid."
               }
             ]
           }
@@ -1492,7 +2162,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 1,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f18_glazes_understand_c1",
@@ -1512,7 +2182,7 @@
               },
               {
                 "kind": "paragraph",
-                "text": "Many simple ash glazes need roughly 1150 C or more, beyond a basic earthenware kiln. Lower options include burnishing and slips, which improve surface without a true glass coat. Success at your heat is therefore uncertain and must be proven by tests."
+                "text": "Many simple ash glazes need roughly 1200 C or more, beyond a basic earthenware kiln. Lower options include burnishing and slips, which improve surface without a true glass coat. Success at your heat is therefore uncertain and must be proven by tests."
               }
             ]
           }
@@ -1571,6 +2241,62 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f18_glazes_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f18_glazes_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A worked test set. Keep clay at one part and vary ash and silica. Tile 1 uses 1 ash, 1 clay, 1 silica. Tile 2 uses 2 ash, 1 clay, 1 silica. Tile 3 uses 1 ash, 1 clay, 2 silica. Fire all three side by side. If tile 2 melts more, extra ash helped the melt in your kiln. If nothing melts, the heat is probably too low for these materials, and adding unknown metal fluxes is never the answer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ash differs between trees, soils and fires, so a good blend may change when the ash supply changes. Prepare a large, well mixed batch of ash and keep its source written on the jar. Measure materials in the same condition each time, all dry or all as slurry of similar thickness."
+              },
+              {
+                "kind": "heading",
+                "text": "Questions and answers"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "What does a flux do? It lowers the temperature at which silica forms glass.",
+                  "Why is clay included? It helps the wet coat stay on and stiffens the melt.",
+                  "Why do glazes crack in a network? The glaze and body shrink differently while cooling.",
+                  "Does a glossy test pass for food use? Gloss proves only that melting occurred.",
+                  "Is no glaze an option? Yes. Plain well fired ware is a sound choice."
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Fit and heat"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Time matters as well as temperature. A longer hold lets more of the coat melt and smooth out, but costs fuel and may let ware slump. Kiln position changes results too, because the firebox side often runs hotter and receives drifting ash. Put copies of one test in several places before blaming the recipe."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Slips are a useful first step. A fine clay of another colour is brushed on at leather hard, burnished and fired. It decorates and smooths the surface at ordinary earthenware heat, though the body stays porous and the pot still needs careful washing and drying."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Why leave the foot bare? Molten glaze would fix the pot to its support.",
+                  "Why fire a repeat tile? It shows whether a result can be trusted or happened by chance.",
+                  "What should happen to failed test tiles? Keep a few labelled for comparison and keep them away from food use."
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1592,7 +2318,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f18_glazes_build_c1",
@@ -1622,8 +2348,9 @@
                 "text": "Never use lead or any unidentified metal compound in glaze, on any ware. Lead glaze dissolves into acidic food and poisons children and adults slowly without taste or warning. Treat salvaged glazed pots of unknown origin as unsafe for sour food and drink."
               },
               {
-                "kind": "paragraph",
-                "text": "! Grinding quartz, flint or glass makes dangerous dust and splinters. Grind only under water, shield eyes, and never sweep the residue dry. Wet ash is caustic, so protect skin and flush splashes with water."
+                "kind": "warning",
+                "level": "danger",
+                "text": "Grinding quartz, flint or glass makes dangerous dust and splinters. Grind only under water, shield eyes, and never sweep the residue dry. Wet ash is caustic, so protect skin and flush splashes with water."
               }
             ]
           }
@@ -1683,8 +2410,9 @@
                 ]
               },
               {
-                "kind": "paragraph",
-                "text": "! Sharp glaze drips and shards cut easily. Grind off rough points on a wet stone and discard flaking ware used for food."
+                "kind": "warning",
+                "level": "caution",
+                "text": "Sharp glaze drips and shards cut easily. Grind off rough points on a wet stone and discard flaking ware used for food."
               }
             ]
           }
@@ -1715,6 +2443,93 @@
                   "Flakes at rim: dusty surface or glaze too thick",
                   "Bubbles: gas from the body, so pre-fire first"
                 ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f18_glazes_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f18_glazes_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "heading",
+                "text": "Worked record"
+              },
+              {
+                "kind": "paragraph",
+                "text": "For each tile write recipe parts, thickness, kiln place, glow colour, hold time and result. Example: tile 7, two ash, one clay, one silica, upper rear, orange glow, one hour, half melted and dull. Next trial changes only the kiln place or only the recipe."
+              },
+              {
+                "kind": "table",
+                "columns": ["Finding", "Check", "Next step"],
+                "rows": [
+                  [
+                    "Same recipe differs between tiles",
+                    "Kiln zone and thickness",
+                    "Fire repeats side by side"
+                  ],
+                  [
+                    "Coat peels before firing",
+                    "Dust, grease or very thick coat",
+                    "Wipe tile with a damp cloth and apply thinner"
+                  ],
+                  [
+                    "Sludge sets hard in jar",
+                    "Settled heavy particles",
+                    "Add water and stir, never grind dry"
+                  ],
+                  ["Tile fuses to support", "Glaze ran to base", "Wider bare foot and thinner coat"]
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Cleaning up"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep glaze tools, bowls and sieves for glaze work only. Wipe benches with a wet cloth. Never sweep or brush dry powder. Do not eat, drink or smoke at the bench. Wash hands and face afterwards, and wash work clothes apart from other laundry. Dispose of ash liquor and rinse water on waste ground away from wells, streams and gardens."
+              },
+              {
+                "kind": "heading",
+                "text": "Injury"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Flush ash slurry or liquor from eyes with plenty of clean water for at least 30 minutes and get skilled care. A glass splinter in an eye must not be rubbed or pulled out. Cover the eye loosely without pressure and seek urgent care."
+              },
+              {
+                "kind": "heading",
+                "text": "When to stop"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reject any ingredient whose origin you cannot name, any coloured powder found in salvage and any recipe copied without its ingredient list. If a vessel flakes, crazes widely or sheds glass, keep it away from food and drink, label it and use it only for dry non-food goods or break it up and bury the pieces safely."
+              },
+              {
+                "kind": "heading",
+                "text": "Check your understanding"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "A tile is smooth but crazed after hot water. Is it ready? No. Adjust the fit and test again.",
+                  "May an unlabelled white powder be tried as a flux? No. Reject it.",
+                  "Why make a second batch before glazing a vessel? One success may be chance, or may depend on one hot spot."
+                ]
+              },
+              {
+                "kind": "heading",
+                "text": "Before wider use"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repeat the chosen recipe on at least five tiles in two separate firings. Soak them, heat them gently and cool them several times, then look again for crazing and flaking. Put the date, ash source and result on the record. Start a new set of tests whenever the clay, ash, sand or kiln changes. Mark test pieces clearly so that nobody mistakes them for tableware."
               }
             ]
           }

@@ -11,7 +11,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f67_electrical_power_understand_c1",
@@ -101,6 +101,39 @@
               {
                 "kind": "paragraph",
                 "text": "No meter is perfect. Compare instruments against each other and against known loads, record the difference as shown in [[Error and Repeatability]], and do not argue over small discrepancies that fall within the uncertainty."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Mains and station voltages kill. Only trained people may open boards or connect meters, with the supply isolated and proven dead."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_electrical_power_understand_c4",
+        "title": "Worked examples",
+        "pages": [
+          {
+            "id": "f67_electrical_power_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Power factor. A motor on 230 volts draws 5 amperes with a power factor of 0.7. Its apparent power is 1150 volt-amperes, but its true power is about 805 watts. The cable and generator must still carry the full 5 amperes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Energy. A 750 watt pump running for 3 hours uses 2.25 kilowatt-hours. Four 10 watt lamps running for 5 hours use 0.2 kilowatt-hours. The pump matters far more to the daily budget."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Storage. If a battery system returns three quarters of what goes in, delivering 1 kilowatt-hour from it needs about 1.33 kilowatt-hours of charging."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check your understanding. Can a 2 kilowatt station start a 1.5 kilowatt motor? Perhaps not, because the starting surge can be several times the running current. Does a higher daily energy always need a bigger generator? No. Spreading loads over more hours raises energy without raising the peak."
               }
             ]
           }
@@ -126,7 +159,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f67_electrical_power_build_c1",
@@ -152,8 +185,8 @@
               },
               {
                 "kind": "warning",
-                "level": "caution",
-                "text": "Fitting meters exposes live conductors. Mount and connect them with the supply off and proven dead, and enclose all terminals before energising."
+                "level": "danger",
+                "text": "Fitting meters exposes live conductors that can kill. Mount and connect them with the supply off and proven dead, and enclose all terminals before energising."
               },
               {
                 "kind": "paragraph",
@@ -259,7 +292,7 @@
                   [
                     "Station fuse blows",
                     "Overload or fault",
-                    "Disconnect feeders and reconnect singly"
+                    "Disconnect feeders, find and clear the fault, fit only the correct fuse and reconnect singly"
                   ],
                   [
                     "Current high but little useful work",
@@ -280,6 +313,26 @@
               {
                 "kind": "paragraph",
                 "text": "Check the energy meters themselves once a year by running a known resistive load for a timed hour. A 1 kilowatt heater should advance the meter by close to one unit, allowing for its actual supply voltage, which changes the power it draws."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_electrical_power_build_c5",
+        "title": "Worked battery budget",
+        "pages": [
+          {
+            "id": "f67_electrical_power_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A 12 volt lead-acid bank is rated at 200 ampere-hours, about 2.4 kilowatt-hours. Using half gives about 1.2 kilowatt-hours before losses in wiring and any inverter. A steady 60 watt load draws 5 amperes and could run for about 20 hours. Old or cold batteries give less, and heavy loads reduce capacity further, so confirm with a timed trial."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Put back more than you took, often a fifth or more extra, and bring the bank to full charge regularly."
               }
             ]
           }
@@ -333,7 +386,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 7,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f67_electrical_power_foundations_c1",
@@ -422,7 +475,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 8,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f67_electrical_power_practice_c1",
@@ -628,6 +681,30 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f67_transmission_understand_c4",
+        "title": "Worked examples",
+        "pages": [
+          {
+            "id": "f67_transmission_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Copper or aluminium. For the same resistance an aluminium conductor needs about 1.65 times the cross-section of copper. Because it is much lighter, it still weighs only about half as much, which helps on poles. It is weaker and needs suitable clamps."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Distance. Doubling the length of a line doubles its resistance. With the same load this doubles both the voltage drop and the loss. Doubling the conductor area halves them again."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check your understanding. Why count the return wire? The same current flows through it and loses voltage there too. Why does a long line dim lamps most in the evening? Current is highest then, and the drop grows with current. Does a transformer create power? No. It trades higher voltage for lower current, with some loss."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -649,7 +726,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f67_transmission_build_c1",
@@ -752,6 +829,11 @@
               {
                 "kind": "paragraph",
                 "text": "For buried cable, use only cable made for burial, lay it in a bedded trench at least half a metre deep, place warning tiles or tape above it and record the route on the drawing."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Wire tension holds poles in place. Removing or cutting a conductor, stay or tie can make a pole fall or a wire whip. Check pole soundness and add temporary stays before changing tensions, and never climb a pole that moves or sounds rotten."
               }
             ]
           }
@@ -806,6 +888,26 @@
         ]
       },
       {
+        "id": "f67_transmission_build_c5",
+        "title": "Worked conductor choice",
+        "pages": [
+          {
+            "id": "f67_transmission_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A workshop 400 m away needs 3 kW at 230 V, about 13 A with a resistive load. A 5 per cent drop is 11.5 V. Copper area needed is 2 times 400 times 13 times 0.017, divided by 11.5, about 15.4 square mm. A 16 square mm conductor gives about 11 V drop and loses about 145 W in the line."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In aluminium the same sum needs about 25 square mm, which is marginal, so the next size, such as 35, is sensible. Motors need a larger allowance for starting current."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f67_transmission_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -845,7 +947,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f67_distribution_and_wiring_understand_c1",
@@ -946,6 +1048,30 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f67_distribution_and_wiring_understand_c4",
+        "title": "Worked examples",
+        "pages": [
+          {
+            "id": "f67_distribution_and_wiring_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Adding loads. On 230 volts a 2 kilowatt kettle draws about 8.7 amperes and a 1.5 kilowatt cooking ring about 6.5. Together they draw about 15.2 amperes, close to the limit of a 16 ampere circuit and above a planning figure of 80 per cent. Adding a 1 kilowatt iron brings the total near 19.6 amperes. The protection should open, and the loads belong on separate circuits."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lighting. Ten 10 watt lamps draw under half an ampere. The 10 ampere device in the table protects the cable; it does not mean the circuit needs that much."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check your understanding. Why wire lamps in parallel? Each gets full voltage and one failure leaves the rest working. Why put the switch in the live wire? So the lamp holder is not left live when switched off. Why is a warm plug a warning? A poor contact or overload is turning power into heat."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -967,7 +1093,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f67_distribution_and_wiring_build_c1",
@@ -1049,7 +1175,7 @@
                   },
                   {
                     "title": "Test before power",
-                    "detail": "Check earth continuity, insulation between conductors, correct polarity with a battery and lamp, and that each fuse disconnects only its circuit."
+                    "detail": "Check earth continuity, correct polarity and that each fuse disconnects only its circuit; a battery and lamp can do this. A battery and lamp finds only direct short circuits, so test insulation with a proper insulation tester, usually at about 500 volts for 230 volt wiring, with lamps and appliances disconnected. Do not energise without this test."
                   }
                 ]
               },
@@ -1061,6 +1187,11 @@
               {
                 "kind": "paragraph",
                 "text": "In thatched, timber or earth buildings take extra care. Keep cable visible on the surface where it can be inspected, hold it clear of roofing straw, and protect it against rodents with conduit. Where a cable passes through an outside wall, slope the sleeve downward to the outside and form a drip loop so that rain runs off before reaching the entry."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Fit a 30 milliampere earth leakage device on socket and outdoor circuits, as set out in [[Protection and Earthing]] (this floor). Never connect a private generator or inverter to house wiring without a changeover switch that fully separates it from the supply."
               }
             ]
           }
@@ -1118,6 +1249,36 @@
         ]
       },
       {
+        "id": "f67_distribution_and_wiring_build_c5",
+        "title": "Worked circuit plan and test record",
+        "pages": [
+          {
+            "id": "f67_distribution_and_wiring_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A small house has six 10 watt lamps, two sockets in the main room and one in the kitchen. Plan one lighting circuit in 1.5 square mm with a 10 ampere device, drawing about a quarter of an ampere. Put sockets on 2.5 square mm with a 16 ampere device. If a 2 kilowatt kettle is used in the kitchen, give that socket its own circuit so that other loads do not add to its 8.7 amperes."
+              },
+              {
+                "kind": "table",
+                "caption": "Sample test record (illustration only)",
+                "columns": ["Circuit", "Earth continuity", "Insulation", "Polarity", "Result"],
+                "rows": [
+                  ["Lights", "Sound", "Above 100 megohms", "Correct", "Pass"],
+                  ["Room sockets", "Sound", "Above 100 megohms", "Correct", "Pass"],
+                  ["Kitchen socket", "Sound", "0.2 megohms", "Correct", "Fail: find damp or damage"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A low reading on new wiring usually means a nicked sheath, a crushed cable, damp in a box or an appliance still connected. Split the circuit at an accessible box and test each half. Repair, repeat every test and record both results."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f67_distribution_and_wiring_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -1161,7 +1322,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f67_protection_and_earthing_understand_c1",
@@ -1249,6 +1410,34 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f67_protection_and_earthing_understand_c4",
+        "title": "Worked examples",
+        "pages": [
+          {
+            "id": "f67_protection_and_earthing_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Why a rod may not blow a fuse. A live wire touches a metal case earthed only through a 100 ohm rod, on 230 volts. Even ignoring other resistance, the current is at most 2.3 amperes. A 10 ampere fuse never melts, and the case can stay at a dangerous voltage."
+              },
+              {
+                "kind": "paragraph",
+                "text": "With a leakage device. A 30 milliampere device sees the 2.3 amperes as far above its setting and opens quickly. It is the part that gives protection here."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Low resistance path. If the case instead returns to the supply through metal conductors with a total of 1 ohm, about 230 amperes flows and a correctly chosen fuse or breaker operates fast."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check your understanding. Does a leakage device limit the size of the shock current? No. It limits how long it lasts, and only for current escaping to earth. Why disconnect when a casing tingles? The earth path has probably failed or a fault exists, and the next touch may be far worse."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1270,7 +1459,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f67_protection_and_earthing_build_c1",
@@ -1427,6 +1616,47 @@
         ]
       },
       {
+        "id": "f67_protection_and_earthing_build_c5",
+        "title": "Worked grading and register",
+        "pages": [
+          {
+            "id": "f67_protection_and_earthing_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A lighting circuit has a 10 ampere device, the house main is 25 amperes and the station feeder is 63 amperes. A fault in one lamp holder should open only the 10 ampere device. Ratings alone do not guarantee this for heavy short circuits, so note what actually opens after every fault."
+              },
+              {
+                "kind": "table",
+                "caption": "Sample earth and device register (illustration only)",
+                "columns": ["Item", "Test", "Reading or result", "Action"],
+                "rows": [
+                  [
+                    "House rod, wet season",
+                    "Earth resistance",
+                    "45 ohms",
+                    "Accept for this scheme"
+                  ],
+                  ["House rod, dry season", "Earth resistance", "160 ohms", "Add rods and retest"],
+                  ["Socket leakage device", "Test button", "Tripped", "None"],
+                  ["Water pipe bond", "Continuity to bar", "Open circuit", "Isolate and reconnect"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A test button shows only that the device can trip. Where a proper tester is available, a trained person should also measure the trip current and time. Never test by touching a live part or by joining live to earth with a loose wire."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not rely on any earth connection or device that has not been tested. Take the circuit out of use until it passes."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f67_protection_and_earthing_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -1470,7 +1700,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f67_lighting_understand_c1",
@@ -1566,6 +1796,35 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f67_lighting_understand_c4",
+        "title": "Worked examples",
+        "pages": [
+          {
+            "id": "f67_lighting_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Distance. A bare lamp giving 800 lumens evenly in all directions provides about 64 lux at 1 metre and about 16 lux at 2 metres. A reflector that sends light downward raises both figures."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Diode resistor. To run one diode needing 3 volts and 20 milliamperes from 12 volts, the resistor takes 9 volts. Its value is 9 divided by 0.020, or 450 ohms; use 470. It turns about 0.17 watts into heat, so choose a half watt part. A battery on charge may reach about 14 volts, which raises the current to about 23 or 24 milliamperes. Check the diode can stand it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check your understanding. Why is lumens per watt useful? It shows how much light each unit of power buys. Why can a bright lamp make seeing worse? Glare in the eye reduces contrast."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Mains lamp drivers can hold a charge after switching off and may give no separation from the mains. Do not open or probe them live, and do not reuse their output on touchable wiring unless you know it is isolated."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1587,7 +1846,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f67_lighting_build_c1",
@@ -1736,6 +1995,39 @@
               {
                 "kind": "paragraph",
                 "text": "Keep the measurements. A short table of room, lamp type, power and judged adequacy lets you compare designs and shows where one better placed lamp could replace two poor ones."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f67_lighting_build_c5",
+        "title": "Worked energy and emergency sizing",
+        "pages": [
+          {
+            "id": "f67_lighting_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ten 40 watt filament lamps used 5 hours a night take 2 kilowatt-hours. Ten 6 watt diode lamps giving similar light take 0.3 kilowatt-hours, freeing 1.7 kilowatt-hours a night for pumps or cooling."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An emergency lamp of 6 watts must run for 3 hours, which is 18 watt-hours. From a 12 volt battery that is 1.5 ampere-hours. If only half the capacity should be used, choose at least 3 ampere-hours, and a larger one such as 5 allows for age and cold."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wire check. Five 6 watt lamps on 12 volts draw 2.5 amperes. Over a 15 metre run, or 30 metres of copper, 2.5 square mm wire drops about 0.5 volt, while 1.5 square mm drops about 0.85 volt. Choose the thicker wire or shorten the run."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Fuse each battery lamp circuit close to the battery.",
+                  "Charge and test in a ventilated place if the battery is lead-acid.",
+                  "Write the test date and run time on each emergency lamp."
+                ]
               }
             ]
           }
