@@ -11,7 +11,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 4,
     "chapters": [
       {
         "id": "f58_boilers_understand_c1",
@@ -83,6 +83,59 @@
               {
                 "kind": "paragraph",
                 "text": "Home calculation cannot account for hidden flaws. Thickness formulas rely on known material strength and joint efficiency, with a large safety factor, commonly four or more over breaking stress. If you cannot test materials and inspect joints, do not build a pressure boiler. Water power from [[Waterwheels]] remains the better choice until you can."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Any closed vessel that holds hot water or steam can explode, even at low pressure. Do not build or fire one without competent design, a water pressure test, working safety valves and an independent inspector."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boilers_understand_c4",
+        "title": "Worked numbers",
+        "pages": [
+          {
+            "id": "f58_boilers_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Heat needed. Take 100 kilograms of water at 20 degrees C and boil it all away at about 1 bar above the atmosphere. Warming it to 120 degrees takes about 100 times 4.2 times 100, or 42 megajoules. Turning it to steam takes about 220 megajoules more. Dry wood gives roughly 15 megajoules per kilogram. If half of that reaches the water, the job needs about 35 kilograms of wood."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stored danger. If a vessel holding 100 kilograms of water at 120 degrees suddenly bursts, about 4 per cent flashes at once to steam. Four kilograms of steam fills roughly 6 or 7 cubic metres, expanding in a moment. This is why the water itself, not only the steam space, powers an explosion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wall load. At 2 bar, or 0.2 newtons per square millimetre, a cylinder of 300 mm radius with a 6 mm wall carries a hoop stress of 0.2 times 300 divided by 6, or 10 newtons per square millimetre. This looks small, but a flat end 600 mm across is pushed by about 57 kilonewtons, the weight of nearly 6 tonnes. Flat plates need stays, and holes, joints and corrosion raise the real stress."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boilers_understand_c5",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f58_boilers_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Why does the boiling temperature rise in a closed boiler? Higher pressure makes it harder for water to turn into steam, so it must get hotter before boiling."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Which is safer at the same pressure, one wide drum or several narrow tubes? Narrow tubes. Their walls carry less force and each holds little water."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why does scale matter? It insulates the metal from the water, so the plate on the fire side overheats and can bulge, and more fuel is burned."
               }
             ]
           }
@@ -108,7 +161,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 6,
     "chapters": [
       {
         "id": "f58_boilers_build_c1",
@@ -192,7 +245,7 @@
                   },
                   {
                     "title": "Prove the safety valves",
-                    "detail": "With the inspector present, raise pressure gradually and confirm each valve lifts at its set point and that pressure stops rising with a full fire."
+                    "detail": "With the inspector present, raise pressure gradually and confirm each valve lifts at its set point and that pressure stops rising with a full fire. If pressure keeps climbing or passes the limit by more than about a tenth, stop firing and fail the test."
                   }
                 ]
               }
@@ -214,33 +267,118 @@
               },
               {
                 "kind": "table",
-                "columns": ["Sign", "Meaning", "Action", "—"],
+                "columns": ["Sign", "Meaning", "Action"],
                 "rows": [
                   [
                     "Water level falling despite feeding",
                     "Leak or failed feed pump",
-                    "Damp fire, use second feed, never refill if level is lost",
-                    ""
+                    "Damp fire, use second feed, never refill if level is lost"
                   ],
                   [
                     "White crust inside",
                     "Scale from hard water",
-                    "Cool fully, descale, treat water",
-                    ""
+                    "Cool fully, descale, treat water"
                   ],
-                  ["Weeping seam", "Loose caulking or crack", "Shut down; inspector decides", ""],
-                  [
-                    "Black smoke",
-                    "Too little air or wet fuel",
-                    "Open damper, fire thinner layers",
-                    ""
-                  ],
-                  ["Poor steaming", "Soot, scale or weak draught", "Clean flues; check chimney", ""]
+                  ["Weeping seam", "Loose caulking or crack", "Shut down; inspector decides"],
+                  ["Black smoke", "Too little air or wet fuel", "Open damper, fire thinner layers"],
+                  ["Poor steaming", "Soot, scale or weak draught", "Clean flues; check chimney"]
                 ]
               },
               {
                 "kind": "paragraph",
                 "text": "A boiler that passes once is not safe for life. Enter every test, repair and abnormal event in its own bound book."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never tighten, caulk, hammer or repair any joint or fitting while the boiler is under pressure. A damaged part can give way under the extra load. Shut down, cool and release all pressure first."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boilers_build_c5",
+        "title": "Worked test plan and first records",
+        "pages": [
+          {
+            "id": "f58_boilers_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A boiler is to work at 1.5 bar. Its water test pressure is one and a half times this, about 2.25 bar, never more than the design allows. Before the test, plug or isolate the safety valves in the way the inspector directs, and remove those plugs afterwards. Check that no one has left them in place before any firing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use water near the temperature of the room, not near freezing. Open the highest vent while filling until water flows out without bubbles. Raise pressure in steps of about half a bar. Wipe every seam dry beforehand so that a weep shows clearly. After release, check again for any part that has not returned to shape."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Before every first firing: test plugs removed and safety valves free.",
+                  "Gauge glass cocks open and water at mid level.",
+                  "Both feed methods tried and feed tank full.",
+                  "Flue damper open and furnace and flue clear of people.",
+                  "Operator, helper and escape doors ready."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record hourly: time, water level, pressure, feed water added and fuel burned. Example: 20 kilograms of wood and 80 litres of water in one hour is 4 litres of water per kilogram of wood. If this later falls to 3 with the same fuel, look for soot, scale, wet wood or leaks."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boilers_build_c6",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f58_boilers_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "caption": "Further faults",
+                "columns": ["Sign", "Likely cause", "Action"],
+                "rows": [
+                  [
+                    "Water carried over with steam, hammering in pipes",
+                    "Level too high, dirty water or sudden draw of steam",
+                    "Ease the draw, drain condensate, blow down as the water level allows"
+                  ],
+                  [
+                    "Gauge glass water jumps or foams",
+                    "Dissolved matter concentrating in the boiler",
+                    "Reduce the fire and arrange blowdown and water treatment"
+                  ],
+                  [
+                    "Safety valve lifts often",
+                    "Firing faster than steam is used",
+                    "Close dampers and burn less; never load the valve"
+                  ],
+                  [
+                    "Hissing inside the brick setting or fire dulls",
+                    "Tube or seam leak",
+                    "Stop firing, keep clear and cool for inspection"
+                  ],
+                  [
+                    "Gauge needle does not move as fire builds",
+                    "Blocked pipe or failed gauge",
+                    "Shut down and replace before further use"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Feed water. Settle and filter it, and use rainwater or condensate where possible. Oil in feed water is harmful because it coats the plates. As water leaves as steam, dissolved solids stay behind, so short regular blowdowns are needed. The interval depends on the water; begin with the inspector's advice and adjust after looking inside."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Laying up. When the boiler will stand idle, drain it only after it has cooled completely, clean it, and either dry it fully and leave it open or fill it to the top with treated water. Half full boilers rust fastest at the water line. Label it so nobody lights the fire by mistake."
               }
             ]
           }
@@ -282,7 +420,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f58_boiler_safety_understand_c1",
@@ -303,6 +441,11 @@
               {
                 "kind": "paragraph",
                 "text": "Hazards also include scalding steam, burns from lagging and pipes, furnace flashback when doors are opened, poisonous carbon monoxide, and being enclosed in a drum or flue. [[Fire Safety]], [[Kiln Safety]] and [[Worker Safety]] share the same principles."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "If the water level cannot be seen or proved, treat it as low. Do not add water and do not stay close to investigate. Stop the fire only if this can be done quickly and safely, then clear everyone away."
               }
             ]
           }
@@ -318,29 +461,26 @@
             "blocks": [
               {
                 "kind": "table",
-                "columns": ["Device", "Purpose", "Sign it is healthy", "—"],
+                "columns": ["Device", "Purpose", "Sign it is healthy"],
                 "rows": [
                   [
                     "Safety valve",
                     "Releases excess pressure",
-                    "Lifts at set mark, reseats cleanly",
-                    ""
+                    "Lifts at set mark, reseats cleanly"
                   ],
                   [
                     "Gauge glass",
                     "Shows water level",
-                    "Level bobs gently and returns after draining",
-                    ""
+                    "Level bobs gently and returns after draining"
                   ],
-                  ["Try cocks", "Second level check", "Low cock gives water, high cock steam", ""],
-                  ["Pressure gauge", "Shows pressure", "Rests at zero cold, red line marked", ""],
+                  ["Try cocks", "Second level check", "Low cock gives water, high cock steam"],
+                  ["Pressure gauge", "Shows pressure", "Rests at zero cold, red line marked"],
                   [
                     "Fusible plug",
                     "Melts if furnace crown runs dry",
-                    "Clean on both faces, renewed on schedule",
-                    ""
+                    "Clean on both faces, renewed on schedule"
                   ],
-                  ["Feed check valve", "Stops water running back", "Pipe beyond it stays cool", ""]
+                  ["Feed check valve", "Stops water running back", "Pipe beyond it stays cool"]
                 ]
               },
               {
@@ -370,6 +510,62 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f58_boiler_safety_understand_c4",
+        "title": "Why low water is so dangerous",
+        "pages": [
+          {
+            "id": "f58_boiler_safety_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Water keeps the fire side of a plate only a little hotter than the water itself, even in a fierce flame. Without water the same plate can climb to a dull red heat. Mild steel at that heat has lost much of its strength, so the ordinary working pressure is enough to bulge and tear it. Cold feed water poured onto the hot metal then flashes to steam and shocks the plate. The pressure gauge gives no warning of this."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gauge glasses can mislead. A blocked lower passage may trap water in the glass and show a comfortable level in an empty boiler. Draining the glass and watching the water return quickly proves both passages are open. Try cocks give a second, independent answer. Escaping hot water flashes into white spray, so practise telling it from dry steam with the trainer, standing to one side."
+              },
+              {
+                "kind": "table",
+                "caption": "Layers that guard against low water",
+                "columns": ["Layer", "Failure it can still miss"],
+                "rows": [
+                  ["Operator watching the glass", "Distraction or a false reading"],
+                  ["Draining glass and trying cocks", "Done too rarely"],
+                  ["Two feed methods", "Both fed from one empty tank"],
+                  ["Fusible plug", "Scale or soot covering it"],
+                  ["Low water mark and log", "Entries copied without looking"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boiler_safety_understand_c5",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f58_boiler_safety_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Why is a normal pressure reading no comfort when water is low? Steam above the remaining water still holds pressure while bare plates overheat."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why must a safety valve never be weighted to stop it leaking? It would then lift above the safe pressure. A leaking valve is repaired with the boiler cold."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Who may order a shutdown? Anyone who sees danger, without needing permission or fearing blame."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -391,7 +587,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f58_boiler_safety_build_c1",
@@ -482,6 +678,11 @@
                 "kind": "warning",
                 "level": "caution",
                 "text": "For a scald or burn, cool with clean running water for about 20 minutes, remove rings and loose clothing, cover with a clean cloth and get skilled care for large, deep, facial or airway burns."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Escaping steam can be invisible close to the leak. Never search for a leak with a hand or face. Stand clear, shut down and inspect only when pressure is gone. Carbon monoxide poisoning causes headache, dizziness and collapse: move into fresh air without risking a second victim, call for help and give resuscitation if trained."
               }
             ]
           }
@@ -501,18 +702,108 @@
               },
               {
                 "kind": "table",
-                "columns": ["Finding", "Risk", "Remedy", "—"],
+                "columns": ["Finding", "Risk", "Remedy"],
                 "rows": [
-                  ["Valve weeps or sticks", "May fail to lift", "Shut down and reface; retest", ""],
-                  ["Gauge glass level motionless", "Blocked passage", "Clear or shut down", ""],
-                  ["Feed pump rarely tried", "Fails when needed", "Alternate pumps daily", ""],
-                  ["Operators work double shifts", "Lapses of attention", "Train relief staff", ""],
-                  ["Repairs undocumented", "Unsafe patches", "Require signed record and retest", ""]
+                  ["Valve weeps or sticks", "May fail to lift", "Shut down and reface; retest"],
+                  ["Gauge glass level motionless", "Blocked passage", "Clear or shut down"],
+                  ["Feed pump rarely tried", "Fails when needed", "Alternate pumps daily"],
+                  ["Operators work double shifts", "Lapses of attention", "Train relief staff"],
+                  ["Repairs undocumented", "Unsafe patches", "Require signed record and retest"]
                 ]
               },
               {
                 "kind": "paragraph",
                 "text": "After any incident or near miss, gather the facts without blame, change the design or routine and print the lesson for other plants."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boiler_safety_build_c5",
+        "title": "A worked log and shift routine",
+        "pages": [
+          {
+            "id": "f58_boiler_safety_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A log is useful only if it shows change. Rule one page per day with these columns, and require a signature at every handover. Write the low water mark and the pressure limit at the head of each page."
+              },
+              {
+                "kind": "table",
+                "caption": "Sample entries (illustration only)",
+                "columns": ["Time", "Water level", "Pressure in bar", "Action"],
+                "rows": [
+                  ["06:00", "Half glass", "0", "Glass drained, cocks tried, both feeds proved"],
+                  ["07:30", "Half glass", "1.0", "Safety valves eased and reseated"],
+                  ["08:00", "Below half", "1.4", "Fed until half glass"],
+                  ["08:30", "Half glass", "1.5", "Damper closed a little"],
+                  ["09:00", "Half glass", "1.5", "Blowdown, level restored"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reading the page, an inspector sees that level was corrected promptly and pressure held steady at the limit. A page with the same figures in the same handwriting for hours suggests that nobody looked."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Handover states water level, pressure, fire condition and every fault.",
+                  "The incoming operator tests the glass before accepting the duty.",
+                  "No handover takes place during an emergency; the person on duty keeps charge until it is over or a leader takes it clearly.",
+                  "A second trained person is within call at all times."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_boiler_safety_build_c6",
+        "title": "Drills and judging them",
+        "pages": [
+          {
+            "id": "f58_boiler_safety_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run drills with the boiler cold. A leader calls out a situation without warning: glass empty, feed pump fails, valve will not lift, fire in the fuel store. The operator speaks each action while pointing to the damper, cock or door. Time how long it takes to reach the exit."
+              },
+              {
+                "kind": "table",
+                "caption": "Emergency prompts",
+                "columns": ["Event", "First action", "Never"],
+                "rows": [
+                  [
+                    "Water out of sight",
+                    "Stop draught, smother fire only if safe, evacuate",
+                    "Add water"
+                  ],
+                  [
+                    "Feed fails, level still seen",
+                    "Start the second feed; if it fails, stop firing",
+                    "Wait and hope"
+                  ],
+                  [
+                    "Pressure above red line",
+                    "Close dampers and stop firing",
+                    "Add weight or tamper with valves"
+                  ],
+                  ["Steam leak or bulge", "Evacuate and warn others", "Approach to tighten"],
+                  [
+                    "Fuel store fire",
+                    "Raise alarm, make the boiler safe if possible, leave",
+                    "Block the exits"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "After each drill, ask what was slow or unclear and change the notice, the layout or the training. A new operator passes only when each answer comes without prompting. Repeat the test after long absence."
               }
             ]
           }
@@ -554,7 +845,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f58_steam_engines_understand_c1",
@@ -623,6 +914,59 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f58_steam_engines_understand_c4",
+        "title": "Steam, fuel and efficiency",
+        "pages": [
+          {
+            "id": "f58_steam_engines_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The cylinder in the example above holds about 4.4 litres for each stroke. At two revolutions a second and push on both sides it fills four times a second, about 18 litres each second. If admission lasts the whole stroke at about 1 bar above the atmosphere, that is roughly 70 kilograms of steam an hour, before counting leaks and condensation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Raising that steam in a small boiler needs very roughly 20 to 30 kilograms of dry wood an hour. The fuel holds around 300 to 450 megajoules, while less than 2 kilowatts of work for an hour is under 7 megajoules. The whole plant therefore turns only about 1 or 2 per cent of the fuel into work. Early cutoff, lagging, tight fits and a condenser can each improve this."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cutoff. Suppose steam is admitted for only half the stroke. About half as much steam is used, but the expanding steam goes on pushing, so the work falls by much less than half. At low pressure, very early cutoff can waste the gain, because the expanding steam soon falls to the outside pressure and then holds the piston back."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Engines are only as safe as the boiler that feeds them and the guards around their moving parts. Fence flywheels and cranks, and keep a stop valve within reach."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_steam_engines_understand_c5",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f58_steam_engines_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Why does a single cylinder need a flywheel? At each end of the stroke the push cannot turn the crank, and the wheel carries it past."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why open drain cocks when starting? Steam condenses in a cold cylinder, and water cannot be squeezed, so the piston may break the cover or bend the rod."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why is a governor needed? When the load falls off, an uncontrolled engine speeds up until something breaks."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -644,7 +988,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f58_steam_engines_build_c1",
@@ -755,28 +1099,110 @@
               },
               {
                 "kind": "table",
-                "columns": ["Symptom", "Likely cause", "Remedy", "—"],
+                "columns": ["Symptom", "Likely cause", "Remedy"],
                 "rows": [
                   [
                     "Knock once per half turn",
                     "Loose bearing or water",
-                    "Open drains; adjust bearing",
-                    ""
+                    "Open drains; adjust bearing"
                   ],
                   [
                     "Steam blows from exhaust constantly",
                     "Leaking rings or valve",
-                    "Rescrape or refit",
-                    ""
+                    "Rescrape or refit"
                   ],
-                  ["Uneven beats", "Valve timing unequal", "Adjust rod length and advance", ""],
-                  ["Speed surges", "Sticky governor", "Clean, balance and damp linkage", ""],
-                  ["Hot bearing", "Tight, dry or misaligned", "Stop, cool naturally, correct", ""]
+                  ["Uneven beats", "Valve timing unequal", "Adjust rod length and advance"],
+                  ["Speed surges", "Sticky governor", "Clean, balance and damp linkage"],
+                  ["Hot bearing", "Tight, dry or misaligned", "Stop, cool naturally, correct"]
                 ]
               },
               {
                 "kind": "paragraph",
                 "text": "Record power against fuel burned. Better lagging, earlier cutoff and tight fits should show measurable savings."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_steam_engines_build_c5",
+        "title": "Worked brake test",
+        "pages": [
+          {
+            "id": "f58_steam_engines_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Wrap a wooden brake block or band on a smooth wheel and fix an arm that bears on a spring balance 0.5 metres from the shaft centre. Support the arm so its own weight is allowed for: note the reading with the wheel still and the brake slack. Run at a steady speed and read the extra force, say 100 newtons, while counting 120 revolutions in a minute."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Torque is force times radius, 100 times 0.5, or 50 newton metres. Two revolutions a second is about 12.6 radians a second. Power is torque times that figure, about 630 watts. All of it becomes heat in the brake, so drip water on it and stop if it smokes. Stand to one side, tie off the arm so it cannot fly round, and tighten gradually."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Indicated power, estimated from cylinder pressure and stroke, will be higher than brake power. The difference is lost in friction at rings, glands, guides and bearings. A new engine may lose a large share and improve as it beds in."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A friction brake can grab and throw its arm. Keep stops above and below the arm and never hold it by hand."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_steam_engines_build_c6",
+        "title": "Starting, stopping and first faults",
+        "pages": [
+          {
+            "id": "f58_steam_engines_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Before starting: check oil at every point, remove tools, fit guards and check that the stop valve is closed.",
+                  "Warm up: open drains, admit a little steam, and turn the engine by a bar only with the stop valve fully closed and everyone clear.",
+                  "Starting: open the stop valve slowly while watching the flywheel and listening.",
+                  "Running: feel nothing that moves; check bearing warmth only where guarded and safe, and record speed.",
+                  "Stopping: close the stop valve, open drains, let the wheel come to rest by itself, then oil and wipe."
+                ]
+              },
+              {
+                "kind": "table",
+                "caption": "When the engine will not run",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "No movement with steam admitted",
+                    "Crank near dead centre or valve closed on that side",
+                    "Close the stop valve, bar to a better position, retry"
+                  ],
+                  [
+                    "Runs one way only on one end",
+                    "Valve not centred",
+                    "Adjust rod length until openings match"
+                  ],
+                  [
+                    "Turns weakly, much steam at exhaust",
+                    "Late valve timing or leaking piston",
+                    "Reset eccentric, test piston with one side open and guarded at very low pressure under supervision"
+                  ],
+                  [
+                    "Runs backwards",
+                    "Eccentric on the wrong side of the crank",
+                    "Stop and reset the eccentric"
+                  ],
+                  ["Thumping when cold", "Water in cylinder", "Stop, drain and warm longer"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Change one setting at a time and mark the old position with a scribed line so you can return to it."
               }
             ]
           }
@@ -818,7 +1244,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 4,
     "chapters": [
       {
         "id": "f58_mechanisms_understand_c1",
@@ -838,7 +1264,7 @@
               },
               {
                 "kind": "paragraph",
-                "text": "Simple building blocks include the slider crank, the four-bar linkage, the cam and follower, the ratchet and pawl, the escapement, the screw, belt drives and clutches. In a four-bar linkage the shortest bar can turn fully when the sum of the shortest and longest is no more than the sum of the other two and the shortest is next to, or is, the fixed bar in the right position; otherwise it only rocks."
+                "text": "Simple building blocks include the slider crank, the four-bar linkage, the cam and follower, the ratchet and pawl, the escapement, the screw, belt drives and clutches. In a four-bar linkage, full turning is possible when the shortest and longest bars together are no longer than the other two together. If the shortest bar then sits next to the fixed bar, it can turn right round while the opposite side bar rocks. If the shortest bar is itself the fixed one, both bars hinged to it can turn fully. If it is the bar opposite the fixed one, both side bars only rock. When the test fails, no side bar turns fully."
               }
             ]
           }
@@ -854,14 +1280,14 @@
             "blocks": [
               {
                 "kind": "table",
-                "columns": ["Mechanism", "Converts", "Typical use", "—"],
+                "columns": ["Mechanism", "Converts", "Typical use"],
                 "rows": [
-                  ["Slider crank", "Rotation and straight motion", "Engine, pump", ""],
-                  ["Four-bar linkage", "Swing into a shaped path", "Valve gear, treadle", ""],
-                  ["Cam and follower", "Rotation into timed lifts", "Hammers, looms", ""],
-                  ["Ratchet and pawl", "To and fro into one direction", "Hoists, feeds", ""],
-                  ["Centrifugal governor", "Speed into position", "Engine control", ""],
-                  ["Screw and nut", "Turning into slow strong push", "Presses, adjusters", ""]
+                  ["Slider crank", "Rotation and straight motion", "Engine, pump"],
+                  ["Four-bar linkage", "Swing into a shaped path", "Valve gear, treadle"],
+                  ["Cam and follower", "Rotation into timed lifts", "Hammers, looms"],
+                  ["Ratchet and pawl", "To and fro into one direction", "Hoists, feeds"],
+                  ["Centrifugal governor", "Speed into position", "Engine control"],
+                  ["Screw and nut", "Turning into slow strong push", "Presses, adjusters"]
                 ]
               },
               {
@@ -891,6 +1317,59 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f58_mechanisms_understand_c4",
+        "title": "Worked examples",
+        "pages": [
+          {
+            "id": "f58_mechanisms_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Four-bar test. A frame distance of 100 mm, a crank of 30 mm, a coupler of 90 mm and a rocker of 70 mm are proposed. Shortest plus longest is 130 mm. The other two make 160 mm. The test passes, and the shortest bar sits next to the frame, so the crank can turn fully while the rocker swings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gear train. A 15 tooth gear drives a 45 tooth gear. On the same shaft as the 45, a 20 tooth gear drives an 80 tooth gear. The speed falls by 3 and then by 4, or 12 in all. An input of 120 revolutions a minute gives 10. Torque rises about twelvefold, less perhaps a few per cent lost at each good mesh and more with rough teeth."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Screw. A screw advances 5 mm for each turn of a handle with 300 mm radius. The hand travels about 1885 mm per turn, so the ideal force gain is about 377. Friction in a plain screw may leave only a third of this or less. The same friction usually stops the load from driving the screw backwards, but never rely on it to hold a person's weight or a raised load without a second support."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_mechanisms_understand_c5",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f58_mechanisms_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Can any mechanism give more force and more speed at once from the same input? No. Power out cannot exceed power in, so a gain in force is paid for in distance or speed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why does a ratchet need a stop pawl on a hoist? It holds the load while the driving pawl moves back."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A linkage binds only when warm. What might be wrong? Fits are too tight or two guides over-constrain the motion, and expansion removes the last clearance."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never rely on a single ratchet, screw or linkage to hold a load above a person. Block the load independently before anyone goes near."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -912,7 +1391,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 2,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f58_mechanisms_build_c1",
@@ -1022,38 +1501,118 @@
               },
               {
                 "kind": "table",
-                "columns": ["Fault", "Cause", "Remedy", "—"],
+                "columns": ["Fault", "Cause", "Remedy"],
                 "rows": [
                   [
                     "Binds at one angle",
                     "Over-constraint or links collide",
-                    "Add joint freedom; reshape link",
-                    ""
+                    "Add joint freedom; reshape link"
                   ],
                   [
                     "Output reverses unpredictably",
                     "Passes a dead point",
-                    "Add flywheel or offset second linkage",
-                    ""
+                    "Add flywheel or offset second linkage"
                   ],
-                  ["Excess play", "Loose pins summing", "Bush and refit joints", ""],
+                  ["Excess play", "Loose pins summing", "Bush and refit joints"],
                   [
                     "Cam follower jumps",
                     "Speed too high or weak spring",
-                    "Soften profile; adjust spring",
-                    ""
+                    "Soften profile; adjust spring"
                   ],
                   [
                     "Frame shakes",
                     "Unbalanced mass or soft mounting",
-                    "Counterweight; stiffen and bolt down",
-                    ""
+                    "Counterweight; stiffen and bolt down"
                   ]
                 ]
               },
               {
                 "kind": "paragraph",
                 "text": "Count cycles or hours to the first adjustment and use that to set maintenance intervals."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_mechanisms_build_c5",
+        "title": "Worked cam layout",
+        "pages": [
+          {
+            "id": "f58_mechanisms_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A follower must rise 20 mm during the first 120 degrees of cam rotation, stay up for 60 degrees, fall during the next 120 and rest for the last 60. Draw a base circle of 40 mm radius and mark rays every 30 degrees. For the rise, set out extra heights of 0, about 2.5, 10, 17.5 and 20 mm at 0, 30, 60, 90 and 120 degrees. These small steps at the start and finish and large ones in the middle give a gentle motion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold 20 mm at 150 and 180 degrees. Mirror the heights for the fall, then leave the base circle from 300 degrees back to the start. Join the points with a smooth curve. These heights suit a pointed follower. With a roller, treat them as positions of the roller centre and draw the cam surface one roller radius inside."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cut the cam slightly large, file to the line and check the lift against a scale every 30 degrees. Flat spots and bumps are felt as knocks."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_mechanisms_build_c6",
+        "title": "Estimating force and torque",
+        "pages": [
+          {
+            "id": "f58_mechanisms_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A cam raising a 5 kg hammer shaft lifts a weight of about 49 newtons, plus extra for acceleration and friction. Raising it 20 mm takes about 1 joule. Spread over a third of a turn, or about 2.1 radians, the average torque is under 0.5 newton metres. The peak in the middle is higher, and shock can raise loads several times, so size shafts and keys generously."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check hand drives against people. A comfortable steady crank effort is perhaps 50 to 100 newtons. At 200 mm radius this gives 10 to 20 newton metres. If the mechanism needs more, add reduction, a longer handle or a flywheel, and re-check that nothing breaks if someone pushes with full strength."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_mechanisms_build_c7",
+        "title": "Testing the finished mechanism",
+        "pages": [
+          {
+            "id": "f58_mechanisms_build_c7_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "caption": "Acceptance checks",
+                "columns": ["Check", "Method", "Pass sign"],
+                "rows": [
+                  ["Full cycle by hand", "Turn slowly twenty times", "No tight spot or collision"],
+                  [
+                    "Lost motion",
+                    "Hold output, rock input, measure travel",
+                    "Within the limit written at the start"
+                  ],
+                  ["Repeatability", "Mark output over ten cycles", "Marks fall together"],
+                  [
+                    "Joints",
+                    "Inspect after one hour of running",
+                    "No loose pins, black paste or blued metal"
+                  ],
+                  ["Guards", "Try to reach each pinch point", "Cannot be reached while moving"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "If the model works and the full machine does not, look for flexing links, a frame that twists when bolted down, pins that are not parallel and greater weight than the model suggested. Shim and align before filing any part. File only one of a mating pair and record what you removed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write the final link lengths, centre distances, pin sizes, speeds and oil points on the drawing. A copy without these figures usually needs the whole trial process again."
               }
             ]
           }
@@ -1095,7 +1654,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 8,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f58_mechanisms_foundations_c1",
@@ -1140,7 +1699,7 @@
             "blocks": [
               {
                 "kind": "paragraph",
-                "text": "The gear ratio compares the number of teeth on a driving gear with the number on a driven gear. A ratio greater than one reduces speed and increases turning force.",
+                "text": "The gear ratio is the number of teeth on the driven gear divided by the number on the driving gear. A ratio greater than one reduces speed and increases turning force.",
                 "evidence": "established"
               },
               {
@@ -1176,7 +1735,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 9,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f58_mechanisms_practice_c1",
@@ -1277,7 +1836,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f58_maintenance_routines_understand_c1",
@@ -1298,6 +1857,11 @@
               {
                 "kind": "paragraph",
                 "text": "Lubrication keeps surfaces apart with a film of oil or grease, carries heat away and excludes dirt. Most early bearing failures come from too little lubricant, the wrong one or contamination."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Before touching any machine for service, stop it, isolate every source of power and release or block all stored energy. Lock and tag it so that nobody can restart it."
               }
             ]
           }
@@ -1349,6 +1913,69 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f58_maintenance_routines_understand_c4",
+        "title": "Choosing intervals from records",
+        "pages": [
+          {
+            "id": "f58_maintenance_routines_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Suppose a pump gland has needed repacking after 180, 220 and 200 hours of running. The average is 200 hours, but the earliest was 180. A check every 50 hours and planned repacking near 150 hours would catch it before failure. After several more cycles, lengthen the interval if the packing is still sound, or shorten it if leaks appear sooner."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count hours of running or strokes instead of days where use varies. A mill working double shifts wears twice as fast as the calendar suggests. Idle machines also suffer, from rust, stale grease and seized joints, so turn them over and inspect them on dates."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare the costs honestly. A planned two hour stop to change a worn belt costs little. The same belt breaking during work may idle several people for a day, damage a pulley and injure someone."
+              },
+              {
+                "kind": "table",
+                "caption": "Which approach suits which part",
+                "columns": ["Part", "Approach", "Reason"],
+                "rows": [
+                  ["Lamp or cheap handle", "Run to failure", "Harmless and quick to replace"],
+                  ["Oil and filters", "Fixed interval", "Cheap, and decline is hard to judge"],
+                  ["Bearings and belts", "Condition checks", "Heat, noise and play give warning"],
+                  [
+                    "Hoist rope, brake, boiler part",
+                    "Fixed inspection and early replacement",
+                    "Failure endangers life"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_maintenance_routines_understand_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f58_maintenance_routines_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A bearing runs hot after servicing. Likely causes are overtightening, a blocked oil way, dirt trapped during assembly or misalignment. Stop, let it cool without water, reopen and look before running again."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The same bolt keeps loosening. Check for vibration, uneven seating, stretched threads and parts that move against each other. Replace damaged fasteners and add a locking method."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check your understanding. Why record failures that were repaired quickly? Repeated small faults reveal a cause that one event hides. Why can too much dismantling harm a machine? Each opening risks dirt, damaged joints and wrong assembly. What is a safe response when a safety part cannot be replaced? Take the machine out of use."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1370,7 +1997,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f58_maintenance_routines_build_c1",
@@ -1480,33 +2107,101 @@
               },
               {
                 "kind": "table",
-                "columns": ["Problem", "Cause", "Remedy", "—"],
+                "columns": ["Problem", "Cause", "Remedy"],
                 "rows": [
                   [
                     "Same part fails repeatedly",
                     "Root cause unaddressed",
-                    "Examine fracture, load and alignment",
-                    ""
+                    "Examine fracture, load and alignment"
                   ],
                   [
                     "Checks skipped in busy weeks",
                     "Too long or no time reserved",
-                    "Trim list; schedule stop hours",
-                    ""
+                    "Trim list; schedule stop hours"
                   ],
-                  ["Spares missing", "No minimum stock", "Set reorder levels", ""],
+                  ["Spares missing", "No minimum stock", "Set reorder levels"],
                   [
                     "Knowledge held by one person",
                     "No written procedure",
-                    "Write, illustrate and train a deputy",
-                    ""
+                    "Write, illustrate and train a deputy"
                   ],
-                  ["Injury during repair", "Isolation ignored", "Enforce lockout and review", ""]
+                  ["Injury during repair", "Isolation ignored", "Enforce lockout and review"]
                 ]
               },
               {
                 "kind": "paragraph",
                 "text": "Keep failed parts labelled for teaching, since a real fatigue crack teaches more than any description."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_maintenance_routines_build_c5",
+        "title": "Worked checklist for one machine",
+        "pages": [
+          {
+            "id": "f58_maintenance_routines_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "caption": "Machine 7, belt driven lathe (illustration only)",
+                "columns": ["Interval", "Task", "Acceptable result"],
+                "rows": [
+                  ["Each day", "Oil numbered points 1 to 6", "Fresh oil visible, wiped clean"],
+                  ["Each day", "Check guards and stop control", "Fitted, firm, stop works"],
+                  ["Each week", "Inspect belt and joint", "No fraying; tension as chart states"],
+                  ["Each week", "Try tightness of mounting bolts", "No movement"],
+                  ["Each month", "Measure spindle play", "Within recorded limit"],
+                  [
+                    "Each year",
+                    "Strip, clean and inspect bearings",
+                    "No cracks, scoring or heat colour"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the card at the machine in a protected holder. The worker initials each completed line and writes any fault in words. A tick without a measurement is not enough where a limit exists."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repair request. Give every fault a number and record machine, date, who noticed it, what was seen, whether the machine may still run, and who will act by when. Close the entry only after a trial run."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f58_maintenance_routines_build_c6",
+        "title": "Spares and stopped hours",
+        "pages": [
+          {
+            "id": "f58_maintenance_routines_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Set a reorder level for each spare. If the shop uses about 2 belts a month and a new one takes 6 weeks to make or obtain, expected use during the wait is about 3 belts. Hold 2 more as a margin and order when the stock falls to 5. Check the shelf monthly because stored leather, rubber and grease also decay."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure whether the system helps. Machine 7 was due to run 200 hours in a month and lost 14 hours to breakdowns. Availability was 186 divided by 200, or 93 per cent. Record planned stops separately. If breakdown hours fall over several months while planned hours stay modest, the intervals are working."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "First week: number machines and mark isolation points.",
+                  "Second week: draw lubrication charts and start daily checks.",
+                  "Third week: add fault forms and a spares shelf with labels.",
+                  "End of first month: review faults and adjust two or three intervals, not everything at once."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start with the few machines whose failure would hurt most. A short list that is done every day is worth more than a complete list that is ignored. Ask operators each month which checks are awkward or pointless. Moving an oil point to a reachable place, adding an inspection cover or supplying a better tool often does more than another reminder. Praise early fault reports, even when they stop production for a while."
               }
             ]
           }

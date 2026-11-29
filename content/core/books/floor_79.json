@@ -11,7 +11,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f79_binary_numbers_understand_c1",
@@ -72,6 +72,57 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f79_binary_numbers_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f79_binary_numbers_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Worked conversion. To write 100 in eight bits, take the largest fitting power of two, 64, leaving 36. Take 32, leaving 4. Take 4, leaving nothing. The bits for 64, 32 and 4 are 1, so the pattern is 01100100, or 64 in hexadecimal. Do not confuse that with decimal 64."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Worked negative number. For minus 5, write 5 as 00000101, invert to 11111010 and add one to get 11111011. Read as unsigned, the same bits mean 251. Adding 11111011 to 00001000, which is 8, gives 00000011 after discarding the ninth bit: 3, as expected."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and answers",
+                "columns": ["Question", "Short answer"],
+                "rows": [
+                  ["What is 1111 in decimal?", "15"],
+                  ["How many patterns do 10 bits give?", "1,024"],
+                  ["What is hexadecimal FF unsigned?", "255"],
+                  ["What is FF as an eight bit two’s complement number?", "Minus 1"],
+                  [
+                    "Why can 150 plus 150 give 44?",
+                    "The true sum, 300, does not fit in eight bits, and 256 is lost"
+                  ],
+                  [
+                    "What must travel with stored data?",
+                    "A description of its format, order and code"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "You understand a representation when you can encode a value, hand it to someone else with only the written rules, and get the same value back."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Common slips. Writing bits from left to right while counting places from the wrong end reverses a value, so label the highest and lowest bit on every board and sheet. Dropping leading zeros hides the word width, which matters as soon as negative numbers are used. Reading 10 as ten instead of two causes confusion in mixed notes, so mark the number base beside any value that could be misread."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A quick self check. Convert a number to binary, then to hexadecimal, then add the hexadecimal digits back by place value: the first digit counts sixteens and the second counts ones. For 2D that is 2 times 16 plus 13, or 45."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -93,7 +144,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f79_binary_numbers_build_c1",
@@ -245,6 +296,67 @@
         ]
       },
       {
+        "id": "f79_binary_numbers_build_c6",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f79_binary_numbers_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Checksum example. A block holds the bytes 72, 105 and 200. Their sum is 377. Keeping eight bits means subtracting 256, so the checksum is 121. The receiver adds the same bytes and compares. A single changed byte will alter the result, but two bytes swapped in order give the same sum, so a check sum does not catch every error."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Parity example. The seven bit code for A is 1000001, which has two ones, so the even parity bit is 0. The code for C is 1000011, with three ones, so its parity bit is 1."
+              },
+              {
+                "kind": "table",
+                "caption": "Teaching board troubleshooting",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "One lamp never lights",
+                    "LED reversed, broken lead or bad switch",
+                    "Turn the LED, trace the path with a meter"
+                  ],
+                  [
+                    "Lamp very bright or hot",
+                    "Resistor missing or too small",
+                    "Disconnect and fit the right resistor"
+                  ],
+                  [
+                    "Several lamps change together",
+                    "Shared wire or bridge",
+                    "Separate the wires and inspect joints"
+                  ],
+                  [
+                    "All lamps dim",
+                    "Weak cells or poor ground",
+                    "Measure supply voltage under load"
+                  ],
+                  [
+                    "Paper strip reads shifted",
+                    "Strip upside down or start lost",
+                    "Check the guide holes and start mark"
+                  ]
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A battery shorted by loose wire or metal tools can burn skin and start fires. Remove the battery before changing wiring, and never use a swollen, leaking or damaged cell."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a worked example on the convention sheet, with the text, bytes, check bits and checksum, so a new reader can test their method against it."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f79_binary_numbers_build_c5",
         "title": "What this unlocks",
         "pages": [
@@ -280,7 +392,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f79_logic_gates_understand_c1",
@@ -346,6 +458,66 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f79_logic_gates_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f79_logic_gates_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Building from NAND. Join both inputs of a NAND to the same signal and it acts as NOT. Follow a NAND with such an inverter and you have AND. Invert each of two signals first, then NAND them, and you have OR. This uses one, two and three gates respectively."
+              },
+              {
+                "kind": "table",
+                "caption": "Two input truth tables",
+                "columns": ["Inputs", "AND", "OR", "NAND", "NOR", "XOR"],
+                "rows": [
+                  ["00", "0", "0", "1", "1", "0"],
+                  ["01", "0", "1", "1", "0", "1"],
+                  ["10", "0", "1", "1", "0", "1"],
+                  ["11", "1", "1", "0", "0", "0"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Design example. A lamp should light when a door switch is on and either of two keys is on. Write door AND (key one OR key two). Check all eight input rows before wiring; exactly three should light the lamp."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and answers",
+                "columns": ["Question", "Short answer"],
+                "rows": [
+                  ["How many rows has a four input table?", "16"],
+                  ["What does XOR of a bit with 1 do?", "Inverts it"],
+                  [
+                    "Why keep a noise margin?",
+                    "So small disturbances do not change how a level is read"
+                  ],
+                  [
+                    "Why must unused CMOS inputs be tied?",
+                    "Floating inputs pick up noise and may waste current"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A gate circuit is right only when every row of its table matches, with voltages safely inside the accepted ranges."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Levels example. Suppose a sending gate guarantees at least 2.4 volts for high and the receiving gate accepts anything above 2.0 volts. The high noise margin is 0.4 volts. If the sender gives at most 0.4 volts for low and the receiver accepts up to 0.8, the low margin is also 0.4 volts. These are typical figures for one older family; read the data card for yours."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When a circuit disagrees with its table, first check supply and ground at each package, then that every input has a defined level, and only then suspect a faulty gate."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -367,7 +539,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f79_logic_gates_build_c1",
@@ -386,7 +558,7 @@
                 "items": [
                   "Four relays or six small transistors, assorted resistors and diodes",
                   "Logic chips if available, with sockets and 0.1 microfarad capacitors",
-                  "A fused 5 or 6 volt supply, switches, LEDs with 470 ohm to 1 kilohm resistors",
+                  "A fused 5 volt supply, switches, LEDs with 470 ohm to 1 kilohm resistors",
                   "A contact board, coloured wire and a notebook"
                 ]
               },
@@ -394,6 +566,11 @@
                 "kind": "warning",
                 "level": "caution",
                 "text": "Check chip supply voltage before connecting. Many 5 volt types are damaged by a 9 volt battery. Disconnect power while rewiring."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Most bipolar 74 and 74LS chips are rated for only about 4.75 to 5.25 volts, so do not run them from a 6 volt battery. Other families differ; check the data card."
               }
             ]
           }
@@ -416,7 +593,7 @@
                   },
                   {
                     "title": "Build input switches",
-                    "detail": "Each input has a 10 kilohm resistor to ground and a switch to supply, so it is never floating."
+                    "detail": "Give every input a resistor so it is never floating. A 10 kilohm resistor to supply with a switch to ground works for both chip families and reads 0 when closed. For a switch to supply that reads 1 when closed, a 10 kilohm resistor to ground suits CMOS parts such as 4000 and HC types, but bipolar 74 series inputs need a much lower value: about 1 kilohm for LS types and 330 ohm for the oldest standard types."
                   },
                   {
                     "title": "Make relay gates",
@@ -455,6 +632,11 @@
                     "detail": "Once stable, solder the useful gates as labelled modules with common connectors."
                   }
                 ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never switch mains or other high voltage with a teaching relay board. Exposed contacts and wiring can electrocute. Keep all practice circuits at low voltage and fit a diode across every relay coil."
               }
             ]
           }
@@ -500,6 +682,57 @@
         ]
       },
       {
+        "id": "f79_logic_gates_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f79_logic_gates_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "LED resistor example. A red LED drops roughly 2 volts. From a 5 volt supply through 470 ohms, about 3 volts remain across the resistor, so the current is about 6 milliamperes. Many logic outputs, especially bipolar 74 series, can sink more current than they supply. Connecting the LED and resistor from supply to the output usually works better, but the lamp then lights for 0."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Majority check. For inputs A, B and C, output 1 should appear only for 011, 101, 110 and 111. With NAND gates, make NAND of AB, NAND of BC and NAND of AC, then feed all three into a three input NAND. If only two input parts exist, combine two results with an AND made of two NANDs before the last NAND."
+              },
+              {
+                "kind": "table",
+                "caption": "Further troubleshooting",
+                "columns": ["Symptom", "Likely cause", "Check"],
+                "rows": [
+                  [
+                    "Chip hot",
+                    "Reversed supply or shorted output",
+                    "Disconnect at once and check pins"
+                  ],
+                  [
+                    "Relay does not pull in",
+                    "Weak drive or wrong coil rating",
+                    "Measure coil voltage"
+                  ],
+                  [
+                    "Output flickers",
+                    "Floating input or loose wire",
+                    "Touch nothing; inspect every input path"
+                  ],
+                  ["Works until moved", "Poor contact or cold solder joint", "Reseat or resolder"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without ideal materials. With no transistors or chips, build the logic from switches and relays and use lamps as outputs. With no meter, an LED with its resistor shows gross high and low levels but cannot reveal a marginal voltage, so treat such results with caution."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Label each finished module with its function, family, supply voltage and test date."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f79_logic_gates_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -535,7 +768,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 9,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f79_logic_gates_foundations_c1",
@@ -625,7 +858,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 10,
+    "readingMinutes": 1,
     "chapters": [
       {
         "id": "f79_logic_gates_practice_c1",
@@ -716,7 +949,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f79_sequential_circuits_understand_c1",
@@ -782,6 +1015,69 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f79_sequential_circuits_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f79_sequential_circuits_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "caption": "NOR latch behaviour",
+                "columns": ["Set", "Reset", "Output"],
+                "rows": [
+                  ["0", "0", "holds the previous value"],
+                  ["1", "0", "1"],
+                  ["0", "1", "0"],
+                  ["1", "1", "forbidden"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Counting example. Four toggling stages give 16 states, 0 to 15. With a clock of 8 pulses a second, the first stage output completes 4 cycles a second and the last completes one cycle every 2 seconds."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Timing example. A signal passes a flip-flop delay of 20 billionths of a second, three gates of 10 each and needs a setup time of 20. The total is 70 billionths, so the clock period must be longer than that. The clock must be below about 14 million pulses a second, and a prudent builder runs much slower."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and answers",
+                "columns": ["Question", "Short answer"],
+                "rows": [
+                  ["What separates sequential from combinational logic?", "Stored state"],
+                  [
+                    "Why use one shared clock?",
+                    "All storage updates in step, which makes timing predictable"
+                  ],
+                  [
+                    "Why does a button need debouncing?",
+                    "Contacts make and break several times in one press"
+                  ],
+                  [
+                    "How many flip-flops can encode five states?",
+                    "At least three, which leaves three unused states"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A sequential design is sound when every state, including unused and power up states, leads somewhere intended."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Shift register example. Start four stages at 0000 and feed in the bits 1, 0, 1, 1, one on each clock, entering at the left. The contents become 1000, then 0100, then 1010, then 1101. After four clocks the whole pattern is held and can be read in parallel. This is how a single wire can deliver a word, given an agreed bit order and a shared timing signal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "How to check understanding: draw the state diagram, write the table, then predict ten clock pulses on paper before touching the circuit. Every mismatch points to a wrong equation, a wiring error or a timing fault."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -803,7 +1099,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f79_sequential_circuits_build_c1",
@@ -843,7 +1139,7 @@
                 "steps": [
                   {
                     "title": "Build the latch",
-                    "detail": "Cross connect two NOR gates, add switches with pull down resistors, and LEDs on both outputs. Pulse set and reset and see that the state holds after release."
+                    "detail": "Cross connect two NOR gates, add switches with pull down resistors, and LEDs on both outputs. Use about 10 kilohms for CMOS gates, but about 1 kilohm for 74LS and 330 ohm for standard 74 gates. Pulse set and reset and see that the state holds after release."
                   },
                   {
                     "title": "Debounce a button",
@@ -952,6 +1248,70 @@
         ]
       },
       {
+        "id": "f79_sequential_circuits_build_c6",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f79_sequential_circuits_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Controller example. Name four states: stop all 00, side one go 01, stop all again 10, side two go 11. On each clock the machine moves 00, 01, 10, 11 and back. The low bit toggles every step. The high bit changes whenever the low bit is 1, so its next value is the exclusive OR of high and low bits. Side one lamp is low AND NOT high; side two lamp is low AND high. Reset forces 00."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check the design on paper, then single step it. At no state may both go lamps be on. Decode the stop lamps as the inverse of each go lamp, so a side never shows nothing during normal steps. Watch the outputs for brief glitches when the state changes."
+              },
+              {
+                "kind": "table",
+                "caption": "Further troubleshooting",
+                "columns": ["Fault", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Latch will not hold",
+                    "Inputs floating or wrong gate type",
+                    "Fit pull resistors and check pins"
+                  ],
+                  [
+                    "Toggles many times while clock is high",
+                    "Level latch used instead of edge flip-flop",
+                    "Use two latches in sequence or a true flip-flop"
+                  ],
+                  [
+                    "Counter resets early",
+                    "Glitch in detect gate",
+                    "Detect with a clocked, synchronous method"
+                  ],
+                  [
+                    "Works single step only",
+                    "Clock too fast or poor edge",
+                    "Slow it and clean the signal"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without ideal materials. A relay latch with start and stop buttons shows memory clearly, and a hand operated switch can serve as the clock for demonstrations."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A lamp model is for learning. Real road, rail or machine safety controls need fail safe design, independent protection and expert review; do not put this controller in charge of people."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Worked trace. Make a table with columns for step, high bit, low bit, side one lamp and side two lamp. Starting from reset, the rows read 0 0 off off, 0 1 on off, 1 0 off off, 1 1 off on, and then 0 0 again. Compare the real lamps with each row. If the sequence runs 00, 01, 00, the high bit is not changing, so probe its exclusive OR gate and data input."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clean clocking. Never make a clock for one stage by gating the shared clock with a changing signal, because short false pulses can step that stage at the wrong time. Gate the data instead, or use an enable input that is made for the purpose. After any change, repeat the single step test and then the long fast run."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f79_sequential_circuits_build_c5",
         "title": "What this unlocks",
         "pages": [
@@ -987,7 +1347,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f79_memory_circuits_understand_c1",
@@ -1053,6 +1413,61 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f79_memory_circuits_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f79_memory_circuits_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Size example. A memory with 10 address lines has 1,024 locations. If each holds 8 bits, it stores 8,192 bits. Adding one address line doubles this."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Diode memory example. To store the squares 0, 1, 4 and 9 in four bit words, write 0000, 0001, 0100 and 1001. A diode is needed for each 1, so there are four diodes in all."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and answers",
+                "columns": ["Question", "Short answer"],
+                "rows": [
+                  ["How many address lines select among 16 words?", "Four"],
+                  ["Which memory needs refreshing?", "Dynamic memory"],
+                  [
+                    "Why only one bus driver at a time?",
+                    "Opposing outputs corrupt data and can damage parts"
+                  ],
+                  ["What does volatile mean?", "Contents are lost without power"],
+                  ["Why copy old read only memory now?", "Stored data can fade and parts can fail"],
+                  [
+                    "What can a magnetic core do after reading?",
+                    "Reading by forcing it to a known state erases it, so the bit must be written back"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A memory is trustworthy when each address returns what was written to it, writing one location disturbs no other, and the result survives the intended period and power changes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Row and column example. A 16 location array could use one decoder with 16 row lines. Arranged as four rows by four columns, two address bits choose the row and two choose the column, so each decoder has only four outputs. Large memories use this square arrangement to save wiring and parts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Read and write order. To read, settle the address, enable the output and wait the stated access time before using the data. To write, settle the address, present the data, pulse the write line, then keep both steady for the hold time before changing them. Breaking this order is a common cause of faults that come and go."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare any two copies of important contents regularly. A difference shows that at least one is damaged, and a third copy or a written checksum helps decide which."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1074,7 +1489,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f79_memory_circuits_build_c1",
@@ -1118,7 +1533,7 @@
                   },
                   {
                     "title": "Make a diode memory",
-                    "detail": "Lay four row wires across four column wires. Connect a diode from row to column wherever a 1 is wanted, band toward the column. Add a pull down resistor to each column."
+                    "detail": "Lay four row wires across four column wires. Connect a diode from row to column wherever a 1 is wanted, band toward the column. Add a pull down resistor to each column, about 10 kilohms if it feeds an LED driver or CMOS input. Bipolar 74 series inputs need a much lower value and may not read a diode matrix reliably without a buffer."
                   },
                   {
                     "title": "Program it",
@@ -1142,7 +1557,7 @@
                   },
                   {
                     "title": "Add backup power",
-                    "detail": "Feed the memory supply through diodes from main and backup cell, and disable chip select when main power falls. Measure standby current."
+                    "detail": "Use only a memory whose data card allows data retention at the lower backup voltage. Feed its supply through diodes from main and backup cell, with a resistor of about 1 kilohm in series with the cell to limit fault current, and disable chip select when main power falls. Measure standby current."
                   },
                   {
                     "title": "Try one magnetic bit",
@@ -1157,7 +1572,7 @@
               {
                 "kind": "warning",
                 "level": "caution",
-                "text": "A backup battery must never receive uncontrolled charging current. Check the diode direction with a meter before connecting the cell."
+                "text": "A backup battery must never receive uncontrolled charging current, and a non-rechargeable cell, especially a lithium cell, must never be charged at all because it can burst or burn. Check the diode direction with a meter before connecting the cell."
               }
             ]
           }
@@ -1211,6 +1626,78 @@
         ]
       },
       {
+        "id": "f79_memory_circuits_build_c6",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f79_memory_circuits_build_c6_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Address test example. Write each of 16 locations with its own address, then read back. If locations 0 and 4 both show 4, and 1 and 5 both show 5, the line worth 4 is probably stuck or disconnected, because writing the later address overwrote the earlier one."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Checksum example. Four stored bytes of 10, 20, 30 and 250 add to 310. Keeping eight bits gives 54. Write 54 beside the paper copy and recompute it after every reload."
+              },
+              {
+                "kind": "table",
+                "caption": "Further troubleshooting",
+                "columns": ["Failure pattern", "Probable fault", "What to do"],
+                "rows": [
+                  [
+                    "All reads show ones",
+                    "Chip not selected or output disabled",
+                    "Check select and output control lines"
+                  ],
+                  [
+                    "Extra 1 appears in diode memory",
+                    "Reversed or shorted diode",
+                    "Test each diode with power off"
+                  ],
+                  [
+                    "Column voltage weak",
+                    "Diode drop and resistor choice",
+                    "Measure and add a buffer stage"
+                  ],
+                  [
+                    "First write lost at power up",
+                    "Spurious write pulse",
+                    "Hold write disabled until supply settles"
+                  ],
+                  [
+                    "Chip warm and data bus uncertain",
+                    "Two drivers active",
+                    "Power off and trace enables"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Handling salvage. Static electricity can destroy memory chips without a visible spark. Touch an earthed metal object before handling, hold packages by the body and keep spares in conductive wrapping. Do this only with equipment disconnected from mains power."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without ideal materials. A board of switches or movable links is a read only memory that is slow to change but easy to inspect. Paper tables remain the master copy."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a map of every board: which switch is which address bit, which lamp is which data bit, the supply voltage and the locations known to be bad."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After each repair, repeat the address test and the pattern tests over the whole memory, not only the location that failed, and write the date and result on the board map."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Retire a board whose faults keep moving, and keep it for spare parts."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f79_memory_circuits_build_c5",
         "title": "What this unlocks",
         "pages": [
@@ -1246,7 +1733,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f79_arithmetic_units_understand_c1",
@@ -1307,6 +1794,76 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f79_arithmetic_units_understand_c4",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f79_arithmetic_units_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "caption": "Full adder truth table",
+                "columns": ["A, B, carry in", "Sum", "Carry out"],
+                "rows": [
+                  ["0 0 0", "0", "0"],
+                  ["0 0 1", "1", "0"],
+                  ["0 1 0", "1", "0"],
+                  ["0 1 1", "0", "1"],
+                  ["1 0 0", "1", "0"],
+                  ["1 0 1", "0", "1"],
+                  ["1 1 0", "0", "1"],
+                  ["1 1 1", "1", "1"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Addition example. In four bits, 0111 plus 0001 gives 1000. As unsigned numbers, 7 plus 1 is 8 and correct. As signed numbers the range is minus 8 to 7, the answer reads as minus 8, and the signed overflow flag must be set."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Multiplication example. To multiply 5 by 3, add 0101 for the lowest bit of 0011, then add 0101 shifted left once, 1010, for the next bit. The total is 1111, which is 15."
+              },
+              {
+                "kind": "table",
+                "caption": "Questions and answers",
+                "columns": ["Question", "Short answer"],
+                "rows": [
+                  [
+                    "What gates make a half adder?",
+                    "Exclusive OR for the sum and AND for the carry"
+                  ],
+                  [
+                    "Why does a ripple adder slow as it widens?",
+                    "Each stage may wait for the carry below"
+                  ],
+                  [
+                    "How is subtraction done?",
+                    "Invert the second number and add with a first carry of one"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Trust an arithmetic unit only after systematic tests, including zero, the largest values and every case where a carry travels the whole width."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Subtraction example. For 6 minus 2 in four bits, invert 0010 to 1101 and add it to 0110 with a first carry of 1. The sum is 10100. Keep the low four bits, 0100, which is 4. The fifth bit, 1, shows that no borrow was needed. For 2 minus 6 the fifth bit is 0 and the result 1100 reads as minus 4 in two’s complement."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Delay example. If each stage takes 30 billionths of a second to pass its carry on, an eight bit ripple adder may need about 240 in the worst case, plus the delay of the storing register. Read results only after that time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparison needs no separate machine. Subtract one number from the other: a zero result means they are equal, and for unsigned numbers a missing carry out means the first is smaller."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1328,7 +1885,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 3,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f79_arithmetic_units_build_c1",
@@ -1389,7 +1946,7 @@
                   },
                   {
                     "title": "Add subtraction",
-                    "detail": "Insert an exclusive OR on each bit of the second input, controlled by a subtract switch that also drives the first carry. Check 9 minus 4 gives 5 and 4 minus 9 gives 1011, meaning minus 5."
+                    "detail": "Insert an exclusive OR on each bit of the second input, controlled by a subtract switch that also drives the first carry. Check 9 minus 4 gives 0101 with carry out 1, and 4 minus 9 gives 1011 with carry out 0. The missing carry shows a borrow, and 1011 read as two’s complement is minus 5."
                   },
                   {
                     "title": "Add logic functions",
@@ -1443,6 +2000,58 @@
               {
                 "kind": "paragraph",
                 "text": "Measure the longest delay by switching between adding 0 and 1 to 15 and watching the carry output on the oscilloscope. Keep the clock period several times longer than this. Compare machine results with a second method, such as the abacus, before relying on it. Mark verified boards with date and tester."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f79_arithmetic_units_build_c5",
+        "title": "When it goes wrong",
+        "pages": [
+          {
+            "id": "f79_arithmetic_units_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Flag examples in four bits. For 1111 plus 0001 the result is 0000, carry is 1, zero is 1, negative is 0 and signed overflow is 0, because as signed numbers minus 1 plus 1 is 0. For 0100 plus 0100 the result is 1000, carry 0, zero 0, negative 1 and signed overflow 1."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Locating a fault. Suppose 3 plus 1 gives 0 instead of 4. Bit zero produces sum 0 and should pass a carry to bit one, which should pass another to bit two. Probe the carry outputs in order. The first one that disagrees with the paper prediction marks the faulty stage or link."
+              },
+              {
+                "kind": "table",
+                "caption": "Further troubleshooting",
+                "columns": ["Symptom", "Likely cause"],
+                "rows": [
+                  ["Every result one too large", "First carry stuck high"],
+                  ["All sum bits inverted in subtraction", "Control wired to the wrong gate input"],
+                  ["Accumulator adds several times per press", "Button bounce"],
+                  ["Accumulator holds nonsense at start", "Register not cleared"],
+                  ["Errors when many bits change", "Supply dips or missing capacitors"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without ideal materials. One full adder used over and over, with switches for the inputs and a latch or paper note for the carry, can add numbers of any width. It is slow but shows every step. Relays work well for demonstrations if each coil has its diode and the supply can carry the current."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record the test. Keep the table of inputs tried, failures found and repairs made. After any rewiring, repeat the full test, because a repair in one place can disturb another."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Worked accumulator test. Clear the register, set the switches to 0011 and press the step button five times. The totals should read 3, 6, 9, 12 and 15. A sixth press gives 0010 with carry 1, because 18 does not fit in four bits. If the readings jump 3, 9, the button is bouncing or the register is copying while its enable stays high."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check the select lines one function at a time. Set the inputs to 1100 and 1010. AND should give 1000, OR 1110, exclusive OR 0110 and addition 0110 with carry 1. Because the last two share the same low bits, confirm the carry lamp and then repeat with other inputs before trusting the selector."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Build in stages and photograph or draw each working stage before adding the next, so that you can return to a known good arrangement."
               }
             ]
           }

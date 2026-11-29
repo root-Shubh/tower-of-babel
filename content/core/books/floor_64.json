@@ -11,7 +11,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 4,
     "chapters": [
       {
         "id": "f64_static_and_current_understand_c1",
@@ -90,6 +90,76 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f64_static_and_current_understand_c4",
+        "title": "Worked ideas and examples",
+        "pages": [
+          {
+            "id": "f64_static_and_current_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Charge and current. A current of 1 ampere means that one unit of charge, called a coulomb, passes a point each second. A lamp drawing 0.5 ampere for ten minutes, or 600 seconds, passes 300 coulombs. The same charge returns to the source, so none piles up in the lamp."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Distance. Doubling the distance between two small charged objects cuts the force to about a quarter. This is why a charged rod lifts paper only when brought close."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why static shocks sting but rarely injure. Walking on a dry floor can charge a person to thousands of volts, yet the stored charge is tiny and the spark is over in an instant. A large battery has a low voltage but can supply huge current through metal for a long time. A power supply that has both high voltage and a large current is the most deadly."
+              },
+              {
+                "kind": "table",
+                "caption": "Comparing sources",
+                "columns": ["Source", "Voltage", "Charge or current available", "Main danger"],
+                "rows": [
+                  ["Rubbed rod", "Often thousands of volts", "Tiny", "Spark near fuel vapour"],
+                  [
+                    "Single cell",
+                    "About 1 to 2 volts",
+                    "Moderate",
+                    "Short circuit heat in large cells"
+                  ],
+                  [
+                    "Large accumulator",
+                    "About 2 volts per cell",
+                    "Very large",
+                    "Burns, burst, acid"
+                  ],
+                  ["Mains supply", "Over 100 volts", "Large and continuous", "Death and fire"],
+                  ["Lightning", "Millions of volts", "Enormous for an instant", "Death and fire"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_static_and_current_understand_c5",
+        "title": "Check your understanding",
+        "pages": [
+          {
+            "id": "f64_static_and_current_understand_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Why does a charged rod attract uncharged paper? It shifts charges in the paper so that the unlike charge sits nearer and is pulled more strongly than the like charge is pushed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Why does an electroscope collapse faster on a damp day? A film of water lets charge leak across the insulators."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Does current get weaker after passing through a lamp? No. The same current returns; energy has been delivered."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -111,7 +181,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f64_static_and_current_build_c1",
@@ -251,6 +321,42 @@
         ]
       },
       {
+        "id": "f64_static_and_current_build_c5",
+        "title": "Reading your results",
+        "pages": [
+          {
+            "id": "f64_static_and_current_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "caption": "Illustration of a conductor test on a dry day",
+                "columns": ["Object touched to the knob", "Leaves", "Conclusion"],
+                "rows": [
+                  ["Dry glass rod", "Stay apart", "Insulator"],
+                  ["Dry seasoned wood", "Fall slowly or hardly", "Poor conductor"],
+                  ["Damp cord", "Fall quickly", "Conductor when damp"],
+                  ["Held metal wire", "Fall at once", "Good conductor"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repeat each test with a fresh charge, and wait for the same starting spread before touching. Time the fall to half three times and report the middle value. If dry glass also drains the charge, wipe and warm it, since surface moisture is probably carrying the current."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For the current indicator, a larger number of turns or plates closer together should give a bigger swing. Tap the case gently so a sticking needle settles. A swing that reverses when you reverse the wires is strong evidence of current rather than a magnetic part."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Salt water and vinegar cells give off a little gas. Leave them uncovered in a ventilated place, away from flame, and never connect any of these demonstrations to mains or a large battery bank."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f64_static_and_current_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -369,6 +475,35 @@
               {
                 "kind": "paragraph",
                 "text": "Home cells supply little energy for the metal consumed. They suit signalling, plating and study far better than heating or heavy work. Capacity figures for hand-made cells vary widely and must be measured."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Copper sulphate and battery liquids are poisons. If swallowed, rinse the mouth, do not make the person vomit and get skilled help urgently. Keep them labelled and locked away from children and food."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_batteries_and_cells_understand_c4",
+        "title": "Worked examples",
+        "pages": [
+          {
+            "id": "f64_batteries_and_cells_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Series and parallel. Four gravity cells of about 1.1 volts in series give about 4.4 volts. Their internal resistances add too. If each has 2 ohms, the four have 8 ohms, and with a 12 ohm load the current is 4.4 divided by 20, or 0.22 ampere. Two such rows in parallel give 4.4 volts with 4 ohms inside, driving about 0.28 ampere."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Metal used. Each ampere-hour from a zinc cell consumes at least 1.22 grams of zinc. A bell circuit drawing 0.2 ampere for 15 minutes a day uses 0.05 ampere-hours, so about 0.06 grams of zinc daily. Wasteful corrosion usually makes the true figure higher. In a copper sulphate cell about 1.19 grams of copper plates out for each ampere-hour."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check your understanding. Why does a larger plate not raise voltage? Voltage comes from the pair of materials and solutions, while area changes how much current can flow."
               }
             ]
           }
@@ -394,7 +529,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f64_batteries_and_cells_build_c1",
@@ -417,7 +552,7 @@
                 "items": [
                   "Zinc, lead and copper sheet, from [[Zinc, Lead and Tin Handling]] (floor 48) and [[Coppersmithing]] (floor 34)",
                   "Glass or glazed jars and unglazed porous pots, from [[Glassmaking]] (floor 45) and [[Pottery and Kilns]] (floor 18)",
-                  "Salt and copper sulphate, from [[Acids and Bases]] (floor 47) methods",
+                  "Salt, and copper sulphate from salvage or trained makers, checked with care as taught in [[Acids and Bases]] (floor 47)",
                   "Sulphuric acid from trained makers, from [[Sulphur and Phosphate Industry]] (floor 62), needed only for accumulators",
                   "Wire and screw terminals, from [[Wire Drawing]] (floor 38) and [[Screw Threads]] (floor 37)",
                   "Safety practice from [[Chemical Safety]] (floor 46) and [[Laboratory Practice]] (floor 46)",
@@ -482,7 +617,7 @@
                   },
                   {
                     "title": "Form and charge",
-                    "detail": "Charge gently from several primary cells or a later generator, positive to positive, in open air. Alternate charge and discharge many times to build capacity. Stop if hot, and keep sparks away by switching off before disconnecting."
+                    "detail": "Charge gently, positive to positive, in open air. Each lead cell needs a source of about 2.5 volts to charge fully, so use at least three gravity cells in series for each lead cell, or a later generator with a fuse and a resistor to limit current. Alternate charge and discharge many times to build capacity. Stop if hot, and keep sparks away by switching off before disconnecting."
                   }
                 ]
               }
@@ -534,6 +669,35 @@
         ]
       },
       {
+        "id": "f64_batteries_and_cells_build_c5",
+        "title": "Worked bank design",
+        "pages": [
+          {
+            "id": "f64_batteries_and_cells_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A signal bell needs about 4 volts at 0.2 ampere. Measure one finished cell first. Suppose it reads 1.1 volts open and 0.8 volts when giving 0.2 ampere. Five cells in series give about 4.0 volts under that load. Build one spare so that a failed cell can be swapped quickly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The missing 0.3 volt per cell is lost inside it, equal to about 1.5 ohms. Larger plates, a more porous pot and a shorter path lower this loss. If a cell shows much higher internal loss than its neighbours, look for a dry pot, weak solution or a corroded lead."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Keep the bank in a cool, steady place that does not freeze.",
+                  "Label positive and negative at both ends of the row.",
+                  "Fit the fuse in the lead at one end of the bank."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f64_batteries_and_cells_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -573,7 +737,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f64_circuits_understand_c1",
@@ -656,6 +820,34 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f64_circuits_understand_c4",
+        "title": "Worked examples",
+        "pages": [
+          {
+            "id": "f64_circuits_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Series. Two 12 ohm resistors in series on a 6 volt source total 24 ohms. The current is 0.25 ampere and each resistor has 3 volts across it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Parallel. The same two in parallel each have the full 6 volts and carry 0.5 ampere, so the source gives 1 ampere. The combined resistance is 6 ohms."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Long wire. A bell 100 metres away needs 200 metres of wire, out and back. Copper of 0.5 square millimetres has about 0.017 times 200 divided by 0.5, or 6.8 ohms. At 0.2 ampere this drops about 1.4 volts of a 6 volt supply. Wire of 1.5 square millimetres drops only about 0.45 volt."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check your understanding. One of two parallel lamps fails. What happens to the other? It stays lit, almost unchanged. One of two series lamps fails open. What happens? Both go out."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -677,7 +869,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f64_circuits_build_c1",
@@ -816,6 +1008,45 @@
         ]
       },
       {
+        "id": "f64_circuits_build_c5",
+        "title": "Worked prediction",
+        "pages": [
+          {
+            "id": "f64_circuits_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Suppose three cells give 4.5 volts and the resistor is iron wire. Iron has a resistivity near 0.1 ohm square millimetres per metre. Wire 0.2 mm across has an area of about 0.031 square millimetres, so each metre has about 3 ohms. Two metres give about 6 ohms, and the expected current is 4.5 divided by 6, or 0.75 ampere, less because of resistance in cells, joints and indicator."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A heated wire reads higher resistance, so close the switch briefly. This wire is turning more than 3 watts into heat and may become hot. Stretch it over a tile and keep it clear of anything that burns."
+              },
+              {
+                "kind": "table",
+                "caption": "Predictions for two equal resistors",
+                "columns": ["Arrangement", "Total resistance", "Source current"],
+                "rows": [
+                  ["One alone", "R", "Reference value"],
+                  ["Two in series", "Twice R", "About half"],
+                  ["Two in parallel", "Half R", "About twice"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Weak cells and long thin leads make the parallel current fall short of twice. Measure the voltage or compare indicator swings with and without the load to see how much the source sags. Do not test this by shorting the cells."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A short circuit across fresh cells in series, and especially an accumulator, heats wire quickly. Keep the fuse next to the source and the master disconnect within reach."
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f64_circuits_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -855,7 +1086,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f64_electrical_measurement_understand_c1",
@@ -933,6 +1164,38 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f64_electrical_measurement_understand_c4",
+        "title": "Worked examples",
+        "pages": [
+          {
+            "id": "f64_electrical_measurement_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Shunt. A movement of 50 ohms reaches full scale at 1 milliampere. To read 100 milliamperes, 99 milliamperes must go through a shunt. Both paths have the same voltage, so the shunt is 50 divided by 99, about 0.51 ohm. A poor joint of even 0.05 ohm in series with the shunt causes an error near one tenth."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Series resistor. For the same movement to read 10 volts at full scale, the total resistance must be 10 divided by 0.001, or 10 000 ohms. Add 9950 ohms in series."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Loading. Such a voltmeter placed across a source with 1000 ohms of internal resistance draws enough current to read about a tenth low near full scale."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Bridge. With a known 10 ohm resistor, a uniform wire balances with 40 cm on the known side and 60 cm on the unknown side. The unknown is 10 times 60 divided by 40, or 15 ohms."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check your understanding. Why take readings with the current reversed? Averaging cancels part of the error from a needle that is off centre or a coil slightly out of line."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -954,7 +1217,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f64_electrical_measurement_build_c1",
@@ -1018,7 +1281,7 @@
                   },
                   {
                     "title": "Calibrate by plating",
-                    "detail": "Connect cells, fuse, adjustable resistor, galvanometer and two copper plates in copper sulphate in series. Hold the deflection near 45 degrees for 60 minutes, adjusting gently, then rinse, dry and weigh the cathode. Current in amperes equals gain in grams divided by 1.19 and by time in hours."
+                    "detail": "Connect cells, fuse, adjustable resistor, galvanometer and two copper plates in copper sulphate in series. Use at least about 50 square centimetres of cathode surface for a few tenths of an ampere. Hold the deflection near 45 degrees for 60 minutes, adjusting gently, then rinse, dry and weigh the cathode. Current in amperes equals gain in grams divided by 1.19 and by time in hours."
                   },
                   {
                     "title": "Find the constant",
@@ -1030,11 +1293,11 @@
                   },
                   {
                     "title": "Build a slide bridge",
-                    "detail": "Stretch a uniform wire along a metre rule. Connect a known resistor and an unknown one across the ends, the indicator from their junction to a sliding contact. At zero, unknown divided by known equals the matching wire length ratio."
+                    "detail": "Stretch a uniform wire along a metre rule. Join a known resistor and an unknown one in series across the two ends of the wire, and connect a cell with a switch across the same ends. Connect the indicator from the junction of the resistors to a sliding contact. At zero, unknown divided by known equals the matching wire length ratio."
                   },
                   {
                     "title": "Compare voltages",
-                    "detail": "Put a long uniform wire across a steady source and find the length at which a test cell gives zero indicator current. Lengths compare voltages without drawing from the test cell at balance."
+                    "detail": "Put a long uniform wire across a steady source of higher voltage than the cell to be tested. Join the test cell, with its positive toward the same end as the source positive, through the indicator to a sliding contact. Find the length at which the indicator current is zero. Lengths compare voltages without drawing from the test cell at balance."
                   },
                   {
                     "title": "Document",
@@ -1090,6 +1353,35 @@
         ]
       },
       {
+        "id": "f64_electrical_measurement_build_c5",
+        "title": "Worked calibration",
+        "pages": [
+          {
+            "id": "f64_electrical_measurement_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The deflection is held at 45 degrees for 60 minutes and the cathode gains 0.36 grams. Current is 0.36 divided by 1.19 and by 1 hour, about 0.30 ampere. Because the tangent of 45 degrees is 1, the constant is 0.30 ampere. A later reading of 30 degrees has a tangent near 0.58, giving about 0.17 ampere."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If the balance is trusted only to 0.01 grams, this gain carries about 3 per cent uncertainty. A longer run reduces it, provided the current stays steady."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Handle the cathode by its lead, never with greasy fingers.",
+                  "Rinse gently so loose copper is not washed away.",
+                  "Dry fully with gentle warmth, and cool before weighing."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "f64_electrical_measurement_build_c4",
         "title": "What this unlocks",
         "pages": [
@@ -1129,7 +1421,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "beginner",
-    "readingMinutes": 2,
+    "readingMinutes": 3,
     "chapters": [
       {
         "id": "f64_electrical_safety_understand_c1",
@@ -1207,6 +1499,30 @@
             ]
           }
         ]
+      },
+      {
+        "id": "f64_electrical_safety_understand_c4",
+        "title": "Worked examples",
+        "pages": [
+          {
+            "id": "f64_electrical_safety_understand_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Current through a person. Suppose wet skin and body present about 1000 ohms. At 230 volts about 230 milliamperes would flow, far more than enough to kill. At 12 volts the figure is about 12 milliamperes, which may be felt strongly. Dry skin can resist far more, but it breaks down, so never rely on it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Short circuit heat. A 12 volt accumulator can push hundreds of amperes through a spanner dropped across its terminals. At 300 amperes the power is several thousand watts, enough to make metal glow, burn a hand and spray molten drops. Voltage that cannot shock you can still burn you badly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check your understanding. Why is a switch not proof that a circuit is dead? It may be faulty, wired in the wrong conductor, or bypassed by a second source. Test the point itself with a proven indicator. Why switch off before touching a casualty? Otherwise the rescuer becomes a second path for the current."
+              }
+            ]
+          }
+        ]
       }
     ],
     "bibliography": [],
@@ -1228,7 +1544,7 @@
       "revised": "2026-11-29"
     },
     "difficulty": "intermediate",
-    "readingMinutes": 4,
+    "readingMinutes": 5,
     "chapters": [
       {
         "id": "f64_electrical_safety_build_c1",
@@ -1324,6 +1640,11 @@
                 "kind": "warning",
                 "level": "caution",
                 "text": "Anyone who has had a significant shock, any shock across the chest, loss of consciousness or an electrical burn needs skilled assessment even if they feel well. Internal injury and rhythm problems may not show at once."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "If a casualty is clear of the current and is not breathing normally, send for help and start resuscitation at once: press hard and fast in the centre of the chest, about 5 to 6 cm deep in an adult and 100 to 120 times a minute. If trained, give two breaths after every 30 presses. Continue until help takes over or normal breathing returns."
               }
             ]
           }
@@ -1359,6 +1680,58 @@
               {
                 "kind": "paragraph",
                 "text": "Ask each learner to show isolation and proving dead without prompting, and to explain why the indicator is tested both before and after. Review every blown fuse, spark and tingle as a warning, finding the cause before power returns. Keep names out of public summaries but never omit the facts."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f64_electrical_safety_build_c5",
+        "title": "Rescue and report cards",
+        "pages": [
+          {
+            "id": "f64_electrical_safety_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "caption": "Posted response card",
+                "columns": ["Situation", "First action", "Then"],
+                "rows": [
+                  [
+                    "Person held by a low voltage source",
+                    "Switch off or pull the isolator",
+                    "Call, check breathing, resuscitate"
+                  ],
+                  [
+                    "High voltage or fallen line",
+                    "Stay at least 10 m away",
+                    "Send for qualified isolation"
+                  ],
+                  [
+                    "Electrical burn",
+                    "Make safe, cool with water about 20 minutes",
+                    "Cover loosely and get skilled care"
+                  ],
+                  [
+                    "Equipment fire",
+                    "Cut power if safe, raise the alarm",
+                    "Use sand or covers on small fires, otherwise leave"
+                  ],
+                  [
+                    "Acid splash while charging",
+                    "Flood with water at least 20 minutes",
+                    "Get skilled care"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write the card in large letters. Next to it note where help is found, who has first aid training today and where the isolator is. Ask a visitor to act on it without explanation and fix whatever confuses them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a near miss book. Each entry says what happened, what stopped it becoming worse and what changed afterwards. Many small entries show that people trust the system. A book with none over a busy year deserves a question, not praise."
               }
             ]
           }
