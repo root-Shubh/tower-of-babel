@@ -1,0 +1,1718 @@
+[
+  {
+    "id": "f77_electrons_and_nuclei_understand",
+    "floorId": "floor_77",
+    "subjectId": "f77_electrons_and_nuclei",
+    "shelf": "Understand",
+    "title": "How electrons and nuclei work",
+    "description": "The particles inside atoms, how they were revealed and what holds them together.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f77_electrons_and_nuclei_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f77_electrons_and_nuclei_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An atom has a tiny, heavy nucleus surrounded by electrons. The nucleus holds positively charged protons and uncharged neutrons; electrons carry a negative charge equal in size to that of a proton. The number of protons, the atomic number, decides which element it is. Atoms with the same number of protons but different numbers of neutrons are isotopes, chemically very similar but different in mass and sometimes in stability."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The nucleus is about one hundred thousand times smaller across than the atom, yet holds more than 99.9 percent of its mass. A proton or neutron is roughly 1800 times heavier than an electron. Electric attraction holds electrons to the nucleus, while a much stronger short range force binds protons and neutrons against their mutual repulsion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Chemistry involves only the outer electrons, which explains why [[Elements and Compounds]] keep their identity through reactions. A beam of electrons in a vacuum bends toward a positive plate and curves in a magnetic field. From the amount of bending, using the laws in [[Electromagnetism]], the ratio of charge to mass can be calculated, about 1.76 times ten to the eleventh coulombs per kilogram."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_electrons_and_nuclei_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f77_electrons_and_nuclei_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The key tools are evacuated tubes, electrodes, magnets, coils of known dimensions and sensitive meters. A discharge tube shows a coloured glow from excited gas; at lower pressure a faint beam may cast shadows of an obstacle on the glass, showing that something travels in straight lines from the negative electrode. Old indicator tubes with a fan shaped green glow and cathode ray tubes are ready made electron beam demonstrators."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Phosphor coatings, usually white or pale powder inside a screen, glow where electrons strike. Do not scrape them out, since some old phosphors are toxic. Fine oil mist and parallel metal plates allow charge to be studied by watching droplets."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_electrons_and_nuclei_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f77_electrons_and_nuclei_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Do not picture electrons as tiny planets with definite paths; that model fails for many observations, as [[Atomic Models]] explains. Beam experiments are disturbed by leftover gas, which scatters electrons, and by stray magnetism, including that of the Earth. Charge on glass walls can also bend a beam unpredictably."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Particle properties measured with home-built apparatus may easily be wrong by tens of percent. That is acceptable if you state the uncertainty and can explain its sources. Nuclear structure cannot be probed directly with these methods. Accept published constants that survive in books, mark them as received values, and distinguish them clearly from your own measurements."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Beam tubes use kilovolts. Shock can kill, glass can implode, and tubes above about 5 kV can emit X-rays. Prefer intact, factory made low voltage indicator tubes, shield them, and limit running time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A neutral atom has equal numbers of protons and electrons. Removing or adding electrons makes an ion, which responds to electric fields and carries current in solutions and gas discharges. The mass number counts protons and neutrons together, so carbon with six of each has mass number 12."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The electron volt, the energy an electron gains crossing one volt, is the convenient unit at this scale."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f77_electrons_and_nuclei_build",
+    "floorId": "floor_77",
+    "subjectId": "f77_electrons_and_nuclei",
+    "shelf": "Build",
+    "title": "Building electron experiments from scratch",
+    "description": "The particles inside atoms, how they were revealed and what holds them together.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f77_electrons_and_nuclei_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f77_electrons_and_nuclei_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need tubes or a pump line from [[Vacuum Technology]] and supplies and meters from [[Test Instruments]] on floor 76, coils from [[Coils and Transformers]] on floor 65, static electricity from [[Static and Current]] on floor 64, motion and force from [[Forces]] on floor 44, and record keeping from [[Experiment Records]] on floor 32."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A salvaged electron ray indicator tube or small cathode ray tube with a known base connection",
+                  "A matching heater supply and a current limited high tension supply at the lowest voltage that works",
+                  "A pair of identical coils about 150 mm in radius, each of 100 to 150 turns",
+                  "Two flat metal plates about 100 mm across, insulating spacers of 5 mm, a spray bottle with light oil and a hand lens or low power microscope from [[Microscopes]]",
+                  "A clear safety screen and an insulated discharge tool"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Wire all high voltage parts inside a closed box with the switch outside. A second person who knows how to cut power should be present."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before powering anything, write a one page plan for each experiment: what you expect to see, what you will measure, the maximum voltage, and the condition that makes you stop. Test every supply with a meter into a dummy load first. Prepare a darkened corner with a stable table, away from steel furniture, motors and transformers whose fields would move the beam. Mark a floor line behind which observers stand while high voltage is present."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_electrons_and_nuclei_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f77_electrons_and_nuclei_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Show charge",
+                    "detail": "Rub dry plastic with wool and bring it near hung foil strips or small paper pieces. Note attraction, repulsion and the effect of grounding. Do this in dry weather, because humidity drains charge within seconds."
+                  },
+                  {
+                    "title": "Observe a beam",
+                    "detail": "Power the heater for one minute, then raise the anode voltage until a spot or glow appears. Keep brightness low to avoid burning the screen."
+                  },
+                  {
+                    "title": "Deflect with a magnet",
+                    "detail": "Bring a small magnet near from several directions. The spot moves at right angles to the field direction and to the beam, and reversing the magnet reverses the shift."
+                  },
+                  {
+                    "title": "Deflect with voltage",
+                    "detail": "Apply a small steady voltage to the deflection plates. Plot shift against voltage; it should be a straight line."
+                  },
+                  {
+                    "title": "Mount the coils",
+                    "detail": "Place them parallel, one radius apart, with the tube between. Connect in series so their fields add. Field in tesla is about 0.9 millionths multiplied by turns and current in amperes, divided by radius in metres."
+                  },
+                  {
+                    "title": "Cancel the Earth",
+                    "detail": "With coils off, rotate the apparatus until the spot shift due to the Earth is smallest, and note the zero position."
+                  },
+                  {
+                    "title": "Estimate charge to mass",
+                    "detail": "Measure accelerating voltage, field and radius of beam curvature from the spot deflection and tube geometry. Charge over mass equals twice the voltage divided by the square of field times radius. Repeat at three voltages and average."
+                  },
+                  {
+                    "title": "Watch charged droplets",
+                    "detail": "With the plates level and 5 mm apart in a draught shield, spray a little mist through a hole. Light from the side. Apply up to about 100 volts through a large protective resistor and find droplets that rise, fall or hang still when the voltage is switched."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not spray oil near flames, hot filaments or exposed high voltage. Use a very small amount and wipe the plates with power off."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_electrons_and_nuclei_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f77_electrons_and_nuclei_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Each effect should reverse when its cause is reversed. If it does not, look for stray charge, loose leads or an unnoticed second field."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely reason", "Fix"],
+                "rows": [
+                  ["No spot", "No heater or wrong pin", "Verify connections with power off"],
+                  [
+                    "Spot drifts",
+                    "Charging of glass or unstable supply",
+                    "Ground screen coating, wait, smooth supply"
+                  ],
+                  ["Coils have little effect", "Wired in opposition", "Reverse one coil"],
+                  ["Droplets swirl", "Air currents or lamp heat", "Close shield, move lamp away"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A charge to mass result within a factor of about 1.5 of the received value is a respectable first outcome. Compare repeated runs using [[Statistics]] and find which measured quantity contributes most to the scatter; the squared terms usually dominate. Droplet experiments that aim to find the smallest unit of charge need many careful measurements of droplet size and speed, so treat early attempts as qualitative."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write up apparatus dimensions, a sketch, raw readings and the calculation so another person can repeat it without your help."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check for systematic errors that repetition cannot reveal. Reverse the coil current and measure the shift to the other side; the average of both removes the effect of a steady background field and an off-centre zero. Rotate the whole bench by half a turn and repeat. Measure the actual coil current in series instead of trusting the supply dial, and measure coil radius at several diameters. Note how the spot behaves during the first ten minutes of warming and take data only after it is steady."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finish by discharging all capacitors, confirming zero voltage, and storing tubes in padded boxes with their connection diagrams. Keep the log, including failed runs, since a later builder with better equipment can use your dimensions to find where the error lay."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_electrons_and_nuclei_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f77_electrons_and_nuclei_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Understanding electrons explains conduction in [[Pure Materials]] and [[Diodes]], supports [[Atomic Models]] and [[Spectroscopy]] on this floor, and clarifies why valves behave as they do. Knowledge of nuclei is the starting point for [[Radioactivity and Protection]] and, much later, [[Radiation Physics]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f77_light_and_quanta_understand",
+    "floorId": "floor_77",
+    "subjectId": "f77_light_and_quanta",
+    "shelf": "Understand",
+    "title": "How light and quanta work",
+    "description": "Light as a wave and as packets of energy that interact with matter.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f77_light_and_quanta_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f77_light_and_quanta_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Light shows wave behaviour: it spreads after passing narrow slits and forms bright and dark fringes where waves add or cancel. Visible light spans wavelengths from about 400 nanometres, violet, to about 700 nanometres, red. Frequency equals the speed of light, close to 300 000 kilometres per second, divided by wavelength."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Light also exchanges energy in discrete packets called photons. The energy of one photon equals a constant, named after Planck, about 6.6 times ten to the minus thirty four joule seconds, multiplied by frequency. In the photoelectric effect, light releases electrons from a metal only if its frequency exceeds a threshold. Brighter light releases more electrons but does not increase the maximum energy of each; higher frequency does. A simple continuous wave picture cannot account for this."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The reverse process occurs in a light emitting diode, where electrons give up a fairly definite energy as light. The voltage at which it begins to glow therefore relates to colour. Wave ideas come from [[Waves and Sound]], and optical parts from [[Lenses and Mirrors]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_light_and_quanta_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f77_light_and_quanta_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Salvaged light emitting diodes of several colours are common in electronic goods; coloured or clear plastic domes with two legs. Discs used for optical recording have fine spiral tracks that act as a diffraction grating, with spacing around 1.6 micrometres for the older compact type and about 0.74 for the video type; identification of a salvaged disc is sometimes uncertain. Razor blades or smoked glass scratched with two close lines make slits. Photocells appear in old light meters, and solar panels respond to light directly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clean, active metals such as zinc show the photoelectric effect under ultraviolet light, but oxide films quickly hide it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_light_and_quanta_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f77_light_and_quanta_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A frequent error is to think a photon is a little ball following a visible path. It is better to say that light travels according to wave rules and is detected in lumps. Another is to confuse brightness with photon energy."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measurements using diodes are approximate: the turn-on voltage is gradual, depends on current and includes losses, so your value of Planck's constant may be off by ten to thirty percent. Room light disturbs weak measurements. Wavelengths of light emitting diodes printed in old catalogues cover a range, so measure them with your own grating."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never look into a laser, even a weak pointer or its reflection, and never remove a laser from a disc drive or tool; invisible beams can burn the retina instantly. Ultraviolet lamps harm eyes and skin, so enclose them completely. Never use the Sun as a source through lenses or gratings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Light can also be reflected, refracted, absorbed and polarised. Polarisation shows that the oscillation is at right angles to the direction of travel, which a sound wave in air does not share."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Infrared lies beyond red and carries less energy per photon, while ultraviolet lies beyond violet and carries enough to break many chemical bonds, damaging skin and fading dyes. Photon energy in electron volts is roughly 1240 divided by wavelength in nanometres."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f77_light_and_quanta_build",
+    "floorId": "floor_77",
+    "subjectId": "f77_light_and_quanta",
+    "shelf": "Build",
+    "title": "Building light and quantum experiments from scratch",
+    "description": "Light as a wave and as packets of energy that interact with matter.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f77_light_and_quanta_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f77_light_and_quanta_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need lenses and mirrors from [[Optics and Glass]] floor 45, meters from [[Test Instruments]] on floor 76, cells from [[Batteries and Cells]] on floor 64, length standards from [[Length and Volume Standards]] on floor 28, and ratios and angles from [[Trigonometry Basics]] on floor 29."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Light emitting diodes: red, yellow, green and blue",
+                  "A 6 volt cell stack, a 1 kilohm adjustable resistor and a 330 ohm protective resistor",
+                  "A voltmeter of high resistance and a microammeter",
+                  "A salvaged optical disc, two razor blades, black card and a metre rule",
+                  "A cardboard or wooden light box painted matt black inside"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a dark room or a curtain tent, and allow your eyes ten minutes to adapt before judging faint fringes. Fix all optical parts to one straight board so distances can be read from a single scale. Label each diode, measure its colour with the grating before using it, and keep the same specimen throughout, since two diodes of similar colour may differ. Draw the light path and mark where a stray reflection could reach an eye."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_light_and_quanta_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f77_light_and_quanta_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make a double slit",
+                    "detail": "Coat glass with soot or black paint and draw two parallel lines with two blades clamped together, spacing about 0.2 to 0.5 mm. Measure the spacing under a microscope."
+                  },
+                  {
+                    "title": "See interference",
+                    "detail": "In a dark room, view a small distant filament lamp through a single narrow slit placed before the double slit. Coloured fringes should appear. A coloured filter gives sharper, evenly spaced bands."
+                  },
+                  {
+                    "title": "Prepare a grating",
+                    "detail": "Cut a clear section from a damaged disc by gently separating layers where possible, wearing gloves and eye protection, or use it as a reflecting grating without cutting. Prefer the latter, since discs shatter."
+                  },
+                  {
+                    "title": "Measure wavelengths",
+                    "detail": "Shine a diode through a slit onto the grating and mark the first order image on a screen. Wavelength equals groove spacing multiplied by the sine of the angle for straight on incidence. Calibrate the spacing with a source of known wavelength if available."
+                  },
+                  {
+                    "title": "Wire the diode circuit",
+                    "detail": "Connect cell, adjustable resistor, protective resistor and diode in series, with the voltmeter across the diode and microammeter in line."
+                  },
+                  {
+                    "title": "Find turn-on voltage",
+                    "detail": "Raise voltage slowly in a dark box, recording current every 0.05 volt. Choose one small current, such as 20 microamperes, and read the voltage there for each colour."
+                  },
+                  {
+                    "title": "Plot and fit",
+                    "detail": "Graph electron charge, 1.6 times ten to the minus nineteen coulombs, times voltage against frequency. The slope estimates Planck's constant. Use the method in [[Functions and Graphs]]."
+                  },
+                  {
+                    "title": "Try the photoelectric effect",
+                    "detail": "Fix freshly sanded zinc to a charged leaf electroscope. A negative charge leaks quickly under shielded short wave ultraviolet and not under bright red light. Interpose glass, which blocks much of the ultraviolet, and see the leak slow."
+                  },
+                  {
+                    "title": "Test brightness",
+                    "detail": "Measure the current from a photocell at several distances from a small lamp. It should fall roughly with the inverse square of distance."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Always keep the protective resistor in the diode circuit; without it the diode can overheat and burst. If you lack a safe enclosed ultraviolet source, skip that experiment and record it as not attempted."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_light_and_quanta_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f77_light_and_quanta_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Test", "Expected", "If not"],
+                "rows": [
+                  [
+                    "Fringes with one slit covered",
+                    "Fine fringes vanish",
+                    "Slits uneven or too wide"
+                  ],
+                  ["Colour order on grating", "Red bends most", "Screen or order misidentified"],
+                  [
+                    "Turn-on voltages",
+                    "Blue highest, red lowest",
+                    "Check polarity and meter resistance"
+                  ],
+                  [
+                    "Distance law",
+                    "Doubling distance gives near one quarter",
+                    "Remove stray light and reflections"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repeat each angle measurement three times from fresh setups. An error of one degree matters more at small angles, so use a long distance to the screen, at least 500 mm. If the fitted line does not pass near zero, that offset reflects losses in the diodes; the slope remains the useful quantity. Report your result with its spread and compare it honestly with the received value without adjusting readings to match."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check temperature effects by warming a diode gently in the hand and watching the current at fixed voltage rise. This is why all colours should be measured in one session at a steady room temperature, with only brief current flow. Swap the voltmeter and ammeter positions to see whether the meters themselves change your readings, and choose the arrangement in which the correction is smallest."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For the interference experiment, calculate wavelength from fringe spacing: wavelength equals slit separation multiplied by fringe spacing, divided by the distance from slits to screen. With 0.25 mm separation and 2 m distance, yellow light gives fringes almost 5 mm apart. Compare this with the grating result. Agreement between two unrelated methods is stronger evidence than any single careful reading. Keep sketches of every pattern, noting the filter and slit used."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_light_and_quanta_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f77_light_and_quanta_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Quantum ideas underpin [[Spectroscopy]], explain light emission and absorption in [[Diodes]], and provide the basis of solar cells in [[Solar Power]]. They also open the way to [[Medical Imaging]] improvements, optical links in communication and eventually [[Qubits]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f77_atomic_models_understand",
+    "floorId": "floor_77",
+    "subjectId": "f77_atomic_models",
+    "shelf": "Understand",
+    "title": "How atomic models work",
+    "description": "Successive pictures of the atom, what each explains and where each fails.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f77_atomic_models_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f77_atomic_models_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A scientific model is a simplified description that makes testable predictions. The earliest useful atomic model treats atoms as indivisible spheres, which explains fixed combining ratios. The discovery of electrons led to a picture of charges spread through a positive ball. Scattering experiments, in which most fast particles passed through thin gold foil but a few bounced sharply back, showed instead a small dense nucleus."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A planetary model with electrons circling a nucleus has a flaw: classical theory predicts that orbiting charges radiate energy and spiral inward. Bohr's model proposed that only certain energy levels are allowed and that light is emitted when an electron drops between them. For hydrogen the energy of level n is about minus 13.6 electron volts divided by n squared, and this predicts its visible lines well."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Modern quantum mechanics replaces orbits with wave functions, which give the probability of finding an electron in each place. These shapes, called orbitals, fill in order of increasing energy, no more than two electrons in each. Filled shells explain the repeating pattern of the periodic table used in [[Reactions and Balancing]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_atomic_models_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f77_atomic_models_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The materials of this topic are mostly evidence and physical analogues. Surviving periodic tables list atomic numbers and masses. Line spectra from gas lamps and flames are direct evidence of discrete levels. For analogues, use a stretched string, which vibrates only in patterns with whole numbers of half waves, and a round metal plate sprinkled with fine sand, which forms nodal patterns when bowed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Beads, clay balls and wire let learners build shell and bonding models. Colour code them consistently and keep a key."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_atomic_models_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f77_atomic_models_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Learners often believe that the newest drawing is a photograph of an atom. No drawing is. Another mistake is applying the hydrogen formula to atoms with many electrons, where electrons repel one another and the simple result fails. Shell counts of two, eight and eighteen describe capacity, yet the filling order overlaps from potassium onward."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each model remains useful inside its range. Solid spheres suffice for gas pressure, shells for most introductory bonding, and quantum mechanics for spectra, semiconductors and detailed chemistry. Full calculations for large atoms are very difficult without computers, and the interpretation of what a wave function really is remains debated. Say so openly when teaching."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "When demonstrating with flames or lamps, follow laboratory fire and eye protection rules from [[Chemical Safety]] and never taste or inhale the salts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Isotopes explain why measured atomic masses are often not whole numbers: natural samples mix several isotopes in nearly constant proportions. Chlorine, about three parts mass 35 to one part mass 37, averages near 35.5. Ionisation energy, the energy needed to remove an electron, generally rises across a row of the periodic table and drops at the start of the next. This sawtooth pattern is one of the clearest signs of shell structure."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f77_atomic_models_build",
+    "floorId": "floor_77",
+    "subjectId": "f77_atomic_models",
+    "shelf": "Build",
+    "title": "Building teaching and testing models from scratch",
+    "description": "Successive pictures of the atom, what each explains and where each fails.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f77_atomic_models_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f77_atomic_models_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need combining masses from [[Reactions and Balancing]] and laboratory habits from [[Laboratory Practice]] on floor 46, vibration from [[Waves and Sound]] on floor 44, algebra from [[Algebra]] on floor 74, the experiments in [[Electrons and Nuclei]] and [[Light and Quanta]] from this floor, and teaching methods from [[Schooling Children]] on floor 32."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A balance, clean copper wire, a crucible and heat source",
+                  "A string or thin wire about 1.5 m long, a small motor or tuning fork driver and weights",
+                  "A shallow tray, marbles, a flat board and a hidden shape cut from wood",
+                  "Beads in three colours, thin wire, card and pins"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Collect the surviving reference books and copy the periodic table by hand onto a large board, checking each entry twice with a partner reading aloud. Plan the lessons in historical order, so that each model is introduced, used successfully, then confronted with an observation it cannot explain. Write that troubling observation on a card and hold it back until learners have made predictions with the older model."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_atomic_models_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f77_atomic_models_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Show constant composition",
+                    "detail": "Weigh clean copper, 2 to 5 g, heat it in air until black, cool in a dry covered vessel and weigh again. Repeat until the mass stops rising. Oxygen gained per gram of copper approaches about 0.25 g if conversion is complete; surface oxide alone often gives much less."
+                  },
+                  {
+                    "title": "Show standing waves",
+                    "detail": "Fix one end of the string, hang a weight over a pulley and drive the other end. Find speeds that give one, two, three and four loops. Record frequency and loop number to show that only certain patterns persist."
+                  },
+                  {
+                    "title": "Probe a hidden target",
+                    "detail": "Place the wooden shape under a raised board so it cannot be seen. Roll marbles from many positions and record entry and exit lines on paper. Deduce the shape, then reveal it and compare."
+                  },
+                  {
+                    "title": "Model rare large deflections",
+                    "detail": "Fix a few heavy pegs widely apart on a board and roll marbles. Count the fraction deflected strongly and relate it to peg size and spacing."
+                  },
+                  {
+                    "title": "Calculate hydrogen lines",
+                    "detail": "Compute level energies for n from 1 to 6. Convert differences ending on level 2 into wavelengths using wavelength in nanometres equal to about 1240 divided by energy in electron volts. Expect values near 656, 486 and 434 nanometres."
+                  },
+                  {
+                    "title": "Draw an energy ladder",
+                    "detail": "Use a metre of card with a fixed scale for energy and mark each level and transition in colour."
+                  },
+                  {
+                    "title": "Build shell models",
+                    "detail": "Construct the first twenty elements with beads on wire rings. Have learners predict which will form ions and in what ratios, then check against known compounds."
+                  },
+                  {
+                    "title": "Compare models",
+                    "detail": "Make a table of observations and mark which model explains each. Keep it on the wall and extend it as new floors add evidence."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Heated crucibles look the same hot or cold. Use tongs, stand them on brick and work away from flammable material. Tension weights on the string should hang low over a box so that a break cannot injure feet or eyes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_atomic_models_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f77_atomic_models_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A good model lesson lets a learner make a prediction before seeing the answer. Test this directly with questions."
+              },
+              {
+                "kind": "table",
+                "columns": ["Question", "A sound answer shows"],
+                "rows": [
+                  ["Why do compounds have fixed proportions", "Atoms combine in whole numbers"],
+                  ["Why are spectra lines and not bands", "Only certain energies are allowed"],
+                  ["Why do most particles cross thin foil", "The atom is mostly open space"],
+                  [
+                    "Why is the planetary picture rejected",
+                    "Orbiting charge would radiate and collapse"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "If your calculated lines differ from the expected values by more than a few nanometres, check units, signs and the squared terms. If copper mass gain is far too small, use finer wire or foil and longer heating. If students treat the beads as literal, return to the hidden shape exercise and ask what they actually observed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record the misunderstandings that appear and revise the lesson for the next group."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use the shell models to predict formulas: sodium with one outer electron and chlorine with seven give a one to one salt; magnesium with two needs two chlorine atoms. Then show where the simple rule struggles, for example iron and copper, which each form more than one kind of compound. Ask learners to say what the model would need in order to cope."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For the marble target, compare each group's sketch with the real shape and discuss what limited resolution: marble size, number of trials and recording accuracy. The same limits apply when particles are used to probe atoms, where smaller probes with more energy reveal finer detail. Close each course by having a learner present one model, one success and one failure without notes. Store the models, cards and worksheets in a labelled box with a short teaching guide."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_atomic_models_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f77_atomic_models_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Atomic models give the reasoning behind [[Spectroscopy]], bonding in [[Atomic Structure of Materials]], doping in [[Pure Materials]] and the stability questions in [[Radioactivity and Protection]]. They also train the habit of replacing a useful idea when evidence demands it, central to [[Scientific Method]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f77_atomic_models_foundations",
+    "floorId": "floor_77",
+    "subjectId": "f77_atomic_models",
+    "shelf": "Foundations",
+    "title": "Atomic Models: Foundations",
+    "description": "An introduction to the succession of pictures of the atom and the experiments that motivated each change.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f77_atomic_models_foundations_c1",
+        "title": "A Dense Center",
+        "pages": [
+          {
+            "id": "f77_atomic_models_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Early in the twentieth century, scattering experiments in which alpha particles were fired at thin metal foils showed that most of an atom is empty space, with a small, dense, positively charged center. This result overturned earlier models in which charge was spread through the atom.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A planetary picture, with electrons orbiting a nucleus, explained the scattering but faced a problem: according to classical electromagnetism, an orbiting charge should radiate energy and spiral inward. Real atoms do not collapse, so the model needed revision.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Most of the atom is empty space",
+                  "The nucleus is small and dense",
+                  "Electrons surround the nucleus",
+                  "Classical orbits conflicted with atomic stability"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_atomic_models_foundations_c2",
+        "title": "Discrete Energy Levels",
+        "pages": [
+          {
+            "id": "f77_atomic_models_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Atoms emit and absorb light only at specific frequencies, forming line spectra. Early quantum models explained these lines by assuming that electrons can occupy only certain energy levels, and that light is emitted when an electron jumps between them.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The first successful quantum model of hydrogen was a major step, but it was later replaced by a more complete theory. Historians regard these models as stages in a continuing refinement rather than as failures.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The hydrogen spectrum had been cataloged in detail decades before its energy levels were understood, and the match between theory and measurement was a turning point."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electrons in atoms occupy orbitals with different shapes and energies, and each orbital can hold a limited number of electrons. This arrangement explains the periodic table and the chemical behavior of elements. Early models could not give this full account, but they pointed in the right direction.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f77_atomic_models_practice",
+    "floorId": "floor_77",
+    "subjectId": "f77_atomic_models",
+    "shelf": "Practice",
+    "title": "Atomic Models: Practice",
+    "description": "Practical calculations of energy levels and spectral line wavelengths for simple atoms.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f77_atomic_models_practice_c1",
+        "title": "Energy Differences and Lines",
+        "pages": [
+          {
+            "id": "f77_atomic_models_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "When an electron drops from a higher level to a lower one, the emitted photon has energy equal to the difference between the two levels. The wavelength follows from that energy using the relation between photon energy and wavelength.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "For hydrogen-like atoms, the energy levels scale with the square of the nuclear charge, so heavier nuclei give lines at different positions. This scaling is a useful check when comparing calculated and measured spectra.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Identify the initial and final levels",
+                  "Compute the energy difference",
+                  "Convert to wavelength",
+                  "Compare with the observed line"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_atomic_models_practice_c2",
+        "title": "Spectroscopy Hazards",
+        "pages": [
+          {
+            "id": "f77_atomic_models_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Gas discharge tubes run at high voltage and may emit ultraviolet light. Keep them in their housings, never touch electrodes while energized, and never open a power supply."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some atomic experiments use radioactive sources or heated metal vapors. These require specialist facilities, shielding, ventilation and trained staff, and they should not be attempted outside such settings.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pictures of the atom are models, and students should remember that each one is useful for certain predictions and limited for others. Understanding which model applies to a question is part of the skill.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spectral lines can be grouped into series, each with a common lower level. Recognizing these patterns helps identify unknown lines and assign them to transitions. Students should practice recognizing the series before attempting detailed analysis of complex spectra.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparing measured line positions with calculated values is a useful way to test a model. Agreement within the measurement uncertainty supports the model for that case, while systematic differences point to effects that the simple picture leaves out.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f77_radioactivity_and_protection_understand",
+    "floorId": "floor_77",
+    "subjectId": "f77_radioactivity_and_protection",
+    "shelf": "Understand",
+    "title": "How radioactivity and protection work",
+    "description": "Recognising unstable atoms, their radiations and how to keep people safe from them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f77_radioactivity_and_protection_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f77_radioactivity_and_protection_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Some nuclei are unstable and change spontaneously, releasing radiation. Alpha particles are heavy and stopped by paper or the dead outer skin, yet very harmful if the source is swallowed or inhaled. Beta particles are fast electrons that penetrate skin slightly and are stopped by a few millimetres of plastic or aluminium. Gamma rays and X-rays are penetrating and are reduced, not fully stopped, by thick concrete, earth or lead. Neutrons arise mainly in reactors and special sources."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Half-life is the time for half of the unstable atoms to decay. It ranges from fractions of a second to billions of years, and no ordinary heat or chemistry changes it. Activity is counted in becquerels, one decay per second. Dose to people is measured in sieverts, usually met as millisieverts or microsieverts. Natural background commonly gives a few millisieverts in a year, with considerable variation by place."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protection rests on time, distance and shielding: stay briefly, stay far, and put material between. From a small source, doubling distance cuts gamma dose rate to about a quarter. Preventing intake is equally important."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_radioactivity_and_protection_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f77_radioactivity_and_protection_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Radioactivity cannot be seen, smelled or felt. Recognise suspects by context: the three-bladed warning symbol, heavy lead containers, devices from hospitals, industrial gauges, well logging or weld inspection equipment, and some smoke detectors. Older luminous dials may contain radium. Certain thoriated lamp mantles and welding electrodes, and some uranium coloured glass or glazes, are weakly active. Indoor radon gas collects in basements in some rock regions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A counter using a Geiger tube clicks for detected radiation. Absence of a symbol does not prove safety."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_radioactivity_and_protection_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f77_radioactivity_and_protection_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The worst mistake is handling or dismantling an unknown metal capsule out of curiosity; this has caused deaths. Another is confusing irradiation with contamination: an object exposed to gamma rays does not become a source, whereas radioactive dust on skin stays until removed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simple counters detect types unequally and their count rate is not a dose without calibration for that radiation. A normal reading far from an item may miss alpha contamination entirely. Treat home-made detector results as indications only, and keep an uncertainty label on every estimate."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A strong sealed source can cause fatal injury in minutes of close contact. Do not touch, pocket, open, melt or move it. Withdraw, keep everyone well away (tens of metres or more), mark the area, and seek trained help."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Radiation harms by ionising molecules, especially DNA. Large doses over a short time cause predictable sickness and burns; smaller doses raise the long term risk of cancer by an amount that is difficult to measure. Children and unborn babies are more sensitive. Cautious practice keeps every avoidable dose as low as reasonably possible while still allowing necessary medical use under skilled care."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Contamination spreads on boots, hands, wind and water, so early containment matters greatly."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f77_radioactivity_and_protection_build",
+    "floorId": "floor_77",
+    "subjectId": "f77_radioactivity_and_protection",
+    "shelf": "Build",
+    "title": "Building a radiation safety programme from scratch",
+    "description": "Recognising unstable atoms, their radiations and how to keep people safe from them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f77_radioactivity_and_protection_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f77_radioactivity_and_protection_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need maps from [[Mapping the Area]] on floor 9, health records from [[Health Records]] on floor 52, material recycling rules from [[Material Recycling]] on floor 48, a high voltage supply and counter circuits from [[Test Instruments]] and [[Amplifiers]] on floor 76, and community rules from [[Law and Governance]] on floor 31."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A salvaged radiation survey meter, preferably with its manual",
+                  "Fresh batteries, thin plastic bags, disposable gloves, masks and washable overalls",
+                  "Signs, rope, stakes, paint and a bound register",
+                  "Access to soap and water, and a person trained in health care"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "This programme finds and isolates sources. It never collects them for experiments, concentrates radioactive material or opens any source."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write a short standing order before any survey: who leads, what reading means stop, where the team gathers, who is told, and who keeps children and animals away. Exclude pregnant people and children from survey teams. Practise reading the meter with gloves and a mask on. Prepare a box of ready made signs and rope kept by the gate of each salvage yard, so a boundary can be set within minutes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_radioactivity_and_protection_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f77_radioactivity_and_protection_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Name responsible people",
+                    "detail": "Appoint at least two, who read all surviving manuals, train others and may stop any salvage job. Record their names in the register."
+                  },
+                  {
+                    "title": "Learn the meter",
+                    "detail": "Check battery, switch on far from suspect items, and count for 10 minutes. Record the average background and spread. Bag the probe against contamination, remembering that a bag blocks alpha radiation."
+                  },
+                  {
+                    "title": "Check response",
+                    "detail": "Use an intact, known weak check source if one came with the instrument. The same position and distance each time should give a similar count."
+                  },
+                  {
+                    "title": "Set alert levels",
+                    "detail": "A steady reading several times background calls for stopping and investigating. A much higher or rapidly rising reading means withdraw at once. Where a calibrated dose rate meter exists, use the limits in its surviving guidance."
+                  },
+                  {
+                    "title": "Survey salvage before work",
+                    "detail": "Walk slowly at the entrance of hospitals, works and scrapyards, holding the meter ahead. Screen metal loads before they reach any furnace, because a melted source contaminates the whole workshop."
+                  },
+                  {
+                    "title": "Isolate a find",
+                    "detail": "Do not approach to get a better reading. Back away, rope off at a distance where readings are near background, post signs with the symbol and plain words, and note the time and who was nearby."
+                  },
+                  {
+                    "title": "Care for exposed people",
+                    "detail": "Treat life threatening injury first. For suspected contamination, remove outer clothing into a bag and wash gently with lukewarm water and soap without scrubbing the skin raw. Refer for skilled medical assessment and record symptoms such as nausea, vomiting or skin reddening with times."
+                  },
+                  {
+                    "title": "Manage radon",
+                    "detail": "In low rooms on granite or similar ground, ventilate daily, seal floor cracks and prefer sleeping upstairs, since you may not be able to measure it."
+                  },
+                  {
+                    "title": "Teach everyone",
+                    "detail": "Show children and salvagers the symbol and the rule: do not touch, move away, tell an adult. Repeat each season."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never allow food, drink, smoking or hand-to-mouth contact in a suspect area. Intake of radioactive dust cannot be washed out."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_radioactivity_and_protection_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f77_radioactivity_and_protection_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Hold a drill using a harmless marked dummy object hidden in scrap. The team should detect the marker by following the survey route, stop, withdraw, mark and report within a set time without anyone touching it."
+              },
+              {
+                "kind": "table",
+                "columns": ["Check", "Pass sign"],
+                "rows": [
+                  ["Background log", "Entries weekly, stable within normal scatter"],
+                  ["Instrument care", "Batteries removed in storage, probe undamaged"],
+                  ["Boundaries", "Signs readable and rope intact after weather"],
+                  ["Training", "A random child states the three step rule"],
+                  ["Register", "Every find has place, date, reading and action"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Counting is random, so compare averages over equal times. A jump in background across all places suggests instrument fault, damp or a real regional event; verify with a second detector if possible and stay cautious until resolved. If the meter reads zero or locks at a high value in a strong field, assume it may be overloaded and retreat."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For long term isolation, leave an undisturbed item where it is if the area can be fenced and watched. Moving it is a task for a trained person with a plan, tools for working at distance, and a calibrated dose meter; improvisation is more dangerous than waiting. Record the location by two independent landmarks and a map reference, and describe it in words that remain clear if symbols are forgotten."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the programme yearly. Check that responsible people have successors, that the register is copied to a second place under [[Libraries and Archives]], and that fences remain sound. Tell health workers which sites exist, so that unexplained burns or sickness in a salvager prompt the right questions early. Communicate calmly and honestly: state what is known, what is uncertain and what people should do, because rumour causes both panic and carelessness."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_radioactivity_and_protection_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f77_radioactivity_and_protection_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A disciplined programme protects salvage, foundry and building work, makes [[Medical Imaging]] safer, and lays foundations for [[Radiation Protection]] and [[Waste Stewardship]]. The register becomes a permanent record that later generations must keep, since some hazards last far longer than any lifetime."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f77_spectroscopy_understand",
+    "floorId": "floor_77",
+    "subjectId": "f77_spectroscopy",
+    "shelf": "Understand",
+    "title": "How spectroscopy works",
+    "description": "Splitting light into colours to identify substances and measure their properties.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f77_spectroscopy_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f77_spectroscopy_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Each element has its own set of electron energy levels, so excited atoms in a thin gas emit light only at particular wavelengths. This line spectrum is a fingerprint. A hot dense solid, such as a lamp filament, instead gives a continuous spectrum whose peak shifts toward blue as temperature rises. Cool gas in front of a hot source absorbs its own lines, producing dark gaps, as seen in sunlight."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A prism separates colours because glass slows short wavelengths more. A diffraction grating separates them by interference and spreads them nearly in proportion to wavelength, which simplifies calibration. A spectroscope has four parts: a narrow slit, a collimating lens that makes light parallel, the dispersing element and a viewing telescope or screen. The narrower the slit, the finer the detail but the dimmer the image."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Intensity of an absorption can indicate concentration: each equal thickness of solution removes the same fraction of light. This idea supports quantitative analysis alongside [[Assaying]] and [[Separation Methods]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_spectroscopy_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f77_spectroscopy_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good gratings include salvaged discs and the films in some old instruments. A prism can be taken from binoculars or ground from dense glass. Slits come from two razor edges. Reference lights include sodium, with an intense yellow pair near 589 nanometres, often from old street lamps; fluorescent lamps, which show mercury lines near 436 and 546 nanometres; and flames coloured by salts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Flame colours: sodium bright yellow, potassium pale violet, calcium orange red, strontium crimson, copper green or blue green, lithium carmine. Sodium contamination easily hides the others; a blue filter glass helps reveal potassium."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_spectroscopy_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f77_spectroscopy_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A wide slit smears lines together. Stray light washes out faint features. Touching a test wire adds salt from skin and produces false sodium lines. Moving the grating after calibration invalidates the scale. Phosphor lamps and light emitting diodes give bands that beginners mistake for atomic lines."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Visual work detects major components but misses small traces and cannot see ultraviolet or infrared. Similar colours need a measured wavelength, never a name of a shade. A hand-built instrument may achieve a few nanometres of accuracy. Overlapping lines in alloys or minerals may be impossible to separate, so report identifications as probable unless a second chemical test agrees."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never point a spectroscope at the Sun. View the bright sky or sunlit white paper. Broken fluorescent tubes release mercury, so keep them whole. Lamps need correct current limiting gear and carry dangerous voltages."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Resolution is the smallest wavelength difference that can be separated. It improves with a narrower slit, better focus and more grating lines illuminated."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Molecules produce broad bands because their vibration and rotation add many closely spaced energy levels, so a coloured solution shows wide dark regions in place of sharp lines. This still helps identify dyes, pigments and some dissolved metal salts."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f77_spectroscopy_build",
+    "floorId": "floor_77",
+    "subjectId": "f77_spectroscopy",
+    "shelf": "Build",
+    "title": "Building a spectroscope from scratch",
+    "description": "Splitting light into colours to identify substances and measure their properties.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f77_spectroscopy_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f77_spectroscopy_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need lenses from [[Lenses and Mirrors]] and [[Telescopes]] on floor 45, grating knowledge from [[Light and Quanta]] on this floor, scale making from [[Precision Measurement]] on floor 39, clean flames and wires from [[Laboratory Practice]] on floor 46, and lamp wiring from [[Lighting]] on floor 67."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A rigid wooden box about 400 by 200 by 100 mm, or two tubes joined at an angle",
+                  "Two razor blades, a lens of 150 to 250 mm focal length, a piece of optical disc or prism",
+                  "An eyepiece or second lens, a matt black paint and a paper scale",
+                  "Nickel chromium or platinum wire loop, dilute hydrochloric acid, distilled water and small amounts of known salts"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Use dilute acid only for cleaning loops, with eye protection and water at hand. Avoid barium, lead, arsenic or unknown salts in flames because of toxic fume."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cut the box parts to the measured focal length of your lens: focus a distant window on paper and measure from lens to image. Plan the layout full size on a board before gluing. Prepare labelled, closed jars of reference salts, each with its own wire loop to prevent cross contamination, and keep a clear, tidy bench with the flame away from the paper scale and wooden body."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_spectroscopy_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f77_spectroscopy_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make the slit",
+                    "detail": "Mount two blade edges parallel on card over a window, gap about 0.1 to 0.3 mm. Tape the outer edges so no sharp part is exposed."
+                  },
+                  {
+                    "title": "Collimate",
+                    "detail": "Set the lens one focal length from the slit. Verify by looking through it with a telescope focused on a distant object; the slit should appear sharp."
+                  },
+                  {
+                    "title": "Blacken the body",
+                    "detail": "Paint every inner surface and add two baffles with openings slightly larger than the beam."
+                  },
+                  {
+                    "title": "Mount the grating",
+                    "detail": "Fix it firmly just after the lens, with grooves parallel to the slit. Rotate until spectrum lines stand upright."
+                  },
+                  {
+                    "title": "Set the viewing angle",
+                    "detail": "For a grating near 1.6 micrometre spacing, first order yellow light leaves at about 22 degrees in transmission with straight incidence. Place the viewer on a pivot or cut the box to fit."
+                  },
+                  {
+                    "title": "Add a scale",
+                    "detail": "Fix a translucent scale at the viewing focus or a pointer on the pivot read against degrees."
+                  },
+                  {
+                    "title": "Calibrate",
+                    "detail": "Observe a fluorescent lamp and a sodium source. Mark positions of 436, 546 and 589 nanometres and any others you trust. Draw a calibration graph."
+                  },
+                  {
+                    "title": "Test flames",
+                    "detail": "Dip the loop in acid and heat until it gives no colour, then touch a salt and place it at the edge of a clean blue flame. Record line positions before reading the label of a coded sample prepared by a partner."
+                  },
+                  {
+                    "title": "Observe the sky",
+                    "detail": "Point at bright cloud with a narrow slit and look for dark absorption lines, especially in the yellow and green."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_spectroscopy_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f77_spectroscopy_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A well built spectroscope resolves lines a few nanometres apart and shows the fluorescent green line as thin and sharp. Two observers should agree on position."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Cause", "Remedy"],
+                "rows": [
+                  ["Blurred lines", "Slit not at focus or too wide", "Adjust spacing, narrow slit"],
+                  ["Slanted lines", "Grating rotated", "Align grooves with slit"],
+                  [
+                    "Faint image",
+                    "Slit too narrow or source far",
+                    "Widen slightly, add condensing lens"
+                  ],
+                  ["Ghost colours", "Reflections inside box", "Add baffles, repaint"],
+                  [
+                    "Everything shows yellow",
+                    "Sodium contamination",
+                    "Clean loop, fresh water, avoid fingers"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run five blind samples. Correct identification of at least four indicates reliable technique. Recheck calibration with the lamp before each session and write the offset in the notebook."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For absorption measurements, place a flat sided bottle of coloured solution between a steady lamp and the slit. Compare it with an identical bottle of clean water. Prepare standards by halving the concentration of a stock solution several times, for example copper salt solutions, and note where the dark band begins to vanish. Match an unknown against this series to estimate its strength within about a factor of two, or better with a photocell and meter placed at the viewing position."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_spectroscopy_build_c4",
+        "title": "Records and care",
+        "pages": [
+          {
+            "id": "f77_spectroscopy_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Draw each spectrum on a strip with the same wavelength scale, noting source, slit width, date and observer. Over time the strips form a local reference atlas, more useful than remembered colour descriptions. Add spectra of local ores, glasses and lamps. Where a line cannot be assigned, leave it marked unknown instead of forcing a match. Keep slit blades dry, cover openings against dust, and dilute and neutralise used acid with lime before disposal."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Once a year, have someone who did not build the instrument repeat the calibration and a set of blind samples using only the written instructions. Wherever they stumble, improve the notes, since the aim is a method that survives its first maker."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_spectroscopy_build_c5",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f77_spectroscopy_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Spectroscopy aids [[Prospecting for Ores]], alloy checks in [[Quality Testing]], solution analysis for [[Water Works]] and the study of [[Stars]]. It supplies direct evidence for [[Atomic Models]] and helps judge impurity levels when you attempt [[Pure Materials]] on the next floor."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f77_spectroscopy_foundations",
+    "floorId": "floor_77",
+    "subjectId": "f77_spectroscopy",
+    "shelf": "Foundations",
+    "title": "Spectroscopy: Foundations",
+    "description": "An introduction to splitting light into its colors and using the resulting patterns to identify materials.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f77_spectroscopy_foundations_c1",
+        "title": "Sorting Light by Color",
+        "pages": [
+          {
+            "id": "f77_spectroscopy_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Spectroscopy studies how matter interacts with light at different wavelengths. A prism or diffraction grating spreads light into a spectrum, and the pattern of bright or dark lines in that spectrum reveals information about the source or the absorbing material.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "In the early nineteenth century, observers noticed dark lines within the spectrum of sunlight. These lines were later linked to specific elements in the Sun's outer layers, showing that spectra can identify substances from a distance.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Emission spectrum: bright lines from a hot gas",
+                  "Absorption spectrum: dark lines where light is absorbed",
+                  "Continuous spectrum: light from a hot solid",
+                  "Line pattern: a fingerprint of the element"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_spectroscopy_foundations_c2",
+        "title": "Why Lines Appear",
+        "pages": [
+          {
+            "id": "f77_spectroscopy_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Atoms and molecules have discrete energy levels, so they emit or absorb light only at specific energies. The difference between two levels fixes the wavelength of the line that appears in the spectrum.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Because each element has its own set of levels, its spectrum is distinctive. Scientists use this idea to identify unknown samples, to measure temperatures and to study the composition of stars and galaxies.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The discovery of a new element by its spectral lines, before it was isolated in a laboratory, was one of the dramatic early triumphs of the method."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spectroscopy is used in medicine, environmental monitoring and materials testing. Instruments measure how a sample absorbs or emits light across a range of wavelengths. The resulting pattern can identify components, estimate concentrations and reveal changes in a material over time.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Astronomers use the Doppler shift of spectral lines to measure how fast distant objects move toward or away from us. The lines shift toward longer wavelengths for receding sources, a clear example of spectroscopy giving information about motion.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f77_spectroscopy_practice",
+    "floorId": "floor_77",
+    "subjectId": "f77_spectroscopy",
+    "shelf": "Practice",
+    "title": "Spectroscopy: Practice",
+    "description": "Practical steps for calibrating a simple spectroscope and reading spectra with care.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f77_spectroscopy_practice_c1",
+        "title": "Calibrating a Spectroscope",
+        "pages": [
+          {
+            "id": "f77_spectroscopy_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Calibration links the position of a line on the scale to a known wavelength. A reference source with well-known lines, such as a sodium lamp, is used to build the calibration curve against which unknown lines are read.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Errors in calibration shift every measured wavelength, so an apparently precise measurement can be systematically wrong. Repeating the calibration at the start and end of a session helps reveal drift.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Record the reference lines and their positions",
+                  "Fit a simple relation between scale position and wavelength",
+                  "Measure the unknown line",
+                  "Compare with tabulated values"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f77_spectroscopy_practice_c2",
+        "title": "Safe Light Sources",
+        "pages": [
+          {
+            "id": "f77_spectroscopy_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Some discharge lamps contain high voltage and produce ultraviolet light. Do not look directly at a lit source, keep it in its housing, and never open a lamp or power supply while it is energized."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heated samples, flames and salt solutions can be hazardous if they are not handled correctly. Keep flammable materials away from flames, use appropriate containers, and follow the instructions for any chemical used to color a flame.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spectra of unknown materials should not be interpreted from a single line. Several lines matching a known pattern give much stronger evidence than one coincidence, and careful analysts report their uncertainty along with the result.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spectra should be recorded with a clear baseline and with the instrument settings noted. A background spectrum taken without the sample is subtracted from the measurement. Without this step, features from the instrument or the room can be mistaken for features of the sample.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparing an unknown spectrum with a library of reference spectra requires the same resolution and calibration. Peaks that differ in position or width may indicate a different compound or a different instrument setting, so both should be checked.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

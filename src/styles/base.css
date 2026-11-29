@@ -1055,3 +1055,63 @@ button {
 .pdf {
   min-width: 0;
 }
+
+/* Rebuild path and many-section pies (SVTOB-89) */
+.pie__wedge--6 {
+  fill: #2f7f7a;
+}
+
+.pie__wedge--7 {
+  fill: #a0652f;
+}
+
+.pie__swatch {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.pie__swatch.pie__wedge--6 {
+  background: #2f7f7a;
+}
+
+.pie__swatch.pie__wedge--7 {
+  background: #a0652f;
+}
+
+.pie__label--number {
+  font-size: 22px;
+}
+
+.pie__done {
+  color: var(--color-accent);
+  font-size: 0.8rem;
+}
+
+.path-nav {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-5);
+}
+
+.path-nav__step,
+.rebuild__next {
+  display: grid;
+  width: 100%;
+  min-height: 48px;
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  background: var(--color-surface);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius);
+}
+
+.rebuild {
+  border-color: var(--color-accent);
+}

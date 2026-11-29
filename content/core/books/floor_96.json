@@ -1,0 +1,1905 @@
+[
+  {
+    "id": "f96_learning_from_data_understand",
+    "floorId": "floor_96",
+    "subjectId": "f96_learning_from_data",
+    "shelf": "Understand",
+    "title": "How learning from data works",
+    "description": "Turn recorded examples into a model that makes useful predictions about cases it has not seen.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f96_learning_from_data_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f96_learning_from_data_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A model is a formula with adjustable numbers, called parameters. Training means choosing those numbers so that the formula's output matches known answers as closely as possible. The goal is never to repeat the training examples but to do well on new ones, which is called generalisation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each example has features, which are the measured inputs, and often a label, which is the answer you want predicted. With labels you are doing supervised learning: predicting a number is regression, predicting a category is classification. Without labels you can still group similar examples or compress them, which is called unsupervised learning."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A loss is a single number saying how wrong the model is. Squared error is usual for numbers, and log loss is usual for probabilities. Training searches for parameters that make the average loss small, using the tools of [[Calculus]] and [[Statistics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every method carries assumptions. A straight line assumes steady proportional change. Nearest neighbour methods assume that similar inputs have similar answers. A model that is too simple misses real patterns (underfitting), and one that is too flexible memorises noise (overfitting)."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A small worked picture helps. Suppose ten plots show that each extra cartload of manure went with about 40 kilograms more grain. A fitted line stores that rate as a weight and the unmanured yield as a bias. The numbers summarise what was observed under those conditions, and their uncertainty shrinks only as more varied plots are recorded."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_learning_from_data_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f96_learning_from_data_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The raw material is a table: one row per case, one column per measurement, plus the label. Good sources include crop yields with rainfall and sowing date, clinic visit counts by week, machine vibration readings and weather logs kept under [[Recording Observations]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recognise good data by these signs:"
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Each column has a written definition, a unit and a measuring method.",
+                  "Missing values are marked clearly and are never disguised as zero.",
+                  "Each row can be traced to a date, place and recorder.",
+                  "The cases resemble those the model will meet later.",
+                  "Labels were decided independently of the prediction you hope to make."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Warning signs include sudden jumps when an instrument or clerk changed, many identical round numbers that suggest guessing, duplicated rows, and columns that secretly contain the answer. A column filled in after the outcome was known is called leakage, and it makes a model look brilliant in testing and useless in service."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_learning_from_data_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f96_learning_from_data_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The commonest error is judging a model on the same rows used to fit it. Another is splitting time-ordered data randomly, so the model learns from the future. Correlation does not show cause: umbrella sales may predict flooded roads without causing them, and acting on umbrellas changes nothing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A model cannot be trusted far outside the range it saw. If rainfall in training ran from 300 to 900 millimetres a year, a forecast for 1500 millimetres is a guess. Past unfairness recorded in data will be reproduced, for example if some villages were visited by health workers less often and therefore appear healthier. Small data sets, of a few dozen rows, support only very simple models and wide uncertainty."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It is also easy to try so many inputs that one matches by luck. Decide on sensible candidates first, and treat a surprising link as a question for a fresh experiment."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_learning_from_data_build",
+    "floorId": "floor_96",
+    "subjectId": "f96_learning_from_data",
+    "shelf": "Build",
+    "title": "Building learning from data from scratch",
+    "description": "Turn recorded examples into a model that makes useful predictions about cases it has not seen.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 5,
+    "chapters": [
+      {
+        "id": "f96_learning_from_data_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f96_learning_from_data_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a working computer and the ability to write programs from [[Programming]] (floor 81), a store for records from [[Databases]] (floor 82), averages, spread and probability from [[Probability]] and [[Statistics]] (floor 74), slopes from [[Calculus]] (floor 74), and carefully kept field records started on floor 9. Graph paper from floor 26 and drawing from floor 29 are enough for the first checks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pick one question with a plain use, such as predicting grain yield per plot from rainfall, manure applied and sowing week. Aim for at least 100 rows; 30 will do for a first exercise if you treat the result as tentative."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree who enters the data and who checks it. Have a second person compare at least one row in ten with the original notes, and if more than a few disagree, check every row. Decide beforehand how large an error you can tolerate, for example 100 kilograms per hectare, so that success is not redefined after you see results."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_learning_from_data_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f96_learning_from_data_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Write the question and the action",
+                    "detail": "State what will be predicted, when the prediction is needed, and what someone will do with it. List only inputs that are known at that moment. If nobody would act differently, stop and choose another question."
+                  },
+                  {
+                    "title": "Collect and clean the table",
+                    "detail": "Enter one case per row. Check minimum, maximum and count of missing values for every column. Investigate impossible entries against the paper record and keep a change log. Never silently delete awkward rows."
+                  },
+                  {
+                    "title": "Split the data",
+                    "detail": "Set aside about 20 percent as a test set and do not look at it again until the end. Use another 20 percent for validation, where you compare choices. For records ordered in time, put the newest seasons in the test set."
+                  },
+                  {
+                    "title": "Plot before fitting",
+                    "detail": "Draw each input against the label. Look for curves, clusters, outliers and columns that barely vary. These pictures suggest which model is reasonable and expose data entry faults."
+                  },
+                  {
+                    "title": "Make a baseline",
+                    "detail": "Predict the training average for every case, or the most common class. Record its mean absolute error or accuracy on validation rows. Any later model must beat this clearly to be worth its trouble."
+                  },
+                  {
+                    "title": "Scale the inputs",
+                    "detail": "For each column subtract the training mean and divide by the training standard deviation. Apply those same two numbers to validation and test rows. Without scaling, a column measured in large units dominates distance and slows training."
+                  },
+                  {
+                    "title": "Fit a line by gradient descent",
+                    "detail": "Start all weights at 0. Predict bias plus the sum of weight times input. For each weight compute the average of error times its input, where error is prediction minus label, then subtract a learning rate (try 0.05) times that value. Repeat for 1000 passes. The loss should fall smoothly; if it grows, divide the rate by 10."
+                  },
+                  {
+                    "title": "Try a nearest neighbour model",
+                    "detail": "For a new row, find the k training rows with the smallest summed squared differences and average their labels. Test k of 1, 3, 5, 9 and 15 on validation rows. It is slow on large tables but easy to explain by showing the similar cases."
+                  },
+                  {
+                    "title": "Choose and test once",
+                    "detail": "Pick the best validation performer, preferring the simpler one when scores are close. Score it on the test set a single time and report that number with its units."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Keep personal records private. Remove names, limit who may read the table, and ask consent where people are described, following [[Digital Ethics]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_learning_from_data_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f96_learning_from_data_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run these tests before anyone relies on the model:"
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Feed the program a made-up table where the answer is exactly 3 times the input plus 2. It should recover 3 and 2 to within a small rounding error (after undoing the scaling).",
+                  "Shuffle the labels randomly and retrain. Performance should fall to the baseline; if it stays good, something is leaking.",
+                  "Compare training and validation error. A large gap means overfitting; two similarly poor values mean the inputs or model are too weak.",
+                  "Plot errors against each input and against date. Patterns show something the model has missed."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Loss becomes huge or not a number",
+                    "Learning rate too high or inputs unscaled",
+                    "Scale inputs and reduce the rate"
+                  ],
+                  [
+                    "Near perfect score",
+                    "Leakage or duplicated rows",
+                    "Remove suspect columns and duplicates"
+                  ],
+                  [
+                    "No better than baseline",
+                    "Weak inputs or labelling errors",
+                    "Measure better features and audit labels"
+                  ],
+                  [
+                    "Good test, poor field use",
+                    "Conditions differ from training",
+                    "Collect new local data and refit"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Also repeat the whole exercise with a different random split, or leave out one season at a time. Write down the spread of scores, not only the best. If the answer to a sensible question changes greatly between splits, say that the evidence is not yet strong enough, and continue collecting records for another season. Finally, ask an experienced grower to review the ten largest errors. Local knowledge often reveals a flood, a grazing animal or a mislabelled plot that no column recorded."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_learning_from_data_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f96_learning_from_data_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You now have the loop used by far larger systems: define, collect, split, baseline, fit, validate, test and monitor. It leads directly to [[Neural Networks]], where many simple weighted sums are stacked, and to [[Evaluating Models]], which sharpens the testing habits. Write a one-page record of data sources, intended use and known weak spots, and file it with the program under [[Version Control]] so that others can repeat your result."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan the next round of collection from what failed. If errors are largest on sandy plots, sample more of them and add a soil column. Keep predictions made before harvest in a dated list, and compare them with the outcome afterwards. That running record is stronger evidence than any score computed on old data."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_learning_from_data_foundations",
+    "floorId": "floor_96",
+    "subjectId": "f96_learning_from_data",
+    "shelf": "Foundations",
+    "title": "Learning from Data: Foundations",
+    "description": "How machines learn from examples: training data, loss functions, optimization and why generalization matters more than memorization.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f96_learning_from_data_foundations_c1",
+        "title": "From Examples to Models",
+        "pages": [
+          {
+            "id": "f96_learning_from_data_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A learning system is shown examples, often pairs of inputs and desired outputs, and adjusts an internal model so that its predictions match those outputs. The goal is not to repeat the examples but to perform well on new cases the system has never seen, which is a far harder target."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Most methods define a loss function, a number that measures how wrong a prediction is. Training searches for model parameters that make the average loss small, usually by gradient-based optimization that adjusts the parameters step by step in the direction that reduces the loss."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Training data fits the model parameters",
+                  "Validation data guides choices such as model size",
+                  "Test data gives a final, unbiased estimate"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_learning_from_data_foundations_c2",
+        "title": "Generalization and Its Limits",
+        "pages": [
+          {
+            "id": "f96_learning_from_data_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A model that memorizes its training set can look perfect on that set and still fail on new inputs. This failure, called overfitting, is the central risk of learning from data, and it is controlled by careful evaluation rather than by hope."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Common remedies include holding back validation data, limiting model complexity, adding regularization that penalizes extreme parameter values, and collecting more varied examples. Each remedy trades some fit on the training data for steadier behaviour on everything else."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Many ideas in learning theory grew out of statistics, where the bias and variance of an estimator were studied long before computers could fit very large models."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A helpful habit is to ask, before trusting any model, what would make it fail. Consider the kinds of examples it has never seen, the conditions that changed since training, and the groups that were rarely represented. Writing these questions down turns a vague sense of confidence into a concrete plan for testing."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_learning_from_data_practice",
+    "floorId": "floor_96",
+    "subjectId": "f96_learning_from_data",
+    "shelf": "Practice",
+    "title": "Learning from Data: Practice",
+    "description": "Designing and judging a learning project: defining the question, preparing data, choosing a model and planning honest evaluation.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f96_learning_from_data_practice_c1",
+        "title": "Planning a Learning Project",
+        "pages": [
+          {
+            "id": "f96_learning_from_data_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A useful project starts with a precise question: what should the system predict, for which people or cases, and what decision will the prediction support? Vague goals produce models that are hard to test and harder to trust, so the target must be written down before any code is written."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Data preparation usually takes more effort than the modelling itself. Labels must be applied consistently, missing values need a documented policy, and the training data should resemble the situations in which the model will actually run."
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Define the prediction target and how its output will be used",
+                  "Check where the data came from and which groups it covers",
+                  "Split the data before any tuning takes place"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_learning_from_data_practice_c2",
+        "title": "Judging Results Honestly",
+        "pages": [
+          {
+            "id": "f96_learning_from_data_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Accuracy can hide important errors. Precision, recall and the balance between them describe different kinds of mistakes, and the right measure depends on how costly each mistake is for the people affected by it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Evaluate only on data that was never used for training or tuning, and repeat the evaluation when conditions change. A model that scored well last year may drift as user behaviour, sensors or language shift, so monitoring after release is part of the work."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not report a score measured on the same examples used to build the model. Such numbers flatter the model and lead to decisions that fail in practice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Once a project is running, plan for maintenance from the start. Record the data version, the model settings and the evaluation results for each release. When performance changes, these records let the team separate a real change in the world from an error in the pipeline, which is often the difference between a quick fix and a lengthy investigation."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_neural_networks_understand",
+    "floorId": "floor_96",
+    "subjectId": "f96_neural_networks",
+    "shelf": "Understand",
+    "title": "How neural networks work",
+    "description": "Build and train a small layered network that learns curved relationships.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f96_neural_networks_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f96_neural_networks_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An artificial neuron multiplies each input by a weight, adds a bias and passes the total through a bending function called an activation. One neuron can only separate cases with a flat boundary. Layers of neurons, with a bend between them, can represent very complicated shapes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Common activations are the rectifier, which gives zero for negative totals and the total itself otherwise, and the sigmoid, which squeezes any number between 0 and 1. Without a nonlinear activation, any stack of layers collapses into a single weighted sum."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Training uses the forward pass to compute an output and a loss, then the backward pass to find how the loss changes with each weight. This backward bookkeeping, called backpropagation, is the chain rule of [[Calculus]] applied layer by layer from the output towards the input. Each weight is then nudged downhill. Using a small random batch of examples per update is called stochastic gradient descent."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Structure can encode knowledge. A convolutional network slides the same small filter across an image, so a feature learned in one corner is recognised elsewhere. Sequence models share weights across positions; attention-based designs let each position weigh information from others, and they underlie large language models. Those large systems need data and computing power far beyond a small community's likely means."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The number of parameters grows quickly. A layer with 100 inputs and 50 neurons already holds 5000 weights and 50 biases. More parameters allow richer shapes but need more examples, memory and care."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_neural_networks_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f96_neural_networks_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need numbers arranged in arrays, multiplication done many times, random starting weights and labelled examples. Ordinary processors from [[Processor Design]] are enough for networks with a few thousand weights."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good first problems are small and checkable: the exclusive-or table of four rows, points inside or outside a circle, handwritten digits drawn on an 8 by 8 grid, or sorting seed photographs into two classes under even lighting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recognise healthy training by a loss curve that drops quickly, then flattens, with validation loss following a little above. Recognise trouble by a flat curve from the start, which suggests dead units or too small a rate, by violent oscillation, or by validation loss turning upward while training loss keeps falling."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_neural_networks_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f96_neural_networks_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Starting every weight at zero makes all neurons in a layer learn the same thing. Very large starting weights saturate sigmoid units so gradients nearly vanish. Hidden bugs in backpropagation often still reduce the loss somewhat, so a numerical gradient check is essential."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A network gives no reasons for its answers, and a confident-looking output near 0.99 is not a guarantee. It may learn a shortcut, such as recognising the table cloth behind diseased leaves rather than the disease. Tiny changes in an input can sometimes flip its answer. If a simple line or a decision rule performs nearly as well, use it, because people can inspect and repair it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Results can also differ between runs because of random starting values and example order. Report several runs, and never keep only the lucky one without saying so."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_neural_networks_build",
+    "floorId": "floor_96",
+    "subjectId": "f96_neural_networks",
+    "shelf": "Build",
+    "title": "Building a neural network from scratch",
+    "description": "Build and train a small layered network that learns curved relationships.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f96_neural_networks_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f96_neural_networks_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need arrays and loops from [[Programming]] and [[Data Structures]] (floor 81), derivatives from [[Calculus]] (floor 74), the data splitting method of [[Learning from Data]] on this floor, and a computer built and maintained with skills from [[Hardware Repair]] (floor 80). Optionally, [[Digital Logic]] knowledge from floor 79 helps you see why networks can imitate logic gates."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write the first version using plain loops and decimal numbers. It will be slow but every value can be printed and checked."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a notebook page showing one neuron calculated by hand: choose two inputs, two weights and a bias, find the total and the sigmoid output, and keep it as the first test case. Use these reference values to confirm the program: a total of 0 gives 0.5, a total of 2 gives about 0.88 and a total of minus 2 about 0.12. If the program disagrees here, fix it before attempting any training."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_neural_networks_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f96_neural_networks_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Set up the exclusive-or problem",
+                    "detail": "Make four rows: inputs 0,0 give 0; 0,1 give 1; 1,0 give 1; 1,1 give 0. No single straight boundary solves this, so success proves the hidden layer works."
+                  },
+                  {
+                    "title": "Define the layout",
+                    "detail": "Use 2 inputs, 4 hidden neurons and 1 output. That is 8 hidden weights, 4 hidden biases, 4 output weights and 1 output bias, 17 parameters in all."
+                  },
+                  {
+                    "title": "Initialise randomly",
+                    "detail": "Draw weights evenly between minus 1 and plus 1 and set biases to 0. Fix the random seed and write it down so a run can be repeated exactly."
+                  },
+                  {
+                    "title": "Write the forward pass",
+                    "detail": "For each hidden neuron compute the weighted total and apply the sigmoid, 1 divided by (1 plus e to the minus total). Do the same at the output using hidden values as inputs. Store every intermediate value."
+                  },
+                  {
+                    "title": "Compute loss and output error",
+                    "detail": "Use half the squared difference between output and label. The output delta is (output minus label) times output times (1 minus output)."
+                  },
+                  {
+                    "title": "Propagate backward",
+                    "detail": "Each hidden delta is the output delta times its outgoing weight, times hidden value times (1 minus hidden value). Use the old outgoing weights for this calculation, before changing them."
+                  },
+                  {
+                    "title": "Update the weights",
+                    "detail": "Subtract rate times delta times the incoming value from each weight, and rate times delta from each bias. Start with a rate of 0.5 and cycle through the four rows 5000 times."
+                  },
+                  {
+                    "title": "Check gradients numerically",
+                    "detail": "Raise one weight by 0.0001, compute loss, lower it by the same amount, compute loss, and divide the difference by 0.0002. It should agree with your backward value to several digits. Test every one of the 17 parameters."
+                  },
+                  {
+                    "title": "Grow carefully",
+                    "detail": "Move to a larger problem, using batches of 16 to 64 rows, the rectifier in hidden layers with small starting weights, and a validation check after each full pass. Stop when validation loss has not improved for about 10 passes and keep the best saved weights."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Long training runs heat computers and drain stored power. Keep vents clear, monitor temperature, and do not overload circuits shared with clinics or pumps; see [[Electrical Safety]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_neural_networks_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f96_neural_networks_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "After training on exclusive-or, outputs should be below about 0.1 for answers of 0 and above about 0.9 for answers of 1. If it sticks near 0.5, change the seed, verify the delta formulas and confirm that biases are updated. Occasionally a small network settles in a poor position even when the code is correct."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Save the weights, reload them and confirm identical outputs.",
+                  "Train on only 10 examples of a larger task. A working network should fit them almost perfectly; failure points to a code fault.",
+                  "Train with shuffled labels and confirm test performance is at chance.",
+                  "Hide parts of an input image and see which regions change the answer, to reveal shortcuts."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Loss never moves",
+                    "Zero gradients or no update applied",
+                    "Run the gradient check and print deltas"
+                  ],
+                  ["Loss jumps wildly", "Rate too high", "Divide the rate by 3"],
+                  [
+                    "Validation worsens",
+                    "Overfitting",
+                    "Add data, shrink the network or stop earlier"
+                  ],
+                  [
+                    "Same output for all inputs",
+                    "Saturated units or unscaled inputs",
+                    "Rescale and reinitialise"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record for each run the seed, layout, learning rate, batch size, number of passes and final training and validation losses. Change only one setting at a time. Repeat the chosen setting with five seeds and report the middle and worst results. Compare against the nearest neighbour and straight line baselines on the same split, including how long each takes to train and how easily a fault in it can be found."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_neural_networks_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f96_neural_networks_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A tested network can read instrument traces, sort images and estimate quantities from [[Sensors]], supporting but not replacing skilled judgement. The habit of treating outputs as estimates leads into [[Evaluating Models]] and [[AI Safety]]. Search programs in [[Search and Planning]] can also use a learned estimate to decide which possibilities to examine first. Keep the plain loop version as a reference to test any faster program against."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For image tasks, a next step is a small filter layer: slide a 3 by 3 set of shared weights over the grid and feed the results to ordinary neurons. Check its gradients numerically just as before. Collect new test pictures on another day, under different light, to learn whether it truly generalises. Document the data, the intended use and the conditions under which the network should not be used, and keep that note beside the saved weights."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_neural_networks_foundations",
+    "floorId": "floor_96",
+    "subjectId": "f96_neural_networks",
+    "shelf": "Foundations",
+    "title": "Neural Networks: Foundations",
+    "description": "How neural networks are built from simple units and how they are trained.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f96_neural_networks_foundations_c1",
+        "title": "Units and layers",
+        "pages": [
+          {
+            "id": "f96_neural_networks_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A neural network is built from units that take weighted inputs, add them together and pass the result through a simple function. Units are arranged in layers, and each layer feeds the next.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The idea of artificial neurons dates from the 1940s, but early networks were limited until methods for training many layers became practical decades later.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Input layer receives the data.",
+                  "Hidden layers transform it.",
+                  "Output layer gives the prediction."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Neural networks have become central to tasks such as recognising speech and images. Their strength lies in learning features from raw data rather than relying on hand made rules. This flexibility comes with the need for large data sets and careful checking."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_neural_networks_foundations_c2",
+        "title": "Training by adjustment",
+        "pages": [
+          {
+            "id": "f96_neural_networks_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Training compares the network's output with the correct answer and adjusts the weights to reduce the error. The usual method, backpropagation, passes the error backward through the layers.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Backpropagation was widely popularised in 1986, and its practical use grew greatly once large data sets and fast processors became available. The idea of layered learning systems has a long history, with many periods of enthusiasm followed by disappointment as methods and data lagged behind expectations. Progress came from better training methods, larger data sets and faster hardware working together. This history is a reminder that technical advances often depend on several supporting developments at once."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Neural networks can learn useful patterns in images, sound and text, but the reasons behind a particular output are often hard to explain.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Training a network requires patience and careful measurement. Early in training the error may fall quickly and then level off, and the pattern can differ from one run to the next. Repeating runs with different starting values shows how stable the result really is."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_neural_networks_practice",
+    "floorId": "floor_96",
+    "subjectId": "f96_neural_networks",
+    "shelf": "Practice",
+    "title": "Neural Networks: Practice",
+    "description": "Understanding the key settings of a network and how to tune them sensibly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 11,
+    "chapters": [
+      {
+        "id": "f96_neural_networks_practice_c1",
+        "title": "Key settings",
+        "pages": [
+          {
+            "id": "f96_neural_networks_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The number of layers, the number of units in each layer, the learning rate and the training length are all choices the designer must make. Each affects both speed and accuracy.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "A learning rate that is too high can make training unstable.",
+                  "A learning rate that is too low can make training very slow.",
+                  "Too many parameters can lead to overfitting.",
+                  "Too few parameters can leave the model unable to learn the pattern."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start with a small network and increase its size only when the results show a clear need.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Starting with a small model is a useful discipline. A simple network is easier to debug and its behaviour is easier to explain. If the small model cannot learn even a basic pattern, adding size is unlikely to solve the problem."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_neural_networks_practice_c2",
+        "title": "Monitoring training",
+        "pages": [
+          {
+            "id": "f96_neural_networks_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Record the error on both the training data and the held back data at each stage. If the training error keeps falling while the test error rises, the model is beginning to overfit.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stop training when the test error stops improving, and keep the version of the model that performed best.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early stopping is one of the simplest and most widely used methods for controlling overfitting in neural networks. Many practical systems combine a neural network with simpler rules or checks, so that unusual cases are flagged for human review. Such hybrid designs can make results easier to trust and to audit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a written record of each run so that results can be reproduced and compared.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Records of each experiment are essential. Note the settings, the data version, the training length and the final error on the test data. With such records, a team can repeat a successful run and understand why an earlier one failed."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_search_and_planning_understand",
+    "floorId": "floor_96",
+    "subjectId": "f96_search_and_planning",
+    "shelf": "Understand",
+    "title": "How search and planning work",
+    "description": "Program a computer to explore possible actions and find a good route or schedule.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f96_search_and_planning_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f96_search_and_planning_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A search problem has a starting state, a set of allowed actions, a rule giving the state after each action, a goal test and a cost for each step. A route between villages, a crop work schedule and a puzzle all fit this form."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The program grows a tree or graph of states. It keeps a frontier of states found but not yet expanded, and a record of states already visited. Which frontier state it takes next defines the method. Taking the oldest gives breadth-first search, which finds the fewest steps. Taking the newest gives depth-first search, which uses little memory but may wander. Taking the cheapest so far gives uniform cost search, also known as Dijkstra's method."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A heuristic is an estimate of remaining cost. The method called A-star expands the state with the smallest sum of cost so far and estimated cost to go. If the estimate never exceeds the true remaining cost, and revisited states are handled correctly, the route found is optimal. Straight-line distance is such an estimate for road length."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Planning adds descriptions of what each action requires and changes. Optimisation methods improve a complete candidate solution by small changes. Where chance matters, choose actions by expected cost using [[Probability]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Games add an opponent. A program can look several moves ahead, assume each side picks its best reply, and cut off branches that cannot change the choice. Planning against weather is different, because weather has probabilities and no intentions."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_search_and_planning_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f96_search_and_planning_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a map or list of actions with honest costs. Roads recorded by [[Surveying]] give distances; travel logs give times in wet and dry seasons. Store a road network as a list for each junction of its neighbours and the cost to reach them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recognise a good problem description by these features: states include everything that affects future choices and little else; each action can really be done; costs share one unit; and forbidden states, such as a cart heavier than a bridge allows, are excluded."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A problem is too large to search exhaustively when choices multiply. Ten choices at each of ten steps already give ten billion sequences. Visiting 20 places in the best order has more possibilities than can reasonably be listed, so use good approximations."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_search_and_planning_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f96_search_and_planning_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Forgetting the visited record causes endless loops. Methods based on cheapest cost fail if some step costs are negative. A heuristic that overestimates may be fast but can miss the best route. An optimiser does precisely what the score says: if a schedule is rewarded only for speed, it may give one worker every hard job."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A plan is only as true as its model of the world. Washed-out roads, sick animals and broken tools invalidate it, so plan to check and replan. Report whether a result is proven best, or merely the best found within a time limit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Memory often runs out before time does, since every remembered state takes space. Estimate the number of states before writing code, and simplify the description if the estimate is too large for the machine."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_search_and_planning_build",
+    "floorId": "floor_96",
+    "subjectId": "f96_search_and_planning",
+    "shelf": "Build",
+    "title": "Building search and planning programs from scratch",
+    "description": "Program a computer to explore possible actions and find a good route or schedule.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f96_search_and_planning_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f96_search_and_planning_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need queues, lists and priority queues from [[Data Structures]] (floor 81), correctness habits from [[Algorithms]] and [[Software Testing]] (floor 81), maps from [[Mapping the Area]] (floor 9) and [[Surveying]] (floor 29), road knowledge from [[Paths and Roads]] (floor 25), and the delivery concerns of [[Logistics]] (floor 60). Graph paper is enough to rehearse every method by hand."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide what counts as cost before measuring anything. For a medicine round it may be minutes; for grain haulage it may be animal effort, which rises steeply on slopes and mud. Keep separate columns for each and combine them only by a rule that users have agreed to. Note the date every road was last inspected."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_search_and_planning_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f96_search_and_planning_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw a small graph",
+                    "detail": "Choose 8 to 12 real junctions. Write travel time in minutes beside each road, mark one-way or seasonal paths, and work out the best route between two points by hand so you have a known answer."
+                  },
+                  {
+                    "title": "Store the graph",
+                    "detail": "Make a table from each junction name to a list of pairs (neighbour, minutes). Write a checker that confirms every named neighbour exists and every two-way road appears in both directions."
+                  },
+                  {
+                    "title": "Write breadth-first search",
+                    "detail": "Put the start in a queue and mark it seen. Remove the front item, and for each unseen neighbour mark it, record its parent and add it to the back. Stop at the goal and follow parents backward to read the route."
+                  },
+                  {
+                    "title": "Add costs",
+                    "detail": "Replace the queue with a priority queue ordered by total minutes. Keep the best known cost for each junction and update the parent whenever a cheaper path appears. Skip any stale queue entry whose cost exceeds the recorded best. Declare success when the goal is removed from the queue, not when first seen."
+                  },
+                  {
+                    "title": "Add a heuristic",
+                    "detail": "Divide straight-line distance to the goal by the fastest speed possible anywhere on the network. Add this to the cost so far to order the queue. Count expanded junctions with and without it."
+                  },
+                  {
+                    "title": "Plan with preconditions",
+                    "detail": "For a task list such as ploughing, sowing and weeding, record for each task its duration, workers needed and tasks that must precede it. Order tasks so no task starts early, and report a cycle if two depend on each other."
+                  },
+                  {
+                    "title": "Improve schedules",
+                    "detail": "Build a first schedule greedily. Then repeatedly swap two jobs, keep the swap if the total score improves, and stop after a fixed count, for instance 10,000 trials. Restart from several random orders and keep the best."
+                  },
+                  {
+                    "title": "Handle uncertainty",
+                    "detail": "Give each doubtful road two times and a probability for each, taken from your logs. Compare routes by average time and also by worst time, since a medical trip may favour the dependable route."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never send people over a bridge, ford or mine passage only because a program lists it as open. A recent human inspection must override the model, and flood water must not be crossed on the strength of a stored record."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_search_and_planning_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f96_search_and_planning_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Compare the program with your hand answer on several start and goal pairs.",
+                  "For tiny graphs, write a slow program that tries every route without repeats and confirm both report the same lowest cost.",
+                  "Include an unreachable goal; the program should say so and stop.",
+                  "Confirm that A-star and uniform cost search return equal costs. A difference means the heuristic overestimates or updates are wrong.",
+                  "Walk or drive one suggested route, time it and correct the stored values."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Program never finishes",
+                    "No visited record or state space too large",
+                    "Record states and set a limit"
+                  ],
+                  [
+                    "Route is not shortest",
+                    "Stopped on first sighting of goal",
+                    "Stop when goal is dequeued"
+                  ],
+                  [
+                    "Impossible plan",
+                    "Missing precondition or limit",
+                    "Add the constraint and test it"
+                  ],
+                  [
+                    "Memory exhausted",
+                    "Too much detail in each state",
+                    "Simplify states or use depth limits"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Save a set of problems with known answers and rerun them after every change to the code. Measure time and expanded states as the graph grows from 10 to 100 to 1000 junctions, using randomly generated networks, and write down the size at which the method stops being practical. Test ties as well: two equal routes are both correct, so compare costs and legality instead of demanding one exact path. Check each returned route step by step with a separate small program that confirms every road exists and every limit is respected."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_search_and_planning_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f96_search_and_planning_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You can now plan deliveries, repair rounds, field labour and robot movement, supporting [[Robotics]] and [[Project Planning]]. Search combined with learned estimates from [[Neural Networks]] can handle larger choice spaces. Always show the people affected what the score rewards and let them add limits, a habit developed further in [[AI Safety]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Next, join several needs together, such as which cart goes first, what it carries and when it returns. Start with one vehicle and a few stops, solve it exactly, then add vehicles and use the swapping method, comparing against the exact answers where both can run. Print the plan as a plain timetable so that people without a computer can follow it and mark changes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_search_and_planning_foundations",
+    "floorId": "floor_96",
+    "subjectId": "f96_search_and_planning",
+    "shelf": "Foundations",
+    "title": "Search and Planning: Foundations",
+    "description": "How a program can explore many possible sequences of actions to reach a goal.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f96_search_and_planning_foundations_c1",
+        "title": "States and actions",
+        "pages": [
+          {
+            "id": "f96_search_and_planning_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A search problem is described by a starting state, a set of actions, and a goal test. The program explores the states that the actions can produce until it finds one that passes the test.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Early artificial intelligence programs used search to solve puzzles such as the sliding block puzzle and simple games, which showed the value of systematic exploration.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Breadth first search explores states in layers.",
+                  "Depth first search follows one path deeply before backtracking.",
+                  "Heuristic search uses an estimate to explore the most promising states first."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Search methods can be used in everyday planning as well as in computing. Choosing a route between places, scheduling tasks in a sensible order and arranging a set of deliveries all involve exploring possible sequences. Thinking of these tasks as searches helps identify the costs and goals involved."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_search_and_planning_foundations_c2",
+        "title": "Cost and guidance",
+        "pages": [
+          {
+            "id": "f96_search_and_planning_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "When actions have costs, algorithms such as Dijkstra's method find the cheapest route. A good heuristic guides the search toward the goal and reduces the number of states examined.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The A star method, developed in the late 1960s, combined path cost with an estimate of remaining distance and became a standard tool in navigation. Planning research has produced many methods for handling uncertainty, partial information and changing goals. These extensions allow planners to cope with messy real situations, although they make the analysis more demanding. The core ideas of exploring states and judging their promise still underpin the field."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Search works well when the set of states is manageable. For very large problems, approximation and learning become necessary.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The number of states can grow very quickly, which is why search becomes difficult for large problems. A problem with only twenty binary choices already has over a million combinations. Good heuristics and clever pruning reduce the work, but some problems still need approximate answers."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_search_and_planning_practice",
+    "floorId": "floor_96",
+    "subjectId": "f96_search_and_planning",
+    "shelf": "Practice",
+    "title": "Search and Planning: Practice",
+    "description": "Thinking through how planners are built and tested on small problems.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f96_search_and_planning_practice_c1",
+        "title": "Defining a problem",
+        "pages": [
+          {
+            "id": "f96_search_and_planning_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Clear problem definitions are the foundation of good planning. Write down the states, the allowed actions and the goal before choosing a method.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "List the information a state must hold.",
+                  "List each action and when it can be used.",
+                  "State the goal test precisely.",
+                  "Decide what counts as a good solution."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Small test problems help you check a planner before you use it on large cases.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Testing a planner on small cases where the best answer is known builds confidence in its behaviour. Compare its result with an exhaustive search on the same small problem. Differences show where the planner or its heuristic needs improvement."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_search_and_planning_practice_c2",
+        "title": "Judging a planner",
+        "pages": [
+          {
+            "id": "f96_search_and_planning_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Compare planners by whether they find a solution, how much of the search space they examine and how good the solution is. A fast method that gives poor plans may not be useful.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heuristics must not overestimate the true remaining cost if the planner is to guarantee the best route, a condition called admissibility.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Careful analysis of heuristics has been central to planning research since the 1980s. Some planning systems are used in logistics to organise deliveries and staff schedules, where a good plan can save significant time and cost. Careful monitoring during use helps detect when conditions change and a new plan is needed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Explain plans to people in plain terms, so that they can check whether the steps make sense.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clear problem descriptions also make it easier to explain a plan to others. Listing the assumptions, the actions and the criteria for success allows a person to check the reasoning. Transparency is valuable when a plan affects several people."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_evaluating_models_understand",
+    "floorId": "floor_96",
+    "subjectId": "f96_evaluating_models",
+    "shelf": "Understand",
+    "title": "How model evaluation works",
+    "description": "Measure how well a model works, for whom it fails, and how certain you are.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f96_evaluating_models_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f96_evaluating_models_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Evaluation asks whether a model will be good enough for a particular use on future cases. The evidence must come from data that played no part in building or choosing it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For classification, count four outcomes: true positives, false positives, true negatives and false negatives. Accuracy is the share correct. Sensitivity, also called recall, is the share of real positives found. Specificity is the share of real negatives cleared. Precision is the share of alarms that are real. For numbers, use mean absolute error, which is in the label's own units, and root mean squared error, which punishes large misses more."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rare events mislead accuracy. If 10 in 1000 stored sacks are spoiled, a model that always says sound is 99 percent accurate and useless. A threshold turns a score into a decision, and moving it trades missed cases against false alarms. Choose it from the real costs of each error."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Calibration means that among cases given a 70 percent probability, about 70 in 100 come true. Uncertainty arises because the test set is a sample. For a proportion p measured on n independent cases, a rough 95 percent margin is 2 times the square root of p(1 minus p) divided by n. This rough rule works poorly when n is small or p is near 0 or 1."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A single number never tells the whole story. Two models may share an accuracy while one misses serious cases and the other raises needless alarms. Decide which error matters most before comparing them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_evaluating_models_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f96_evaluating_models_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a locked test set, a baseline, the current human or manual method for comparison and a record of conditions for each case. Labels in the test set should be checked by a second person without seeing the model's answer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A trustworthy evaluation can be recognised by a written plan made beforehand, a description of who and what the test cases represent, results given as counts as well as percentages, results for important subgroups, and examples of failures. Suspect a report that gives one figure, names no baseline or changed its test set after seeing results."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_evaluating_models_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f96_evaluating_models_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Repeatedly tuning against the test set turns it into training data. Rows from one animal, patient or machine placed on both sides of the split inflate scores. Comparing two models by a difference of 1 percent on 50 cases tells you almost nothing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Offline scores do not show what happens when people begin to rely on the system. Users may stop checking, or act in ways that change the data. Conditions drift as seeds, instruments and habits change. No finite test proves that no failure exists."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Base rates matter when a tool moves to a new place. With the same sensitivity and specificity, precision falls sharply where the condition is rarer, so most alarms there may be false. Recalculate expected counts for each new setting before adopting the tool, and confirm them with local cases."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_evaluating_models_build",
+    "floorId": "floor_96",
+    "subjectId": "f96_evaluating_models",
+    "shelf": "Build",
+    "title": "Building an evaluation system from scratch",
+    "description": "Measure how well a model works, for whom it fails, and how certain you are.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f96_evaluating_models_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f96_evaluating_models_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need sampling and spread from [[Statistics]] (floor 74), chance from [[Probability]] (floor 74), trial design ideas from [[Clinical Trials]] (floor 75), careful records from [[Experiment Records]] (floor 32), test automation from [[Software Testing]] (floor 81) and a trained model from [[Learning from Data]] or [[Neural Networks]] on this floor."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Collect the materials in one place: a frozen copy of the model, the test table with a signed and dated printed row count, the scoring program and a results book. Ask someone who did not build the model to hold the test set. Agree the minimum values with the people who bear the cost of errors, for instance that at least 9 in 10 spoiled sacks must be caught while no more than 1 in 10 sound sacks is flagged. These figures are examples; yours must come from the real consequences."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_evaluating_models_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f96_evaluating_models_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Write the evaluation plan",
+                    "detail": "Name the use, the people affected, the primary measure, the minimum acceptable value and the action if it is not met. Date and sign it before looking at test results."
+                  },
+                  {
+                    "title": "Build a representative test set",
+                    "detail": "Draw cases from the places and seasons of intended use. Include difficult conditions on purpose. Keep all records from one source on one side of the split. Aim for at least 100 examples of each outcome that matters, or state that precision is limited."
+                  },
+                  {
+                    "title": "Count outcomes",
+                    "detail": "Run the frozen model once. Make a two by two table. For example, with 1000 sacks, 40 spoiled, 32 caught, 8 missed and 48 false alarms: sensitivity is 32 of 40, or 80 percent; precision is 32 of 80, or 40 percent; accuracy is 944 of 1000, about 94 percent."
+                  },
+                  {
+                    "title": "Compare with alternatives",
+                    "detail": "Score the always-majority rule, a simple hand rule and trained people on the same cases. Record time and materials each needs."
+                  },
+                  {
+                    "title": "Estimate uncertainty",
+                    "detail": "Apply the margin formula, or resample the test cases with replacement 1000 times, recompute the measure each time and report the middle 95 percent of values."
+                  },
+                  {
+                    "title": "Check calibration",
+                    "detail": "Group predicted probabilities into five bands of width 0.2. In each, compare average prediction with the share that happened. Plot the pairs against a diagonal line."
+                  },
+                  {
+                    "title": "Examine subgroups and failures",
+                    "detail": "Break results down by village, season, instrument and other relevant groups. Read at least 30 errors one by one if that many exist, and sort them by apparent cause."
+                  },
+                  {
+                    "title": "Trial in shadow mode",
+                    "detail": "Let the model predict alongside normal practice for a set period without influencing decisions. Compare both against later outcomes."
+                  },
+                  {
+                    "title": "Monitor in service",
+                    "detail": "Each month sample cases, obtain true outcomes and plot the primary measure. Set a level that triggers suspension and name the person who can suspend it."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "In health use, a model that misses illness can delay care. It must never be the sole basis for sending a sick person away; follow [[Clinical Observation]] and refer to skilled carers."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_evaluating_models_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f96_evaluating_models_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Feed the scoring program an invented table whose measures you worked out by hand.",
+                  "Test a model that always answers yes; sensitivity should be 100 percent and specificity zero.",
+                  "Have another person reproduce your numbers from the saved data, code and seed.",
+                  "Check that no identifier appears in both training and test sets."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Scores vary greatly between splits",
+                    "Too little data",
+                    "Use repeated splits and report the range"
+                  ],
+                  [
+                    "High accuracy, many misses",
+                    "Rare class hidden",
+                    "Report sensitivity and precision"
+                  ],
+                  [
+                    "One group does much worse",
+                    "Poor representation or measurement",
+                    "Collect better data and restrict use"
+                  ],
+                  ["Slow decline in service", "Conditions drifting", "Retrain and evaluate afresh"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "When you retrain, use a new untouched test set where possible, since the old one has influenced your choices."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run the scoring twice and confirm identical results. If the model uses randomness, run it with several seeds and report the spread. Disturb inputs by realistic amounts, such as a sensor error of the size seen during calibration, and count how often decisions change. Try missing values and impossible values, which the system should refuse or flag. Report every test performed, including the disappointing ones, and give the final recommendation as adopt, adopt with limits, continue testing or reject. State the date after which the result must be checked again."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_evaluating_models_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f96_evaluating_models_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A shared evaluation sheet lets councils decide whether to adopt, limit or reject a tool, supporting [[Institutions and Accountability]]. The same discipline applies to medical tests, quality inspection and forecasts. It is the evidence base for [[AI Safety]], which asks what happens when a system that scores well still behaves in unwanted ways."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Build the habit into daily work with a one-page summary: intended use, test population, counts, margins, weak groups, forbidden uses and the person responsible. Read it aloud to users and ask them to explain it back. Correct any wording they misread."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_ai_safety_understand",
+    "floorId": "floor_96",
+    "subjectId": "f96_ai_safety",
+    "shelf": "Understand",
+    "title": "How AI safety works",
+    "description": "Keep automated decision systems under human control and limit the harm from their failures.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f96_ai_safety_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f96_ai_safety_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A system is safe enough only in relation to a use, its surroundings and the people it can affect. Harm can come from ordinary mistakes, from a goal that was specified badly, from misuse, from broken surroundings such as bad sensors, or from people trusting output more than it deserves."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Specification is hard. A program rewarded for low reported pest damage may learn to favour fields that report little. This gap between the measured target and the real wish grows more dangerous as a system searches more powerfully for high scores."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Layered defence means that no single safeguard is relied on: restricted permissions, physical limits, human approval, monitoring, logs and a reliable way to stop. Oversight must be real. A person who approves hundreds of suggestions an hour without time or information to refuse them is not overseeing anything."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For more capable and general systems, open research questions include how to tell what a model has learned, whether good behaviour in testing will persist elsewhere, and how to keep people able to correct systems that act with much independence. These remain unsettled, so caution should rise with capability and consequence."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Safety is therefore a property of the whole arrangement of people, program and equipment. A good component can be used dangerously, and a weak one can be harmless when its output is always checked and nothing depends heavily on it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_ai_safety_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f96_ai_safety_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The materials of safety are written limits, hazard lists, access controls, independent tests, physical interlocks, logs and accountable people. Recognise a high-stakes use by asking whether an error could injure someone, remove food, liberty, money or care, affect many people at once, or be impossible to undo."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Warning signs in operation include nobody able to explain the intended use, users bypassing checks, unexplained changes in behaviour, a system gaining access it was not given for its task, and complaints with nowhere to go."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Text-producing systems can state false things fluently and can be steered by instructions hidden in documents they read. Treat their output as unverified, and treat any material fed into them as possibly hostile."
+              },
+              {
+                "kind": "paragraph",
+                "text": "People also tend to trust a machine that has been right many times, so attention fades just when a rare failure arrives."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_ai_safety_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f96_ai_safety_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "It is a mistake to add safety only after building, to assume a high test score implies safe behaviour, or to give a system control of machinery simply because its advice has been good. Another is blaming the operator for failures built into the design."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Safeguards reduce risk without removing it. Some tasks should not be automated at all, including final decisions on punishment, rationing of essential care, and any use of force. Saying no is a legitimate outcome of a safety review."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Competition and haste also erode safeguards. Decide in advance which evidence is required, and who can delay a deployment without being punished for it. Review any rule that people routinely ignore."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f96_ai_safety_build",
+    "floorId": "floor_96",
+    "subjectId": "f96_ai_safety",
+    "shelf": "Build",
+    "title": "Building AI safety practice from scratch",
+    "description": "Keep automated decision systems under human control and limit the harm from their failures.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f96_ai_safety_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f96_ai_safety_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need feedback and fail-safe design from [[Feedback and Control]] and [[Industrial Controllers]] (floor 85), access control from [[Authentication]] and recovery from [[Backups and Recovery]] (floor 84), responsible handling of information from [[Digital Ethics]] (floor 84), review bodies from [[Institutions and Accountability]] (floor 93), moral reasoning from [[Ethics]] (floor 94) and test evidence from [[Evaluating Models]] on this floor."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Appoint at least two roles that are held by different people: the owner who benefits from the system, and a reviewer who may stop it. Prepare a plain register book that can be read without the computer. Choose one existing tool, even a simple sorting or forecasting program, as the first to review, so that the procedure is practised while consequences are small."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_ai_safety_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f96_ai_safety_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Register every system",
+                    "detail": "Keep a list with name, owner, purpose, inputs, actions it can take, people affected, version and date of last review. Anything unlisted may not be used for decisions."
+                  },
+                  {
+                    "title": "Rank the risk",
+                    "detail": "Assign low if errors are harmless and easily reversed, medium if they waste significant resources, high if they can harm health, rights or essential supplies. Require stricter evidence and more reviewers as the rank rises."
+                  },
+                  {
+                    "title": "Hold a hazard session",
+                    "detail": "Gather builders, users and affected people for one to two hours. For each way it could go wrong, record cause, effect, how it would be noticed and what prevents it. Include deliberate misuse in general terms and failure of power or sensors."
+                  },
+                  {
+                    "title": "Limit authority",
+                    "detail": "Give only the access the task needs. Prefer advice over action. Where action is allowed, set hard bounds outside the model, such as maximum valve opening time enforced by a timer or float switch."
+                  },
+                  {
+                    "title": "Provide a stop and a fallback",
+                    "detail": "Fit a plainly marked switch or procedure that disables the system without its cooperation. Practise the manual method at least twice a year."
+                  },
+                  {
+                    "title": "Design real review",
+                    "detail": "Show the reviewer the key inputs, uncertainty and similar past errors. Allow enough time, protect the right to disagree, and record overrides to learn from them."
+                  },
+                  {
+                    "title": "Log and report",
+                    "detail": "Store input, output, version, decision and later outcome with access limits and a deletion date. Let anyone report harm without penalty, and answer each report within a stated time."
+                  },
+                  {
+                    "title": "Offer appeal",
+                    "detail": "Tell affected people that a tool was used and give them a route to a person with power to change the decision."
+                  },
+                  {
+                    "title": "Review and retire",
+                    "detail": "After any serious incident, suspend first, then investigate causes in the whole arrangement. Re-evaluate after every model or data change and withdraw systems that no longer earn their place."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Software and learned models must never be the only protection on boilers, high voltage, pressure vessels, medicine delivery or moving machinery. Independent physical guards and trained people are required."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the programs that act separate from the data they read. Instructions found inside a message, document or sensor label must be treated as information and never obeyed as commands. Give text-reading systems no ability to send, delete or purchase without a person confirming the exact action. Store earlier working versions so that you can roll back within minutes, and test that rollback."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_ai_safety_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f96_ai_safety_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run a drill: disconnect a sensor, feed an impossible reading and cut power. The system should move to a safe state and alert a person. Time how long users need to switch to the manual method."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Ask a user to explain what the tool cannot do.",
+                  "Confirm that the stop works while the program is busy or frozen.",
+                  "Insert a few deliberately wrong suggestions in a supervised exercise and see whether reviewers catch them.",
+                  "Audit access rights against the register."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Overrides never occur",
+                    "Rubber stamp review",
+                    "Reduce load and show reasons to doubt"
+                  ],
+                  ["Frequent bypassing", "Safeguard impractical", "Redesign with users"],
+                  [
+                    "No incident reports",
+                    "Fear or no clear route",
+                    "Protect reporters and publish responses"
+                  ],
+                  ["Manual skill lost", "No practice", "Schedule regular manual operation"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Score the drill in writing: what failed, who noticed, how long it took and what will change. Set a date for each correction and verify it at the next drill. Invite someone outside the building team to try ordinary misuse, such as confusing inputs or requests beyond the stated purpose, within agreed rules and on a copy that controls nothing real. Do not release a high-risk system with an unresolved serious finding. After a month in service, interview users about moments when they doubted the output and what they did; their answers show whether oversight works in practice."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f96_ai_safety_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f96_ai_safety_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "These practices let a community use automation without surrendering responsibility. They extend to flight and spacecraft computers in [[Satellites]], to measuring instruments in [[Precision Sensing]], and to the wider questions of [[Ethics of Technology]]. Publish the register and review findings so later builders learn from failures as well as successes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach the register and the stop procedure to every new user before they touch the tool. Share anonymised accounts of near misses with neighbouring communities, since rare failures are learned about faster when many places pool them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

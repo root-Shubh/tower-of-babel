@@ -1,27 +1,6 @@
 import { floorsInOrder, loadCorePack } from "./library";
 import { KnowledgeDomain } from "./schema";
 
-const SPEC_FLOORS = [
-  "Primitive Survival",
-  "Fire, Tools and Early Materials",
-  "Agriculture and Domestication",
-  "Settlements and Early Communities",
-  "Metallurgy and Craftsmanship",
-  "Mathematics, Writing and Record Keeping",
-  "Architecture and Civil Engineering",
-  "Medicine and Human Biology",
-  "Trade, Economics and Governance",
-  "Classical Science and Philosophy",
-  "Advanced Agriculture and Manufacturing",
-  "Mechanical Engineering and Industrialization",
-  "Chemistry, Physics and Modern Medicine",
-  "Electricity and Telecommunications",
-  "Modern Engineering and Transportation",
-  "Computing and Information Technology",
-  "Advanced Biology and Biotechnology",
-  "Modern Science and Space Exploration",
-];
-
 describe("core floor taxonomy", () => {
   const pack = loadCorePack();
   const floors = floorsInOrder(pack);
@@ -30,9 +9,8 @@ describe("core floor taxonomy", () => {
     expect(pack.id).toBe("core");
   });
 
-  it("has at least 100 floors, and the first 18 are the specification's, in order", () => {
+  it("has at least 100 floors", () => {
     expect(floors.length).toBeGreaterThanOrEqual(100);
-    expect(floors.slice(0, SPEC_FLOORS.length).map((f) => f.title)).toEqual(SPEC_FLOORS);
   });
 
   it("numbers floors 1..n without gaps or duplicates", () => {

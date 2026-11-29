@@ -29,14 +29,12 @@ describe("App shell", () => {
   it("enters a floor, marks it visited and returns to the Tower", () => {
     render(<App />);
     fireEvent.click(screen.getByRole("button", { name: "Enter the Tower" }));
-    fireEvent.click(screen.getByRole("button", { name: "Floor 1: Primitive Survival" }));
-    expect(
-      screen.getByRole("heading", { level: 1, name: "Primitive Survival" }),
-    ).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Floor 1: Staying Alive" }));
+    expect(screen.getByRole("heading", { level: 1, name: "Staying Alive" })).toBeInTheDocument();
 
     fireEvent.click(screen.getByRole("button", { name: "← Back" }));
     expect(
-      screen.getByRole("button", { name: "Floor 1: Primitive Survival, visited" }),
+      screen.getByRole("button", { name: "Floor 1: Staying Alive, visited" }),
     ).toBeInTheDocument();
     expect(localStorage.getItem("tob.visitedFloors.v1")).toBe('["floor_01"]');
   });
@@ -49,7 +47,7 @@ describe("App shell", () => {
     fireEvent.click(nav.getByRole("button", { name: "Home Base" }));
     fireEvent.click(nav.getByRole("button", { name: "The Tower" }));
     expect(
-      screen.getByRole("heading", { level: 1, name: "Architecture and Civil Engineering" }),
+      screen.getByRole("heading", { level: 1, name: "Fibre, Hide and Containers" }),
     ).toBeInTheDocument();
   });
 });

@@ -8,6 +8,8 @@ interface Props {
   subjects: Subject[];
   onBack: () => void;
   onOpenSubject: (subjectId: string) => void;
+  /** Sections whose guides are all marked done. */
+  done?: ReadonlySet<string>;
   /** Links to connected floors (SVTOB-80). */
   children?: React.ReactNode;
 }
@@ -23,6 +25,7 @@ export function FloorView({
   onBack,
   onOpenSubject,
   children,
+  done,
 }: Props) {
   return (
     <article className="floor" aria-labelledby="floor-title">
@@ -40,7 +43,7 @@ export function FloorView({
           {floor.title}
         </h1>
         {subjects.length > 0 ? (
-          <FloorPie subjects={subjects} onOpenSubject={onOpenSubject} />
+          <FloorPie subjects={subjects} onOpenSubject={onOpenSubject} done={done} />
         ) : (
           <p className="floor__note">No subjects are on this floor yet.</p>
         )}

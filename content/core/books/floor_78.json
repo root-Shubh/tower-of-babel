@@ -1,0 +1,1555 @@
+[
+  {
+    "id": "f78_pure_materials_understand",
+    "floorId": "floor_78",
+    "subjectId": "f78_pure_materials",
+    "shelf": "Understand",
+    "title": "How semiconductor purity works",
+    "description": "Why electronics needs extreme purity and how purity is judged and protected.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f78_pure_materials_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f78_pure_materials_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A semiconductor such as silicon or germanium conducts far less than a metal and far more than glass. In a perfect crystal each atom shares four outer electrons with four neighbours. Heat occasionally frees an electron, leaving a vacancy called a hole, and both can carry current. Conductivity therefore rises with temperature, the opposite of most metals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Adding a trace of an element with five outer electrons, such as phosphorus, supplies extra free electrons and makes n-type material. A trace of an element with three, such as boron, creates holes and makes p-type material. This deliberate doping works at roughly one impurity atom in millions or less. Unwanted impurities at that level swamp the intended effect, so electronic silicon is purified to about one part in a billion or better."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Purification exploits the fact that many impurities prefer to stay in the liquid when a crystal freezes. In zone refining, a narrow molten band moves slowly along a bar, carrying impurities to one end; repeated passes improve purity. Crystal pulling dips a seed into a melt and withdraws it slowly, giving one continuous lattice. Background comes from [[Atomic Models]] and [[Separation Methods]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_pure_materials_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f78_pure_materials_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Silicon is a hard, brittle, dark grey solid with a bluish metallic lustre. Salvaged solar cells, wafer offcuts and chips are the best sources of already purified material. Germanium is similar, greyish white, and is found in some old diodes, transistors and infrared lenses. Quartz sand and carbon give only metallurgical grade silicon, about 98 or 99 percent pure, which is useless for devices though valuable in alloys."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some old rectifiers use selenium or copper oxide on metal plates; these work as crude semiconductors. Selenium is toxic and gives foul fumes if overheated."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_pure_materials_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f78_pure_materials_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The great mistake is assuming that chemically clean looking material is electronically pure. Appearance says nothing at these levels. Another is handling clean surfaces with fingers, which deposit sodium that migrates and ruins devices. Crucibles, tools, water and air all contaminate."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Industrial silicon purification uses highly flammable and corrosive gases, and crystal growth demands controlled inert atmospheres and temperatures above 1400 degrees C. Be honest: a small community is unlikely to make device grade silicon for a long time. Salvage, careful storage and repair are the realistic supply, with research toward purification as a long project whose success is uncertain."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not attempt the chemical gas routes to pure silicon, doping with toxic gases, or etching with hydrofluoric acid. These can kill through very small exposures. They are outside what this library teaches in practical detail."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Resistivity is a practical window on purity. Very pure silicon at room temperature resists current strongly, while heavily doped material conducts almost like a poor metal. However, a high resistivity can also result from two kinds of impurity cancelling each other, so a single reading never proves purity. Crystal defects, grain boundaries and trapped oxygen also matter, because they capture carriers before a device can use them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f78_pure_materials_build",
+    "floorId": "floor_78",
+    "subjectId": "f78_pure_materials",
+    "shelf": "Build",
+    "title": "Building a semiconductor materials store and test bench from scratch",
+    "description": "Why electronics needs extreme purity and how purity is judged and protected.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f78_pure_materials_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f78_pure_materials_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need meters and bridges from [[Test Instruments]] on floor 76, spectroscopy from [[Spectroscopy]] on floor 77, furnaces and crucible practice from [[Crucible Steel]] on floor 36, distilled water from [[Separation Methods]] on floor 46, electroplating ideas from [[Electrorefining Principles]] on floor 48, and cleanliness from [[Sterilisation]] on floor 51."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Salvaged solar cells, discrete devices and chips in sealed, labelled jars",
+                  "Clean tweezers, lint-free cloth, covered trays and a sealed work box with a clear lid",
+                  "Four stiff sharp metal probes, a current limited supply and a sensitive voltmeter",
+                  "A soldering iron with fine tip, a small torch or lamp, and a drying agent"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Broken silicon is as sharp as glass. Wear eye protection, pick pieces up with damp card or tweezers, and never sand or grind it dry, because fine dust harms the lungs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_pure_materials_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f78_pure_materials_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Set up a clean area",
+                    "detail": "Choose a still room, damp wipe all surfaces, cover the floor with a washable sheet, and build a box with arm holes. Success is a dark plate left open inside for a day showing little visible dust under side light."
+                  },
+                  {
+                    "title": "Sort the salvage",
+                    "detail": "Remove devices from boards with brief heat, under three or four seconds per joint, or cut the board around valuable parts. Group by type and note the equipment of origin."
+                  },
+                  {
+                    "title": "Store properly",
+                    "detail": "Seal in dry containers with drying agent. Put sensitive transistors and chips with leads pressed into conductive foam or wrapped in metal foil to block static."
+                  },
+                  {
+                    "title": "Build a four point probe",
+                    "detail": "Fix four needles in a straight line, 2 mm apart, in an insulating block with light spring pressure. Pass a steady small current through the outer pair and measure voltage across the inner pair, which avoids contact resistance."
+                  },
+                  {
+                    "title": "Calculate resistivity",
+                    "detail": "For a thick, wide sample, resistivity equals two pi times spacing times voltage divided by current. For thin wafers use thickness times voltage over current times about 4.53. Edges and small pieces introduce error."
+                  },
+                  {
+                    "title": "Find the conduction type",
+                    "detail": "Hold one probe warm with a soldering iron and one cool, both on freshly cleaned material, with a sensitive meter between them. The sign of the voltage reverses between n-type and p-type. Calibrate your convention with a known part."
+                  },
+                  {
+                    "title": "Observe temperature and light",
+                    "detail": "Measure resistance of a bare sample in dim light and bright light, then warmed in the hand and near a lamp. A clear fall in resistance with warmth indicates semiconducting behaviour."
+                  },
+                  {
+                    "title": "Demonstrate impurity segregation safely",
+                    "detail": "Dissolve a coloured salt such as copper sulfate in water and freeze slowly from one side. The first ice is paler than the remaining liquid. This shows the principle of zone refining without furnaces."
+                  },
+                  {
+                    "title": "Record every sample",
+                    "detail": "Give each a number, sketch, thickness, resistivity, type and date."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_pure_materials_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f78_pure_materials_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Measure each sample with the current reversed and average, which removes thermal voltages. Raise current by a factor of two; voltage should double. If it does not, contacts or heating are at fault."
+              },
+              {
+                "kind": "table",
+                "columns": ["Result", "Meaning", "Action"],
+                "rows": [
+                  [
+                    "Very low resistivity, little temperature change",
+                    "Metal or very heavily doped",
+                    "Check for metal coating"
+                  ],
+                  ["Resistance falls strongly with warmth", "Semiconductor", "Record and classify"],
+                  ["Unstable readings", "Oxide or loose contact", "Clean surface, steady pressure"],
+                  [
+                    "Different values across sample",
+                    "Non-uniform or cracked",
+                    "Map several positions"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repeat the measurement on another day with another operator. Agreement within about a fifth is good for this equipment."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_pure_materials_build_c4",
+        "title": "Long term research",
+        "pages": [
+          {
+            "id": "f78_pure_materials_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Keep a separate notebook for purification studies. Study surviving texts, identify every hazard and required instrument, and review plans with people skilled in [[Laboratory Practice]] and [[Chemical Safety]] before any heating trial. Small work on remelting scrap germanium or silicon should be treated as research with uncertain outcome: remelting alone, in an ordinary crucible, usually adds contamination and spoils material that salvage could have used. Preserve the best wafers untouched as references. Judge progress by measured resistivity and device behaviour rather than shine or crystal appearance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count the store twice a year, estimate how many years each class of part will last at current use, and share the figure with planners, so that repair priorities are set before shortages appear."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the store with whoever repairs equipment. Note which classes of part fail most, which can be substituted and which cannot. Write substitution rules on the jar labels, such as using a part of higher voltage and current rating of the same type, and test each substitute in circuit. Keep damp indicators or a pinch of drying crystals that change appearance in each container, and renew the drying agent before it is spent."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_pure_materials_build_c5",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f78_pure_materials_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A catalogued store and probe bench support repair using [[Diodes]] and [[Transistors]], selection of cells for [[Solar Power]], and eventual local research toward [[Integrated Circuit Principles]]. The habits of cleanliness and traceable measurement also serve [[Medical Instruments]] and precision manufacture."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f78_diodes_understand",
+    "floorId": "floor_78",
+    "subjectId": "f78_diodes",
+    "shelf": "Understand",
+    "title": "How diodes work",
+    "description": "Two-terminal junction devices that conduct mainly in one direction.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f78_diodes_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f78_diodes_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Where p-type meets n-type material, electrons and holes near the boundary recombine, leaving a thin depleted region with a built-in electric field. Applying positive voltage to the p side, forward bias, narrows this region and current rises steeply. Reversing the voltage widens it and only a tiny leakage current flows."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A silicon junction needs about 0.6 to 0.7 volt to conduct noticeably, germanium about 0.2 to 0.3, Schottky metal junctions about 0.2 to 0.4, and light emitting types about 1.8 to over 3 volts depending on colour. These are typical values that shift with current and temperature; forward voltage falls about 2 millivolts for each degree rise."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Too much reverse voltage causes breakdown. In a Zener diode this is controlled and holds a nearly steady voltage, provided a resistor limits current. Light striking a junction creates carriers, so diodes also detect light, and large junctions form solar cells. Physics comes from [[Light and Quanta]], and the one-way idea was met in [[Thermionic Valves]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_diodes_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f78_diodes_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Small signal diodes are tiny glass or black cylinders with a band marking the cathode, the end from which conventional current leaves. Power rectifiers are larger black or metal bodies, sometimes with a threaded stud for a heat sink. Bridge rectifiers contain four diodes in one block with two terminals for alternating input and two marked plus and minus. Zeners look like small signal types, so test them. Germanium types are usually glass with a visible fine wire."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A natural crystal such as galena with a fine wire contact acts as a point contact rectifier, as used in [[Crystal Receivers]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_diodes_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f78_diodes_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Connecting an LED straight to a battery without a resistor overheats it. Ignoring reverse voltage rating in a rectifier circuit causes failure; with a capacitor after a half wave rectifier, the diode may see almost twice the peak voltage. Overheating during soldering damages germanium parts. Using a slow power diode at high frequency fails because stored charge takes time to clear."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ratings are limits, not targets. Run salvaged parts at half their rated current and voltage where known. When the type is unknown, any rating you infer is uncertain, so use it only where failure is harmless. A multimeter test shows that a junction exists but not that it survives full voltage."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Rectified mains voltage is higher and as lethal as the alternating supply, and filter capacitors stay charged. Learn on batteries or a low voltage isolated transformer below 24 volts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Two further properties matter in practice. A reverse biased junction behaves as a small capacitor whose value falls as reverse voltage rises, which allows electronic tuning of a resonant circuit. When a conducting diode is suddenly reversed, stored carriers let current flow backward briefly. Both effects limit speed. Leakage current roughly doubles for every rise of about 10 degrees C, so a rectifier that is fine on a cold bench may waste power or fail in a closed hot box."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f78_diodes_build",
+    "floorId": "floor_78",
+    "subjectId": "f78_diodes",
+    "shelf": "Build",
+    "title": "Building rectifier, regulator and indicator circuits from scratch",
+    "description": "Two-terminal junction devices that conduct mainly in one direction.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f78_diodes_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f78_diodes_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need devices from the store in [[Pure Materials]] on this floor, transformers from [[Coils and Transformers]] on floor 65, fuses from [[Protection and Earthing]] on floor 67, meters from [[Test Instruments]] on floor 76, resistor and circuit laws from [[Circuits]] on floor 64, and soldering from [[Welding and Soldering]] on floor 38."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Assorted diodes, a few LEDs and Zeners",
+                  "An isolated transformer giving about 9 to 12 volts alternating, with a fuse",
+                  "A 6 volt battery, resistors from 100 ohm to 10 kilohm and electrolytic capacitors of 470 to 2200 microfarad rated 25 volts or more",
+                  "A solderless contact board or wooden board with screws"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "An electrolytic capacitor fitted backwards or over its voltage rating can burst. Check the stripe, wear glasses at first power up and stand to one side."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before building, work out each circuit on paper: expected output voltage, load current, resistor power in watts and the reverse voltage each diode will see. Power in a resistor is voltage across it multiplied by current, and the part chosen should be rated for at least twice that. Prepare a result sheet with columns for predicted and measured values. Set the transformer on an insulating board with its supply side fully enclosed, strain relieved and labelled, and have a competent person check that side before it is ever energised."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_diodes_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f78_diodes_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Test each diode",
+                    "detail": "With the diode check of a meter, or a cell, 1 kilohm resistor and meter, measure both directions. A good part conducts one way only. Conducting both ways means shorted; neither way means open or a high voltage type."
+                  },
+                  {
+                    "title": "Plot a curve",
+                    "detail": "Place the diode in series with 1 kilohm across an adjustable 0 to 6 volt source. Record junction voltage and current at ten settings, both polarities. Graph them."
+                  },
+                  {
+                    "title": "Measure Zener voltage",
+                    "detail": "Connect the suspected Zener reversed through 1 kilohm across about 15 volts. A steady reading across it below the supply is its voltage."
+                  },
+                  {
+                    "title": "Light an LED",
+                    "detail": "Series resistance equals supply minus LED voltage, divided by current. From 6 volts with a 2 volt LED at 8 milliamperes use about 500 ohms."
+                  },
+                  {
+                    "title": "Build a half wave rectifier",
+                    "detail": "Place one diode between transformer and a 1 kilohm load. Measure the pulsing output, then add the capacitor and note the voltage rise toward about 1.4 times the alternating value."
+                  },
+                  {
+                    "title": "Build a bridge",
+                    "detail": "Join four diodes so that two cathodes form the positive output and two anodes the negative, with the transformer on the remaining junctions. Check against a drawing twice before power; one reversed diode shorts the transformer."
+                  },
+                  {
+                    "title": "Smooth the supply",
+                    "detail": "Add 1000 microfarad. Ripple in volts is roughly load current divided by capacitance times ripple frequency, so 50 milliamperes at 100 hertz gives about half a volt."
+                  },
+                  {
+                    "title": "Regulate",
+                    "detail": "Feed a Zener through a resistor chosen so that at least 5 milliamperes passes the Zener at maximum load and its power rating is not exceeded at no load."
+                  },
+                  {
+                    "title": "Protect equipment",
+                    "detail": "Add a series diode against reversed battery connection, and a diode reversed across every relay or motor coil to absorb the switch-off spike."
+                  },
+                  {
+                    "title": "Make a detector probe",
+                    "detail": "Use a germanium diode, small capacitor and meter to sense radio frequency near low power circuits."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_diodes_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f78_diodes_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Load the finished supply with a resistor drawing its intended current for 30 minutes."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Cause", "Remedy"],
+                "rows": [
+                  [
+                    "Fuse blows at once",
+                    "Reversed diode or shorted capacitor",
+                    "Disconnect and test each part"
+                  ],
+                  ["Half the expected output", "One bridge diode open", "Measure each"],
+                  ["Large hum", "Capacitor aged or too small", "Replace or add in parallel"],
+                  ["Zener hot", "Series resistor too low", "Recalculate power"],
+                  [
+                    "Output sags under load",
+                    "Resistor too high or transformer weak",
+                    "Lower load or redesign"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Parts you can touch for several seconds are usually acceptably cool; verify that nothing is live above low voltage before touching."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure ripple with an oscilloscope if one is available, or with an alternating voltage range placed through a blocking capacitor. Compare it with the estimate and explain any large difference. Then measure regulation by recording output voltage with no load, half load and full load. A fall of a few tenths of a volt in a Zener regulator is normal; a fall of several volts shows that the resistor passes too little current."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For battery charging, a diode prevents the battery from discharging back into a dead source. It does not control charging, so follow the voltage and current limits of the particular cell chemistry described under [[Batteries and Cells]], and charge in a ventilated place while someone can watch. Box finished supplies in ventilated, closed cases, mark output voltage, polarity and fuse value on the outside, and file the circuit drawing with the measured results so that a later repairer knows what healthy behaviour looks like."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_diodes_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f78_diodes_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable rectifiers charge cells for [[Energy Storage]], supply radios in [[Emergency Radio Nets]], and protect circuits built with [[Transistors]]. LEDs serve as indicators for [[Logic Gates]] and efficient low voltage [[Lighting]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f78_transistors_understand",
+    "floorId": "floor_78",
+    "subjectId": "f78_transistors",
+    "shelf": "Understand",
+    "title": "How transistors work",
+    "description": "Three-terminal devices that amplify and switch using small control signals.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f78_transistors_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f78_transistors_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A bipolar transistor is a sandwich of three regions, arranged npn or pnp, with leads called emitter, base and collector. The base is very thin. When the base-emitter junction is forward biased, carriers cross into the base and most pass on to the collector. A small base current therefore controls a much larger collector current. Their ratio, the current gain, commonly lies between 20 and several hundred and varies widely between parts and with temperature."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A field effect transistor uses voltage on a gate to open or close a channel between source and drain. In the metal oxide type the gate is insulated by a very thin layer, so it draws almost no steady current. It makes an excellent switch and is the basis of most integrated circuits."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A transistor used as a switch is either off, with little current, or saturated, fully on with little voltage across it; both states waste little power. Used as an amplifier it sits in between, biased at a resting point, much like the valve stages in [[Amplifiers]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_transistors_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f78_transistors_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Small transistors come in black half-cylinder plastic or little metal cans with three leads. Power types have a metal tab or large case for fixing to a heat sink, and the tab is often connected to a lead. Pin order differs between types, so printed numbers are only useful with a surviving data book. Surface mounted versions are tiny three-legged blocks. Radios, power supplies, amplifiers and motor controllers are rich sources."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_transistors_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f78_transistors_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Driving a base with no resistor destroys the junction. Omitting a protective diode across a coil lets the switch-off spike puncture the transistor. Static charge from a finger can silently ruin an insulated gate. Heat is the usual killer: gain rises with temperature, current increases, and the device heats further, called thermal runaway."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every part has maximum voltage, current and power ratings. Without data, keep voltage low, current modest and temperature near ambient. Home-made point contact transistors on salvaged germanium have been demonstrated historically but are fragile, unpredictable and of low value except as teaching experiments."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A shorted power transistor can pass full supply current. Fit a fuse in every power circuit and check heat sinks are insulated from touchable metal where needed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a bipolar part, collector current rises exponentially with base-emitter voltage, which is why circuits control current through resistors instead of applying a fixed base voltage. The collector current is also limited by the load: once the load drops nearly the whole supply, extra base current changes nothing. Power dissipated in the transistor equals collector-emitter voltage multiplied by current, and is greatest in the half-on condition."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compared with valves, transistors need no heater, work at low voltage and last for decades, but they tolerate overload and heat far less. A pnp circuit works like an npn circuit with the supply and capacitor polarities reversed. Two transistors in cascade multiply their gains, giving great sensitivity at the price of a higher voltage drop and greater temperature drift. Sound principles of [[Feedback and Control]] steady all these variations."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f78_transistors_build",
+    "floorId": "floor_78",
+    "subjectId": "f78_transistors",
+    "shelf": "Build",
+    "title": "Building transistor tests, amplifiers and switches from scratch",
+    "description": "Three-terminal devices that amplify and switch using small control signals.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f78_transistors_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f78_transistors_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need junction testing from [[Diodes]] on this floor, meters from [[Test Instruments]] and signal sources from [[Oscillators]] on floor 76, batteries from [[Batteries and Cells]] on floor 64, headphones from [[Telephones]] on floor 68, and tables of results from [[Recording Observations]] on floor 9."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Several salvaged small transistors and one power type",
+                  "A 6 volt battery with a fuse near 500 milliamperes",
+                  "Resistors from 220 ohm to 1 megohm, capacitors of 0.1 to 100 microfarad",
+                  "A small lamp or LED, a switch and a contact board"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Remove wrist jewellery and ground yourself on a bare earthed metal object through a high resistance strap before handling insulated gate parts. Never strap directly to mains earth without a series resistor."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw each circuit with expected voltages at base, collector and emitter before building it. Prepare a small record card for every transistor tested, showing lead order, polarity, measured gain, test current and date, and tape the part to its card. Use a bench surface that does not generate static, such as bare wood slightly damped by ordinary room humidity, and keep spare parts in foil until needed. Set the current limit or fuse first, then connect the supply last."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_transistors_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f78_transistors_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Find the base",
+                    "detail": "With diode test, look for one lead that conducts to both others in the same polarity. That is the base. Positive probe on the base indicates npn, negative indicates pnp."
+                  },
+                  {
+                    "title": "Separate collector and emitter",
+                    "detail": "The base-collector reading is usually slightly lower than base-emitter. Confirm by measuring gain both ways; the correct orientation gives much higher gain."
+                  },
+                  {
+                    "title": "Measure gain",
+                    "detail": "Feed the base from 6 volts through 470 kilohm and measure collector current through 100 ohm. Base current is about 11 microamperes for silicon. Divide collector current by base current."
+                  },
+                  {
+                    "title": "Build a touch switch",
+                    "detail": "Place an LED with 470 ohm in the collector lead. Feed the base through 100 kilohm from your finger. A second transistor driving from the first gives much greater sensitivity."
+                  },
+                  {
+                    "title": "Switch a load",
+                    "detail": "For a 60 milliampere lamp, supply the base with about one tenth of that, 6 milliamperes, through about 820 ohm. Voltage from collector to emitter should fall below about 0.3 volt."
+                  },
+                  {
+                    "title": "Bias an amplifier",
+                    "detail": "For npn, use base divider of 47 kilohm to supply and 10 kilohm to ground, 1 kilohm collector resistor and 220 ohm emitter resistor. Collector should rest near the middle of the available range; adjust the upper resistor if needed."
+                  },
+                  {
+                    "title": "Couple signals",
+                    "detail": "Use 1 microfarad at input and output, with correct polarity, and 100 microfarad across the emitter resistor for more gain."
+                  },
+                  {
+                    "title": "Make a multivibrator",
+                    "detail": "Cross couple two switching stages with 10 microfarad capacitors, 47 kilohm base resistors and 470 ohm collector loads with LEDs. They flash alternately about once or twice a second."
+                  },
+                  {
+                    "title": "Test a field effect switch",
+                    "detail": "Hold the gate to source with 100 kilohm, then raise it toward 6 volts and watch the load turn on. Parts differ; some need higher gate voltage."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_transistors_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f78_transistors_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Check", "Expected", "Fault if not"],
+                "rows": [
+                  ["Switch off state", "No lamp current", "Leaky or reversed part"],
+                  ["Switch on voltage", "Under about 0.3 volt", "Insufficient base drive"],
+                  [
+                    "Amplifier base minus emitter",
+                    "About 0.6 to 0.7 volt silicon",
+                    "Wrong bias or dead junction"
+                  ],
+                  ["Collector at rest", "Mid range", "Adjust divider"],
+                  ["Temperature after 10 minutes", "Warm at most", "Reduce load or add heat sink"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Warm the amplifier gently and watch the collector voltage. A large shift shows weak bias stability; raise the emitter resistance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the amplifier with a small signal of about 10 millivolts from an attenuated oscillator. Compare output with input and calculate gain. Without the emitter capacitor, gain should be close to the collector resistor divided by the emitter resistor, here between four and five; with the capacitor it rises to many times that and distortion appears sooner. Raise the input until the waveform or sound clips and note the limit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For the switch, press it on and off a hundred times with the inductive load you intend to use and confirm that the protective diode stays cool and the transistor survives. Check with power off that it still tests good. When replacing a part in found equipment, first discover why it failed: a shorted motor, dried capacitor or blocked fan will destroy the replacement just as quickly. Finally, build one circuit from memory a week later, using only your own drawings; any step you cannot reconstruct belongs in the notes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pin the finished record cards beside the circuit drawings, and have a second person reproduce one gain measurement to confirm that the method gives the same answer in other hands."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_transistors_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f78_transistors_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Switching transistors are the building blocks of [[Logic Gates]] and [[Memory Circuits]]. Amplifying stages serve [[Sensors]] and radios, power switches drive [[Actuators]], and an understanding of insulated gates leads directly to [[Integrated Circuit Principles]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f78_transistors_foundations",
+    "floorId": "floor_78",
+    "subjectId": "f78_transistors",
+    "shelf": "Foundations",
+    "title": "Transistors: Foundations",
+    "description": "An introduction to the solid-state switch and amplifier that replaced vacuum tubes in most electronic equipment.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f78_transistors_foundations_c1",
+        "title": "A Small Solid Device",
+        "pages": [
+          {
+            "id": "f78_transistors_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A transistor is a semiconductor device with three terminals, in which a small signal at one terminal controls a larger current between the other two. It can act as an amplifier or as a switch.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The first working point-contact transistor was demonstrated in 1947 by a team at a research laboratory, and the field soon moved to junction devices that were easier to manufacture reliably.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Amplification: a small input controls a larger output",
+                  "Switching: the device turns fully on or off",
+                  "Solid construction: no heated filament is needed",
+                  "Small size: many devices fit on one chip"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_transistors_foundations_c2",
+        "title": "Why Transistors Replaced Tubes",
+        "pages": [
+          {
+            "id": "f78_transistors_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Vacuum tubes needed a heated cathode, which consumed power, produced heat and wore out over time. Transistors operate without heating a filament, so they are more efficient and more durable in most applications.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The shift to transistors shaped the economics of electronics. Smaller and cheaper devices enabled portable radios and, later, the dense integrated circuits used in computers.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early transistor radios were a commercial success in the 1950s, and they popularized small electronics among a wide public."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Field-effect transistors control current by the voltage on an insulated gate. They draw very little input current, which makes them efficient in digital circuits. Most modern chips rely on this type of device, and the continued shrinking of its dimensions has driven much of the progress in computing.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Bipolar transistors use both electrons and holes as carriers, while field-effect transistors rely mainly on one carrier type. These structural differences lead to different strengths in speed, power use and input behavior.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f78_transistors_practice",
+    "floorId": "floor_78",
+    "subjectId": "f78_transistors",
+    "shelf": "Practice",
+    "title": "Transistors: Practice",
+    "description": "Practical bias calculations and switching examples for transistor circuits, with notes on safe assembly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f78_transistors_practice_c1",
+        "title": "Biasing for Switching",
+        "pages": [
+          {
+            "id": "f78_transistors_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "To use a transistor as a switch, the control input must drive it fully on or fully off. A base or gate resistor limits the input current so that the device is not damaged, and a load resistor sets the current in the switched branch.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Designers add margin to make sure the device saturates reliably when turned on. Relying on marginal drive is a common cause of unexpected behavior in hobby circuits.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Choose a suitable transistor and check its ratings",
+                  "Calculate the base or gate resistor",
+                  "Add the load and check its current",
+                  "Test the switch with a low-voltage supply"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_transistors_practice_c2",
+        "title": "Building Safely",
+        "pages": [
+          {
+            "id": "f78_transistors_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Transistor circuits fed from mains power or large batteries can cause shock, fire and burns. Build and test on low-voltage supplies only, fuse the supply, and never work on mains-powered equipment without qualified training."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat sinks and power transistors can become hot enough to burn skin. Allow parts to cool before handling and check that they are mounted according to the datasheet.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reverse-connected supplies and shorted outputs can destroy transistors in seconds. Double-checking the wiring against the schematic before applying power is one of the simplest safeguards.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A transistor amplifier stage is often set up with a bias network that places the device in its active region. The small-signal gain depends on the bias current and on the load. Students should measure the operating point before applying an input signal, so they can see whether the stage is set correctly.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Comparing measured gain with the datasheet value shows whether a stage is performing as designed. Differences often come from temperature, supply voltage or part tolerance, and noting these conditions helps explain the gap.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f78_integrated_circuit_principles_understand",
+    "floorId": "floor_78",
+    "subjectId": "f78_integrated_circuit_principles",
+    "shelf": "Understand",
+    "title": "How integrated circuits work",
+    "description": "How many components are formed together on one chip and how to use surviving chips wisely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f78_integrated_circuit_principles_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f78_integrated_circuit_principles_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An integrated circuit builds transistors, resistors, capacitors and their wiring on one small piece of silicon. Because all parts are made together, they match well, switch quickly over short distances and cost little each when produced in very large numbers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The main process is photolithography. A wafer is coated with a light sensitive layer, exposed through a pattern, developed, and then etched or implanted with dopants where the coating is open. Layers of oxide insulate, and metal films interconnect. Dozens of aligned steps are repeated. Yield, the fraction of chips that work, falls as chips grow larger because one dust particle can ruin a whole die."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Complementary logic pairs n-channel and p-channel transistors so that, at rest, one of each pair is off and almost no current flows. Power is used mainly when switching. Chips fall into analog types, such as amplifiers and regulators, and digital types, such as gates, memories and processors, with many mixing both. These rest on [[Transistors]] and [[Pure Materials]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_integrated_circuit_principles_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f78_integrated_circuit_principles_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Chips are black rectangular packages with two or four rows of legs, or flat squares with contacts underneath. A dot or notch marks pin one, and numbering runs anticlockwise seen from above. Part numbers and maker marks printed on top may identify the function if a data book survives. Through hole packages with 2.54 mm pin spacing are easiest to reuse. Common treasures are logic families, operational amplifiers, voltage regulators, timers and microcontrollers. Chips with a quartz window are erasable memories."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_integrated_circuit_principles_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f78_integrated_circuit_principles_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Chips fail through static discharge, reversed supply, voltage above rating, outputs shorted together and overheating during removal. Floating inputs on complementary logic pick up noise, draw current and behave randomly, so tie each unused input to ground or supply. Missing decoupling capacitors cause mysterious errors."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Local fabrication of useful integrated circuits requires purified wafers, extremely clean rooms, precision optics, vacuum deposition and hazardous chemicals. It should be considered a very long term goal; the number of years is highly uncertain. Photographic exercises can teach the pattern transfer principle safely. Surviving chips are irreplaceable for now, so ration them."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Industrial chip making uses hydrofluoric acid and toxic or self-igniting gases. This library does not give procedures for them. Do not attempt to improvise them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Operational amplifiers show the strength of integration. Each is a very high gain amplifier with two inputs, and external resistors set its behaviour through feedback: one resistor ratio fixes the gain almost independently of the chip. Voltage regulators, similarly, pack a reference, comparator and protection into three legs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Minimum feature size sets speed, density and power. Older chips with large features are slower but more tolerant of static, heat and radiation, and their patterns can be studied with an ordinary microscope. Modern fine features cannot be resolved with visible light at all, so what you see on such a die is only its coarse upper wiring. Microcontrollers may hold programs that cannot be read back, so an unfamiliar one may be useful only in its original job."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f78_integrated_circuit_principles_build",
+    "floorId": "floor_78",
+    "subjectId": "f78_integrated_circuit_principles",
+    "shelf": "Build",
+    "title": "Building a chip library and reusing integrated circuits from scratch",
+    "description": "How many components are formed together on one chip and how to use surviving chips wisely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f78_integrated_circuit_principles_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f78_integrated_circuit_principles_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need soldering from [[Welding and Soldering]] on floor 38, record systems from [[Libraries and Archives]] on floor 26, microscopes from [[Microscopes]] on floor 45, photographic and printing ideas from [[Printing Presses]] on floor 57, supplies and instruments from [[Diodes]] and [[Test Instruments]] on floors 78 and 76."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Salvaged boards, a fine tipped iron, solder wick or a hand solder sucker",
+                  "A regulated 5 volt supply limited to about 200 milliamperes",
+                  "Sockets, a contact board, 0.1 microfarad capacitors, LEDs with 1 kilohm resistors",
+                  "Conductive foam, metal tins and index cards"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Overheated boards give off irritating and harmful fumes. Use ventilation, brief heating and no open flame for desoldering."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make a standard card layout before collecting anything: number, markings, package, source equipment, function, pin table, supply limits, test result and quantity. Begin an index sorted both by marking and by function. Choose one clean, dry cabinet away from heat, magnets and sunlight. Copy the most useful data pages by hand or press and keep the copies in a second building, because a chip without its pin table may be nearly worthless."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_integrated_circuit_principles_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f78_integrated_circuit_principles_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Survey before removal",
+                    "detail": "Photograph or sketch the board and note what nearby parts do. A whole working module is often more valuable than its separate chips."
+                  },
+                  {
+                    "title": "Remove carefully",
+                    "detail": "Clear solder from each pin using wick or sucker, heating no more than about three seconds, resting between pins. Lift when every pin moves freely. Do not lever hard."
+                  },
+                  {
+                    "title": "Identify",
+                    "detail": "Read markings under a lens with side light. Look up the number in surviving data books and copy pin tables, supply range and limits onto a card."
+                  },
+                  {
+                    "title": "Protect",
+                    "detail": "Press pins into conductive foam or wrap in foil, and store dry in a numbered metal tin that matches the card."
+                  },
+                  {
+                    "title": "Set up a test socket",
+                    "detail": "Wire ground and supply to a socket, with 0.1 microfarad close across them. Confirm 5 volts and polarity before inserting any chip."
+                  },
+                  {
+                    "title": "Test a logic gate chip",
+                    "detail": "Tie all inputs to ground through 10 kilohm, add switches to supply for two inputs, and connect an output to an LED. Try every input combination and compare with the expected table."
+                  },
+                  {
+                    "title": "Test a timer or amplifier",
+                    "detail": "Use the circuit in the data record, with a slow flash rate or a simple unity gain follower where output should equal input."
+                  },
+                  {
+                    "title": "Watch current",
+                    "detail": "Place a meter in the supply lead. An unexpected rise or a hot package means stop at once."
+                  },
+                  {
+                    "title": "Study a dead die",
+                    "detail": "Choose a failed chip in a ceramic or metal lidded package and lift the lid mechanically with eye protection. View repeating patterns under the microscope. Do not use acids or heat to open plastic packages."
+                  },
+                  {
+                    "title": "Teach pattern transfer",
+                    "detail": "Coat card with a harmless sun sensitive iron salt print solution, lay a drawn transparent mask on it, expose and rinse. Measure the narrowest line that survives."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_integrated_circuit_principles_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f78_integrated_circuit_principles_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A chip passes when every function matches its table repeatedly at the proper supply voltage and current stays steady."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Meaning", "Action"],
+                "rows": [
+                  ["One output stuck", "Damaged gate", "Mark pin bad, use remaining gates"],
+                  [
+                    "All outputs dead",
+                    "Wrong supply pins or dead chip",
+                    "Verify card against pinout"
+                  ],
+                  [
+                    "Random changes",
+                    "Floating input or no decoupling",
+                    "Tie inputs, add capacitor"
+                  ],
+                  ["Hot package", "Short or reversed supply", "Disconnect, discard if confirmed"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Label tested parts with grade and date. Retest a sample from storage each year to reveal humidity or static problems."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_integrated_circuit_principles_build_c4",
+        "title": "Rationing",
+        "pages": [
+          {
+            "id": "f78_integrated_circuit_principles_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Agree which uses come first, normally medical equipment, communications, water control and teaching computers. Keep at least one spare for each critical system, and record each chip issued, to whom and for what."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Where no record exists, investigate cautiously. Look at how the original board connected the supply and ground, which usually go to large copper areas and a nearby small capacitor. Compare diode test readings between each pin and the ground pin on an unpowered chip; a pin reading very differently from its neighbours may be damaged or special. Mark every conclusion as inferred, and never connect an inferred part to equipment that matters until it has run correctly on the test socket for several hours."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practise removal on scrap boards until ten chips in a row come off with straight legs, no lifted pads and a successful test. Straighten bent legs once, gently, using flat pliers; repeated bending breaks them. Use sockets in new equipment so that chips can be moved or replaced without further heat. Publish the index to repairers and teachers, with a short note on handling, so that people ask the store before cannibalising working gear."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the index once a season, moving parts whose supply is running low to a restricted drawer and noting which designs could use discrete transistors in their place."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_integrated_circuit_principles_build_c5",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f78_integrated_circuit_principles_build_c5_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A tested chip library makes [[Logic Gates]], [[Arithmetic Units]] and [[Processor Design]] practical, supports [[Industrial Controllers]], and preserves the knowledge a future workshop will need to recreate fabrication step by step."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f78_circuit_boards_understand",
+    "floorId": "floor_78",
+    "subjectId": "f78_circuit_boards",
+    "shelf": "Understand",
+    "title": "How circuit boards work",
+    "description": "Making durable, repairable wiring for electronic circuits.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f78_circuit_boards_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f78_circuit_boards_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A circuit board holds parts firmly and connects them by copper paths on an insulating sheet. Compared with loose wiring it resists vibration, reduces errors and allows identical copies. A track is a conductor, a pad is where a lead is soldered, and a via joins layers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Track resistance depends on length, width and thickness. Common copper cladding is about 35 micrometres thick. A track 1 mm wide has roughly 0.5 ohm per metre and usually carries about 1 ampere with modest heating, though conditions vary. Supply and ground paths should be wide and short. Signal paths that switch fast should run close to a ground path to limit noise."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Etching removes unwanted copper chemically while a resist protects the wanted pattern. Ferric chloride dissolves copper at room temperature, working faster when warm and gently agitated. Alternatively, copper can be removed mechanically by cutting channels, or circuits can be built point to point on perforated board. Chemistry comes from [[Oxidation and Reduction]] and safety from [[Chemical Safety]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_circuit_boards_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f78_circuit_boards_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Glass fibre laminate is pale green or yellowish, stiff and translucent. Paper phenolic board is brown, brittle and smells when heated. Copper cladding shows reddish metal that darkens with age. Dry hardwood with brass tacks serves for low voltage work. Resists include wax-free permanent marker, paint, varnish, beeswax or printed toner. Pine rosin from [[Tar and Pitch]] makes a mild soldering flux."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Traditional solders contain tin and lead; salvaged lead free types are brighter, stiffer and melt hotter."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_circuit_boards_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f78_circuit_boards_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mirrored patterns are the classic error: draw from the copper side and check chip pin numbering from that side. Thin gaps bridge with solder, dirty copper rejects resist and solder, and over-etching cuts fine lines. Excess heat lifts pads."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hand methods manage tracks and gaps of about 0.5 to 1 mm reliably, with one or two layers. Multilayer, very fine pitch and high frequency boards are beyond early workshops. Boards for mains voltage need generous spacing, many millimetres, an enclosure and fusing, and should be left to experienced builders."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Ferric chloride stains skin and corrodes metal, and used solution holds dissolved copper that poisons water life and soil. Wear gloves and goggles, use plastic trays only, and never pour it into drains or ground."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Heat moves through copper as well as current. A large copper area cools a power part, but it also drains heat from a soldering joint, so pads joined to broad areas are linked by narrow spokes. Spacing between tracks must rise with voltage, dampness and dirt. Low voltage logic tolerates fine gaps, while anything near mains requires wide clearance, a slot where needed and no exposed copper within reach."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Layout also affects behaviour. Keep inputs away from outputs, keep loops between a chip supply pin, its capacitor and ground very small, and place connectors at the edges. Parts that need adjustment should be reachable after installation, and test points save hours during later repair."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f78_circuit_boards_build",
+    "floorId": "floor_78",
+    "subjectId": "f78_circuit_boards",
+    "shelf": "Build",
+    "title": "Building circuit boards from scratch",
+    "description": "Making durable, repairable wiring for electronic circuits.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f78_circuit_boards_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f78_circuit_boards_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a circuit tested on a contact board using [[Transistors]] and [[Integrated Circuit Principles]] on this floor, scale drawing from [[Technical Drawing]] on floor 57, small drills from [[Saws and Drills]] on floor 37, soldering from [[Welding and Soldering]] on floor 38, copper from [[Copper Smelting]] and [[Coppersmithing]] on floor 34, and waste handling from [[Pollution Control]] on floor 62."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Copper clad board, or thin copper sheet glued with strong resin to dry laminate",
+                  "Permanent marker or varnish, fine abrasive, plastic tray and tongs",
+                  "Ferric chloride solution from salvage or supply, with a sealed waste jar",
+                  "Drill bits of 0.8 to 1.2 mm, iron, rosin flux, solder, magnifier"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Solder fume and lead are harmful. Ventilate the bench, do not eat there, wash hands after work, and keep children away from solder scraps."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather the real parts and measure their lead spacing and body size, since salvaged components rarely match remembered dimensions. Cut a card template of the enclosure to fix board size and mounting holes. Set up the etching place outdoors or beside an open window, on a surface covered by a plastic sheet, with a bucket of rinse water, rags and the labelled waste jar ready. Practise soldering twenty joints on scrap before touching the new board."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_circuit_boards_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f78_circuit_boards_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Draw the layout",
+                    "detail": "On squared paper at twice size, place parts on a 2.54 mm grid. Draw the top view, then trace it through to obtain the copper view. Mark pin one, polarity and board edges."
+                  },
+                  {
+                    "title": "Check against the schematic",
+                    "detail": "Highlight each connection on both drawings as a partner reads it. Every line must be accounted for."
+                  },
+                  {
+                    "title": "Cut and clean",
+                    "detail": "Score the board with a knife and snap over an edge, or saw slowly with a damp surface to hold dust. Scrub the copper bright, rinse, dry and hold by the edges."
+                  },
+                  {
+                    "title": "Transfer the pattern",
+                    "detail": "Prick pad centres through the paper, then draw pads about 2 mm across and tracks at least 0.8 mm wide. Let resist dry fully and touch up pinholes under magnification."
+                  },
+                  {
+                    "title": "Etch",
+                    "detail": "Float or immerse the board in solution at about 20 to 40 degrees C, rocking the tray. It takes roughly 10 to 40 minutes. Inspect often and remove as soon as unwanted copper has gone."
+                  },
+                  {
+                    "title": "Rinse and strip",
+                    "detail": "Rinse into a waste container, then remove resist with a little solvent or fine abrasive, away from flames."
+                  },
+                  {
+                    "title": "Drill",
+                    "detail": "Clamp onto scrap wood and drill each pad at high speed with light pressure, wearing goggles. Hold dust down and wipe it up damp."
+                  },
+                  {
+                    "title": "Solder low parts first",
+                    "detail": "Heat pad and lead together for about two seconds, feed solder to the joint, remove solder then iron. A good joint is a smooth concave cone."
+                  },
+                  {
+                    "title": "Inspect and clean",
+                    "detail": "Trim leads, pointing cuttings downward into your cupped hand or a box. Look for bridges and dull cracked joints. Remove heavy flux."
+                  },
+                  {
+                    "title": "Label and coat",
+                    "detail": "Mark values and voltage, and apply thin varnish away from contacts and adjustable parts."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_circuit_boards_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f78_circuit_boards_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "With power off, test continuity along every connection and absence of connection between neighbouring tracks. Power up through a current limited supply, starting low, and compare voltages with those recorded on the contact board."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Likely cause", "Remedy"],
+                "rows": [
+                  ["Track broken", "Pinhole or over-etch", "Bridge with fine wire"],
+                  ["Copper left between tracks", "Under-etch or grease", "Scrape with knife"],
+                  ["Intermittent action", "Cold joint", "Reflow with flux"],
+                  ["Pad lifted", "Too much heat", "Run wire to next point"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Flex the board very gently and tap it while running; behaviour must not change. For waste, add scrap iron to spent solution in a ventilated outdoor vessel to recover copper, then neutralise carefully with lime in small portions and store the sludge sealed and labelled."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Try the mechanical method for urgent or single boards. Rule straight lines through the copper with a hardened scribe or narrow chisel against a steel rule, making grooves that fully separate rectangular islands. Check each groove with the meter. This uses no chemicals and is easy to modify, though it suits only simple circuits."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After testing, run the board for several hours in its enclosure and check temperature, then repeat the measurements. Write the version number and date on the copper side. File the layout drawing, parts list, expected voltages and a note of every correction. If you changed the board with added wires, update the drawing so that the next copy is right from the start. A second builder who can make a working copy from the file alone proves that the documentation is complete."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Store spare blank board dry and wrapped, since tarnish and damp make later transfer and soldering much harder than they need to be."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f78_circuit_boards_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f78_circuit_boards_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Well made boards give reliable [[Logic Gates]], modular [[Memory Circuits]] and repairable controllers for [[Industrial Controllers]]. The filed layouts become templates for [[Hardware Repair]] and for repeated production."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

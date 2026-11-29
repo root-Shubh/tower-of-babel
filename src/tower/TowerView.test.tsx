@@ -14,7 +14,7 @@ describe("TowerView", () => {
     const top = floors.length;
     expect(buttons).toHaveLength(top);
     expect(buttons[0]).toHaveAccessibleName(`Floor ${top}: ${floors[top - 1]!.title}`);
-    expect(buttons[top - 1]).toHaveAccessibleName("Floor 1: Primitive Survival");
+    expect(buttons[top - 1]).toHaveAccessibleName(`Floor 1: ${floors[0]!.title}`);
   });
 
   it("tapers: higher floors are narrower", () => {
@@ -29,9 +29,10 @@ describe("TowerView", () => {
     render(<TowerView floors={floors} visited={new Set(["floor_03"])} onEnterFloor={() => {}} />);
     const visited = screen.getByRole("button", { name: /Floor 3: .*, visited/ });
     expect(visited).toHaveAttribute("data-visited", "true");
-    expect(
-      screen.getByRole("button", { name: "Floor 4: Settlements and Early Communities" }),
-    ).toHaveAttribute("data-visited", "false");
+    expect(screen.getByRole("button", { name: `Floor 4: ${floors[3]!.title}` })).toHaveAttribute(
+      "data-visited",
+      "false",
+    );
   });
 
   it("enters any floor; none are locked", () => {
@@ -81,7 +82,9 @@ describe("FloorView", () => {
       />,
     );
     expect(screen.getByRole("list", { name: "Subjects, in pie order" })).toBeInTheDocument();
-    expect(document.querySelectorAll(".pie__slice")).toHaveLength(4);
+    expect(document.querySelectorAll(".pie__slice")).toHaveLength(
+      subjectsOnFloor(pack, "floor_01").length,
+    );
   });
 
   it("goes back", () => {

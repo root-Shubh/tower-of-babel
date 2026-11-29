@@ -1,0 +1,1545 @@
+[
+  {
+    "id": "f09_tallies_and_counting_understand",
+    "floorId": "floor_09",
+    "subjectId": "f09_tallies_and_counting",
+    "shelf": "Understand",
+    "title": "How tallies and counting work",
+    "description": "Counting things dependably with marks, tokens and checks that others can verify.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f09_tallies_and_counting_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f09_tallies_and_counting_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Counting matches objects one to one with something that is easier to keep, such as a notch, a pebble or a number word. Each object must be matched exactly once. Most errors come from counting something twice, skipping it or losing the place."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Grouping makes large counts readable. Bundling marks in fives and tens lets the eye check a total quickly and lets two people compare results. Base ten matches the fingers, though other bases such as twelve or twenty have been used and any base works if everyone shares it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A tally records events as they happen, one mark for each. A token count keeps a movable object for each item, so it can also subtract when something leaves. Every record needs to say what is counted, in what unit, when and by whom."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A count is only as good as its definition. Decide whether a broken item, a half sack or a borrowed tool is included, and write that decision on the board. Where only an estimate is possible, for example the fish in a large catch, count one marked basket carefully, count the number of similar baskets, and label the result as an estimate."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_tallies_and_counting_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f09_tallies_and_counting_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Wood from [[Woodworking Basics]] takes notches well. Choose straight, seasoned, light coloured sticks without cracks. Green wood shrinks and splits, blurring marks. Cord from [[Fibre and Cordage]] can hold knots, and pebbles, shells or wooden pegs serve as tokens."
+              },
+              {
+                "kind": "table",
+                "columns": ["Method", "Good for", "Weakness"],
+                "rows": [
+                  ["Charcoal marks on a board", "Quick daily counts", "Smudges, washes off"],
+                  ["Notched stick", "Permanent single series", "Hard to correct"],
+                  ["Knotted cord", "Portable counts", "Slow to read, needs a key"],
+                  ["Tokens in containers", "Stock going in and out", "Tokens can be moved unseen"],
+                  ["Salvaged notebook", "Detailed records", "Limited supply, fire and damp"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A good token differs clearly from litter, does not roll away and cannot easily be made by someone wishing to cheat. Marked or specially shaped pieces are better than loose pebbles."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ordinary body parts also serve as a temporary aid. Counting on finger joints with the thumb gives twelve on one hand, which some people find convenient for dividing into halves, thirds and quarters."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_tallies_and_counting_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f09_tallies_and_counting_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Typical mistakes are mixing units, such as counting sacks one day and baskets the next, recording from memory in the evening, and changing a mark without leaving a trace. A single counter with no check will drift into error."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tallies are exact for separate objects but poor for amounts that flow, such as grain or water. Those need an agreed container, and later the standards of [[Weights and Balances]] and [[Length and Volume Standards]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Large calculations become cumbersome with strokes alone. Written place value and methods in [[Number Systems]] and [[Arithmetic]] remove that limit, but careful tallying already prevents most disputes over stores."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Records of shares and debts can cause conflict if people suspect tampering. Count in the open with two witnesses."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Another limit is trust. A clever system fails if only one person understands it, so choose the simplest method that all counters can read, and rotate the duty so that no single keeper controls the numbers."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f09_tallies_and_counting_build",
+    "floorId": "floor_09",
+    "subjectId": "f09_tallies_and_counting",
+    "shelf": "Build",
+    "title": "Building a counting system from scratch",
+    "description": "Counting things dependably with marks, tokens and checks that others can verify.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f09_tallies_and_counting_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f09_tallies_and_counting_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Seasoned sticks and flat boards from [[Seasoning Timber]] and [[Sawing and Joinery]] (floor 8).",
+                  "A cutting tool from [[Stone Tools]] (floor 6) or a salvaged knife (floor 2).",
+                  "Cord and a simple basket from [[Fibre and Cordage]] and [[Basketry]] (floor 7).",
+                  "Charcoal from [[Fire]] (floor 3).",
+                  "Your earlier stock list from [[Supply Inventory]] (floor 2) and the meal records from [[Nutrition Basics]] (floor 5)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The first system takes a day to make and a week to settle into habit. Begin with the stores that matter most, which are usually water containers, food, fuel and medical supplies, and add others once those run smoothly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_tallies_and_counting_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f09_tallies_and_counting_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Agree the number words",
+                    "detail": "Make sure every counter says and understands the same numbers to at least one hundred. Practise counting objects aloud while touching each one and moving it aside."
+                  },
+                  {
+                    "title": "Choose the units",
+                    "detail": "List each stored item and fix how it is counted: pieces, a marked basket level, or a particular cup. Keep the reference container with the store keeper and mark it so that it is never swapped."
+                  },
+                  {
+                    "title": "Make tally boards",
+                    "detail": "Smooth a board about 30 cm by 50 cm for each store. Scratch a symbol for the item at the top, then rows for date, in, out, balance and the counter's mark."
+                  },
+                  {
+                    "title": "Mark in fives",
+                    "detail": "Draw four upright strokes and cross them with the fifth. Leave a gap after each bundle, and a wider gap after every two bundles, so tens stand out."
+                  },
+                  {
+                    "title": "Make split tallies for exchanges",
+                    "detail": "Cut matching notches across a stick about 20 cm long, then split it lengthways. Each party keeps one half. Success is when the halves fit and the notches line up exactly, so neither can add a notch unnoticed."
+                  },
+                  {
+                    "title": "Set up token stores",
+                    "detail": "Put one token in a covered box for each unit received and move it to a second box when the unit is issued. The first box should always match the physical stock."
+                  },
+                  {
+                    "title": "Count twice",
+                    "detail": "Two people count separately without hearing each other. If they differ, count again together by laying items in rows of ten."
+                  },
+                  {
+                    "title": "Reconcile weekly",
+                    "detail": "Add the starting balance and all arrivals, subtract all issues, and compare with a fresh physical count. Record the difference openly instead of altering older marks."
+                  },
+                  {
+                    "title": "Keep corrections visible",
+                    "detail": "Strike through a wrong mark with one line, write the new value beside it and initial it with a personal sign."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_tallies_and_counting_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f09_tallies_and_counting_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Give three people the same pile of a few hundred small items. With bundling in tens they should agree exactly. Ask someone who did not make a board to read the current balance and explain how it was reached."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Counts differ",
+                    "Items moved during counting",
+                    "Close the store and sort into tens"
+                  ],
+                  [
+                    "Board unreadable",
+                    "Crowded or smudged marks",
+                    "Larger spacing, transfer to notches monthly"
+                  ],
+                  [
+                    "Stock less than record",
+                    "Unrecorded issue, spoilage or pests",
+                    "Require a mark at the moment of issue"
+                  ],
+                  ["Units confused", "Containers swapped", "Mark reference containers clearly"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "If differences persist, shorten the interval between counts until the stage where loss occurs is found. Investigate pests and damp before suspecting people."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When balances are copied to a fresh board, have a second person read the old figure aloud while the first writes, then swap roles and check. Keep the old board until the next count agrees."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use tokens to count moving things such as people leaving camp. Each person hangs a named tag on an outbound peg when leaving and returns it to the home peg on arrival. At dusk, any tag still on the outbound peg shows who is missing and, if a place is written beside it, where to search first."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count animals, fish or bundles by passing them one at a time through a narrow point while one person calls and another drops a pebble into a pot. Pour out the pebbles and group them in tens. This avoids losing the place when interrupted."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach simple addition and subtraction with tokens. To add, combine two heaps and regroup into tens. To subtract, remove tokens, breaking a ten into single pieces when needed. To share fairly, deal tokens out one at a time into one cup per person and set the remainder aside openly for a stated purpose."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record rates as well as totals. If fuel falls by 3 bundles a day and 60 remain, the store lasts 20 days. Put such days-remaining figures at the top of the board, since they prompt action earlier than a raw count does."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protect the boards. Hang them under cover, out of reach of small children, in a place where anyone may look but only the keeper and witness may mark. Photographs are unlikely to be available for long, so the physical record is the one to defend."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_tallies_and_counting_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f09_tallies_and_counting_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable counts let you ration stores, plan planting and judge whether effort pays. They support [[Seasons and Calendar]], [[Recording Observations]], [[Shared Stores]] and [[Breeding Records]], and are the doorway to [[Fractions and Ratios]] and [[Accounting]]."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f09_seasons_and_calendar_understand",
+    "floorId": "floor_09",
+    "subjectId": "f09_seasons_and_calendar",
+    "shelf": "Understand",
+    "title": "How calendars work",
+    "description": "Tracking days, moons and the solar year so that work happens at the right time.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f09_seasons_and_calendar_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f09_seasons_and_calendar_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The day comes from the turning of the earth, the month roughly from the cycle of the moon's phases at about 29 and a half days, and the year from the earth's journey around the sun at about 365 and a quarter days. These do not divide evenly into one another, so every calendar needs corrections."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Seasons come from the tilt of the earth's axis. Away from the equator the noon sun climbs higher and days lengthen toward the summer turning point, then reverse. In many tropical places wet and dry seasons matter more than temperature."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Farming follows the solar year. A count of moons alone slips about eleven days each year against the seasons."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The date matters because living things need warning. Seed must often be prepared weeks before sowing, and fuel and food must be laid in before cold or flood arrives, so a calendar is a tool for acting early."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_seasons_and_calendar_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f09_seasons_and_calendar_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The sky gives repeatable markers. The sunrise and sunset points move along the horizon through the year, stopping and turning back at the solstices. The noon shadow of an upright post is longest around midwinter and shortest around midsummer in temperate lands. In the southern hemisphere the sun stands to the north at noon and the seasons are reversed."
+              },
+              {
+                "kind": "table",
+                "columns": ["Marker", "Interval", "Reliability"],
+                "rows": [
+                  ["Sunrise position", "Year", "Good with a fixed viewing spot and clear horizon"],
+                  ["Noon shadow length", "Year", "Good with level ground and a true vertical post"],
+                  ["Moon phases", "About a month", "Easy to see, drifts from the year"],
+                  ["First stars before dawn", "Year", "Useful once learned"],
+                  ["Plant and animal signs", "Season", "Shifts with weather"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Nature signs such as budding, bird arrival or rains tell you what this year is doing, while the sun tells you the date. Use both."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never look directly at the sun, even near the horizon or through dark glass, film or smoke. It can damage sight permanently without pain. Work with shadows, or mark the horizon point by sighting just before the disc appears."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Moonlight also matters for practical work, since nights near full moon allow safer travel while dark nights favour seeing stars."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_seasons_and_calendar_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f09_seasons_and_calendar_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common errors are missing days in the count, moving the viewing stone, using a post that has tilted, and declaring planting time from one warm week. Near the solstices the sunrise point barely changes for many days, so the exact turning day is hard to see directly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A salvaged printed calendar or clock that you trust is a great help, but confirm its date against your observations. Finer astronomy belongs to [[Astronomy]] and precise [[Timekeeping]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Do not assume that the old calendar of your former region applies after a long move. Altitude, distance from the sea and latitude all change season timing. Treat borrowed farming dates as uncertain until you have watched one full year."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f09_seasons_and_calendar_build",
+    "floorId": "floor_09",
+    "subjectId": "f09_seasons_and_calendar",
+    "shelf": "Build",
+    "title": "Building a working calendar from scratch",
+    "description": "Tracking days, moons and the solar year so that work happens at the right time.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f09_seasons_and_calendar_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f09_seasons_and_calendar_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "A straight seasoned post and pegs from [[Felling Trees]] and [[Seasoning Timber]] (floor 8).",
+                  "Cord from [[Fibre and Cordage]] (floor 7) for a plumb line and for measuring.",
+                  "Boards and the tally habit from [[Tallies and Counting]] (this floor).",
+                  "Level, open ground with a long view east or west, found with the help of [[Signalling and Navigation]] (floor 1).",
+                  "The foraging season list from [[Foraging and Food]] (floor 5)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The day count can begin at once, while a trustworthy picture of the year takes a full year and improves over several. Name two keepers and a deputy so that illness never interrupts the count."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_seasons_and_calendar_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f09_seasons_and_calendar_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Fix today",
+                    "detail": "Agree a starting date from the most trusted source. If none exists, call it day one and note the season signs, correcting later."
+                  },
+                  {
+                    "title": "Start the day board",
+                    "detail": "Use a board with a peg hole for each day of the month. One named keeper moves the peg each morning, and a second keeper checks it at the evening meal. Cut a permanent notch for each completed day on a separate stick as backup."
+                  },
+                  {
+                    "title": "Track the moon",
+                    "detail": "Mark the first evening a thin crescent is seen, then full moon and last visibility. Expect 29 or 30 days between first crescents."
+                  },
+                  {
+                    "title": "Set the sunrise station",
+                    "detail": "Drive or build a solid marker where you will stand. At sunrise on clear days, set a stake about 20 to 50 paces away in line with the spot on the horizon where the sun appears, without staring at it. Label it with the date."
+                  },
+                  {
+                    "title": "Raise a shadow post",
+                    "detail": "Set a post about 1 to 2 m tall on flat ground. Check it is vertical against a hanging stone on a cord from two directions at right angles."
+                  },
+                  {
+                    "title": "Measure noon",
+                    "detail": "From mid morning to mid afternoon mark the shadow tip every few minutes. The shortest shadow is local noon. Peg its tip and record its length with a knotted cord."
+                  },
+                  {
+                    "title": "Find the turning points",
+                    "detail": "Measure noon every few days, daily when changes become tiny. To date a solstice, find two days some weeks before and after with equal shadow length and take the day midway between them."
+                  },
+                  {
+                    "title": "Count the year",
+                    "detail": "Count days from one solstice to the next matching one. You should get about 365. Add the extra day roughly every fourth year, and let the solstice observation correct any drift."
+                  },
+                  {
+                    "title": "Write the work calendar",
+                    "detail": "Against the day count, note frost, rains, first fruit, fish runs and your own tasks. Revise it yearly."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_seasons_and_calendar_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f09_seasons_and_calendar_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Two independent keepers should agree on the day. Equal noon shadows should recur at matching dates in later years within a few days, given careful measurement."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Days disagree",
+                    "Missed or doubled peg",
+                    "Compare with moon notes and day stick"
+                  ],
+                  ["Shadow readings erratic", "Tilted post, uneven ground", "Re-plumb and level"],
+                  [
+                    "Shadow tip fuzzy",
+                    "Soft edge",
+                    "Mark the middle of the blurred edge consistently"
+                  ],
+                  ["Cloud gaps", "Weather", "Use paired readings around the gap"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protect markers from animals and play, and measure their positions from two permanent rocks so they can be reset."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Arrange months simply. Alternate months of 30 and 31 days with one shorter month so that twelve of them total 365, or keep the familiar month lengths if people remember them. A rest day or meeting day on a fixed cycle, such as every seventh day, makes missed days easier to detect."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Read the horizon through the year. From your station, the sunrise stakes will spread across an arc and pile up at each end. The spacing between daily positions is widest around the equinoxes, where a missed week is easy to see, and nearly zero at the solstices. Where there is a notched ridge or a lone tree, name it and note the date the sun appears there."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reconcile moons with seasons by adding a thirteenth named moon when the twelve-moon names have slipped a whole month against your solstice mark, which happens roughly every two to three years."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Connect signs to dates. Each year write the day of the first hard frost, last frost, first heavy rain, river rise, leaf burst and arrival of familiar birds. After several years you will see the usual date and how early or late it has ever been. Plan risky work around the range, since an average hides the bad years."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Announce the calendar. Post the coming moon of tasks where all can read it, such as mending roofs, gathering dry fuel, checking stores, preparing ground and watching particular food patches, and name who leads each task."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_seasons_and_calendar_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f09_seasons_and_calendar_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A calendar tells you when to sow, harvest, breed and prepare stores, serving [[Seed Cultivation]], [[Crop Rotation]] and [[Harvesting]]. The shadow post also gives direction for [[Mapping the Area]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If the count is ever lost, recover it from the next solstice measurement and the moon notes, and mark the repaired stretch as reconstructed."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f09_mapping_the_area_understand",
+    "floorId": "floor_09",
+    "subjectId": "f09_mapping_the_area",
+    "shelf": "Understand",
+    "title": "How maps work",
+    "description": "Making a useful scaled map of water, paths, resources and hazards.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f09_mapping_the_area_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f09_mapping_the_area_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A map is a view from above in which distances are shrunk by a fixed proportion. If one finger width stands for twenty paces everywhere, distances and directions can be read from it. Symbols replace real objects, and a key explains them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Positions are found from other positions. From a measured baseline, a direction sighted from each end fixes a distant point where the two lines cross. This is called intersection, and it avoids walking to hard places. A route walked as a chain of directions and distances is called a traverse."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Small errors add up along a chain, so good mapping closes a loop back to the start and compares."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Distance and direction are only part of usefulness. A map made for water carriers should show slopes, mud and safe crossings, because the shortest line is often not the quickest walk."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_mapping_the_area_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f09_mapping_the_area_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Salvaged maps and compasses are very valuable. A compass needle points to magnetic north, which may differ from true north by several degrees, and nearby iron or electrical items deflect it. The shortest noon shadow from [[Seasons and Calendar]] gives a true north and south line away from the tropics, where care is needed because the sun may pass on either side."
+              },
+              {
+                "kind": "table",
+                "columns": ["Tool", "How to make it", "Use"],
+                "rows": [
+                  ["Pace count", "Walk a measured length several times", "Quick distances"],
+                  ["Knotted cord", "Knots at equal intervals", "Short accurate distances"],
+                  [
+                    "Sighting board",
+                    "Flat board with two upright pins and a straight edge",
+                    "Drawing directions"
+                  ],
+                  ["Marker poles", "Straight sticks with tied rags", "Visible targets"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good drawing surfaces are salvaged paper, planed light boards, or a smoothed bed of clay or sand for planning sessions. Soot or charcoal marks can be fixed lightly with a rubbed coat of resin or kept dry under cover."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A magnetic needle can be salvaged from a compass, and its error against your true north line should be noted on the map so users can correct for it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A knotted cord stretches when wet or hauled hard, so check it against the standard stick before and after each long job."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_mapping_the_area_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f09_mapping_the_area_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Frequent faults are changing scale partway, forgetting which way is north, estimating distance by tiredness and crowding the sheet with detail. Paces shorten on slopes, mud and brush."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Flat sketch methods ignore height and the curve of the earth. Over a few kilometres curvature hardly matters at this accuracy, but slopes do. Height measurement comes with [[Levelling]], and rigorous methods with [[Surveying]]."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Mapping draws people into unfamiliar ground. Go in pairs, state your route and return time, and do not enter unstable ruins, mine openings, flooded ground or ice to complete a map."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Maps can also mislead by looking precise. A neat line drawn from a guess is trusted as much as a measured one, so draw uncertain features with broken lines and say so in the key."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f09_mapping_the_area_build",
+    "floorId": "floor_09",
+    "subjectId": "f09_mapping_the_area",
+    "shelf": "Build",
+    "title": "Building an area map from scratch",
+    "description": "Making a useful scaled map of water, paths, resources and hazards.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f09_mapping_the_area_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f09_mapping_the_area_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Boards from [[Sawing and Joinery]] (floor 8) and charcoal or salvaged pencils.",
+                  "Cord and knots from [[Fibre and Cordage]] and [[Knots and Lashing]] (floor 7).",
+                  "Counting skill from [[Tallies and Counting]] and a north line from [[Seasons and Calendar]] (this floor).",
+                  "Earlier sketches of water and food patches from [[Water Sources]] (floor 4) and [[Foraging and Food]] (floor 5).",
+                  "Travel safety from [[Signalling and Navigation]] (floor 1)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Allow a day for a camp plan and several days for the surroundings, working in clear weather. A team of three works well: one sights and draws, one measures and counts, and one watches the surroundings and carries water."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_mapping_the_area_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f09_mapping_the_area_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Calibrate paces",
+                    "detail": "Lay out 100 lengths of a standard stick or cord on flat ground. Each mapper walks it three times normally, counting every left footfall. Average the count and write it on their tally."
+                  },
+                  {
+                    "title": "Choose the scale",
+                    "detail": "For a camp plan, let 1 finger width equal 10 paces. For the district, 1 finger width might equal 100 paces. Cut a scale bar on the board edge so it never changes."
+                  },
+                  {
+                    "title": "Pick control points",
+                    "detail": "Choose prominent fixed things such as large rocks, lone trees and building corners. Place camp near the middle with north at the top."
+                  },
+                  {
+                    "title": "Measure a baseline",
+                    "detail": "Across open level ground, measure a straight line of 100 to 200 m twice with the knotted cord. The two results should differ by less than about one part in a hundred."
+                  },
+                  {
+                    "title": "Sight from one end",
+                    "detail": "Fix the board level on a post, align its north arrow with the north line, and stick a pin at your station. Sight across it to each landmark and draw a faint ray."
+                  },
+                  {
+                    "title": "Sight from the other end",
+                    "detail": "Draw the baseline to scale, move there, orient the board the same way, and draw new rays. Where matching rays cross is the landmark. Rays that cross at very narrow angles give poor positions, so use a third sight."
+                  },
+                  {
+                    "title": "Walk the paths",
+                    "detail": "Traverse each route from landmark to landmark, noting direction and paces at every bend. Plot each leg and return to your start."
+                  },
+                  {
+                    "title": "Add detail",
+                    "detail": "Draw water, food patches, timber, latrines, dangers and shelters with agreed symbols. Date the observations."
+                  },
+                  {
+                    "title": "Make a key and copies",
+                    "detail": "List symbols, scale, north arrow, mapper and date. Keep a master indoors and carry copies in the field."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_mapping_the_area_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f09_mapping_the_area_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "After a loop traverse the end should fall close to the start. A gap under about one part in twenty of the loop length is fair for paced work. Spread a small gap gradually across the legs; remeasure if it is large. Ask a newcomer to find a marked point using only the map."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Loop fails to close",
+                    "Direction or pace error",
+                    "Recheck each leg, longest first"
+                  ],
+                  ["Rays miss a common point", "Board turned", "Reorient to north and resight"],
+                  ["Users get lost", "Missing landmarks or key", "Add visible features"],
+                  ["Map out of date", "New paths or flooding", "Review each season"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Show flood marks and unsafe areas boldly. Keep sensitive information, such as the location of reserve stores, only where the group has agreed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Take directions without a compass by sighting angles on the board itself, which is why the board must be turned to the same orientation at every station. If a compass is available, read the bearing to each target twice, standing away from metal tools, and record the number along with the sketch."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Handle slopes honestly. A distance paced up a steep hill is longer on the ground than on a flat map, so shorten the drawn line a little on steep legs, and shade the slope with short strokes pointing downhill. Arrows on streams show the direction of flow, which matters for latrine and water placement."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw in layers. First place the control points, then water and relief, then paths, then buildings and resources. Keep letters horizontal and small, and use numbers with a separate list where a name will not fit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record travel times beside routes, for instance the walk to the far spring with an empty container and with a full one. These figures help planners choose sites and assign fair duties."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check old information in the field. Walk each route with the draft map, standing at junctions to confirm directions. Mark corrections in a different colour such as red earth, and transfer them to the master only after a second person confirms them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep field notes separate from the finished drawing. Write each sight and leg in order as it is taken, so that a mistake found later can be traced and replotted without walking the whole route again."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_mapping_the_area_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f09_mapping_the_area_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Maps guide [[Site Selection]] and [[Settlement Planning]], organise fields and drainage for [[Soil and Irrigation]], and grow into [[Scale Drawing]], [[Geometry]] and [[Charts]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a keeper for the master map, and note each revision with the date so that older copies can be recognised and withdrawn."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f09_recording_observations_understand",
+    "floorId": "floor_09",
+    "subjectId": "f09_recording_observations",
+    "shelf": "Understand",
+    "title": "How observation records work",
+    "description": "Writing down what happens clearly enough that others can check and learn from it.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f09_recording_observations_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f09_recording_observations_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Memory reshapes events to fit expectations. A note made at the time preserves what was seen. Good records separate observation, which is what the senses detected, from interpretation, which is what someone thinks it means."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A useful entry answers when, where, who, what, how much and under which conditions. Using the same method each time makes entries comparable. Recording that nothing happened is also information."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Patterns emerge from many entries. One event may be chance, and two things that happen together need not cause one another."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Numbers add precision where they are possible. Counting the sick, measuring water depth or timing a walk allows comparisons that words such as better and worse cannot support. Always write the unit beside the number."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Timing matters too. Readings taken at the same hour each day can be compared fairly, while readings taken whenever convenient mix daily change with real change. Note any missed or late reading so that readers know how much to trust it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_recording_observations_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f09_recording_observations_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Use whatever stays legible: salvaged paper and pencils, thin planed boards, the pale inner face of some barks, or slates found in buildings. Graphite pencil resists water and fading better than many pens. Charcoal smudges. Pictures and agreed symbols work for people who do not yet read."
+              },
+              {
+                "kind": "table",
+                "columns": ["Record type", "Contains", "Updated"],
+                "rows": [
+                  ["Daily log", "Weather, events, illness, work", "Each day"],
+                  ["Stores board", "Counts in and out", "At each issue"],
+                  ["Site page", "History of one field, water point or patch", "At each visit"],
+                  ["Method card", "Steps that work", "When improved"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep records dry, raised off the floor, away from fire and rodents. Mildew shows as spots and musty smell; air affected items in shade and separate them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Samples help when everything cannot be watched. Looking at the same ten plants in a field each week tells you more than glancing at whatever catches the eye, provided the ten were chosen before you knew how they would fare."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Samples of soil, seed or water residue can accompany a note when words are not enough. Give each a number matching its entry, keep it sealed and labelled, and discard anything that rots or could harm."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_recording_observations_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f09_recording_observations_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Typical errors include writing days later, vague words such as lots or soon, recording only successes, erasing awkward results and changing measuring methods without saying so. Observers also see what they hope to see."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Records cannot capture everything, and long records nobody reads waste effort. Choose questions that matter, such as which water source sickens people or which patch yields most."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Weather judged by feel differs between observers, so define simple categories. Without instruments, estimates are rough and should be marked as estimates."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Health and dispute notes concern private lives. Limit who can read them and use agreed codes for names."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Honesty must be protected. If people are blamed for bad results they will soften them, so treat an accurate record of a failure as useful work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, a record is only useful if someone can find it, so every board or page needs a title, a date range and a fixed place on the shelf."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f09_recording_observations_build",
+    "floorId": "floor_09",
+    "subjectId": "f09_recording_observations",
+    "shelf": "Build",
+    "title": "Building a record system from scratch",
+    "description": "Writing down what happens clearly enough that others can check and learn from it.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f09_recording_observations_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f09_recording_observations_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Boards and shelf timber from [[Sawing and Joinery]] (floor 8).",
+                  "Binding cord from [[Fibre and Cordage]] (floor 7).",
+                  "Counting and dating from [[Tallies and Counting]] and [[Seasons and Calendar]] (this floor).",
+                  "Place names from [[Mapping the Area]] (this floor).",
+                  "Any salvaged paper from [[Salvage and Reuse]] (floor 2)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Setting up takes an afternoon, and the habit needs about a month of reminders. Start with one daily log kept well before adding others."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_recording_observations_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f09_recording_observations_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose the questions",
+                    "detail": "Hold a meeting and list no more than five things worth tracking, for example weather, stores, water, illness and food yields."
+                  },
+                  {
+                    "title": "Define words",
+                    "detail": "Write a key such as rain: none, light, heavy; wind: still, leaves move, branches sway. Add pictures."
+                  },
+                  {
+                    "title": "Fix the layout",
+                    "detail": "Use the same order on every entry: date, time, place, observer, observation, amount, then a separately marked idea."
+                  },
+                  {
+                    "title": "Appoint recorders",
+                    "detail": "Give each log one recorder and a deputy. Set a time, such as after the morning meal and at dusk."
+                  },
+                  {
+                    "title": "Write at once",
+                    "detail": "Enter facts where and when seen. Instead of saying the stream is low, say the water stands at the second notch on the marker stake."
+                  },
+                  {
+                    "title": "Install fixed gauges",
+                    "detail": "Drive a notched stake in a safe stream edge, and set a straight-sided open container away from trees to catch rain. Read the depth with a marked stick, then empty it."
+                  },
+                  {
+                    "title": "Sign and correct",
+                    "detail": "Mark each entry with a personal sign. Cross out errors with one line and add the correction and its date."
+                  },
+                  {
+                    "title": "Summarise",
+                    "detail": "At each new moon, count rainy days, illnesses and yields, and put the totals on one summary board."
+                  },
+                  {
+                    "title": "Archive and copy",
+                    "detail": "Store full records in a dry chest, labelled by season, and copy summaries into a second set kept in another building."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_recording_observations_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f09_recording_observations_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Pick an old entry and ask a second person what happened. They should be able to say without questioning the writer. Have two observers record the same scene separately and compare; large differences show that definitions need work."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  ["Gaps in the log", "Recorder absent", "Use the deputy; leave the gap marked"],
+                  ["Entries vague", "No definitions", "Add categories and gauges"],
+                  ["Illegible marks", "Crowding or smudging", "Larger writing, covered storage"],
+                  ["Nobody uses it", "No summaries", "Present findings at meetings"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Never fill a gap from memory without labelling it as recalled."
+              },
+              {
+                "kind": "paragraph",
+                "text": "To test an idea, write down what you expect before you look, then record the result either way. For instance, mark which of two storage places you expect to stay drier, and inspect both on the same days."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Describe in measurable terms. Use hand spans, paces and counted containers where standards are lacking, and name whose hand or pace was used. For temperature feel, record events instead, such as frost on boards or water frozen in a dish. For wind direction, note where it comes from, referring to your north line."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write entries compactly. A line might read: day 14 of the third moon, dawn, east spring, recorder mark, water clear, 10 litre pail filled in 3 counts of one hundred, idea: flow falling. The marked idea can be questioned without disturbing the facts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep an event book for unusual happenings such as floods, sudden illness, animal deaths or a failed method. Record what came before, who saw it and what was done. Interview witnesses separately and soon, writing their words apart from your own conclusions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Link records by shared names and dates. If sickness rises in one week, you can then look across the water, meal and weather logs for the same days. Ask what else changed, and look for counter-examples before announcing a cause."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan storage for years. Number each board or bundle, keep an index listing what is where, and recopy fading entries with a witness, marking them as copies with the copying date."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw what words describe badly. A sketch with a scale mark showing a damaged leaf, a crack in a wall or a rash helps a later reader judge change. Repeat the sketch from the same position after a few days and place the two side by side."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Train new recorders by having them make entries beside an experienced one for a week. Compare the two sets each evening, discuss each difference and improve the category words where confusion arises."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make the summary visual. A row of boxes for each day, filled according to rainfall class or number of people ill, shows trends at a glance to those who do not read. Place related rows one above the other with the dates aligned."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Handle surprising results with care. Check the instrument or gauge, ask whether the method changed, and look for a second witness. Keep the unusual value in the record with a note, because rare floods and frosts are exactly what planners need to know about."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_recording_observations_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f09_recording_observations_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good records improve harvests, health and fairness. They feed [[Seed Saving]], [[Weather Observation]] and [[Experiment Records]], and form the seed of [[Scientific Method]] and [[Libraries and Archives]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review with the whole group what the records have shown, drop logs that answer no question and add the new questions that have arisen."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree who may take records away from the store, and require that each borrowed item be signed out and returned."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f09_teaching_and_memory_understand",
+    "floorId": "floor_09",
+    "subjectId": "f09_teaching_and_memory",
+    "shelf": "Understand",
+    "title": "How learning and memory work",
+    "description": "Passing skills reliably from person to person and guarding knowledge against loss.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f09_teaching_and_memory_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f09_teaching_and_memory_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "People remember what they use, understand and retrieve. Recalling something from memory strengthens it far more than hearing it again, and several short practices spread over days work better than one long session. Sleep helps memory settle."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Skills are learned by watching a clear demonstration, trying with guidance, then performing alone with feedback. Teaching someone else exposes gaps in your own understanding."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Knowledge held by one person is at risk from illness, injury and departure. Every vital skill should have at least three holders where numbers allow."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Attention is limited. New material arrives best in small pieces, linked to something the learner already knows, with a chance to use each piece before the next is added. Hunger, fear and exhaustion reduce learning sharply."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Emotion and safety affect learning. A learner who feels able to ask a basic question will reveal a misunderstanding early, while one who fears ridicule will conceal it until it causes damage."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_teaching_and_memory_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f09_teaching_and_memory_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Teaching needs real objects, safe practice materials, a quiet sheltered place and time set aside. Salvaged books are teaching tools and should be handled with clean dry hands."
+              },
+              {
+                "kind": "table",
+                "columns": ["Memory aid", "Best for", "Limit"],
+                "rows": [
+                  ["Rhyme or song", "Fixed sequences and safety rules", "Words may drift"],
+                  ["Walking a known route in the mind", "Ordered lists", "Needs practice"],
+                  ["Picture board", "Steps and hazards", "Leaves out judgement"],
+                  ["Checklist", "Routine tasks", "Can be ticked without looking"],
+                  ["Practice and drill", "Hand skills and emergencies", "Takes time and material"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Signs of real learning are that the person can do the task unaided, explain why each step matters, spot a deliberate error and adapt when something differs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stories about real events, including near misses, help safety rules stay memorable because they show why the rule exists."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pictures should be drawn from the learner's viewpoint and show one action each, with hazards marked by a single agreed symbol."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_teaching_and_memory_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f09_teaching_and_memory_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Teachers often talk too long, demonstrate too fast, skip steps that feel obvious or shame mistakes so that learners hide them. A nod does not show understanding, so ask for a performance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spoken tradition changes with each retelling. Pair it with records from [[Recording Observations]] and check against the real world."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No amount of study replaces supervision for dangerous work. Some knowledge in salvaged books may be outdated or wrong, and where it cannot be tested safely it should be marked uncertain."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not let learners practise felling, fire, deep water or sharp tool work unsupervised. Demonstrate at a safe distance, agree a stop word that anyone may call, and end the lesson when learners are tired."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Another trap is assuming the best worker is the best teacher. Pair a skilled but quiet expert with someone patient at explaining."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teaching also costs working time today to save much more later, so the group should plan it openly and protect it even in busy periods."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review what was taught after real events, while the details are fresh."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f09_teaching_and_memory_build",
+    "floorId": "floor_09",
+    "subjectId": "f09_teaching_and_memory",
+    "shelf": "Build",
+    "title": "Building a teaching system from scratch",
+    "description": "Passing skills reliably from person to person and guarding knowledge against loss.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f09_teaching_and_memory_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f09_teaching_and_memory_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "A sheltered, lit space from [[Shelter]] (floor 1) with benches from [[Sawing and Joinery]] (floor 8).",
+                  "The list of group roles from [[Safety and Group Roles]] (floor 1).",
+                  "Records and counting from [[Recording Observations]] and [[Tallies and Counting]] (this floor).",
+                  "Practice materials from [[Fibre and Cordage]] (floor 7) and [[Woodworking Basics]] (floor 6).",
+                  "Time reserved in the [[Daily Routine]] (floor 2)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The skill register can be drawn up in one meeting. Teaching then runs continuously, with a few short lessons each week fitted around food and water work."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_teaching_and_memory_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f09_teaching_and_memory_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make a skill register",
+                    "detail": "List every important skill down the side of a board and every person across the top. Mark each as watching, practising, competent or able to teach."
+                  },
+                  {
+                    "title": "Find the weak points",
+                    "detail": "Circle skills with fewer than three competent holders, and treat water, fire, first aid, food identification and stores first."
+                  },
+                  {
+                    "title": "Write the lesson card",
+                    "detail": "For each skill list purpose, materials, hazards, steps in order, signs of success and common faults. Have a second expert check it."
+                  },
+                  {
+                    "title": "Demonstrate twice",
+                    "detail": "Show the whole task at normal speed, then slowly, naming each step and why."
+                  },
+                  {
+                    "title": "Let the learner direct",
+                    "detail": "The learner describes the steps while the teacher performs them, so errors are caught safely."
+                  },
+                  {
+                    "title": "Guide practice",
+                    "detail": "The learner performs while the teacher watches, corrects one thing at a time and praises what is right. Keep sessions around 30 to 45 minutes."
+                  },
+                  {
+                    "title": "Space the recall",
+                    "detail": "Ask the learner to repeat it the next day, after about three days, after a week and after a month. Shorten the gap if they falter."
+                  },
+                  {
+                    "title": "Test and certify",
+                    "detail": "The learner succeeds unaided on separate occasions and handles one planted problem. Then update the register."
+                  },
+                  {
+                    "title": "Pass it on",
+                    "detail": "The new holder teaches another person while the original teacher observes, and any lost or altered step is corrected on the card."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_teaching_and_memory_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f09_teaching_and_memory_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Every month choose a skill at random and have a certified person perform it without notes. Compare with the card."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Remedy"],
+                "rows": [
+                  ["Learner forgets quickly", "No spaced recall", "Schedule short reviews"],
+                  ["Copies motions only", "No reasons given", "Ask why at each step"],
+                  ["Methods diverge", "No agreed card", "Meet, test both, record the better"],
+                  ["Few attend", "Fatigue or work clashes", "Short sessions at a fixed time"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Adjust for each learner. Offer pictures to those who do not read, extra hands-on time to those who struggle with spoken instruction, and seats near the teacher for those with weak sight or hearing. Mix children into safe tasks such as sorting and counting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Open each lesson by saying what the learner will be able to do and what can hurt them. Lay out tools within reach, remove hazards and onlookers who crowd the space, and agree where the learner stands."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Break long skills into parts. For fire lighting, practise preparing tinder, laying kindling and tending the flame separately before joining them. Let the learner succeed at each part, then perform the whole sequence without help."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Give feedback that points to the work. Say what happened, why it matters and what to try next, as in: the lashing slipped because the first turn was loose, so pull each turn tight before laying the next. Avoid comments about the person."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Build recall into daily life. Ask a question at the evening meal, let children recite the water and plant safety rhymes, and hold a short unannounced practice for fire, injury and missing person responses each month. Say clearly that it is a practice, and stop at once if a real hazard appears."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Preserve the knowledge of those most likely to be lost, including elders and anyone with a rare craft or medical background. Have a recorder sit beside them, ask them to demonstrate, note exceptions and warning signs, and let a learner try while they can still correct."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Group learning stretches scarce teachers. One demonstration can serve up to about six people if all can see the hands, after which they practise in pairs, one doing and one reading the steps back from the card. Swap roles and have the teacher circulate."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plant deliberate errors safely. Tie a wrong knot in a practice line, mislabel an empty container or leave a step out when describing a method, and ask learners to find the fault. Never create a real hazard for this purpose."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach reading of symbols and numbers alongside crafts. Label tools, containers and places, and ask learners to read the label before fetching. This builds literacy through daily use and prepares them for written records."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan for absence. If the only competent holder of a vital skill is ill or travelling, the register should show it at once, and the next lesson should be scheduled to close that gap. Avoid sending all holders of one skill on the same risky journey."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f09_teaching_and_memory_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f09_teaching_and_memory_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A teaching habit keeps every earlier floor alive and makes later ones possible, from [[Wound Care]] to [[Schooling Children]] and [[Apprenticeship]]. It also prepares the ground for [[Writing Systems]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Honour teachers and learners publicly when a skill is passed on, since recognition encourages others to give their time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Revisit certifications each year, since unused skills fade and methods improve."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

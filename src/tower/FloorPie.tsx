@@ -4,6 +4,8 @@ interface Props {
   /** The floor's subjects. Each one is a slice of the pie. */
   subjects: Subject[];
   onOpenSubject: (subjectId: string) => void;
+  /** Sections whose guides are all marked done. */
+  done?: ReadonlySet<string>;
 }
 
 const SIZE = 320;
@@ -16,9 +18,11 @@ const LABEL_RADIUS = RADIUS * 0.62;
  * Slices are equal so every subject is equally easy to reach. The same subjects are also
  * listed below as buttons, so screen readers and keyboard users get the full list.
  */
-export function FloorPie({ subjects, onOpenSubject }: Props) {
+export function FloorPie({ subjects, onOpenSubject, done }: Props) {
   const count = subjects.length;
   const slice = (2 * Math.PI) / count;
+  // With many slices a name no longer fits, so each shows its step number instead.
+  const numbered = count > 5;
 
   return (
     <div className="pie">
@@ -52,10 +56,18 @@ export function FloorPie({ subjects, onOpenSubject }: Props) {
             >
               <path
                 d={count === 1 ? circlePath() : wedgePath(start, end)}
-                className={`pie__wedge pie__wedge--${index % 6}`}
+                className={`pie__wedge pie__wedge--${index % 8}`}
               />
-              <text x={labelX} y={labelY} className="pie__label" textAnchor="middle">
-                {splitLabel(subject.title).map((line, i) => (
+              <text
+                x={labelX}
+                y={labelY}
+                className={numbered ? "pie__label pie__label--number" : "pie__label"}
+                textAnchor="middle"
+              >
+                {(numbered
+                  ? [`${index + 1}${done?.has(subject.id) ? " ✓" : ""}`]
+                  : splitLabel(subject.title)
+                ).map((line, i) => (
                   <tspan key={i} x={labelX} dy={i === 0 ? "-0.3em" : "1.1em"}>
                     {line}
                   </tspan>
@@ -70,8 +82,13 @@ export function FloorPie({ subjects, onOpenSubject }: Props) {
         {subjects.map((subject, index) => (
           <li key={subject.id}>
             <button type="button" className="pie__item" onClick={() => onOpenSubject(subject.id)}>
-              <span className={`pie__swatch pie__wedge--${index % 6}`} aria-hidden="true" />
-              <span className="pie__item-title">{subject.title}</span>
+              <span className={`pie__swatch pie__wedge--${index % 8}`} aria-hidden="true">
+                {index + 1}
+              </span>
+              <span className="pie__item-title">
+                {subject.title}
+                {done?.has(subject.id) ? <span className="pie__done"> ✓ done</span> : null}
+              </span>
             </button>
           </li>
         ))}

@@ -7,6 +7,8 @@ interface Props {
   books: Book[];
   onBack: () => void;
   onOpenBook: (bookId: string) => void;
+  /** Books marked done. */
+  done?: ReadonlySet<string>;
   /** Links to other places, shown under the shelves (SVTOB-80). */
   children?: React.ReactNode;
 }
@@ -15,7 +17,7 @@ interface Props {
  * One subject of a floor (SVTOB-82). Its books stand on shelves; each shelf holds several
  * books, and tapping a book opens it in the reader.
  */
-export function SubjectView({ floor, subject, books, onBack, onOpenBook, children }: Props) {
+export function SubjectView({ floor, subject, books, onBack, onOpenBook, children, done }: Props) {
   const shelves = shelvesOf(books);
   return (
     <article className="subject" aria-labelledby="subject-title">
@@ -43,6 +45,7 @@ export function SubjectView({ floor, subject, books, onBack, onOpenBook, childre
                     <span className="book-spine__title">{book.title}</span>
                     <span className="book-spine__meta">
                       {book.readingMinutes} min · {book.difficulty}
+                      {done?.has(book.id) ? " · ✓ done" : ""}
                     </span>
                   </button>
                 </li>

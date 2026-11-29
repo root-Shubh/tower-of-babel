@@ -41,6 +41,12 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 - Your own bookshelf in the Home Base: add EPUB, PDF, text, Markdown and HTML files. They are
   stored on the device, read in the app with your place remembered, found by search, and can
   carry notes (SVTOB-91).
+- A rebuild-from-scratch curriculum: the 100 floors now follow the order a civilization would
+  need them, replacing the earlier repeated floors. Floors have four to six sections, a
+  guided path with Mark as done, Next and Previous, and a Continue card on the Home Base
+  (SVTOB-89).
+- Far longer guides: every section has an Understand guide and a step-by-step Build guide,
+  with hazards stated (SVTOB-90).
 
 ### Fixed
 

@@ -1,0 +1,1681 @@
+[
+  {
+    "id": "f93_supply_and_demand_understand",
+    "floorId": "floor_93",
+    "subjectId": "f93_supply_and_demand",
+    "shelf": "Understand",
+    "title": "How supply and demand works",
+    "description": "How buyers and sellers shape prices and quantities, and how to measure it before changing a market.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f93_supply_and_demand_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f93_supply_and_demand_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Demand describes how much of a good buyers will take at each possible price, other things unchanged. Usually they take less as the price rises. Supply describes how much sellers will offer, usually more at a higher price because it becomes worth using costlier land, labour or materials. Where the two meet, the amount offered matches the amount wanted, and prices tend to drift toward that point, as first practised in [[Markets and Prices]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Distinguish movement along a curve from a shift of the whole curve. A higher price of grain makes people buy less along the same demand curve. A new population, a change of taste, higher incomes or a dearer substitute shifts demand. Weather, new tools, fuel costs and pests shift supply. Elasticity says how strongly quantity responds. Staple food and water have inelastic demand, since people must have them, so a small harvest shortfall can raise prices sharply. Goods with easy substitutes respond strongly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prices carry information and incentives, but they reflect ability to pay, not need. Costs that fall on outsiders, such as smoke or fouled water, are left out unless rules or charges add them. Shared goods such as drains and lighthouses are underprovided because people benefit whether or not they pay. A single seller can restrict output to raise price."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Time matters. In the first weeks after a poor harvest the quantity of grain is nearly fixed, so price does most of the adjusting. Over a season traders can bring stock from elsewhere, and over several years farmers can clear land, change crops or adopt better tools. The same shock therefore produces a sharp early price rise and a milder later one."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_supply_and_demand_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f93_supply_and_demand_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Observation", "Likely meaning", "Check"],
+                "rows": [
+                  [
+                    "Price up, quantity sold up",
+                    "Demand has increased",
+                    "Population, income, season"
+                  ],
+                  ["Price up, quantity down", "Supply has fallen", "Harvest, transport, fuel"],
+                  ["Queues at a fixed low price", "Shortage", "Hidden sales, rationing"],
+                  ["Unsold stock at a fixed high price", "Surplus", "Spoilage, storage cost"],
+                  [
+                    "Same good differs widely between towns",
+                    "Transport cost or barrier",
+                    "Road, tolls, information"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The raw material is honest data: quantities as well as prices, in standard units from [[Length and Volume Standards]] and [[Weights and Balances]], with quality noted."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Costs shape supply. Separate fixed costs, such as a mill building, from costs that rise with each unit, such as grain and fuel. A producer may keep working for a while at a price covering only the running costs, but will not replace worn equipment unless the fixed costs are met too."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_supply_and_demand_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f93_supply_and_demand_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Two lines on a chalk board are a model. Real curves cannot be seen directly, and a scatter of past prices mixes shifts of both. Habit, trust, custom, credit and fear affect behaviour; panic buying raises demand precisely because prices are rising."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Price ceilings can protect buyers briefly but tend to reduce supply and push trade out of sight unless paired with rationing or added production. Price floors can build costly surpluses. Neither fact settles whether a policy is right, which also involves fairness and survival. General price rises across nearly everything usually involve money and credit, not one market."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "During famine or disaster, waiting for prices to adjust can cost lives. Use ration shares and relief stores while supply is restored."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A common error is to treat the market price as a measure of worth. Another is to assume that a hoarder or trader must be the cause of every rise. Check quantities and transport first, then investigate conduct with evidence and a fair hearing."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f93_supply_and_demand_build",
+    "floorId": "floor_93",
+    "subjectId": "f93_supply_and_demand",
+    "shelf": "Build",
+    "title": "Building supply and demand from scratch",
+    "description": "How buyers and sellers shape prices and quantities, and how to measure it before changing a market.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f93_supply_and_demand_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f93_supply_and_demand_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Market day records from [[Markets and Prices]] and ledgers from [[Accounting]] (floor 30)",
+                  "Standard measures from [[Weights and Balances]] (floor 28)",
+                  "Averages and scatter plots from [[Statistics]] and [[Functions and Graphs]] (floor 74)",
+                  "Knowledge of stores from [[Shared Stores]] (floor 11) and routes from [[Trade Networks]]",
+                  "Permission from the market authority and a promise to traders about privacy",
+                  "Two or three recorders and a public notice board"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree the questions you want answered before collecting figures, for example whether the new road lowered fuel prices in the upper villages. A clear question tells you which goods, places and dates to record and which comparison will be fair."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_supply_and_demand_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f93_supply_and_demand_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Pick a basket",
+                    "detail": "Choose 10 to 20 goods that matter, such as grain, oil, fuel, cloth, soap and nails. Define unit and quality precisely, for instance one kilogram of dry whole grain."
+                  },
+                  {
+                    "title": "Collect prices",
+                    "detail": "Each week at the same hour, ask at least five sellers per good and record actual selling price, not the first asking price. Note barter rates separately."
+                  },
+                  {
+                    "title": "Record quantities",
+                    "detail": "Count loads arriving and ask volunteers for amounts sold. Mark estimates clearly."
+                  },
+                  {
+                    "title": "Compute an index",
+                    "detail": "Choose a base month and typical household amounts. Add price times amount for the basket, divide by the base total and multiply by 100. A value of 112 means that basket costs 12 percent more."
+                  },
+                  {
+                    "title": "Estimate response",
+                    "detail": "When a clear supply change occurs, compare percentage change in quantity with percentage change in price. If price rises 20 percent and purchases fall 5 percent, demand was inelastic, about 0.25. Treat one episode as a rough guide."
+                  },
+                  {
+                    "title": "Run a classroom market",
+                    "detail": "Give half the players private cards with the most they may pay and half the least they may accept. Let them trade openly for several rounds, then plot prices and compare with the crossing point of the cards."
+                  },
+                  {
+                    "title": "Trace shocks",
+                    "detail": "For each unusual price move, write which side shifted, the evidence and what would show you wrong."
+                  },
+                  {
+                    "title": "Publish",
+                    "detail": "Post prices and the index weekly so that remote farmers and poor buyers know what others know."
+                  },
+                  {
+                    "title": "Advise",
+                    "detail": "Before any control, tax or subsidy, state who gains, who loses, likely supply response, enforcement cost and a date to review."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Collected data about individual traders can invite theft or pressure. Publish averages and ranges, not names or stock held at particular homes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A worked index shows the method. Suppose a household basket is 10 units of grain, 2 of oil and 5 of fuel, with base prices of 4, 10 and 2. The base total is 40 plus 20 plus 10, or 70. If prices become 5, 11 and 2, the new total is 50 plus 22 plus 10, or 82. The index is 82 divided by 70, times 100, about 117. Keep quantities fixed between reviews, and when household habits change greatly, adopt a new basket and publish both for an overlap month."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When estimating response to price, choose episodes where you know the cause was on the supply side, such as a washed out road, and where population and incomes were roughly unchanged. Several consistent episodes deserve more trust than one. Record the range you found instead of a single neat figure."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_supply_and_demand_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f93_supply_and_demand_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Have two recorders survey the same market separately now and then; averages should agree within a few percent. Larger gaps usually mean unclear quality grades, mixed units or asking prices recorded as sales."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Remedy"],
+                "rows": [
+                  ["Index jumps when a good disappears", "Substitute with a documented link month"],
+                  ["Sellers refuse to report", "Explain use, anonymise, share results"],
+                  ["Seasonal swings hide trend", "Compare with same month last year"],
+                  ["Classroom prices never settle", "Allow more rounds and public deal prices"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test your advice by writing predictions with a date. Review them honestly; keep the misses in the file."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Look at the raw price list before computing averages. A figure ten times its neighbours is often a unit error or a copying slip; verify it with the recorder and never delete it silently. Use the middle value of five quotes when one seller is far out of line. Ask traders whether the published figures match their experience, and ask poor households whether the basket reflects what they actually buy. If they say they have switched to cheaper foods, the index may understate hardship, and you should report that beside the number."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_supply_and_demand_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f93_supply_and_demand_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A trusted price record lets [[Banking and Public Finance]] watch the value of money, helps [[Cooperatives and Firms]] decide what to make, informs premiums in [[Insurance and Risk]] and supports [[Logistics]] in moving goods toward shortages. It also gives citizens a factual base for debate about taxes, stores and relief."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Over some years the file shows seasonal patterns: prices low after harvest and high before the next. That knowledge helps households decide when to store, helps a granary time its releases and shows whether better storage or roads narrowed the swing."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f93_supply_and_demand_foundations",
+    "floorId": "floor_93",
+    "subjectId": "f93_supply_and_demand",
+    "shelf": "Foundations",
+    "title": "Supply and Demand: Foundations",
+    "description": "The basic model of prices, quantities and how each side responds to changes.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f93_supply_and_demand_foundations_c1",
+        "title": "Demand and supply curves",
+        "pages": [
+          {
+            "id": "f93_supply_and_demand_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Demand describes how much buyers want at each price, and supply describes how much sellers offer. Where the two meet determines the market price and the quantity traded.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The graphical model of demand and supply was developed by economists in the nineteenth century and remains a core teaching tool.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "A price rise usually reduces demand.",
+                  "A price rise usually encourages more supply.",
+                  "A shift in demand moves the whole curve, not just the position along it."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prices carry information as well as setting who pays what. A rising price for a good can signal that it is scarce or in high demand, prompting buyers to economise and sellers to produce more. Seen this way, prices help coordinate choices across many people who never meet."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_supply_and_demand_foundations_c2",
+        "title": "Elasticity",
+        "pages": [
+          {
+            "id": "f93_supply_and_demand_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Elasticity measures how strongly quantity responds to a change in price. Necessities such as basic food often have low elasticity, while goods with close substitutes tend to have higher elasticity.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Alfred Marshall's work on elasticity and partial equilibrium in the late nineteenth century shaped how economists explain markets. Economists have used the basic model for well over a century to explain why prices move and why markets sometimes respond slowly. It remains a common starting point because it highlights the trade offs faced by buyers and sellers. Later models add detail, but the core logic still guides much policy analysis."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The model is a simplification. Real markets include information gaps, habits and rules that change how prices behave.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The model can be applied to labour as well as to goods. Wages are the price of work, and changes in the number of workers or the demand for their skills move the wage level. This application helps explain why some jobs pay more than others."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f93_supply_and_demand_practice",
+    "floorId": "floor_93",
+    "subjectId": "f93_supply_and_demand",
+    "shelf": "Practice",
+    "title": "Supply and Demand: Practice",
+    "description": "Using the model to reason about real price changes and their likely effects.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f93_supply_and_demand_practice_c1",
+        "title": "Reading a price change",
+        "pages": [
+          {
+            "id": "f93_supply_and_demand_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ask first whether a change came from demand or from supply. A rise in demand with fixed supply pushes the price up, while a fall in supply does the same but may lead to different quantity changes.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Identify which curve shifts.",
+                  "Decide the direction of the shift.",
+                  "Predict the new price and quantity.",
+                  "Check whether the answer makes sense."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practice with simple examples such as a poor harvest or a new technology before tackling complex cases.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A simple classroom exercise is to list three goods and sketch how their prices might respond to a change in income or a new competitor. Explain each prediction in a sentence. Making predictions explicit allows them to be checked later against real data."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_supply_and_demand_practice_c2",
+        "title": "Limits of the model",
+        "pages": [
+          {
+            "id": "f93_supply_and_demand_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Prices may be sticky, meaning they do not adjust quickly when conditions change. Sellers may also have power to set prices above the competitive level.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Short run and long run responses often differ, because buyers and sellers need time to change habits and build new capacity.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Economists have long debated how fast prices adjust in practice, and evidence varies by market and period. Good economic reasoning also checks whether the assumptions fit the market in question. A market for a single local service may behave very differently from a global market for a widely traded commodity."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use the model as a starting point and then check the assumptions against the facts of the case.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Markets also respond to expectations. If buyers expect prices to rise, they may buy earlier, which pushes prices up sooner. Keeping this in mind helps interpret sudden movements that do not match the immediate facts."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f93_banking_and_public_finance_understand",
+    "floorId": "floor_93",
+    "subjectId": "f93_banking_and_public_finance",
+    "shelf": "Understand",
+    "title": "How banking and public finance works",
+    "description": "Safeguarding savings, lending them prudently and raising and spending common funds in the open.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f93_banking_and_public_finance_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f93_banking_and_public_finance_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A bank or credit society takes deposits and lends part of them. This joins savers who want safety and access with borrowers who need money for long projects. The mismatch is the source of both usefulness and danger: if many depositors demand cash together, a sound looking lender may be unable to pay. A reserve of cash, a cushion of the owners' own capital and loans spread among many borrowers reduce that risk."
+              },
+              {
+                "kind": "paragraph",
+                "text": "On the books, loans are assets and deposits are liabilities, recorded by double entry as in [[Accounting]]. Capital is assets minus liabilities. When a lender makes a loan by crediting an account, spendable money in the community grows, and it shrinks as loans are repaid. Too rapid growth of credit relative to goods tends to raise prices."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interest pays for waiting, risk and administration. Compound interest grows by multiplication, so debt at 10 percent a year doubles in about seven years if nothing is paid. Public finance raises money through taxes, charges and borrowing, and spends it on shared needs. A good tax is clear, affordable, hard to evade and fair in relation to means. Borrowing suits long-lived assets whose users can help repay."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Distinguish illiquidity from insolvency. An illiquid lender holds good assets that cannot be turned into cash quickly enough; an insolvent one has assets worth less than it owes. A temporary emergency loan against good assets may rescue the first, while the second needs losses to be recognised and shared in a known order, usually owners first. A central bank or common reserve may act as lender of last resort, but the expectation of rescue can encourage careless lending."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_banking_and_public_finance_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f93_banking_and_public_finance_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Instrument", "What it is", "Warning signs"],
+                "rows": [
+                  [
+                    "Deposit",
+                    "Money owed to the saver on agreed terms",
+                    "Unusually high promised return"
+                  ],
+                  ["Loan", "Claim on a borrower", "Repeated renewal without repayment"],
+                  ["Collateral", "Asset pledged against default", "Overvalued or pledged twice"],
+                  [
+                    "Public bond",
+                    "Government promise to repay",
+                    "Borrowing to pay running costs and interest"
+                  ],
+                  ["Reserve", "Cash or equivalent held ready", "Existing only on paper"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The physical tools are bound ledgers, numbered receipts, strong storage, sealed counts and, later, a database with backups."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A budget has two parts worth keeping separate: running items that recur each year, and capital items that create something lasting. Mixing them hides the neglect of upkeep."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_banking_and_public_finance_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f93_banking_and_public_finance_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Lending to relatives and officials, concentrating on one crop or one large borrower, and hiding bad loans by lending more are classic routes to failure. Treating public funds as a ruler's own money destroys trust. Creating money to cover persistent deficits can drive severe inflation that falls hardest on those holding cash."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No ratio guarantees safety. Rules suited to a village savings circle are inadequate for a large bank, and thoughtful people disagree on how much a government should borrow. State assumptions."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Investment schemes that pay early members from the money of later members always collapse. Refuse any scheme that cannot show where returns are earned."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Optimistic revenue forecasts are a frequent source of trouble, because spending is fixed on money that never arrives. Forecast cautiously and say beforehand what will be cut first."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f93_banking_and_public_finance_build",
+    "floorId": "floor_93",
+    "subjectId": "f93_banking_and_public_finance",
+    "shelf": "Build",
+    "title": "Building banking and public finance from scratch",
+    "description": "Safeguarding savings, lending them prudently and raising and spending common funds in the open.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f93_banking_and_public_finance_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f93_banking_and_public_finance_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Money practice from [[Money and Credit]] and double entry from [[Accounting]] (floor 30)",
+                  "Ratios and percentages from [[Fractions and Ratios]] (floor 27) and growth formulas from [[Algebra]]",
+                  "Legal authority from [[Law and Governance]] and dispute handling from [[Courts and Fairness]]",
+                  "Secure records from [[Databases]], [[Authentication]] and [[Backups and Recovery]]",
+                  "Price index from [[Supply and Demand]]",
+                  "A lockable strong box, numbered books and at least three trustworthy officers"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Settle who bears losses before any money arrives, and explain it plainly to depositors. People should know that savings placed here are not magically safe, what protections exist and how much they could lose."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_banking_and_public_finance_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f93_banking_and_public_finance_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Write the charter",
+                    "detail": "State who may join, what is accepted, withdrawal notice, lending purposes, officers, terms of office, audit and what happens on closure. Read it aloud before anyone pays in."
+                  },
+                  {
+                    "title": "Gather capital",
+                    "detail": "Collect member shares that absorb losses before depositors. Start small, with capital of perhaps a fifth of planned lending, and state this as a cautious local rule."
+                  },
+                  {
+                    "title": "Keep books",
+                    "detail": "Every movement gets two entries, a numbered receipt and two signatures. Count cash with two people daily and balance the ledger."
+                  },
+                  {
+                    "title": "Hold reserves",
+                    "detail": "Keep a fixed share of withdrawable deposits ready, for example at least a quarter in a small new society, and more before festivals, planting or other heavy withdrawal times."
+                  },
+                  {
+                    "title": "Assess loans",
+                    "detail": "Ask purpose, repayment source, existing debts and what happens if the harvest fails. A second officer decides. No one votes on their own or a relative's loan."
+                  },
+                  {
+                    "title": "Limit exposure",
+                    "detail": "Cap any single borrower, such as at one tenth of capital, and cap any single trade or crop."
+                  },
+                  {
+                    "title": "Provide for losses",
+                    "detail": "Review overdue loans monthly, reschedule openly where recovery is realistic and set aside funds for expected losses."
+                  },
+                  {
+                    "title": "Budget public money",
+                    "detail": "List expected income by source and spending by purpose, separate upkeep from new works, keep an emergency reserve and publish the draft before the council votes."
+                  },
+                  {
+                    "title": "Audit and report",
+                    "detail": "Quarterly, an independent person counts cash, samples loans by visiting borrowers and posts a one-page balance sheet and budget comparison."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Handling cash puts keepers at risk. Use two keys held separately, avoid predictable transport and never ask anyone to resist violence to protect money."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A worked balance sheet helps. Members pay 200 in shares and deposit 800. The society holds 250 in cash and has lent 750. Assets total 1000, liabilities 800 and capital 200. If loans of 50 prove uncollectable, assets fall to 950 and capital to 150, and depositors remain covered. If losses reach 250, capital is gone and depositors begin to lose."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a loan of 100 repaid in ten monthly parts with interest of one percent a month on the remaining balance, each payment includes 10 of principal plus interest on what is still owed: 1.00 in the first month, 0.90 in the second and so on down to 0.10, for 5.50 in all. Show the borrower this schedule in writing, including total cost and the consequences of lateness, before signing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_banking_and_public_finance_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f93_banking_and_public_finance_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Total debits must equal total credits. Assets minus liabilities must equal capital. Select twenty receipts and trace each into the ledger, then pick twenty ledger lines and find their receipts."
+              },
+              {
+                "kind": "table",
+                "columns": ["Finding", "Meaning", "Response"],
+                "rows": [
+                  ["Cash short", "Error or theft", "Recount, trace the same day"],
+                  [
+                    "Overdue share rising",
+                    "Weak lending or hard season",
+                    "Pause new loans, review"
+                  ],
+                  ["Reserve below rule", "Liquidity risk", "Stop lending until restored"],
+                  ["Spending above vote", "Control failure", "Report and require approval"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rehearse a run on paper: assume a third of deposits are called in a month and list exactly which funds would meet them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Confirm ten deposit balances directly with the members, in private, without the officer who keeps their accounts. Differences may reveal unrecorded payments. Rotate cash duties and require each officer to take time away yearly, during which another person runs the books and notices irregularities. Compare budget forecasts with actual receipts over several years; a forecast that is always too high should be lowered. Review debt service as a share of public income and report it, since a rising share crowds out schools, repairs and relief."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When a check fails, stop new lending until the cause is understood, tell the board in writing and give depositors a factual statement. Concealing a small shortfall to avoid alarm usually produces a larger one and a worse panic later. Keep the failed count and the explanation in the permanent record."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_banking_and_public_finance_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f93_banking_and_public_finance_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable savings and budgets finance the works of [[Resilient Infrastructure]], seed [[Cooperatives and Firms]] and hold the reserves needed by [[Insurance and Risk]]. Open public accounts are also the main instrument used in [[Institutions and Accountability]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A community that can read a balance sheet is harder to deceive, and officials who expect their figures to be read take more care in preparing them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It also gives young bookkeepers a place to learn careful habits under supervision before they are trusted with the accounts of a hospital, a railway or a whole district."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f93_cooperatives_and_firms_understand",
+    "floorId": "floor_93",
+    "subjectId": "f93_cooperatives_and_firms",
+    "shelf": "Understand",
+    "title": "How cooperatives and firms works",
+    "description": "Organising people and capital into enterprises with clear ownership, decisions, duties and exits.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f93_cooperatives_and_firms_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f93_cooperatives_and_firms_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An organisation exists when repeated cooperation is cheaper inside a standing group than through separate bargains each time. It needs answers to five questions: who contributes, who decides, who bears losses, who receives surplus and how members leave."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In a cooperative, those who use or work in the enterprise own it, usually with one vote per member and surplus shared in proportion to use or work. In an investor owned firm, control and surplus follow capital invested. A partnership joins a few people who often answer personally for debts. A sole trader decides alone and bears all. Limited liability, granted by law, restricts owners' losses to what they put in, which encourages investment and shifts some risk to creditors, so it needs public registration and honest accounts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Delegation creates a gap between those who manage and those who own, and managers may serve themselves. Reports, votes, audits and removal rights narrow the gap. Incentives matter: paying by quantity alone invites poor quality, and unpaid common duties get neglected. Sharing work sensibly follows [[Division of Labour]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ownership also determines patience. Members who live beside a works may accept lower surplus to keep jobs and clean water, while distant owners may press for quick return. Neither outcome is automatic, which is why duties to workers, customers and neighbours should rest on law and contract as well as goodwill."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_cooperatives_and_firms_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f93_cooperatives_and_firms_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Form", "Control", "Strength", "Weak point"],
+                "rows": [
+                  [
+                    "Sole trader",
+                    "One owner",
+                    "Quick decisions",
+                    "Limited capital, one person risk"
+                  ],
+                  [
+                    "Partnership",
+                    "Partners by agreement",
+                    "Pooled skills",
+                    "Disputes and shared debts"
+                  ],
+                  [
+                    "Cooperative",
+                    "Members, equal votes",
+                    "Loyalty and shared benefit",
+                    "Slow decisions, capital scarce"
+                  ],
+                  [
+                    "Company",
+                    "Shareholders and directors",
+                    "Raises large capital",
+                    "Distance and concentrated control"
+                  ],
+                  ["Public utility", "Public authority", "Universal service", "Political pressure"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Healthy organisations leave visible traces: written rules, a membership register, minutes, accounts that reconcile and officers who answer questions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Capital comes from member shares, retained surplus, loans, advance payment by customers and lent or leased equipment. Each source carries a different claim. Record whether a tool was given, lent or exchanged for a share, with its condition and agreed value."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reputation is a further asset, built by delivering as promised and easily lost."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_cooperatives_and_firms_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f93_cooperatives_and_firms_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Founders often rely on friendship and skip writing down ownership of tools, pay and departure. Cooperatives may stop recruiting, let a few insiders rule, or distribute everything and keep nothing for repair. Firms may grow on borrowed money until one bad season ends them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Profit in the books is not cash in the box: a profitable workshop can fail if customers pay late. No legal form guarantees fairness or success; the conduct and skill of people matter at least as much, and the form should suit the task and local law."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Growth strains informal habits. A group of six can decide over a meal; a group of sixty needs delegated limits, written procedures and regular reports, or decisions stall and rumours spread."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f93_cooperatives_and_firms_build",
+    "floorId": "floor_93",
+    "subjectId": "f93_cooperatives_and_firms",
+    "shelf": "Build",
+    "title": "Building cooperatives and firms from scratch",
+    "description": "Organising people and capital into enterprises with clear ownership, decisions, duties and exits.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f93_cooperatives_and_firms_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f93_cooperatives_and_firms_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Contract and court basics from [[Courts and Fairness]] (floor 31)",
+                  "Bookkeeping from [[Accounting]] and funding from [[Banking and Public Finance]]",
+                  "Market evidence from [[Supply and Demand]]",
+                  "Work layout from [[Factory Layout]], quality checks from [[Quality Control]] and protection from [[Worker Safety]] (floor 59)",
+                  "Scheduling from [[Project Planning]] (floor 42)",
+                  "At least three committed people, a meeting place and a minute book"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Find out why similar efforts nearby succeeded or failed, by speaking with former members as well as present leaders."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_cooperatives_and_firms_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f93_cooperatives_and_firms_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Define the need",
+                    "detail": "Write what is made or provided, for whom and why members would use it. Interview at least twenty likely users and record firm commitments separately from polite interest."
+                  },
+                  {
+                    "title": "Test the numbers",
+                    "detail": "Estimate price, units sold, cost per unit and fixed costs. Break-even units equal fixed cost divided by price minus unit cost. With fixed costs of 600, price 10 and unit cost 6, you need 150 units."
+                  },
+                  {
+                    "title": "Forecast cash",
+                    "detail": "Draw twelve months of money in and out, including late payment and a failed month. Raise enough capital to cover the lowest point with a margin."
+                  },
+                  {
+                    "title": "Choose the form",
+                    "detail": "Compare control, liability, capital needs and local law. Take advice from someone experienced."
+                  },
+                  {
+                    "title": "Write the rules",
+                    "detail": "Cover admission, shares, votes, officers and terms, meeting notice, quorum, spending limits, surplus, losses, conflicts of interest, discipline with a hearing, exit payments and dissolution."
+                  },
+                  {
+                    "title": "Hold the founding meeting",
+                    "detail": "Read the rules, collect signed membership and payments, elect a chair, a treasurer and an auditor who are different people, and register the body."
+                  },
+                  {
+                    "title": "Run operations",
+                    "detail": "Assign each task an owner. Hold short work meetings weekly and board meetings monthly with cash, orders, safety and complaints on the agenda."
+                  },
+                  {
+                    "title": "Share surplus",
+                    "detail": "First pay debts and taxes, then fund repairs and a reserve, then distribute the rest by the written formula."
+                  },
+                  {
+                    "title": "Review yearly",
+                    "detail": "Present accounts to all members, elect officers, and decide whether to continue, change or close."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never make safety equipment, rest or fair pay depend on a surplus. Owners and members remain responsible for hazards to workers and neighbours."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set spending limits in writing: for instance a worker may buy small consumables, a manager may spend up to an agreed sum with a receipt, and anything larger, any borrowing and any sale of major equipment needs a board vote. For surplus, a worked rule might send a fifth to reserve, a fifth to repairs and renewal, and the rest to members in proportion to hours worked or purchases made, with losses covered first from reserve. Agree how departing members' shares are repaid, for example in instalments over a set period, so that one exit cannot drain the cash."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start with a trial order or a single season before buying costly equipment. Measure time and material used per unit during the trial and replace the guesses in your forecast with those figures."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree in advance how disputes are handled: first a direct talk, then a mediator chosen by both sides, and finally the court. Note each stage and its time limit in the rules, and keep paid work and safety duties going while the matter is heard. Review the rules after the first season, when real experience has shown which clauses were unclear, and amend them only by the voting majority the rules themselves require."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_cooperatives_and_firms_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f93_cooperatives_and_firms_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ask three members separately who may spend money, how surplus is divided and how to leave. Matching answers show the rules are understood."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Probable cause", "Action"],
+                "rows": [
+                  [
+                    "Cash short despite sales",
+                    "Late payment or stock build up",
+                    "Set credit terms and limits"
+                  ],
+                  [
+                    "Poor attendance",
+                    "Meetings pointless or ill timed",
+                    "Publish decisions to be made"
+                  ],
+                  [
+                    "One person decides all",
+                    "Weak delegation checks",
+                    "Rotate offices, require two approvals"
+                  ],
+                  ["Quarrels over departure", "Vague exit clause", "Amend by proper vote, mediate"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare actual break-even with the forecast after three months and revise price, cost or scale before reserves run out."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each month compare cash in hand with the forecast and explain differences of more than a modest amount. List money owed by customers by age. Count stock and tools against the register. Ask workers in private about injuries and near misses, because a silent safety book often means fear of reporting. At the annual meeting, let members question the accounts before any election, and give the auditor the floor without officers interrupting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, test continuity by letting the treasurer or key craftworker step aside for a week. If orders, payments or production stop, document the missing knowledge and train a second person."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_cooperatives_and_firms_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f93_cooperatives_and_firms_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Durable enterprises can run mills, water works, clinics and networks, employ apprentices under [[Apprenticeship]] and form the members of mutual funds in [[Insurance and Risk]]. Their governance practice prepares the wider checks in [[Institutions and Accountability]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clear forms of enterprise allow strangers to invest and work together at a scale that kinship alone cannot support, while leaving an honest route to close a venture that no longer serves its members."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f93_insurance_and_risk_understand",
+    "floorId": "floor_93",
+    "subjectId": "f93_insurance_and_risk",
+    "shelf": "Understand",
+    "title": "How insurance and risk works",
+    "description": "Measuring risks, reducing them and pooling the remaining losses fairly so that misfortune does not ruin households.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f93_insurance_and_risk_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f93_insurance_and_risk_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Risk combines how likely a loss is and how large it would be. The choices are to avoid it, reduce it, keep it or share it. Insurance shares it: many pay a modest premium into a fund and the few who suffer a covered loss are paid from it. It does not prevent loss."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pooling works best when many members face similar, independent risks. The average loss then becomes fairly predictable, a result related to the law of large numbers in [[Probability]]. Expected loss is probability times size. If a loss of 1000 has a one in fifty chance each year, the expected cost is 20. The premium must add running costs and a margin to build reserves."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When a flood or drought hits everyone together, the risks are correlated and a local pool fails just when needed. Larger areas, reserves, agreements with other pools and public support help. People who know their risk is high are keener to join, called adverse selection. Cover may also reduce care, called moral hazard. Shared membership of whole groups, a share of loss kept by the claimant and inspection reduce both."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keeping a risk is sensible when losses are small and frequent, since the cost of administering claims would exceed the benefit; savings cover them better. Insurance earns its place for losses that are uncommon yet large enough to push a household into hunger or debt."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_insurance_and_risk_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f93_insurance_and_risk_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Risk", "Poolable?", "Notes"],
+                "rows": [
+                  ["House fire", "Usually well", "Spread across districts"],
+                  ["Single animal death", "Fairly well", "Needs care standards and proof"],
+                  ["Illness and injury", "Possible with broad membership", "Needs fair rules"],
+                  ["District flood", "Poorly alone", "Requires reserves or wider sharing"],
+                  ["Deliberate loss", "Excluded", "Needs investigation and hearing"],
+                  ["Slow predictable wear", "Not insurable", "Budget for maintenance"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A sound fund shows written cover, a member register, a claims ledger, reserves actually held and published yearly results."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reserves must be real and reachable: cash, deposits with a sound lender or stored goods counted by an auditor. Promises of future contributions are weaker, because they may fail when everyone has suffered."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A risk register lists each hazard, its estimated chance, size of loss, owner and chosen response."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_insurance_and_risk_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f93_insurance_and_risk_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Premiums set by goodwill soon empty the fund. A few quiet years tempt members to cut payments just before a bad one. Vague wording produces quarrels. Excluding the weakest can leave those most in need unprotected, which is a public question, not only arithmetic."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimates from short records are very uncertain, especially for rare large events and a changing climate. Trigger based cover, paying when rain at a gauge falls below a level, is quick and cheap to verify but may miss a farmer who lost a crop while the gauge did not trigger."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Averages hide variation. A fund expecting two fires a year may well face five in a bad year, so reserve for the spread and not only the mean."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f93_insurance_and_risk_build",
+    "floorId": "floor_93",
+    "subjectId": "f93_insurance_and_risk",
+    "shelf": "Build",
+    "title": "Building insurance and risk from scratch",
+    "description": "Measuring risks, reducing them and pooling the remaining losses fairly so that misfortune does not ruin households.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f93_insurance_and_risk_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f93_insurance_and_risk_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Event records from [[Natural Hazards]] and climate normals from [[Climate Systems]]",
+                  "Probability and spread from [[Probability]] and [[Statistics]] (floor 74)",
+                  "Safe custody from [[Banking and Public Finance]]",
+                  "Governance from [[Cooperatives and Firms]] and appeals from [[Courts and Fairness]]",
+                  "Health counts from [[Health Records]] where health cover is considered",
+                  "A ledger, founding members and an independent auditor"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Consult likely members about what loss they fear most, what they can afford and when they have money, since collecting just after harvest may succeed where monthly collection fails."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_insurance_and_risk_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f93_insurance_and_risk_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose one risk",
+                    "detail": "Start with a clear, provable loss such as house fire or working animal death. Define what is covered and excluded in plain words."
+                  },
+                  {
+                    "title": "Count the past",
+                    "detail": "Gather at least ten years if possible: number at risk each year, number of losses and cost. Note poor evidence."
+                  },
+                  {
+                    "title": "Estimate premium",
+                    "detail": "Divide total losses by total member-years to get the average cost. Add running cost and a safety loading, commonly a sizeable fraction while the pool is young. For an average of 20, costs of 3 and loading of 7, charge 30."
+                  },
+                  {
+                    "title": "Set limits",
+                    "detail": "Fix the maximum payment, the claimant's share, a waiting period after joining and what happens if funds are short, such as equal proportional reduction."
+                  },
+                  {
+                    "title": "Fund the start",
+                    "detail": "Collect premiums before cover begins. Keep payments restricted until a reserve of at least one bad year has been built, or limit the payment per event."
+                  },
+                  {
+                    "title": "Require prevention",
+                    "detail": "Agree reasonable measures, such as cleared chimneys or vaccinated animals, and reward them with advice and lower charges where evidence supports it."
+                  },
+                  {
+                    "title": "Handle claims",
+                    "detail": "Record date of notice, inspect promptly with two assessors, decide within a stated number of days, give reasons in writing and allow appeal to people not involved."
+                  },
+                  {
+                    "title": "Test extremes",
+                    "detail": "Imagine a tenth, a quarter and half of members claiming at once. Write exactly what is paid from reserves and partners."
+                  },
+                  {
+                    "title": "Report and adjust",
+                    "detail": "Yearly, publish premiums, claims, costs and reserves, and recalculate using the longer record."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not promise more than the fund can pay. State clearly to every member that cover is limited, and never use reserves for unrelated spending."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Worked example: 200 houses recorded 20 destructive fires over ten years. That is 20 losses in 2000 house-years, a chance of about one in a hundred. If the maximum payment is 500, expected cost per house per year is 5. Adding 1 for running costs and 3 for safety gives a premium of 9, so 200 members pay 1800 a year. Expected claims are 1000, and a bad year of five fires costs 2500. Until reserves exceed that, state in the rules how payments are scaled down."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Verify a claim with the facts agreed in advance: member paid up, event covered, loss measured against the register made at joining. Assessors should not be relatives or creditors of the claimant. Pay an urgent first part quickly where the loss is plain."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the register of insured property each year, because repairs, new buildings and sales change values. A member who insures for more than the property is worth gains from a loss, so pay no more than the proven value. If two funds cover the same loss, agree that their combined payment cannot exceed it. Record refusals with the exact rule applied."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_insurance_and_risk_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f93_insurance_and_risk_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Compare claims with premiums over several years. Check the register for people who paid but are missing from cover and for claims without evidence."
+              },
+              {
+                "kind": "table",
+                "columns": ["Sign", "Cause", "Remedy"],
+                "rows": [
+                  [
+                    "Claims exceed premiums repeatedly",
+                    "Price too low or risk changed",
+                    "Recalculate, strengthen prevention"
+                  ],
+                  ["Only high risk members join", "Adverse selection", "Enrol whole groups"],
+                  [
+                    "Claims cluster after joining",
+                    "No waiting period or fraud",
+                    "Amend rules, investigate fairly"
+                  ],
+                  ["Payments slow", "Unclear evidence list", "Publish simple requirements"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simulate fifty years with dice or random numbers using your estimated chances and count how often the fund runs out."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold a yearly meeting where claims, refusals and appeals are summarised without exposing private details. Count lapsed members and ask why they left. Compare prevention advice with causes of loss; if most fires start from the same stove fault, fund repairs. Have an outsider recalculate the premium from the ledger, and mark clearly how uncertain the estimate remains with a short record."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count the days from notice to payment for each claim and publish the typical and the longest delay. A fund that pays late forces members to sell tools or animals, which is the very harm it exists to prevent. Where delay comes from missing evidence, collect that evidence at the time of joining."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_insurance_and_risk_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f93_insurance_and_risk_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Shared protection lets farmers try improved seed, builders borrow and families recover without selling tools. Loss ledgers sharpen priorities in [[Disaster Preparedness]] and [[Resilient Infrastructure]], and give planners evidence on which hazards cost the most."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The habit of writing down chances and costs improves choices even where no fund exists, such as how much seed to hold back or whether a second pump is worth its price."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f93_institutions_and_accountability_understand",
+    "floorId": "floor_93",
+    "subjectId": "f93_institutions_and_accountability",
+    "shelf": "Understand",
+    "title": "How institutions and accountability works",
+    "description": "Building offices and rules that keep power answerable, expose mistakes early and correct them peacefully.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f93_institutions_and_accountability_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f93_institutions_and_accountability_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Institutions are durable rules and roles that outlast the people who fill them. They reduce the need to renegotiate trust each time. Accountability means that someone must give an account of what they did, an independent party can examine it, and consequences or correction can follow."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Power tends to protect itself, so divide it. Those who make rules, carry them out and judge disputes should be distinct where numbers allow. The person who spends should not be the only one who records, and neither should audit. Terms of office end, removal has a fair process, and records are open by default with narrow, written exceptions for privacy and safety."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Information is the lifeblood. Free reporting, protection of complainants and a press able to question officials catch errors that insiders miss. This extends [[Councils and Voting]] and [[Courts and Fairness]]. Legitimacy comes from fair process and results that people can see, and from limits that protect minorities, as set out in [[Rights and Duties]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Accountability works at several distances. Neighbours notice daily conduct, auditors examine records, courts judge legality and voters judge the whole. Each misses things the others see, so relying on any one of them is risky."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_institutions_and_accountability_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f93_institutions_and_accountability_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Mechanism", "Purpose", "Sign it is hollow"],
+                "rows": [
+                  ["Published budget", "Compare promise with spending", "Totals without detail"],
+                  [
+                    "Independent audit",
+                    "Test records",
+                    "Auditor chosen and paid at pleasure of audited"
+                  ],
+                  ["Election", "Replace peacefully", "No real rival or secret count"],
+                  ["Complaint office", "Hear grievances", "No reference numbers or replies"],
+                  ["Open meeting", "Observe decisions", "Deals settled beforehand"],
+                  ["Court review", "Check legality", "Rulings ignored"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good records are dated, numbered, signed and kept in order, with corrections struck through and initialled instead of erased. Missing pages, duplicate numbers and entries written all at once are warning signs that merit enquiry, though not proof of wrongdoing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Trusted bodies also state their limits, publish unwelcome findings and answer hard questions with documents. Watch what happens to the person who raised the last awkward point: that tells more about an institution than its charter does."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_institutions_and_accountability_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f93_institutions_and_accountability_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Writing a rule is not the same as practising it. Too many approvals can stop useful work and push people into informal shortcuts. Targets can be gamed: counting closed complaints rewards closing, not solving. Secrecy justified by emergency tends to linger."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Institutions copied from elsewhere may not fit local custom, and custom may itself be unfair. No design removes the need for people willing to refuse wrong orders. Judging performance requires several measures and testimony from those affected."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "People who report wrongdoing may face retaliation. Offer confidential channels, limit who sees names and never promise anonymity you cannot keep."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Punishing every mistake harshly encourages concealment. Learning reviews that ask how the system allowed an error can run beside, but not replace, judgement of deliberate abuse."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Capture is another risk, in which a checking body comes to serve those it should check, through gifts, shared interests or long familiarity."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f93_institutions_and_accountability_build",
+    "floorId": "floor_93",
+    "subjectId": "f93_institutions_and_accountability",
+    "shelf": "Build",
+    "title": "Building institutions and accountability from scratch",
+    "description": "Building offices and rules that keep power answerable, expose mistakes early and correct them peacefully.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f93_institutions_and_accountability_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f93_institutions_and_accountability_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Charter and offices from [[Law and Governance]] and [[Public Works Administration]] (floor 31)",
+                  "Accounts from [[Banking and Public Finance]]",
+                  "Records kept under [[Libraries and Archives]] and [[Databases]], with tamper checks from [[Public Key Cryptography]]",
+                  "Notices from [[Newspapers and Notices]] (floor 57)",
+                  "Reasoning habits from [[Logic and Reasoning]]",
+                  "Willing reviewers from outside the office being examined"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Begin with one service that people care about and whose results are visible, such as water supply. Gather its rules, budget, staff list and complaint history, and agree with the council that findings will be published."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_institutions_and_accountability_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f93_institutions_and_accountability_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Map powers",
+                    "detail": "For one public service list every decision: who proposes, approves, pays, records, checks and hears appeals. Circle any person holding two conflicting roles."
+                  },
+                  {
+                    "title": "Write duties",
+                    "detail": "Give each office a one-page statement of purpose, limits, reporting dates, term length, deputy and removal process."
+                  },
+                  {
+                    "title": "Declare interests",
+                    "detail": "Officials list property, debts and family ties relevant to decisions, update yearly and leave the room when conflicted."
+                  },
+                  {
+                    "title": "Open the records",
+                    "detail": "Publish budgets, contracts, minutes and results on a board and in the archive within fixed times. Write which items are withheld, why, by whom and until when."
+                  },
+                  {
+                    "title": "Receive complaints",
+                    "detail": "Offer spoken and written routes, give a receipt number, acknowledge within a few days, investigate by someone uninvolved and reply with reasons by a deadline."
+                  },
+                  {
+                    "title": "Audit",
+                    "detail": "Draw random samples of payments and visit the physical work they paid for. Count stock unannounced."
+                  },
+                  {
+                    "title": "Review decisions",
+                    "detail": "For large choices, record the expected result, evidence and a review date. At that date compare and publish."
+                  },
+                  {
+                    "title": "Sanction fairly",
+                    "detail": "Notify the accused, share evidence, hear the reply, decide proportionately and allow appeal. Separate honest error from deceit."
+                  },
+                  {
+                    "title": "Renew",
+                    "detail": "Every few years invite residents to propose changes, requiring wider agreement to alter core protections than ordinary rules."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Confronting violent or armed wrongdoers can get investigators and witnesses killed. Do not investigate alone; use lawful authority, protect witnesses and put safety ahead of speed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A simple worked chain for buying pipe shows separation: the water keeper requests with quantity and reason, the council officer approves within budget, a third person receives and measures the goods and signs, the treasurer pays only on matching request, approval and receipt, and the auditor later visits the trench. No single person can invent a purchase without another noticing. In a very small settlement where one person must hold two roles, compensate with public reading of payments at meetings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set deadlines that can be checked, for example minutes posted within ten days, complaints acknowledged within three and answered within thirty, accounts audited within two months of year end. Name who acts when a deadline is missed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Train newcomers to each office with a written handover listing open cases, money held, keys, passwords changed and promises made. Require both the outgoing and incoming holder to sign it before a witness."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_institutions_and_accountability_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f93_institutions_and_accountability_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Ask a resident with no connections to find last year's spending on a named bridge. Time the search. Send a test enquiry and see whether the receipt and reply meet deadlines."
+              },
+              {
+                "kind": "table",
+                "columns": ["Failure", "Correction"],
+                "rows": [
+                  ["Records late", "Set dates with a named keeper"],
+                  ["Audit findings repeat", "Council must answer publicly with plan"],
+                  ["Complaints rare but rumours many", "Add confidential routes, show outcomes"],
+                  ["One person indispensable", "Train deputy and rotate duties"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check that at least one past official decision has actually been reversed or corrected through these channels; if none ever has, find out whether the checks have teeth."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count how many deadlines were met in the last quarter and post the figure. Sample closed complaints and ask the complainants whether the problem was actually solved. Review who attends meetings and who never does, then change time, place or language to reach them. Examine the checkers too: auditors rotate, publish their method and answer written objections. Compare the powers used in any emergency with what the law allowed and confirm they ended on time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repeat the whole review after a year with a different reviewer. Compare findings, list those still open and ask the council to give a dated answer for each one in public."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f93_institutions_and_accountability_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f93_institutions_and_accountability_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Accountable bodies can be trusted with grids, health data, reactors and shared water. They support [[Digital Ethics]] and [[Genetic Ethics]] in practice and form the foundation for [[Planning the Next Century]], since long plans survive only where mistakes can be admitted and mended without violence."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A society that can correct itself can take on difficult technology with less fear, because there is a route for a technician or neighbour to raise an alarm and be heard before harm spreads."
+              },
+              {
+                "kind": "paragraph",
+                "text": "These habits spread: workshops, schools and clinics that see public offices keeping honest records tend to be asked, reasonably, to do the same."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

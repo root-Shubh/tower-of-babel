@@ -1,0 +1,1443 @@
+[
+  {
+    "id": "f48_oxidation_and_reduction_understand",
+    "floorId": "floor_48",
+    "subjectId": "f48_oxidation_and_reduction",
+    "shelf": "Understand",
+    "title": "How oxidation and reduction work",
+    "description": "Explaining how metals gain and lose oxygen and electrons in furnaces and solutions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f48_oxidation_and_reduction_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f48_oxidation_and_reduction_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Oxidation originally meant joining with oxygen, and reduction meant removing it, as when ore is reduced to metal. The wider idea is a transfer of electrons: the substance that gives them up is oxidised and the one that receives them is reduced. The two always happen together, so nothing can be reduced unless something else is oxidised."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In a furnace, charcoal burns partly to carbon monoxide, a gas that takes oxygen from metal oxides and becomes carbon dioxide. In a solution, an iron nail dipped in copper salt dissolves while copper plates onto it: iron gives electrons and copper particles accept them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Metals differ in how firmly they hold oxygen. Copper, lead and tin are freed at moderate temperatures. Iron needs more heat and a strongly reducing gas. Zinc needs heat above its own boiling point. Aluminium and magnesium cannot be freed by charcoal in ordinary furnaces and require large electric power."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electron transfer can be followed by counting. In the nail experiment each iron particle usually gives up two electrons and each copper particle accepts two, so one replaces the other in equal count. Because their atomic masses differ, about 56 grams of iron releases about 63.5 grams of copper. Such figures connect furnace and solution work to the weighing methods of [[Reactions and Balancing]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_oxidation_and_reduction_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f48_oxidation_and_reduction_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Sign", "Likely condition"],
+                "rows": [
+                  [
+                    "Clear, short, bluish flame at the furnace top",
+                    "Carbon monoxide burning, reducing gas present"
+                  ],
+                  ["Plenty of air, bright clean flame in kiln", "Oxidising"],
+                  ["Smoky, dull flame", "Reducing or poorly burning"],
+                  ["Black scale on hot iron", "Iron oxidised"],
+                  ["Red copper turning black on heating", "Copper oxidised"],
+                  ["Black copper oxide turning pink in charcoal", "Reduced"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reducing agents include charcoal, coke and carbon monoxide. Oxidising agents include air, and saltpetre-like substances which react fiercely. A reactivity series, from most to least reactive, runs roughly: potassium, sodium, calcium, magnesium, aluminium, zinc, iron, tin, lead, copper, silver, gold. A metal higher in the list can displace one lower from its compounds."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fluxes are neither reducing nor oxidising agents in the main sense. They combine with unwanted rock to form a runny slag that lets metal drops sink and join. Sand helps with iron-rich waste, lime or iron minerals help with sandy waste, and the right choice is found by trial."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_oxidation_and_reduction_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f48_oxidation_and_reduction_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "People often think heat alone frees metal. Without a reducing gas reaching the ore, heating may only roast it. Too much air in the working zone reoxidises metal, while too little air gives too little heat. Fine ore blows out or packs and blocks the gas."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The series predicts direction, not speed, and surface films can stop a reaction that should proceed. Aluminium looks unreactive because of its tight oxide skin. Your judgement of furnace atmosphere from flame colour is only approximate."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Carbon monoxide is invisible and odourless and kills quickly. Furnaces and demonstrations belong in open air; leave at once if anyone has headache, dizziness or confusion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Another misunderstanding is that charcoal is only fuel. In a furnace it supplies heat and also the reducing gas and the carbon that dissolves into iron, so changing the ratio of charcoal to air alters the product as well as the temperature."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f48_oxidation_and_reduction_build",
+    "floorId": "floor_48",
+    "subjectId": "f48_oxidation_and_reduction",
+    "shelf": "Build",
+    "title": "Building a redox study set from scratch",
+    "description": "Explaining how metals gain and lose oxygen and electrons in furnaces and solutions.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f48_oxidation_and_reduction_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f48_oxidation_and_reduction_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Item", "From floor", "Notes"],
+                "rows": [
+                  ["Small charcoal furnace and bellows", "34 (Furnaces and Bellows)", "Outdoors"],
+                  ["Crucibles with lids and tongs", "36 (Crucible Steel)", "Dry and preheated"],
+                  ["Copper strip, clean iron nails", "34, 38", "Bright surfaces"],
+                  ["Charcoal powder", "17 (Charcoal Making)", "Dry"],
+                  ["Balance and records", "46 (Reactions and Balancing)", "Weigh all stages"],
+                  ["Weak acid and salt", "47 (Acids and Bases)", "For solutions"],
+                  [
+                    "Copper green mineral such as malachite",
+                    "33 (Prospecting for Ores)",
+                    "Identified sample"
+                  ],
+                  ["Eye protection, leather apron", "46 (Chemical Safety)", "Required"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a calm dry day and a furnace position where smoke blows away from houses. Number crucibles, weigh each one empty and keep a lidded sand tray for hot items, since a glowing crucible looks harmless in daylight. Agree one person to run the fire and another to record, with both able to see the whole working area. Prepare record columns for mass before, mass after, time at heat, colour of fire and appearance of product."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_oxidation_and_reduction_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f48_oxidation_and_reduction_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Oxidise copper",
+                    "detail": "Weigh a thin clean strip of about 5 grams. Heat in the open part of a charcoal fire at dull to bright red for ten minutes, cool on a clean tile and weigh. The black coat adds a small mass; handle gently so flakes are not lost."
+                  },
+                  {
+                    "title": "Reduce the coat",
+                    "detail": "Bury the blackened strip in charcoal powder in a lidded crucible and hold at red heat for twenty minutes. Let it cool completely under the lid before opening, or hot copper blackens again. A salmon-pink surface shows reduction."
+                  },
+                  {
+                    "title": "Roast a carbonate ore",
+                    "detail": "Powder 20 grams of green copper carbonate while damp, dry it and heat gently in an open crucible until it turns uniformly black and mass stops falling. Carbon dioxide and water have left."
+                  },
+                  {
+                    "title": "Smelt the oxide",
+                    "detail": "Mix the black powder with about a quarter of its mass of charcoal, cover with more charcoal, lid ajar, and heat strongly with bellows above the melting point of copper, about 1085 degrees C, bright yellow-orange, for thirty minutes. Cool and look for metal beads."
+                  },
+                  {
+                    "title": "Weigh and compare",
+                    "detail": "Wash beads free of ash by panning. Compare with theory: pure malachite holds a little over half its mass as copper. Recovery in small crucibles is often much lower."
+                  },
+                  {
+                    "title": "Show displacement",
+                    "detail": "Place a bright iron nail in a weak copper-bearing solution made by warming copper oxide in strong vinegar and filtering. Over an hour or more a reddish film appears on the iron."
+                  },
+                  {
+                    "title": "Build your own series",
+                    "detail": "In identical jars of weak vinegar place strips of zinc, iron, tin, lead and copper. Observe bubbles and loss of mass over several days. Discard all liquids to the metal waste jar."
+                  },
+                  {
+                    "title": "Test furnace atmosphere",
+                    "detail": "Place small bright copper tags at different heights in a cooling kiln or furnace run and examine which come out black and which bright."
+                  },
+                  {
+                    "title": "Summarise",
+                    "detail": "Draw the furnace in section and mark where air burns charcoal, where gas reduces ore and where metal collects."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_oxidation_and_reduction_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f48_oxidation_and_reduction_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mass should rise on oxidation and fall on reduction, with the strip returning close to its original weight if no scale was lost. Repeat the nail test with a copper strip in an iron-bearing solution: nothing should plate, confirming direction."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "No metal beads: temperature too low, too much air or ore too impure; run hotter and longer.",
+                  "Spongy copper: not fully melted; remelt under charcoal.",
+                  "Black beads after cooling: opened too early.",
+                  "No displacement on the nail: grease on iron or solution too weak.",
+                  "Slag glassy and green: copper lost into slag; adjust flux with trials."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never drop wet ore or damp tools into a hot crucible; trapped water flashes to steam and throws molten metal."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Many ores carry arsenic, which gives a garlic-like smell on heating. Stop, move upwind and reject the ore. Absence of smell does not prove safety."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Calculate expected changes before judging them. A 5.00 gram copper strip fully converted to black oxide would reach about 6.26 grams, but ten minutes of heating oxidises only the surface, so a small fraction of that gain is normal. A gain larger than the theoretical limit means ash or charcoal is stuck to the sample. Brush it very gently while wet to avoid dust and reweigh when dry."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Apply the findings to a working furnace. Compare two matched smelting runs in which only the ratio of charcoal to ore differs, then record button mass, slag appearance and fuel used. Repeat before changing standard practice, because wind, damp charcoal and bellows rhythm vary between days. Note the weather and the operator for each run. When a result surprises you, test the explanation with a small crucible before spending a whole furnace charge on it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_oxidation_and_reduction_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f48_oxidation_and_reduction_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You can now diagnose smelting faults in [[Copper Smelting]] and [[Bloomery Smelting]], understand carbon control in [[Carbon and Steel]], and approach [[Assaying]]. Electron transfer leads onward to [[Electrorefining Principles]] and [[Batteries and Cells]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Understanding of atmosphere also improves pottery colours in kilns and lime burning, where air supply changes the product, and it explains why damp stored metal tarnishes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f48_assaying_understand",
+    "floorId": "floor_48",
+    "subjectId": "f48_assaying",
+    "shelf": "Understand",
+    "title": "How assaying works",
+    "description": "Measuring how much useful or precious metal an ore or alloy contains.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f48_assaying_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f48_assaying_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An assay is a small, careful test that predicts what a large quantity will yield. It answers whether ore is worth digging, whether a delivered metal matches its description and how a furnace charge should be mixed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Two things decide accuracy: sampling and separation. If the small portion does not represent the heap, perfect analysis still gives a wrong answer. Separation then isolates the metal or a compound of it, which is weighed, or compares a property such as density or streak against known standards."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Results are stated as a fraction by mass: parts per hundred for base metals and parts per thousand for precious metals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every assay needs a reference. A balance is compared with standard weights, a colour with prepared solutions and a smelt with a sample of known content. Without a reference the result is only a comparison between your own samples, which is still useful for choosing the richer of two diggings."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_assaying_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f48_assaying_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Gravity concentration: panning separates dense gold, tin stone and lead minerals from light rock.",
+                  "Density test: measures the proportions in a two-metal alloy of known parts.",
+                  "Touchstone: a dark hard fine-grained stone on which gold alloys leave streaks compared with known needles.",
+                  "Small smelt: reduce a weighed ore sample and weigh the metal button.",
+                  "Colour comparison: copper solutions show blue or green, deeper with more copper.",
+                  "Cupellation: the old fire method in which precious metals are collected in lead and the lead then absorbed into a porous cup."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a gold and copper alloy, densities lie between about 8.9 and 19.3 grams per cubic centimetre. Silver is about 10.5, so three-metal mixtures cannot be solved by density alone."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Common ores differ in theoretical metal content when pure: tin stone holds about 79 parts per hundred of tin, galena about 87 of lead and chalcopyrite about 35 of copper. Real heaps contain much waste rock, so measured values are far lower."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_assaying_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f48_assaying_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Choosing the prettiest lumps gives wildly high results. Contaminated crucibles carry metal from one assay to the next. Single trials hide error. Hollow or porous objects give false density, and a thick plating defeats a surface streak."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Your assays have uncertainty, often several parts in a hundred for small smelts. State it. Traces of precious metal in ordinary rock may be real yet far too small to repay work. Fire assay with lead is accurate in trained hands with proper extraction, but exposes workers to lead fume and contaminated cups; this guide does not give its procedure."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Cupellation in open workshops was used for centuries and poisoned many assayers. Treat it as history unless a properly enclosed, extracted and monitored facility exists."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Mercury was long used to gather gold. Its vapour damages the brain and kidneys and poisons rivers. Never use it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Bias creeps in when the tester hopes for a result or is paid according to it. Use numbered samples whose origin is hidden, and let buyer and seller each hold a sealed reserve."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f48_assaying_build",
+    "floorId": "floor_48",
+    "subjectId": "f48_assaying",
+    "shelf": "Build",
+    "title": "Building an assay station from scratch",
+    "description": "Measuring how much useful or precious metal an ore or alloy contains.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f48_assaying_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f48_assaying_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Item", "From floor", "Notes"],
+                "rows": [
+                  [
+                    "Sensitive balance with small weights",
+                    "28 (Weights and Balances)",
+                    "Shielded from draught"
+                  ],
+                  ["Pan and washing trough", "33 (Ore Preparation)", "With settling tank"],
+                  ["Hammer, iron plate, screens", "35, 38", "For crushing damp"],
+                  ["Small furnace and dedicated crucibles", "34, 36", "Numbered"],
+                  ["Density apparatus", "46 (Elements and Compounds)", "Thread and water cup"],
+                  ["Fine-grained black stone", "33 (Reading Rocks)", "Touchstone"],
+                  ["Reference alloys of known mix", "34 (Bronze Alloys)", "Weighed when made"],
+                  ["Soda ash or borax if identified", "47 (Soda Ash)", "Flux"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set the station in a clean room separate from the smelting floor so that ore dust does not reach the balance. Use a separate set of tools for crushing rich and poor material, or scrub and test them between samples by grinding clean sand and panning it. Prepare an assay book with columns for sample number, place, date, mass taken, mass of concentrate, button mass, corrected content and analyst."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_assaying_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f48_assaying_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Sample the heap",
+                    "detail": "Take at least twenty fist-sized portions from evenly spaced points and depths. Crush all together to pea size, mix by shovelling into a cone three times, flatten and divide into quarters. Keep two opposite quarters and repeat until about 1 kg remains."
+                  },
+                  {
+                    "title": "Grind and split",
+                    "detail": "Grind damp to sand fineness, dry, mix and split to three portions of 50 grams each. Seal one as a reserve."
+                  },
+                  {
+                    "title": "Concentrate",
+                    "detail": "Pan one portion over a tank so that nothing is lost. Dry the heavy part and weigh. Examine with a lens and note minerals."
+                  },
+                  {
+                    "title": "Roast if needed",
+                    "detail": "For sulphide or carbonate ores heat gently outdoors with excellent draught, standing upwind, until fumes cease. Reject arsenic-smelling material."
+                  },
+                  {
+                    "title": "Smelt a button",
+                    "detail": "Mix a weighed charge with charcoal and a measured flux, heat as for [[Copper Smelting]] or the relevant metal, cool, break the slag and collect every bead. Weigh to the smallest division."
+                  },
+                  {
+                    "title": "Run a blank and a standard",
+                    "detail": "Smelt flux and charcoal alone, which should give nothing, and a made-up sample containing a known mass of metal oxide, which shows what share your method recovers."
+                  },
+                  {
+                    "title": "Correct and report",
+                    "detail": "Divide button mass by sample mass for the raw figure, then adjust by the standard recovery. Report the mean of two or three runs with their spread."
+                  },
+                  {
+                    "title": "Test alloys by density",
+                    "detail": "Weigh the object dry and in suspended water to find volume. Compare density with a chart you made from reference alloys of 0, 25, 50, 75 and 100 parts."
+                  },
+                  {
+                    "title": "Streak test",
+                    "detail": "Draw object and reference needles side by side on the touchstone, compare colour in daylight, and clean the stone after."
+                  },
+                  {
+                    "title": "Close the record",
+                    "detail": "Return unused sample to its labelled bag, store the reserve for at least a season, enter results in ink and issue a signed copy to whoever requested the test, stating method and uncertainty."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_assaying_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f48_assaying_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Two workers assay the same split sample independently. Agreement within your stated uncertainty is success. Submit hidden standards from time to time so that honesty and technique are checked together."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Duplicate runs disagree: poor mixing or lost beads; grind finer and wash slag carefully.",
+                  "Standard recovery low: flux or temperature unsuitable.",
+                  "Blank gives metal: contaminated crucible or flux; discard.",
+                  "Density between references yet colour wrong: a third metal is present.",
+                  "Large coarse gold flakes: sampling error is severe; take bigger samples."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Assay wastes, slags and wash water concentrate metals. Settle water, store solids in labelled lined bins and keep them from fields and wells."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test your sampling itself. Take two entirely separate samples from one heap by the same rules and carry both through. If they differ far more than duplicate portions of one ground sample, the sampling stage is the weak link, and more or larger increments are needed. If duplicate portions already disagree, grind finer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compare predictions with production. After a furnace campaign, divide metal obtained by ore charged and set it beside the assay figure. A consistent shortfall measures furnace loss, much of it in slag that may be worth reworking. A sudden change suggests a different ore, a fault in the furnace or dishonest weighing. Review such gaps openly with miners, smelters and the keepers of shared stores, as encouraged by [[Institutions and Accountability]] on a later floor."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_assaying_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f48_assaying_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Honest assay underpins [[Money and Credit]], fair ore purchase in [[Markets and Prices]], alloy control in [[Bronze Alloys]] and selection of ore for [[Prospecting for Ores]]. Later analytical tools appear in [[Spectroscopy]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A trusted assayer lets strangers trade ore and metal fairly, lets planners decide which deposit justifies a road and prevents fuel from being wasted on barren rock."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f48_zinc_lead_and_tin_handling_understand",
+    "floorId": "floor_48",
+    "subjectId": "f48_zinc_lead_and_tin_handling",
+    "shelf": "Understand",
+    "title": "How zinc, lead and tin work",
+    "description": "Using three low-melting metals with strict control of fumes, dust and contamination.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f48_zinc_lead_and_tin_handling_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f48_zinc_lead_and_tin_handling_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "All three melt at modest heat: tin near 232 degrees C, lead near 327 and zinc near 420. That makes them easy to cast and solder, and also easy to overheat. Zinc boils near 907 degrees C, so it leaves a hot furnace as vapour that burns to white smoke. This is why zinc is smelted by condensing vapour in closed retorts, an industrial method with serious hazards that is not described as a procedure here."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tin resists corrosion and is gentle to handle. Zinc protects iron by corroding first and combines with copper to give brass. Lead is dense, soft and long-lasting, and it is a cumulative poison with no known safe level of exposure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lead enters the body mainly by swallowing dust from hands and food and by breathing fine fume and dust. It lodges in bone and may be released for years afterwards. Because intake adds up, many small careless moments matter as much as one large one. Substituting another material is therefore the best control wherever one will serve."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_zinc_lead_and_tin_handling_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f48_zinc_lead_and_tin_handling_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Metal", "Appearance", "Test signs", "Main ore"],
+                "rows": [
+                  [
+                    "Tin",
+                    "Bright silver, creaks when bent",
+                    "Light for its group, density about 7.3",
+                    "Cassiterite, dense brown to black"
+                  ],
+                  [
+                    "Zinc",
+                    "Bluish grey, brittle when cold cast",
+                    "Density about 7.1, fizzes in vinegar slowly",
+                    "Sphalerite, resinous lustre"
+                  ],
+                  [
+                    "Lead",
+                    "Dull grey, marks paper, very soft",
+                    "Density about 11.3",
+                    "Galena, cubic, shiny, heavy"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Scrap mixtures are common: solders are tin with lead or other metals, pewter may contain lead, and zinc-coated iron has a spangled grey skin. Treat any unidentified soft grey metal as lead until density and behaviour show otherwise."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tin below roughly 13 degrees C can slowly change into a grey crumbly form, a process encouraged by long severe cold and hindered by small amounts of other metals. Store pure tin indoors. Zinc becomes workable for bending and rolling when warmed to somewhat above the boiling point of water."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_zinc_lead_and_tin_handling_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f48_zinc_lead_and_tin_handling_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mistakes include melting indoors or over a cooking fire, using kitchen vessels, sanding or scraping lead paint dry, eating with unwashed hands and taking work clothes home. Fuming rises steeply with overheating. Cloth masks do not protect against metal fume."
+              },
+              {
+                "kind": "paragraph",
+                "text": "You cannot detect lead exposure reliably by symptoms, which appear late and resemble other illness. Blood testing needs facilities you may not have, so prevention is the only dependable measure. Children and unborn babies are harmed at very low exposure."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Keep children and pregnant or breastfeeding people entirely away from lead work, its dust, clothing and waste."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Heating zinc or zinc-coated metal strongly produces fumes that cause fever and breathing trouble. Remove coatings by mechanical means where possible and work outdoors upwind; seek skilled care for breathing difficulty."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recasting old metal without knowing its history can spread other poisons such as cadmium, which resembles zinc work scrap in places and is dangerous as fume. Reject bright-plated or unidentified fittings."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f48_zinc_lead_and_tin_handling_build",
+    "floorId": "floor_48",
+    "subjectId": "f48_zinc_lead_and_tin_handling",
+    "shelf": "Build",
+    "title": "Building a safe low-melt workshop from scratch",
+    "description": "Using three low-melting metals with strict control of fumes, dust and contamination.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f48_zinc_lead_and_tin_handling_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f48_zinc_lead_and_tin_handling_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Item", "From floor", "Notes"],
+                "rows": [
+                  [
+                    "Open-sided shed downwind of homes",
+                    "11 (Settlement Planning)",
+                    "Paved, washable floor"
+                  ],
+                  ["Temperature-controlled small stove", "17, 19", "Separate from forge"],
+                  ["Dedicated iron ladles and pots with lids", "35, 36", "Marked, never for food"],
+                  ["Clay or stone moulds", "34 (Casting)", "Bone dry"],
+                  ["Gloves, apron, face shield", "46 (Chemical Safety)", "Stay at the shed"],
+                  ["Wash station and change area", "23 (Sanitation)", "Soap and running pour"],
+                  ["Waste jars and register", "46", "Dross is hazardous"],
+                  ["Resin or approved flux", "17 (Tar and Pitch)", "Reduces dross"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide whether the job needs lead at all. Fishing weights, roofing flashings and pipes may have substitutes in stone, iron, copper, tin or clay. Where lead work continues, name the trained workers, limit their hours at the pot and record each session so that long-term exposure is visible."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_zinc_lead_and_tin_handling_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f48_zinc_lead_and_tin_handling_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Zone the site",
+                    "detail": "Mark a dirty zone for work, a middle zone for changing and a clean zone for food. Draw drainage so wash water goes to a lined settling pit."
+                  },
+                  {
+                    "title": "Sort the feed",
+                    "detail": "Separate tin, lead, zinc and mixed scrap by density and marks. Reject sealed items, batteries and anything painted or unknown."
+                  },
+                  {
+                    "title": "Dry everything",
+                    "detail": "Warm scrap and moulds away from the pot for at least thirty minutes. Hollow pieces are opened and drained."
+                  },
+                  {
+                    "title": "Melt low and slow",
+                    "detail": "Heat only until fully liquid plus a small margin. A dry wooden splinter that merely browns indicates tin or lead hot enough; flames, bright colours on the surface and smoke show too much heat. These cues are approximate."
+                  },
+                  {
+                    "title": "Keep covered",
+                    "detail": "Leave the lid on except when charging, fluxing or skimming. Stand upwind."
+                  },
+                  {
+                    "title": "Skim into closed jar",
+                    "detail": "Lift dross gently to avoid dust, place in a labelled lidded jar and store for later expert recovery."
+                  },
+                  {
+                    "title": "Pour",
+                    "detail": "Set moulds in a sand tray. Pour in a steady stream with the body to one side. Leave to set undisturbed."
+                  },
+                  {
+                    "title": "Clean wet",
+                    "detail": "After cooling, wipe all surfaces with damp rags that remain in the shed. Never dry-sweep."
+                  },
+                  {
+                    "title": "Wash and change",
+                    "detail": "Remove apron and gloves, wash hands, face and forearms thoroughly before leaving, and launder work cloths separately."
+                  },
+                  {
+                    "title": "Log the session",
+                    "detail": "Record metal, mass in and out, who worked and any incident."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_zinc_lead_and_tin_handling_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f48_zinc_lead_and_tin_handling_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Weigh metal in and castings plus dross out; unexplained loss suggests fume, spills or careless skimming. Wipe a table in the clean zone with a white damp cloth: grey marks show contamination is travelling. Observe whether workers actually wash before eating."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Spitting during pour: moisture; stop and dry moulds longer.",
+                  "Thick dross: overheated or dirty feed.",
+                  "Smoke from pot: lower heat, cover and withdraw.",
+                  "Casting full of holes: gas, damp or too cool a pour.",
+                  "Stomach pain, tiredness, wrist weakness or irritability in a worker: remove from exposure and seek skilled care."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Water on molten metal causes violent eruption. Put out nearby fires with dry sand and never pour water on a melt."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect the shed weekly. Floors and benches should be free of grey dust and beads, waste jars closed, pots covered and food absent. Check the settling pit and have it cleared with damp methods into sealed containers. Never spread its sludge on land. Test moulded goods by sectioning one from each batch to look for voids and trapped dross, and check that tin solder flows brightly on clean copper."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the workers as well as the work. Ask at intervals about headaches, cough, stomach pain, sleep, memory and grip strength, and note answers privately. Do not treat absence of complaints as proof of safety. If any child in a worker's household shows unexplained illness, delay in learning or stomach trouble, consider carried dust, stop the exposure and seek medical advice."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_zinc_lead_and_tin_handling_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f48_zinc_lead_and_tin_handling_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Controlled work supplies solder for [[Welding and Soldering]], zinc coating for [[Corrosion and Protection]], brass and bronze for fittings, and type metal for [[Movable Type]], where the same hygiene rules apply. Lead water pipes should be replaced with safer material under [[Pipes and Valves]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reliable tin and zinc also make food cans, roofing and brass instruments possible later, provided food-contact items are free of lead."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f48_electrorefining_principles_understand",
+    "floorId": "floor_48",
+    "subjectId": "f48_electrorefining_principles",
+    "shelf": "Understand",
+    "title": "How electrorefining works",
+    "description": "Using electric current to move and purify metals, understood through safe small demonstrations.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f48_electrorefining_principles_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f48_electrorefining_principles_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Passing direct current through a solution of a metal salt carries metal particles from one plate to another. The plate joined to the positive side, the anode, dissolves. Metal deposits on the plate joined to the negative side, the cathode. In copper refining, an impure copper anode dissolves, nearly pure copper builds on the cathode, more reactive impurities stay in solution, and less reactive ones such as silver and gold fall as anode sludge."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The mass moved is proportional to current multiplied by time. About 0.33 milligrams of copper deposits for each ampere flowing for one second, or roughly 1.2 grams per ampere per hour, in ideal conditions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Voltage is the push that drives the current, and the size of the current depends on that push and on the resistance of wires and liquid. Large plates held close together offer less resistance. The current per unit of plate area decides deposit quality, so larger plates allow faster refining without a rough surface."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_electrorefining_principles_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f48_electrorefining_principles_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Direct current source: a chemical cell made from two unlike metals in suitable solutions gives about one volt. Dynamos appear on a much higher floor.",
+                  "Electrolyte: copper sulphate solution is the usual choice; it is bright blue. Sources include salvaged stock or weathered copper ores; purity of either is uncertain.",
+                  "Anode: the impure copper to be refined.",
+                  "Cathode: thin clean copper sheet.",
+                  "Conductors: copper wire with clean tight joints."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A smooth salmon-pink deposit shows suitable current. A dark, loose or powdery deposit shows current too high for the plate area or a solution depleted of copper. Gas bubbling at the plates indicates energy being wasted in splitting water."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A porous pot passes charge-carrying particles while slowing the mixing of liquids. Good ones darken evenly when wetted and sweat slightly without dripping. Fine cracks that leak freely ruin the cell."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_electrorefining_principles_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f48_electrorefining_principles_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reversing the connections dissolves the product. Plates that touch short the cell. Alternating current does not refine. Iron placed in the solution takes copper by displacement and fouls the bath."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Chemical cells consume zinc or iron and give small currents, so refining by cell makes grams, not tonnes, and costs more metal than it purifies. This floor therefore teaches the principle; practical production waits for [[Dynamos]] and [[Electrical Power]]. Aluminium cannot be extracted from water solutions at all and needs molten-salt cells with very large power."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Copper salts are poisonous if swallowed and harmful to water life; copper sulphate also irritates eyes and skin. Label, cover and never discharge to drains or streams."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Electrolysis of salt water can release chlorine at one plate and flammable hydrogen at the other. Do not electrolyse chloride solutions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electroplating is the same process used to coat an object. Coatings on iron from simple copper baths often peel, because iron displaces copper loosely before current acts. Do not use cyanide baths found in old manuals; they are lethally poisonous."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f48_electrorefining_principles_build",
+    "floorId": "floor_48",
+    "subjectId": "f48_electrorefining_principles",
+    "shelf": "Build",
+    "title": "Building a demonstration refining cell from scratch",
+    "description": "Using electric current to move and purify metals, understood through safe small demonstrations.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f48_electrorefining_principles_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f48_electrorefining_principles_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Item", "From floor", "Notes"],
+                "rows": [
+                  ["Glazed or glass jars", "45, 18", "Non-metal, leak free"],
+                  ["Copper strips and wire", "34, 38 (Wire Drawing)", "Cleaned bright"],
+                  ["Zinc plate", "48 (Zinc, Lead and Tin Handling)", "Salvaged or cast"],
+                  ["Porous unglazed pot", "18 (Pottery and Kilns)", "Separates cell halves"],
+                  ["Copper sulphate solution", "47, 48", "Modest volume"],
+                  [
+                    "Weak salt-free acid or alum solution for the zinc side",
+                    "47",
+                    "Test and record"
+                  ],
+                  [
+                    "Compass needle or fine thread galvanometer",
+                    "43 (The Compass)",
+                    "Detects current"
+                  ],
+                  ["Balance and clock", "28 (Timekeeping)", "For mass and time"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work on a stable bench away from food and heat. Prepare a wiring diagram and label both terminals of every cell. Have a catch jar for rinse water, so that copper is recovered and nothing goes down a drain. The voltages here are too small to give a shock, but stored batteries salvaged from old equipment can deliver dangerous heating currents and contain corrosive liquid, so do not use them without the knowledge on later electrical floors."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_electrorefining_principles_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f48_electrorefining_principles_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare a safe tray",
+                    "detail": "Stand all jars in a glazed tray large enough to hold their contents. Wear eye protection and gloves."
+                  },
+                  {
+                    "title": "Make the source cell",
+                    "detail": "Place the porous pot inside a larger jar. Fill the outer jar with copper sulphate solution holding a copper plate, and the porous pot with weak acid or alum solution holding the zinc plate. Soak the pot first."
+                  },
+                  {
+                    "title": "Check for current",
+                    "detail": "Loop connecting wire several turns around a compass, aligned with the resting needle. Closing the circuit should swing the needle, an effect studied in [[Electromagnetism]]."
+                  },
+                  {
+                    "title": "Add cells in series",
+                    "detail": "Usually one cell is enough for refining because very little voltage is needed. Try one first."
+                  },
+                  {
+                    "title": "Prepare plates",
+                    "detail": "Scrub anode and cathode, rinse, dry and weigh each separately. Mark them clearly."
+                  },
+                  {
+                    "title": "Assemble the refining jar",
+                    "detail": "Hang the plates about 3 cm apart in copper sulphate solution, not touching sides or each other. Join the anode to the copper terminal of the source cell and the cathode to the zinc terminal."
+                  },
+                  {
+                    "title": "Run and watch",
+                    "detail": "Leave for several hours, covered loosely, checking the needle and deposit colour every half hour. Stir gently without moving plates."
+                  },
+                  {
+                    "title": "Dry and weigh",
+                    "detail": "Disconnect, lift plates, rinse in a catch jar, dry without rubbing and weigh. Compare cathode gain with anode loss."
+                  },
+                  {
+                    "title": "Estimate current",
+                    "detail": "Divide grams gained by hours and by 1.2 to find average current in amperes. Record it as an estimate."
+                  },
+                  {
+                    "title": "Recover and store",
+                    "detail": "Return solutions to separate labelled stoppered jars, collect sludge for later assay and dispose of nothing outdoors."
+                  },
+                  {
+                    "title": "Dismantle correctly",
+                    "detail": "Break the circuit first, remove the porous pot into its own jar, rinse the zinc, and store plates dry. A cell left assembled slowly leaks its solutions together and wastes the zinc."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_electrorefining_principles_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f48_electrorefining_principles_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Cathode gain and anode loss should be similar, with the anode losing slightly more if impure. Reverse the connections for a second run and observe the gain move to the other plate, which proves the direction of transfer."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Needle does not move: dirty joint, broken wire or dry porous pot.",
+                  "Deposit dark and loose: move plates farther apart to reduce current.",
+                  "Source fades quickly: zinc coated or solution exhausted; clean and replace.",
+                  "Copper on the zinc: solutions mixing through a cracked pot.",
+                  "Negligible gain: expected with weak cells; run longer."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plot cathode gain against running time over several equal periods. A straight line indicates steady current; a flattening line shows the source weakening. Compare the gain with the zinc lost from the source cell: ideally about 65 grams of zinc is consumed for each 63.5 grams of copper deposited per cell in series, and real zinc consumption is higher because of local corrosion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test purity roughly by colour, softness and bending. Refined deposit should be a clean salmon pink and, after gentle reheating and cooling, bend repeatedly. These are indications only, since your tools cannot measure small impurities. Mark conclusions as uncertain and keep the weighed plates as references."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_electrorefining_principles_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f48_electrorefining_principles_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The demonstration prepares you for [[Batteries and Cells]], [[Static and Current]] and industrial refining powered by [[Hydroelectric Plants]]. Highly pure copper becomes important for [[Wire and Insulation]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The experiment is also the first direct view of current doing measurable work, giving teachers a bridge from chemistry into the electrical floors."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f48_material_recycling_understand",
+    "floorId": "floor_48",
+    "subjectId": "f48_material_recycling",
+    "shelf": "Understand",
+    "title": "How material recycling works",
+    "description": "Collecting, sorting and reprocessing salvaged materials safely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f48_material_recycling_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f48_material_recycling_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Scrap is ore that has already been smelted. Remelting metal or glass usually needs far less fuel and labour than making it from raw material. The value depends on keeping kinds apart, since mixtures are hard to undo and small amounts of one metal can ruin another: copper or tin in steel can make it crack when hot worked, and lead makes other metals unsafe for food use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A useful order is to reuse an item whole, repair it, use its parts, remelt it and, last, store it safely until a method exists."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quality tends to fall with each mixed remelt, so sorting should preserve the history of each item. A stamped mark, the machine it came from or its original use often tells more than any later test. Springs, files and cutting tools usually contain more carbon than nails or sheet and deserve their own bins."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_material_recycling_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f48_material_recycling_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Material", "Quick tests"],
+                "rows": [
+                  ["Iron and steel", "Magnet attracts, sparks on grinding"],
+                  ["Stainless steel", "Slow to rust, some kinds weakly magnetic"],
+                  ["Copper", "Reddish when filed"],
+                  ["Brass and bronze", "Yellow to brown when filed"],
+                  ["Aluminium", "Very light, silvery, non-magnetic"],
+                  ["Lead", "Heavy, soft, grey"],
+                  ["Zinc", "Grey, brittle castings"],
+                  ["Glass", "Sort by colour and type; heat-resistant ware differs"],
+                  ["Plastics", "Many kinds; unknown ones should not be burnt"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Spark patterns, ring when struck, file colour and density together give better answers than any single test. Aluminium shavings and magnesium parts can burn fiercely; a very light grey metal whose filings flare should be set aside."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Glass fragments can be compared by thickness, colour at the broken edge and softening behaviour in a test flame. Heat-resistant glass resists softening and spoils a soda-lime melt with hard lumps. Glass from lamps and screens may contain lead or hazardous coatings and should be stored apart."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_material_recycling_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f48_material_recycling_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Errors include melting before sorting, putting closed containers in a furnace, burning off insulation or paint, and breaking open devices whose contents are unknown. Old equipment may contain mercury, asbestos, battery acid, refrigerant gas or radioactive sources."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Not everything can be recycled with your means. Mixed plastics, composite objects and electronics may be better stored intact for later floors. Each remelting loses some metal to scale and fume and can gather impurities."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never cut, crush or heat sealed cylinders, shells, unknown canisters or anything resembling military ordnance. Mark the spot, keep people away and leave it."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A heavy shielded capsule, or anything bearing a three-bladed trefoil warning, may be radioactive. Do not open or move it; clear the area and see [[Radiation Protection]] when that knowledge is available."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hoarding without records creates hazard and confusion. A smaller, labelled, dry stock serves better than a large rusting heap."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f48_material_recycling_build",
+    "floorId": "floor_48",
+    "subjectId": "f48_material_recycling",
+    "shelf": "Build",
+    "title": "Building a recycling yard from scratch",
+    "description": "Collecting, sorting and reprocessing salvaged materials safely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f48_material_recycling_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f48_material_recycling_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Item", "From floor", "Notes"],
+                "rows": [
+                  [
+                    "Fenced hard yard with drainage control",
+                    "42, 13 (Drainage)",
+                    "Away from water sources"
+                  ],
+                  ["Covered bays and bins", "8, 20", "One per material"],
+                  ["Lodestone or salvaged magnet", "43 (The Compass)", "For sorting"],
+                  ["Files, chisels, saws", "37 (Files and Chisels)", "Cold cutting"],
+                  ["Balance and register", "28, 9", "Track stock"],
+                  ["Gloves, eye protection, stout boots", "46 (Chemical Safety)", "Sharp edges"],
+                  ["Furnaces and moulds", "34, 36 (Sand Casting)", "For remelt"],
+                  ["Reference samples", "46 (Elements and Compounds)", "For comparison"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write acceptance rules and post them where finders arrive: what is wanted, what must be left untouched and reported, and who decides. Settle ownership and payment through [[Councils and Voting]] so that nobody is tempted to hide a doubtful object or strip a structure still in use. Survey old buildings for stability before anyone removes metal from them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_material_recycling_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f48_material_recycling_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Lay out zones",
+                    "detail": "Arrange receiving, inspection, sorting, storage, processing and quarantine areas so that material moves one way. Make the quarantine area locked, signed and distant."
+                  },
+                  {
+                    "title": "Inspect on arrival",
+                    "detail": "Examine each load before handling. Look for closed vessels, liquids, powders, fibres, warning marks and strange weight. Question the finder about where it came from."
+                  },
+                  {
+                    "title": "Quarantine doubts",
+                    "detail": "Move only items that are certainly stable. Leave suspect ones in place with a barrier. Record location."
+                  },
+                  {
+                    "title": "Dismantle cold",
+                    "detail": "Remove fittings with hand tools, keeping screws and reusable parts. Cut with saws or shears instead of flame on coated pieces."
+                  },
+                  {
+                    "title": "Sort and mark",
+                    "detail": "Apply magnet, file, density and appearance tests. Paint a coloured mark for each kind and never mix uncertain items into a known bin."
+                  },
+                  {
+                    "title": "Clean",
+                    "detail": "Knock off soil, scrape grease and dry thoroughly. Send oily rags to safe storage."
+                  },
+                  {
+                    "title": "Offer for reuse",
+                    "detail": "Display sound tools, pipes, fasteners and jars for builders and workshops before remelting."
+                  },
+                  {
+                    "title": "Test melt",
+                    "detail": "Melt a small charge of each batch, cast a bar and try bending, filing and forging it. Label the bar with batch number."
+                  },
+                  {
+                    "title": "Process batches",
+                    "detail": "Remelt only tested, dry material under the controls of [[Metal Fume Safety]]. Crush glass in covered mortars while wearing eye protection and melt by colour."
+                  },
+                  {
+                    "title": "Account",
+                    "detail": "Weigh stock in, out, lost and stored each month and publish the figures."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_material_recycling_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f48_material_recycling_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Pick items at random from each bin and retest them; more than an occasional misplacement means training or marking needs work. Compare test bars with reference samples for colour, fracture and bending."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Brittle remelted iron: contamination or wrong carbon; review [[Quality Testing]].",
+                  "Porous castings: damp, oil or overheating.",
+                  "Smoke or strange smell from furnace: stop, withdraw upwind and trace the item.",
+                  "Yard run-off coloured or oily: cover bays and contain drainage.",
+                  "Pile grows without use: stop accepting that kind or find a purpose."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Rusty sharp metal causes cuts and infection risk. Dress wounds promptly as in [[Wound Care]] and seek care for deep wounds because of tetanus risk."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Audit safety monthly. Walk the quarantine area from outside its barrier, confirm the log of items, check bins for rain entry, examine gloves and confirm that first aid supplies and water are ready. Review every injury and every surprise from a furnace, then rewrite the sorting rule that allowed it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure usefulness by tracking how much stock leaves the yard for reuse, repair and remelting, and how much fuel each remelted batch required. Compare with the cost of fresh smelting. Where workshops reject a batch, trace its number back to the source bin and retest its neighbours. Publish simple grade names so that smiths know what they are receiving."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f48_material_recycling_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f48_material_recycling_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A sorted stock supplies [[Machine Tools]], wire, pipes and glass works while mining stays small. The habits of tracking material lead into [[Pollution Control]] and [[Waste Stewardship]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An orderly yard preserves materials that cannot yet be made, holding fine wire, stainless fittings and electronic parts for the generations that will reach floors able to use them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]
