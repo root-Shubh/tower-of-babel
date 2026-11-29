@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "f81_algorithms_understand",
+    "floorId": "floor_81",
+    "subjectId": "f81_algorithms",
+    "shelf": "Understand",
+    "title": "How algorithms work",
+    "description": "Designing step-by-step methods that always finish with a correct answer, and judging how much work they need.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f81_algorithms_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f81_algorithms_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An algorithm is a finite list of unambiguous steps that takes an input and produces an output. It must say what to do in every case it can meet, and it must eventually stop. People used algorithms long before computers: long division from [[Arithmetic]] is one, and so is the rule for finding a word in a sorted index."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Three questions judge any algorithm. Is it correct, meaning the output satisfies the stated requirement for every allowed input. Does it terminate, usually shown by naming a quantity that shrinks on every pass and cannot go below zero. How much work does it take as the input grows."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Growth matters more than raw machine speed. Searching a list one item at a time takes on average half as many comparisons as there are items. Binary search on a sorted list halves the remaining range each time, so a million items need about twenty comparisons."
+              },
+              {
+                "kind": "table",
+                "columns": [
+                  "Items",
+                  "Linear search worst case",
+                  "Binary search worst case",
+                  "Simple sort comparisons"
+                ],
+                "rows": [
+                  ["10", "10", "4", "45"],
+                  ["1,000", "1,000", "10", "about 500,000"],
+                  ["1,000,000", "1,000,000", "20", "about 500,000,000,000"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_algorithms_understand_c2",
+        "title": "The building blocks and how to recognise them",
+        "pages": [
+          {
+            "id": "f81_algorithms_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Almost every algorithm is made from sequence (do this, then that), selection (if a condition holds, do one thing, otherwise another) and repetition (do this while a condition holds). To these add naming a value so it can be reused, and calling another procedure as a single step."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recognise families of method by their shape. A loop that examines everything once is a scan. A method that repeatedly discards half is divide and conquer. A procedure that calls itself on a smaller piece is recursion, and it always needs a base case that does not call itself. A method that takes the best-looking choice at each step is greedy, which is fast but sometimes wrong. A method that stores answers to small subproblems and reuses them is called dynamic programming."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An invariant is a statement that is true before the loop starts and stays true after every pass. In a loop that adds a column of numbers, the invariant is that the running total equals the sum of the entries already visited. When the loop ends, the invariant together with the exit condition gives the result you wanted. The reasoning habits of [[Logic and Reasoning]] apply directly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_algorithms_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f81_algorithms_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The commonest errors are at the edges: an empty input, a single item, the first and last positions, two equal values, negative numbers and very large numbers. Off-by-one errors come from confusing less than with less than or equal to. Endless loops come from a branch that fails to shrink anything."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fixed-size binary numbers overflow. Computing a midpoint as low plus high divided by two can exceed the largest storable number; low plus half of the difference avoids this. Fractions stored in binary floating form are approximate, so compare them within a tolerance and count money in whole smallest units."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some limits are absolute. It has been proved that no general program can decide for every program and input whether it will halt. Other problems, such as finding the shortest round trip through many towns, have no known method that stays fast as size grows, although good approximate answers are often easy. Say clearly whether your method gives an exact answer or merely a good one."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_algorithms_build",
+    "floorId": "floor_81",
+    "subjectId": "f81_algorithms",
+    "shelf": "Build",
+    "title": "Building algorithms from scratch",
+    "description": "Designing step-by-step methods that always finish with a correct answer, and judging how much work they need.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f81_algorithms_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f81_algorithms_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need paper and ink from [[Papermaking]] and [[Ink and Pens]], or a slate. You need arithmetic from floor 27, logic and experiment records from floor 32, and graphs and algebra from [[Algebra]] on floor 74. A computer from floor 80 is helpful but not required: design and hand tracing come first."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make a set of about 40 numbered cards from stiff paper, a handful of counters to mark positions, and a ruled trace sheet with one column per named value. Choose a real task your community has, such as finding a family in the ration register or ordering seed lots by germination rate."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work in pairs if you can. One person plays the machine and does exactly what the written steps say, with no helpful guessing. The other watches for places where the machine had to ask what was meant."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_algorithms_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f81_algorithms_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "State the problem",
+                    "detail": "Write one sentence for the input and one for the output, including limits. Example: input is a list of 0 to 500 whole numbers; output is the same numbers in rising order. If two people read it differently, rewrite it."
+                  },
+                  {
+                    "title": "Work small cases by hand",
+                    "detail": "Solve examples with 0, 1, 2 and 5 items using cards. Note every decision your hands made, including the ones that felt obvious."
+                  },
+                  {
+                    "title": "Write plain-language steps",
+                    "detail": "Number the steps, one action per line. Indent steps that belong inside a repetition or a choice. Name every value you keep, such as position or best so far."
+                  },
+                  {
+                    "title": "Write the invariant and stopping rule",
+                    "detail": "Beside each loop write what is always true and which number shrinks. If you cannot name the shrinking number, the loop may never end."
+                  },
+                  {
+                    "title": "Trace on paper",
+                    "detail": "Fill the trace sheet line by line for a five-item input. Each changed value goes on a new row. A surprise in the table marks a wrong step."
+                  },
+                  {
+                    "title": "Build binary search",
+                    "detail": "Keep low and high ends. While low is not past high, look at the middle; if it matches, report it; if it is too small, set low to middle plus one; otherwise set high to middle minus one. If the loop exits, report not found."
+                  },
+                  {
+                    "title": "Build insertion sort",
+                    "detail": "For each card from the second onward, lift it, shift larger cards on its left one place right, and drop it into the gap. This is excellent for small or nearly sorted lists."
+                  },
+                  {
+                    "title": "Build merge sort for large lists",
+                    "detail": "Split the list in halves until pieces hold one item, then merge pairs by repeatedly taking the smaller front card. A thousand items need roughly ten thousand comparisons, far fewer than insertion sort in the worst case."
+                  },
+                  {
+                    "title": "Count the work",
+                    "detail": "Tally comparisons for 8, 16 and 32 cards and plot them with [[Functions and Graphs]]. Work that quadruples when size doubles indicates a square law."
+                  },
+                  {
+                    "title": "Record the finished method",
+                    "detail": "File the problem statement, steps, invariant, test inputs and results together, following [[Experiment Records]], so that someone else can implement it."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A worked case helps. To search the sorted list 3, 8, 12, 19, 27, 31, 40 for 27, start with low at position 1 and high at 7. The middle, position 4, holds 19, which is too small, so low becomes 5. The new middle, position 6, holds 31, which is too large, so high becomes 5. Position 5 holds 27 and the search ends after three looks."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_algorithms_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f81_algorithms_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run the paper machine on these inputs: empty, one item, already sorted, reverse sorted, all equal, and a list containing the smallest and largest allowed values. For searching, look for the first item, the last item, an absent item smaller than everything and an absent item in the middle."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For sorting, two checks are both required: each neighbour pair is in order, and the output holds exactly the same items as the input. A method that returns a perfectly ordered list of the wrong items has failed."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "If the method never ends, find a branch where low or high or the position does not change.",
+                  "If one item is missed, inspect the loop boundary conditions.",
+                  "If two helpers get different results, one step is ambiguous; rewrite it rather than explaining it aloud.",
+                  "If it is correct but too slow, check whether data could be kept sorted or indexed in advance."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not rely on a new method for medicine stocks, ration shares or structural calculations until it agrees with an independent hand method on many cases. Keep the manual procedure available."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_algorithms_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f81_algorithms_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "With clear algorithms you can choose containers for your information in [[Data Structures]], write them down for a machine in [[Programming Languages]] and prove their behaviour in [[Software Testing]]. The same thinking underlies [[Search and Planning]] on floor 96. Written procedures also improve non-computer work such as triage lists, stock counting and maintenance routines."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach the method to two new people using only the written page. Their questions are the best list of improvements, and their success shows the procedure can survive the loss of its author."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_algorithms_foundations",
+    "floorId": "floor_81",
+    "subjectId": "f81_algorithms",
+    "shelf": "Foundations",
+    "title": "Algorithms: Foundations",
+    "description": "An introduction to step-by-step procedures and to the idea of measuring how their cost grows with input size.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f81_algorithms_foundations_c1",
+        "title": "Procedures With Clear Steps",
+        "pages": [
+          {
+            "id": "f81_algorithms_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An algorithm is a finite, unambiguous sequence of steps that transforms an input into an output. Recipes, long division and sorting a deck of cards are everyday examples of procedures that can be written as algorithms.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "The word algorithm comes from the name of a ninth-century mathematician whose writings on arithmetic spread widely. The formal study of algorithms grew much later, when computing machines made precise procedures essential.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Input: data the procedure receives",
+                  "Steps: operations that are clearly defined",
+                  "Termination: the procedure must end",
+                  "Output: the result for the given input"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_algorithms_foundations_c2",
+        "title": "How Cost Grows",
+        "pages": [
+          {
+            "id": "f81_algorithms_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The cost of an algorithm is often described by how its number of steps grows with the size of the input. Linear search checks items one by one, so its cost grows in proportion to the number of items.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Binary search needs a sorted list but halves the remaining range at each step, so its cost grows much more slowly. Comparing such growth rates is usually more informative than timing a single run on one machine.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early programmers often measured speed by counting machine instructions, and the more abstract measures in use today developed as the field matured."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some problems have no efficient algorithm known, and some have none at all. Computer scientists classify problems by the cost of the best known methods. Recognizing that a problem is hard is valuable, because it directs effort toward approximate methods or toward narrower versions of the task.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Greedy methods make the locally best choice at each step, and they are correct for some problems but not others. A common lesson is to prove that a greedy choice never blocks the best overall answer before relying on it in practice.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_algorithms_practice",
+    "floorId": "floor_81",
+    "subjectId": "f81_algorithms",
+    "shelf": "Practice",
+    "title": "Algorithms: Practice",
+    "description": "Practical steps for designing, testing and comparing simple algorithms with careful reasoning about correctness.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f81_algorithms_practice_c1",
+        "title": "Designing and Testing",
+        "pages": [
+          {
+            "id": "f81_algorithms_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A good algorithm is designed by first stating the input and output precisely, then choosing a method and checking it on small examples by hand. Edge cases such as empty input or repeated values often reveal the most errors.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Testing shows that an implementation works on the cases tested, but it cannot prove correctness for every input. Reasoning about invariants, which are conditions that stay true during the procedure, gives stronger assurance.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "State the input and output",
+                  "Work through small examples by hand",
+                  "Test edge cases such as empty input",
+                  "Reason about why each step keeps the goal in view"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_algorithms_practice_c2",
+        "title": "Responsible Use",
+        "pages": [
+          {
+            "id": "f81_algorithms_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Algorithms that make decisions about people, such as ranking applicants or allocating services, can encode unfair assumptions present in their data. Reviewing inputs and outcomes for such bias is part of responsible design.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Software that controls physical equipment or affects health, safety or finances must be tested and reviewed before use. Errors in such systems can cause injury or loss, so do not rely on an untested procedure in these settings."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Documenting the assumptions, limits and known failure cases of an algorithm helps others use it correctly. A short note on what the procedure does not handle is often as valuable as the code itself.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Benchmarking an algorithm should use inputs of several sizes, and results should be reported with the hardware and software conditions. Timing a single run tells little about general behavior. Plotting time against input size helps reveal the growth pattern.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pseudocode allows a procedure to be described before it is implemented in a specific language. Writing it clearly, then checking it against a few hand-worked examples, often exposes missing steps before any code is typed.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_data_structures_understand",
+    "floorId": "floor_81",
+    "subjectId": "f81_data_structures",
+    "shelf": "Understand",
+    "title": "How data structures work",
+    "description": "Arranging information in memory or on paper so the operations you need are cheap and reliable.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f81_data_structures_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f81_data_structures_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A data structure is a way of arranging values together with the rules for adding, finding, changing and removing them. The same information can be fast for one task and painfully slow for another. A ledger written in date order makes it easy to add today's entry and hard to find every entry for one person."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Computer memory from [[Memory Circuits]] behaves like a very long row of numbered boxes. Reaching box number 5,000 takes the same time as reaching box number 5. A reference, also called a pointer or address, is a number that says which box holds something else. Nearly every structure is built from rows of neighbouring boxes, references between boxes, or both."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose by listing operations and how often each happens. Then pick the arrangement that makes the frequent ones cheap. The cost is usually extra memory or extra work during updates."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_data_structures_understand_c2",
+        "title": "The common structures and how to recognise them",
+        "pages": [
+          {
+            "id": "f81_data_structures_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Structure", "Shape", "Good at", "Weak at"],
+                "rows": [
+                  [
+                    "Array",
+                    "equal slots in a row",
+                    "jump to position n",
+                    "inserting in the middle"
+                  ],
+                  [
+                    "Linked list",
+                    "each item points to next",
+                    "insert after a known item",
+                    "finding item n"
+                  ],
+                  ["Stack", "last in, first out", "undo, nested work", "reaching older items"],
+                  ["Queue", "first in, first out", "waiting lines, buffers", "priority changes"],
+                  ["Hash table", "position computed from key", "lookup by key", "keeping order"],
+                  [
+                    "Search tree",
+                    "smaller left, larger right",
+                    "ordered lookup and ranges",
+                    "needs balancing"
+                  ],
+                  [
+                    "Heap",
+                    "parent beats children",
+                    "next most urgent item",
+                    "finding arbitrary items"
+                  ],
+                  ["Graph", "points joined by links", "routes and dependencies", "can grow large"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A hash function turns a key such as a name into a slot number, for example by combining character codes and taking the remainder after division by the table size. Two keys can land in the same slot, called a collision. Handle it by keeping a short list in each slot or by moving to the next free slot."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A tree is a structure where every item except the root has one parent. A balanced tree of a million items is only about twenty levels deep. Library shelf classification from [[Libraries and Archives]] is a tree, and a road map from floor 25 is a graph."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For example, with a table of 11 slots and a numeric key of 47, the remainder is 3, so the search begins in slot 3. A key of 58 also leaves remainder 3 and moves on to slot 4 if slot 3 is occupied."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_data_structures_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f81_data_structures_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reading or writing past the end of an array corrupts unrelated data and produces failures far from the cause. Check every index against the length. Following a reference that points nowhere, or to storage already reused, is equally destructive."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A search tree filled with already sorted data degenerates into a long chain unless it rebalances. A hash table that is more than about three quarters full slows sharply when using the move-to-next-slot method, so enlarge it and reinsert every item."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Never keep two copies of the same fact unless you have a rule that updates both. When an index and its records disagree, searches silently lie. Memory is finite: decide what happens when a structure is full, and make that case report an error and never overwrite the oldest data without notice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Speed claims also assume typical data. A hash table whose function sends most names to a few slots behaves like a plain list, so count the longest chain on real records before trusting it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_data_structures_build",
+    "floorId": "floor_81",
+    "subjectId": "f81_data_structures",
+    "shelf": "Build",
+    "title": "Building data structures from scratch",
+    "description": "Arranging information in memory or on paper so the operations you need are cheap and reliable.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f81_data_structures_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f81_data_structures_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need the ideas in [[Algorithms]], binary numbers from [[Binary Numbers]], and working memory from floor 80. For paper practice you need index cards from [[Papermaking]], numbered envelopes or a wall of pigeonholes made with skills from floor 8, and string."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If you have a computer but only machine instructions or a simple assembler, build structures directly as agreed memory layouts. Write each layout on paper first: which offset holds which field, how many bytes it takes and which value means empty."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Collect a realistic data set, such as 200 residents with name, household number, birth year and work group. Invented practice records avoid exposing anyone's private details."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide in advance the largest number of records you must hold and add generous room for growth, perhaps double. Multiply by the record size to confirm that it fits in memory with space left for the program and its stack. If it does not, keep records on storage and hold only the index in memory."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_data_structures_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f81_data_structures_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "List the operations",
+                    "detail": "Write the questions the data must answer and the changes it must accept, with a rough count per day. Underline the three most frequent."
+                  },
+                  {
+                    "title": "Define one record",
+                    "detail": "Fix field names, types and sizes, for example identity number 2 bytes, name 24 characters, birth year 2 bytes, group 1 byte, for 29 bytes. Reserve an identity of zero to mean empty."
+                  },
+                  {
+                    "title": "Build an array of records",
+                    "detail": "Place records one after another. The address of record n is the start address plus n times 29. Keep a count of used records and refuse additions beyond the capacity."
+                  },
+                  {
+                    "title": "Add a stack and a queue",
+                    "detail": "For a stack keep one top index. For a queue use a ring: a fixed array with head and tail indexes that wrap to zero at the end. Keep a separate item count so that full and empty are not confused."
+                  },
+                  {
+                    "title": "Add a linked list",
+                    "detail": "Give each record a next field holding another record index, with a special value meaning end. Keep a second list of free slots so removed records can be reused."
+                  },
+                  {
+                    "title": "Build a hash index",
+                    "detail": "Make a table about twice the number of records, preferably with a prime size such as 401. Compute a slot from the name, store the record index there, and on collision try the following slot, wrapping around. Mark deletions with a special used-but-removed value so later searches continue past it."
+                  },
+                  {
+                    "title": "Build a sorted index",
+                    "detail": "Keep an array of record indexes ordered by birth year and search it with binary search. Insert by shifting entries."
+                  },
+                  {
+                    "title": "Write a consistency checker",
+                    "detail": "A routine that visits every structure and confirms that counts match, links end properly, no slot is both free and used, and every record appears in each index exactly once."
+                  },
+                  {
+                    "title": "Document the layout",
+                    "detail": "Draw the diagrams and store them with the program in [[Version Control]] when you reach that floor, or in a dated paper file meanwhile."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A worked layout makes this concrete. If records start at address 1,000 and each takes 29 bytes, record 0 begins at 1,000, record 1 at 1,029 and record 10 at 1,290. In a ring queue of 8 slots with head at 6 and 3 items waiting, the items sit in slots 6, 7 and 0, and the next arrival goes in slot 1."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_data_structures_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f81_data_structures_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Apply each operation to empty, one-item, nearly full and completely full structures. Add more items than capacity and confirm a clear refusal with existing data intact. Remove the first, last and only item from the linked list."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run a random exercise: perform 500 additions, removals and lookups chosen by dice, while a second simple unindexed list does the same. After every twenty operations the two must agree and the consistency checker must pass."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause"],
+                "rows": [
+                  ["Record present but not found", "deletion broke the probe chain"],
+                  ["Garbled neighbouring field", "text longer than its space"],
+                  ["Program loops while walking a list", "a link points backwards into the list"],
+                  ["Queue appears empty when full", "head and tail used without a count"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count the average probes per hash lookup. If it is above about three, enlarge the table or improve the mixing function."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Registers of people can be misused. Store only what the task needs, limit who can read it, and keep a paper or second-device copy before changing layouts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, save the whole data set to storage, restart the machine, reload it and run the consistency checker again. Addresses that were valid before restart may not be afterwards, so saved files should use record numbers and not raw memory addresses."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_data_structures_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f81_data_structures_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "These structures are the inside of [[File Systems]] and [[Databases]], the symbol tables of [[Compilers]], the routing tables of [[Packet Switching]] and the queues inside [[Operating Systems]]. The same choices improve paper systems such as health registers and workshop stores."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A community can reuse one well tested set of containers across stores, health, land and school records. This saves effort and means that a fault found in one use is repaired for all of them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_data_structures_foundations",
+    "floorId": "floor_81",
+    "subjectId": "f81_data_structures",
+    "shelf": "Foundations",
+    "title": "Data Structures: Foundations",
+    "description": "The main structures used to hold collections of data and what each one is good at.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f81_data_structures_foundations_c1",
+        "title": "Arrays and lists",
+        "pages": [
+          {
+            "id": "f81_data_structures_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An array stores items in a row of memory, so any item can be read by its position in constant time. Inserting or removing items in the middle, however, may require moving many others.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A linked list stores each item with a pointer to the next one. Insertion is easy once you have found the position, but reaching an item means following the chain from the start.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Arrays suit fixed collections that are read often.",
+                  "Linked lists suit collections that change often.",
+                  "Both are building blocks for larger structures."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every collection of data has a shape, even when the shape is not written down. A contact list, a playlist and a family tree all hold items with different relationships. Recognising the shape of a problem is often the first step in choosing a good structure."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_data_structures_foundations_c2",
+        "title": "Trees and hashing",
+        "pages": [
+          {
+            "id": "f81_data_structures_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A tree arranges items in a hierarchy, with each node having child nodes. Balanced search trees keep the depth small so that lookup, insertion and deletion remain fast.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A hash table computes a number from each key and uses it to choose a storage slot. When the method works well, lookups take roughly constant time on average.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Hash tables became widely used in the twentieth century, and their performance depends on good hash functions and sensible resizing. Early programmers often had to build their own structures by hand, managing memory directly with considerable effort. Modern programming languages provide many ready made collections, which reduces errors but still leaves the choice of structure to the programmer. Knowing what each collection does well remains a valuable skill."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Memory use matters as much as speed. A structure that stores extra pointers or extra spare space can take a large share of available memory when many items are kept. Estimating the size of the data before choosing a structure prevents costly rewrites later."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_data_structures_practice",
+    "floorId": "floor_81",
+    "subjectId": "f81_data_structures",
+    "shelf": "Practice",
+    "title": "Data Structures: Practice",
+    "description": "Choosing a structure for a real problem and understanding the trade-offs involved.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f81_data_structures_practice_c1",
+        "title": "Choosing a structure",
+        "pages": [
+          {
+            "id": "f81_data_structures_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Start by asking which operations matter most. Do you mostly look items up, add them in order, or remove them from the ends?",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Frequent lookup by key: consider a hash table.",
+                  "Ordered reading with range queries: consider a balanced tree.",
+                  "First in, first out processing: consider a queue."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the choice simple. A plain array is often the fastest option for small collections, even when a more complex structure has better theory.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simple tests help compare structures for a given task. Load the same data into each candidate, perform the common operations and time them on a typical machine. Results from one machine may not hold on another, so repeat the test before drawing firm conclusions."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_data_structures_practice_c2",
+        "title": "Trade-offs in practice",
+        "pages": [
+          {
+            "id": "f81_data_structures_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Every structure trades one cost for another. A hash table uses more memory to gain speed, while a tree uses less extra memory but needs more comparisons.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure before optimising. A simple profiling run often shows that the slowest step is not the one you expected.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Many early programs chose structures by habit rather than by measurement, which led to slow software as data sets grew. A practical habit is to write down the expected size of the data, the common operations and the acceptable response time before choosing a structure. Those three notes often settle the decision in minutes, and they help others understand why the choice was made."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good structure design also makes code easier to read and test, which is a benefit that does not show up in speed figures.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Documenting the reason for a structure choice helps future maintainers. A short note explaining that lookups are frequent and order is not needed saves time when the code is changed. Clear reasons turn a technical decision into a shared understanding."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_programming_languages_understand",
+    "floorId": "floor_81",
+    "subjectId": "f81_programming_languages",
+    "shelf": "Understand",
+    "title": "How programming languages work",
+    "description": "Notations that let people state computations readably and have machines carry them out exactly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f81_programming_languages_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f81_programming_languages_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A processor from [[Instruction Sets]] understands only numeric instructions. Writing those numbers by hand is possible but slow and error-prone. An assembly language gives each instruction a short name and lets you label addresses; an assembler translates it almost one for one. A higher-level language lets one line express many instructions and hides which registers are used."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every language has syntax, the rules for what forms are legal, and semantics, what those forms mean. A translator may convert the whole program in advance, in which case it is a compiler, or read and perform it piece by piece, in which case it is an interpreter. Many systems mix the two."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A language is a tool for managing complexity. Named variables, expressions, choices, loops, procedures with parameters and local names, and grouped data types let a reader understand one part without holding the whole program in mind."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A procedure is the most important single idea. It gives a name to a piece of work, states what it needs and what it returns, and lets people rely on that statement without rereading the inside. Libraries of tested procedures are how small teams build large programs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_programming_languages_understand_c2",
+        "title": "Styles and how to recognise them",
+        "pages": [
+          {
+            "id": "f81_programming_languages_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Style", "Main idea", "Suits"],
+                "rows": [
+                  ["Assembly", "one name per machine instruction", "start-up code, tight limits"],
+                  [
+                    "Procedural",
+                    "commands change variables, grouped in procedures",
+                    "general work, hardware control"
+                  ],
+                  ["Stack-based", "operators act on a stack", "very small interpreters"],
+                  [
+                    "Object-oriented",
+                    "data bundled with its operations",
+                    "large systems with many kinds of thing"
+                  ],
+                  [
+                    "Functional",
+                    "computing new values without changing old ones",
+                    "reasoning and parallel work"
+                  ],
+                  ["Declarative query", "state the result wanted", "databases"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Type systems classify values as whole numbers, characters, records and so on. Checking types before running catches many mistakes early. Checking during running is more flexible but lets errors hide in rarely used paths."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Memory management differs too. In some languages the programmer reserves and releases storage explicitly, which is efficient and risky. In others a collector reclaims unused storage automatically, which is safer but uses more memory and processor time."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_programming_languages_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f81_programming_languages_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Typical faults are using a variable before giving it a value, confusing assignment with comparison, integer division silently discarding a remainder, overflow, mixing up units, and assuming that an operation such as reading a file always succeeds. Name things for what they mean, including units, such as water_litres."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No language prevents wrong requirements. A program can be accepted by the translator and still compute the wrong ration. Deeply clever one-line constructions are harder to check than plain ones, and the next reader may have less training than you."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inventing a language is tempting but costly: every new language needs documentation, tools and teachers. Prefer one small, well documented language for the community, with a written reference kept in the archive. Which surviving languages and tools you will find is uncertain; adapt to what runs on your hardware and preserve its manuals first."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Performance differs between translators, often greatly, but measure before choosing on that ground. For most record keeping the time of people reading and repairing code matters far more than processor time."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_programming_languages_build",
+    "floorId": "floor_81",
+    "subjectId": "f81_programming_languages",
+    "shelf": "Build",
+    "title": "Building a programming language from scratch",
+    "description": "Notations that let people state computations readably and have machines carry them out exactly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f81_programming_languages_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f81_programming_languages_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a working computer with keyboard, display and non-volatile storage from [[Processor Design]], [[Input and Output]] and [[Storage]] on floor 80. You need the instruction reference for that processor, [[Algorithms]] and [[Data Structures]]. If a language already runs on your machine, learn and preserve it first; the steps below are for bootstrapping when none does, or for understanding how one works."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a bound notebook for the language reference, hex-to-binary tables, and a way to save work twice on separate media. Allow weeks, not days."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A safe first target is a small stack-based interpreter, because its core can be a few hundred to a few thousand instructions. The exact size depends greatly on the processor."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose two or three people to learn together so that knowledge does not depend on one head. Agree on one number base for listings, one naming style and one place where the current version lives. Reserve a known area of memory for the interpreter, the dictionary, the data stack and the return stack, and draw this map on the first page of the notebook."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_programming_languages_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f81_programming_languages_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Master the machine",
+                    "detail": "Hand-assemble tiny programs that add two numbers, loop ten times and print one character. Record each instruction, its bytes and the observed result."
+                  },
+                  {
+                    "title": "Write an assembler",
+                    "detail": "First pass: read each line, count its size and record every label with its address. Second pass: emit bytes, substituting label addresses. Begin by hand-translating the assembler itself, then use it to assemble its own improved source."
+                  },
+                  {
+                    "title": "Provide basic routines",
+                    "detail": "Write and test read a key, print a character, print a number, read and write a storage block. Document which registers each routine changes."
+                  },
+                  {
+                    "title": "Define the small language",
+                    "detail": "Words separated by spaces. A number is pushed onto a stack. A known word runs its routine. Start with add, subtract, duplicate, drop, swap, print, fetch from address and store to address."
+                  },
+                  {
+                    "title": "Build the dictionary",
+                    "detail": "Keep a linked list of entries holding name, flags and code address. Lookup walks from the newest entry so later definitions replace earlier ones."
+                  },
+                  {
+                    "title": "Write the main loop",
+                    "detail": "Read a line, take the next word, search the dictionary, execute it if found, otherwise try to convert it to a number, otherwise report the unknown word. Check for stack underflow after each word."
+                  },
+                  {
+                    "title": "Allow new definitions",
+                    "detail": "Add a word that opens a definition and another that closes it, recording the sequence of calls in a new entry."
+                  },
+                  {
+                    "title": "Add choices and loops",
+                    "detail": "Implement conditional and backward jumps inside definitions. Test nested cases."
+                  },
+                  {
+                    "title": "Grow a readable syntax",
+                    "detail": "When stable, write in this language a translator for expressions such as total equals price times count, using the grammar methods in [[Compilers]]."
+                  },
+                  {
+                    "title": "Publish the reference",
+                    "detail": "One page per construct with meaning, example, expected output and error cases."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "As an illustration, the line 4 5 add 3 multiply print pushes 4 and 5, replaces them with 9, pushes 3, replaces both with 27 and prints it. Keeping a drawing of the stack beside each test line makes faults easy to see."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_programming_languages_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f81_programming_languages_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Keep a file of short programs with their correct outputs and run all of them after every change, as described in [[Software Testing]]. Include 2 3 add print giving 5, deep stacks, division by zero, an unknown word and an unfinished definition. Each error must produce a message and leave the system usable."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A crash after returning from a routine usually means the return address stack was unbalanced.",
+                  "Output changing when unrelated code is added suggests memory overwritten past a buffer.",
+                  "A label error that appears only in long programs suggests a jump distance that no longer fits its field.",
+                  "If a fresh reader cannot write a ten-line program from your reference, improve the reference."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A strong bootstrap check is to assemble the assembler with itself twice. The second and third outputs should be identical byte for byte."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Direct memory writes can corrupt storage. Work with a copy of important media, and write-protect the master where the hardware allows it. Do not connect untested programs to motors, heaters or pumps."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Add a trace switch that prints each word and the stack depth as it runs. Turn it off for normal use. When a long program fails, halve it and run each half, repeating until the smallest failing fragment remains."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_programming_languages_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f81_programming_languages_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A usable language lets many people contribute to [[Operating Systems]], [[Databases]], instruments from [[Test Instruments]] and control work in [[Industrial Controllers]]. It also makes [[Version Control]] worth setting up, since program text becomes a valuable community asset."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the first hand-assembled kernel, its listing and its transcription instructions even after better tools replace it. If every machine copy is lost, a patient team can rebuild the whole chain from those pages, which is exactly the resilience an offline library is meant to provide."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_programming_languages_foundations",
+    "floorId": "floor_81",
+    "subjectId": "f81_programming_languages",
+    "shelf": "Foundations",
+    "title": "Programming Languages: Foundations",
+    "description": "An introduction to the notations people use to express computation and the core ideas those notations share.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f81_programming_languages_foundations_c1",
+        "title": "Notation for Computation",
+        "pages": [
+          {
+            "id": "f81_programming_languages_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A programming language is a formal notation for describing computations. Programs written in it are translated into machine instructions by a compiler or executed step by step by an interpreter.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Early programs were written directly in machine code or assembly, which tied each instruction to specific hardware. Higher-level languages emerged in the 1950s, allowing programmers to express ideas more clearly and move code between machines.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Syntax: the allowed forms of a program",
+                  "Semantics: the meaning of each form",
+                  "Types: rules about the kinds of data",
+                  "Libraries: reusable collections of code"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_programming_languages_foundations_c2",
+        "title": "Paradigms",
+        "pages": [
+          {
+            "id": "f81_programming_languages_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Languages are often grouped by paradigm, such as imperative, where programs change state step by step, functional, where computation is expressed as the evaluation of functions, and object-oriented, where data and behavior are bundled together.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Most modern languages mix several paradigms, and the best choice depends on the problem, the team and the environment. Debates about which paradigm is best continue, and they are more about trade-offs than about a single right answer.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Many languages were designed for specific fields, such as scientific computing or business records, and some of their ideas later spread into general-purpose languages."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Compilers translate source code into machine code, often after checking it for errors and optimizing it. Interpreters execute the source more directly, which makes experimentation faster but can reduce speed. Many modern systems combine both approaches to balance convenience and performance.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A language's standard library shapes how programmers think about a problem, because common tasks are written in its style. Learning the standard library early often pays off more than memorizing syntax rules for rarely used features.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_programming_languages_practice",
+    "floorId": "floor_81",
+    "subjectId": "f81_programming_languages",
+    "shelf": "Practice",
+    "title": "Programming Languages: Practice",
+    "description": "Practical habits for reading unfamiliar code, handling errors and writing clear, maintainable programs.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f81_programming_languages_practice_c1",
+        "title": "Reading Unfamiliar Code",
+        "pages": [
+          {
+            "id": "f81_programming_languages_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reading a new program is easier when you first identify its entry point, its main data structures and the functions that transform them. Running it on a small input and watching the output reveals much of its behavior.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Names, comments and tests all help, but they can also mislead when they fall out of date. Trusting the code's actual behavior over stale documentation is a good habit.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Find the entry point",
+                  "List the main data structures",
+                  "Run a small example",
+                  "Trace one path through the code"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_programming_languages_practice_c2",
+        "title": "Errors and Safe Habits",
+        "pages": [
+          {
+            "id": "f81_programming_languages_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Programs should handle errors explicitly rather than letting them pass silently. Clear error messages and input checks make failures easier to diagnose and prevent some classes of security problems.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Code that runs with administrator rights, handles personal data or controls devices should be reviewed carefully. Never run untrusted code from unknown sources on a machine that holds important data."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Writing small functions with clear names and keeping a version history make changes easier to review and undo. These habits matter more as programs grow and as more people work on them.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Version control systems record each change to a program and allow teams to compare and merge work. Writing clear commit messages and keeping changes small makes the history useful later. These habits support both reliability and collaboration.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Naming variables and functions clearly is one of the most effective ways to make code readable. Names should describe purpose rather than implementation, and comments should explain why a choice was made rather than repeat what the code already says.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_software_testing_understand",
+    "floorId": "floor_81",
+    "subjectId": "f81_software_testing",
+    "shelf": "Understand",
+    "title": "How software testing works",
+    "description": "Finding faults deliberately and building justified confidence that a program does what is needed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f81_software_testing_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f81_software_testing_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Testing runs a program with chosen inputs and compares what happens with what should happen. It can show that faults are present but cannot prove that none remain, because the number of possible inputs is usually enormous. The aim is to find the important faults cheaply and early."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every test needs an expected result decided before running, obtained from the requirement, a hand calculation or a trusted independent method. This is the same discipline as [[Scientific Method]]: a prediction that could turn out wrong. Looking at output and deciding it seems reasonable is not a test."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Faults are cheapest to fix close to where they were made. A misunderstood requirement found during discussion costs a conversation; found after a year of records it may cost the records."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It helps to separate two questions. Verification asks whether the program matches its written requirement. Validation asks whether that requirement actually serves the people using it. A program can pass every check of the first kind and still fail the second."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_software_testing_understand_c2",
+        "title": "Kinds of test and how to recognise good ones",
+        "pages": [
+          {
+            "id": "f81_software_testing_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Kind", "Examines", "Typical use"],
+                "rows": [
+                  ["Unit test", "one procedure alone", "after every edit"],
+                  ["Integration test", "parts working together", "after joining modules"],
+                  ["System test", "whole program as users see it", "before release"],
+                  ["Regression test", "previously fixed faults", "every change"],
+                  ["Acceptance test", "real task by real user", "before relying on it"],
+                  ["Stress test", "large load, full storage, long runs", "before critical use"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose inputs by partition and boundary. Group inputs that should be treated alike and test one from each group, then test just below, at and just above every limit. For an age field valid from 0 to 120, try minus 1, 0, 1, 119, 120, 121, blank and letters."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A good test is repeatable, independent of other tests, quick, and fails with a message that points to the cause. A useful property test checks a rule over many generated inputs, for example that sorting twice gives the same result as sorting once."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A worked boundary example: if rations may be issued only when stock is at least the amount requested, test stock 10 with requests of 9, 10 and 11. The expected results are issue leaving 1, issue leaving 0, and refusal leaving 10."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_software_testing_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f81_software_testing_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The author of a program tends to test what they had in mind when writing it. Ask someone else to try to break it. Testing only successful paths misses disk-full, power-loss, bad-input and disconnected-device cases, which are where data is destroyed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Coverage, the proportion of statements or branches executed by tests, reveals untouched code but a high figure does not mean results were checked. Tests that depend on the current date, random values or leftover files fail unpredictably; fix those inputs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some faults arise only from timing between concurrent activities and may appear once in thousands of runs. Review of the code by a second person finds many of these and other faults that testing misses. Software controlling equipment needs hardware limits independent of the program, however well tested it is."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_software_testing_build",
+    "floorId": "floor_81",
+    "subjectId": "f81_software_testing",
+    "shelf": "Build",
+    "title": "Building a testing practice from scratch",
+    "description": "Finding faults deliberately and building justified confidence that a program does what is needed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f81_software_testing_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f81_software_testing_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need a program and language from [[Programming Languages]], algorithms with stated requirements from [[Algorithms]], the record habits of [[Experiment Records]] and the repeatability ideas of [[Error and Repeatability]]. A notebook, a spare storage device and, if possible, a second computer from floor 80 complete the kit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree who decides what correct means. For a grain ledger that may be the storekeeper. Write their examples down in their words before writing test code."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Never test on the only copy of real data. Make a practice data set and a restore procedure first."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set aside regular time for testing, roughly as much as for writing the program in early projects. This proportion is a rough guide only. Label each practice file clearly so that it can never be mistaken for real records, and keep the master copy of test files read-only."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_software_testing_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f81_software_testing_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Write testable requirements",
+                    "detail": "Replace works properly with statements such as issuing more grain than is in stock is refused and the stock is unchanged. Number each requirement."
+                  },
+                  {
+                    "title": "Calculate expected results",
+                    "detail": "For each requirement prepare at least one normal, one boundary and one invalid example, solved by hand and checked by a second person."
+                  },
+                  {
+                    "title": "Make a check procedure",
+                    "detail": "Write a small routine that compares actual with expected, counts passes and failures and prints the test name and both values on failure. Prove it works by giving it a deliberately wrong expectation."
+                  },
+                  {
+                    "title": "Test small parts",
+                    "detail": "Give each procedure its own tests with fresh starting data. Run them after every edit; keep the whole set fast."
+                  },
+                  {
+                    "title": "Test the joined system",
+                    "detail": "Script a day of use, save the output, and compare line by line with an approved copy."
+                  },
+                  {
+                    "title": "Inject failures",
+                    "detail": "Fill the storage, supply corrupted files, type nonsense, and interrupt a save by powering down a practice machine. Confirm that old data survives."
+                  },
+                  {
+                    "title": "Generate many cases",
+                    "detail": "Use a repeatable pseudo-random generator with a recorded starting number to create thousands of operations, comparing against a simple slow version."
+                  },
+                  {
+                    "title": "Record every fault",
+                    "detail": "Note date, steps to reproduce, expected, observed, seriousness and cause. Write a failing test first, then fix, then see it pass."
+                  },
+                  {
+                    "title": "Review in pairs",
+                    "detail": "Read the code aloud in sessions of no more than about an hour, with a checklist for bounds, unset values, error returns and units."
+                  },
+                  {
+                    "title": "Decide release",
+                    "detail": "Release only when all serious faults are closed, known minor ones are listed for users, and the previous version can be restored."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A simple test log has columns for test number, requirement number, input, expected result, actual result, pass or fail, date and tester. Fill the expected column in ink before the run. Where a computer file holds the tests, print the totals at the end, for example 58 passed and 2 failed, followed by the names of the failures."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Date and version every result. When a program is changed, note which tests were rerun and by whom. If a deadline tempts the group to skip testing, state openly which requirements remain unchecked, so that users can verify those results by hand until the work is complete."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_software_testing_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f81_software_testing_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test the tests. Deliberately change a comparison or remove a line in a copy of the program; at least one test should fail. If all still pass, that behaviour is unprotected."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "A test passing alone but failing in the full set indicates shared leftover state.",
+                  "An intermittent failure should be repeated with the same random starting number and logged, never dismissed.",
+                  "If users find faults that tests miss, add their exact sequence to the regression set.",
+                  "If tests take so long that people skip them, split a quick set for edits from a long overnight set."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run the new program alongside the paper method for at least one full cycle, such as a month of stores issues, and investigate every disagreement. The paper method may be the one at fault."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Programs that drive heaters, boilers, pumps or machinery can injure or kill if wrong. Test with power parts disconnected, then with guards and independent hardware cutouts in place, and never remove a safety device to make a test pass."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the fault log once a month. If most faults come from one module or one kind of mistake, such as unit confusion, change the design or the checklist to remove the cause. Count how many faults users found compared with how many testing found, and watch that share fall."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_software_testing_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f81_software_testing_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Trustworthy testing allows safe changes to [[Databases]] and [[Operating Systems]], dependable [[Compilers]], and responsible work on [[Feedback and Control]]. The habit of stating expected results transfers to [[Evaluating Models]] and to any inspection work in the community."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Written test sets also serve as precise examples for newcomers. Someone replacing the program years later can use them to prove that the replacement behaves as the community expects, even if the old source is hard to read."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_software_testing_foundations",
+    "floorId": "floor_81",
+    "subjectId": "f81_software_testing",
+    "shelf": "Foundations",
+    "title": "Software Testing: Foundations",
+    "description": "The main kinds of test and why each one exists.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f81_software_testing_foundations_c1",
+        "title": "Unit and integration tests",
+        "pages": [
+          {
+            "id": "f81_software_testing_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A unit test checks one small piece of code in isolation. An integration test checks that several parts work together, such as a program and its database.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Automated tests make it safe to change code, because a failing test quickly shows when a change has broken something that used to work.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Unit tests are fast and narrow.",
+                  "Integration tests are slower and broader.",
+                  "End to end tests follow a whole user path."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tests also serve as examples. A well named test shows how a function is meant to be used, what it returns and what it refuses. New team members often read the tests to understand a module before they change it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_software_testing_foundations_c2",
+        "title": "Testing limits",
+        "pages": [
+          {
+            "id": "f81_software_testing_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Testing can show that faults are present, but it cannot prove that none remain. Edge cases, unusual inputs and timing problems are often missed.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Edsger Dijkstra's remark that testing shows the presence of bugs, not their absence, is still quoted in software practice. Testing practices developed alongside the growth of large software projects, and they became more common once teams began to release changes frequently. Many organisations now treat a passing test suite as a condition for every release. This discipline helps catch problems before users see them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good test design asks what could go wrong and writes tests for those cases, rather than only confirming the happy path.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Automated checks run far faster than manual testing and can be repeated after every change. This speed allows developers to detect a fault minutes after introducing it, rather than weeks later. The benefit grows as a project becomes larger."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_software_testing_practice",
+    "floorId": "floor_81",
+    "subjectId": "f81_software_testing",
+    "shelf": "Practice",
+    "title": "Software Testing: Practice",
+    "description": "Writing useful tests and keeping them reliable over time.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f81_software_testing_practice_c1",
+        "title": "Designing test cases",
+        "pages": [
+          {
+            "id": "f81_software_testing_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A useful test has a clear input, a clear expected result and a name that explains the purpose. Cover normal cases, boundary values and invalid input.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Test the smallest and largest valid values.",
+                  "Test just outside the valid range.",
+                  "Test empty and missing inputs.",
+                  "Test one known tricky case from past faults."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Avoid tests that depend on the time of day, network speed or the order in which other tests run.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A practical way to start is to test the bug that was last reported. Write a test that fails for the bug, fix the code and confirm the test now passes. This approach ensures that the same fault is less likely to return unnoticed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_software_testing_practice_c2",
+        "title": "Keeping tests healthy",
+        "pages": [
+          {
+            "id": "f81_software_testing_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A test suite that fails randomly teaches people to ignore failures. Investigate flaky tests promptly and fix or remove them.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure coverage to find code that no test reaches, but remember that high coverage does not guarantee that the checks are meaningful.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Test driven development, popularised in the late 1990s, encourages writing a test before the code it checks. Testing is also a way to communicate about behaviour. When a team agrees on the expected results of an unusual case, that agreement can be captured in a test and kept for years, long after the original discussion has been forgotten."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run the full suite before merging changes so that problems are found while they are still small.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tests should be readable and maintained like any other code. Repeated setup can be moved into shared helpers, and out of date tests should be updated or removed. A tidy suite is much more likely to be trusted by the people who rely on it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_compilers_understand",
+    "floorId": "floor_81",
+    "subjectId": "f81_compilers",
+    "shelf": "Understand",
+    "title": "How compilers work",
+    "description": "Programs that translate readable source text into instructions a machine can run, preserving its meaning.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f81_compilers_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f81_compilers_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A compiler reads a program in one language and writes an equivalent program in another, usually machine instructions. Equivalent means that for every legal source program the output behaves as the language rules require. Illegal programs should be rejected with a message that helps the writer."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Translation is divided into stages, each with a simple job. The scanner groups characters into tokens such as names, numbers and symbols. The parser arranges tokens into a tree showing structure. Checking attaches meanings: which declaration each name refers to and whether types fit. Code generation walks the tree and emits instructions. Optional optimisation rewrites the result to be smaller or faster without changing behaviour."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A grammar states the legal structures. A small expression grammar says that an expression is terms joined by plus or minus, a term is factors joined by times or divide, and a factor is a number, a name or a bracketed expression. This layering gives multiplication precedence over addition."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It is useful to name the three languages involved: the source language being read, the target language being written, and the language in which the compiler itself is written. A cross compiler runs on one kind of machine and produces code for another, which is how a new processor can receive its first software."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_compilers_understand_c2",
+        "title": "The parts and how to recognise them",
+        "pages": [
+          {
+            "id": "f81_compilers_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Stage", "Input", "Output", "Typical error"],
+                "rows": [
+                  ["Scanner", "characters", "tokens", "unterminated text"],
+                  ["Parser", "tokens", "syntax tree", "missing bracket"],
+                  ["Checker", "tree", "annotated tree", "undeclared name"],
+                  ["Generator", "annotated tree", "instructions", "too many values for registers"],
+                  ["Linker", "separate pieces", "one program", "missing routine"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A recursive descent parser has one procedure for each grammar rule, and each procedure calls others as the rule mentions them. It is readable and can be written by hand, which makes it the best first choice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A symbol table, usually a hash table or list of scopes, records each name's kind, type and location. Local variables normally live in a frame on the stack, found at a fixed offset from a frame register. The calling convention fixes where arguments and results go and which registers a routine must preserve."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For the input a plus 2 times b, the scanner produces five tokens. The parser builds a tree whose root is plus, with a on the left and a times node holding 2 and b on the right. The generator visits the children before the parent, so multiplication happens first."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_compilers_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f81_compilers_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Frequent faults are wrong precedence, treating subtraction as grouping from the right so that 10 minus 4 minus 3 gives 9 instead of 3, registers overwritten during nested calls, and jump distances too large for their field. A parser that does not consume a token after an error can loop forever."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Optimisation is the largest source of subtle errors. Do none until the straightforward compiler is reliable, and keep a switch to turn each improvement off."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A compiler is trusted by every program it builds, and a fault in it looks like a fault in your own code. A binary compiler whose source has been lost cannot easily be repaired or examined, so preserve source, the bootstrap chain and instructions for rebuilding. Compilers also cannot decide in general whether a program will terminate or is correct."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f81_compilers_build",
+    "floorId": "floor_81",
+    "subjectId": "f81_compilers",
+    "shelf": "Build",
+    "title": "Building a compiler from scratch",
+    "description": "Programs that translate readable source text into instructions a machine can run, preserving its meaning.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f81_compilers_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f81_compilers_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need an assembler or interpreter from [[Programming Languages]], symbol tables and trees from [[Data Structures]], parsing as a form of [[Algorithms]], and the test set methods of [[Software Testing]]. You need the processor manual for [[Instruction Sets]] and reliable storage from floor 80."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write the language definition before any code. Start very small: whole numbers, variables, arithmetic, comparison, assignment, if, while, procedures and arrays. Leave out anything you cannot define in one page."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep two backups of every working stage. The previous working compiler is the tool that builds the next one, so losing it can set you back to hand assembly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose the output form before starting. Emitting readable assembly text is strongly preferred over raw bytes, because you can inspect it and your assembler resolves the addresses. Write by hand the assembly you expect for five sample programs; these become the pattern for the generator."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_compilers_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f81_compilers_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Fix the grammar",
+                    "detail": "Write each rule on one line. Check that you can decide which rule applies by looking at the next token. Rewrite rules that begin by referring to themselves as repetition."
+                  },
+                  {
+                    "title": "Choose a simple code model",
+                    "detail": "Every expression leaves its result in one register; for two-part operations, push the left result, evaluate the right, pop and combine. It is slow and very hard to get wrong."
+                  },
+                  {
+                    "title": "Write the scanner",
+                    "detail": "Return token kind, value and line number. Skip spaces and comments. Test it by printing tokens for sample files."
+                  },
+                  {
+                    "title": "Compile expressions",
+                    "detail": "Write expression, term and factor procedures that emit assembly text as they parse. Loop for repeated operators so that subtraction groups from the left. Test with 2 plus 3 times 4, expecting 14."
+                  },
+                  {
+                    "title": "Add variables and assignment",
+                    "detail": "Record names in a symbol table, give each a storage offset and reject undeclared names."
+                  },
+                  {
+                    "title": "Add choices and loops",
+                    "detail": "Create unique labels. For while, emit start label, condition, jump to end if false, body, jump to start, end label."
+                  },
+                  {
+                    "title": "Add procedures",
+                    "detail": "Define the frame layout on paper: return address, saved frame register, arguments, locals. Test recursion with factorial of 5, expecting 120."
+                  },
+                  {
+                    "title": "Add error messages",
+                    "detail": "Report file, line, what was found and what was expected, then stop at the first error in early versions."
+                  },
+                  {
+                    "title": "Add arrays with bounds checks",
+                    "detail": "Emit a comparison before each access and stop the program with a message when out of range."
+                  },
+                  {
+                    "title": "Compile the compiler",
+                    "detail": "Rewrite it in its own language, build it with the old translator, then use the result to build itself again."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "For 2 plus 3 times 4 the simple code model emits: load 2, push, load 3, push, load 4, pop and multiply, pop and add. The result register then holds 14. If you obtain 20, the grammar levels have been merged. Work this example on paper with a drawing of the stack before writing the generator."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_compilers_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f81_compilers_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Keep dozens, then hundreds, of small programs each with expected output or expected error. Run all after each change. Compare compiled results with an interpreter or hand calculation for randomly generated expressions, avoiding division by zero."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The self-build test is decisive for stability: compiler two builds compiler three from the same source, and their outputs should be identical. A difference points to a translation fault or to uninitialised data."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Check"],
+                "rows": [
+                  [
+                    "Wrong arithmetic only in nested expressions",
+                    "register saved around inner work"
+                  ],
+                  ["Crash after procedure returns", "stack pushes and pops balance"],
+                  ["Works in short programs only", "jump ranges and table limits"],
+                  ["Second self-build differs", "unset memory, ordering by address"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Read the emitted assembly for tiny cases; it is the fastest way to locate a generator fault."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A passing self-build shows consistency, not correctness: a repeated error can reproduce itself perfectly. Keep the independent test programs, and only accept compiler binaries whose source and origin your community can account for."
+              },
+              {
+                "kind": "paragraph",
+                "text": "When a large compiled program fails, reduce it. Delete half the source, check whether the fault remains, and continue until a few lines reproduce it. Add that small case to the permanent test set. Time the test set occasionally so a change that makes translation dramatically slower is noticed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Include programs that should fail, such as a missing bracket, a misspelled variable, a call with the wrong number of arguments and an index past the end of an array. For each, record the expected message and line number, and confirm that no runnable output is produced after an error during translation."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f81_compilers_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f81_compilers_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A compiler lets you write [[Operating Systems]] in a readable language, move software to new processors and design special notations for [[Industrial Controllers]]. Its parsing techniques also read configuration files, queries for [[Databases]] and messages in [[Network Services]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The finished compiler also teaches how language and machine meet. Keep its source annotated and use it as a course text in [[Apprenticeship]], so that more than one generation can maintain it and move it to whatever processors can later be built or salvaged."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record which compiler version built each important program, so that any suspect result can be traced and rebuilt after a translation fault is repaired."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

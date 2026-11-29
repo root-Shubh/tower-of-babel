@@ -1,0 +1,1727 @@
+[
+  {
+    "id": "f62_process_design_understand",
+    "floorId": "floor_62",
+    "subjectId": "f62_process_design",
+    "shelf": "Understand",
+    "title": "How process design works",
+    "description": "Turning a laboratory recipe into a repeatable, safe and accountable production process.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f62_process_design_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f62_process_design_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A process is a chain of operations that turns raw materials into products and wastes. Typical operations are crushing, dissolving, mixing, heating, reacting, settling, filtering, evaporating and drying. Chemical engineers study each as a unit that can be understood and combined with others."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Two balances govern everything. The mass balance says material entering equals material leaving plus any that accumulates. The energy balance says the same for energy. If the books do not close, something is leaking, evaporating, sticking in a vessel or being measured badly. Reaction rate matters as well: warmth, fine particles, mixing and catalysts usually speed reactions, while equilibrium can limit how far they go, as met in [[Reactions and Balancing]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Scale changes behaviour. Heat is generated throughout a volume but escapes mainly through surfaces, so a large vessel cools much more slowly than a small one. A reaction that was gentle in a cup can run away in a drum."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Processes run either in batches or continuously. A batch is filled, treated and emptied, which suits small works and makes faults easy to trace. A continuous plant takes a steady feed and gives a steady product, saving fuel and labour at large scale but needing stable supplies and constant control. Heat can often be saved in either by letting a hot outgoing stream warm a cold incoming one, moving in opposite directions through separate passages."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_process_design_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f62_process_design_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Choose vessel materials by what they must contain. Glazed stoneware and glass resist many acids but crack with shock. Iron suits many alkaline solutions and dry solids but is attacked by dilute acids. Lead has historically held sulphuric acid but poisons people. Wood leaches and absorbs."
+              },
+              {
+                "kind": "table",
+                "columns": ["Sign", "What it may mean", "Response"],
+                "rows": [
+                  ["Vessel pitting or colour in product", "Corrosion", "Stop, change material"],
+                  [
+                    "Unexpected warmth",
+                    "Reaction or fermentation",
+                    "Stop additions, cool, retreat if rising"
+                  ],
+                  ["Gas or foam", "Side reaction or boiling", "Ventilate, reduce rate"],
+                  ["Cloudy output", "Poor settling or filtering", "Allow more time, check filter"],
+                  ["Mass missing", "Leak or evaporation", "Find the path before continuing"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_process_design_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f62_process_design_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common errors include scaling up in one large jump, changing several conditions at once, ignoring wastes until they pile up, and relying on one experienced person's memory. Others are closed vessels with no relief path, hoses that can be connected to the wrong tank, and unlabelled intermediates."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Calculations predict only what their assumptions include. Impurities in local raw materials can change colour, foam, heat release or toxic by-products. Treat every figure from a different source or scale as uncertain until measured. Some processes should not be attempted at all without specialist equipment, however simple the equation looks on paper."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A reaction that heats itself, or a sealed vessel being warmed, can burst without useful warning. Keep vessels open or properly relieved, add reactants gradually, and plan your retreat before starting."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, a design is incomplete until someone can clean, inspect and repair it. Leave drain points, access space and a way to isolate each vessel from the rest."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f62_process_design_build",
+    "floorId": "floor_62",
+    "subjectId": "f62_process_design",
+    "shelf": "Build",
+    "title": "Building a small controlled process from scratch",
+    "description": "Turning a laboratory recipe into a repeatable, safe and accountable production process.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f62_process_design_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f62_process_design_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need laboratory practice and chemical safety from floor 46 ([[Laboratory Practice]] and [[Chemical Safety]]), separation from floor 46 ([[Separation Methods]]), measurement from floor 28, pipes and valves from floor 41, factory layout and quality control from floor 59 ([[Quality Control]]), and potash, lime or salt knowledge from floors 17 and 47. Use a benign training process: refining dirty rock salt into clean salt by dissolving, settling, filtering and evaporating."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather three vessels, a stirring paddle, cloth and sand filters, a shallow iron or ceramic evaporating pan, a heat source with a stable stand, balances, volume measures, a thermometer, eye protection and a record sheet. Arrange steps so liquid flows downhill and people never carry hot vessels across walkways."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a level, drained, well lit site with clean water, a clear exit and room to walk around every vessel. Assign an operator and a checker. The operator performs each step; the checker confirms weights, labels and valve positions. Prepare the record sheet with spaces for raw material source, masses, volumes, times, temperature, fuel, product, losses and remarks. Decide where dirty water and sludge will go before the first batch, and keep this practice equipment separate from anything used for poisons."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_process_design_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f62_process_design_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Write the purpose and limits",
+                    "detail": "State the product, its quality test, batch size, who runs it, and conditions that mean stop. Start with 1 kg of raw salt."
+                  },
+                  {
+                    "title": "Draw the flow diagram",
+                    "detail": "Show every operation as a box with arrows for inputs, product, waste water, sludge, steam and heat. Number each vessel to match."
+                  },
+                  {
+                    "title": "Review hazards",
+                    "detail": "For each box ask what happens if there is too much, too little, too hot, wrong material, a leak, or an interrupted run. Write a safeguard for each credible answer."
+                  },
+                  {
+                    "title": "Dissolve and settle",
+                    "detail": "Stir the weighed salt into about 4 litres of water until crystals stop disappearing. Let it stand for several hours, then draw clear liquor from above the sediment without disturbing it."
+                  },
+                  {
+                    "title": "Filter",
+                    "detail": "Pass liquor through washed cloth over clean sand. Return the first cloudy portion to the top. Weigh the dried residue later."
+                  },
+                  {
+                    "title": "Evaporate",
+                    "detail": "Heat gently in a wide, half filled pan. Reduce heat as crystals form to prevent spitting, and never leave it unattended or boil it dry."
+                  },
+                  {
+                    "title": "Drain, dry and weigh",
+                    "detail": "Rake crystals into a draining basket, rinse with a little saturated brine, and dry to constant weight. Keep the remaining liquor, which holds concentrated impurities, labelled and separate."
+                  },
+                  {
+                    "title": "Close the balance",
+                    "detail": "Compare raw material with product, residue, remaining salt in liquor and unexplained loss. Aim first to explain the result within about a tenth."
+                  },
+                  {
+                    "title": "Improve and scale cautiously",
+                    "detail": "Change one condition per trial. After three consistent batches, increase size by no more than about double or triple and repeat the hazard review."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Hot brine and crystallising pans spit and scald. Use eye protection, long handles and a stable low stand, and keep children out."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "This training method does not make salt safe to eat unless the source is known to be free of toxic minerals and the vessels are food safe."
+              },
+              {
+                "kind": "paragraph",
+                "text": "At every change of operator, hand over aloud and in writing, stating what is in each vessel, what has been done and what comes next. Many errors arise when a half finished batch is assumed to be complete or empty."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_process_design_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f62_process_design_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Product from three batches should look alike, dissolve clear in clean water and give similar yields. Another operator should run the process correctly from the written sheet alone."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Remedy"],
+                "rows": [
+                  ["Brown crystals", "Poor filtering or scorching", "Settle longer, lower heat"],
+                  [
+                    "Damp lumpy product",
+                    "Bitter salts or incomplete drying",
+                    "Rinse, discard mother liquor sooner, dry longer"
+                  ],
+                  ["Low yield", "Liquor lost or left behind", "Check leaks and balance"],
+                  ["Variable results", "Unrecorded changes", "Fix quantities and timings"],
+                  ["Slow filtering", "Clogged cloth", "Settle better, wash or replace filter"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Calculate yield as product mass divided by the amount recoverable from the feed, and record fuel used per kilogram. Hold a short review after each run, including near misses. Version the instruction sheet and withdraw old copies."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run a deliberate dry rehearsal with plain water before changing equipment. Walk the sequence, operate every valve and confirm that overflows go to a safe place. Ask what would happen if the person stirring were called away or the fire flared. Where an answer depends on luck, redesign. Compare the cost of the product, including labour, fuel, vessel wear and waste handling, with other ways of obtaining it. A process that works chemically may still be a poor use of a small community's effort. Inspect vessels weekly for cracks, rust and weakened stands, and retire any doubtful container. Keep the best batch as a reference sample."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_process_design_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f62_process_design_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The same discipline of flow diagrams, balances, hazard questions and staged scale-up supports the [[Sulphur and Phosphate Industry]], safer [[Paints and Pigments]], [[Pollution Control]], and much later [[Fermentation Technology]] and [[Industrial Controllers]]. It also gives your community a clear basis for refusing a process that it cannot yet operate safely."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f62_sulphur_and_phosphate_industry_understand",
+    "floorId": "floor_62",
+    "subjectId": "f62_sulphur_and_phosphate_industry",
+    "shelf": "Understand",
+    "title": "How the sulphur and phosphate industry works",
+    "description": "How sulphur, sulphuric acid and phosphates are obtained, used and safely managed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f62_sulphur_and_phosphate_industry_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f62_sulphur_and_phosphate_industry_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Sulphur is found as a native element, in metal sulphide minerals, in gypsum, and as an impurity in coal, oil and gas. Industry values it chiefly for sulphuric acid, one of the most widely used chemicals. In outline, sulphur or sulphide ore is burned to sulphur dioxide, the dioxide is further oxidised to sulphur trioxide, usually over a catalyst, and the trioxide is absorbed into acid and water to give sulphuric acid. Each stage handles a dangerous substance and releases heat."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Phosphorus is essential to bones, genetic material and plant growth. No microbe can capture it from air, so it must come from soil, rock, bone, manure or recycled waste. Rock phosphate dissolves very slowly in most soils. Treating it with acid in an engineered works makes a more soluble fertiliser."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sulphur dioxide from metal smelting is often the largest local source, and capturing it as acid or fixing it with lime can turn a hazard into a useful material. Both routes need engineered equipment. Acid is then used for fertiliser, metal cleaning, batteries, fibres and many other chemicals."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_sulphur_and_phosphate_industry_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f62_sulphur_and_phosphate_industry_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Material", "Recognition", "Note"],
+                "rows": [
+                  [
+                    "Native sulphur",
+                    "Pale yellow, soft, brittle, burns with a blue flame",
+                    "Do not ignite to test in enclosed places"
+                  ],
+                  [
+                    "Pyrite",
+                    "Brassy, hard, cubic crystals, dark streak",
+                    "Weathers to acid drainage"
+                  ],
+                  [
+                    "Gypsum",
+                    "White or clear, scratched by a fingernail",
+                    "Soil amendment and plaster"
+                  ],
+                  [
+                    "Rock phosphate",
+                    "Often dull, brown to grey nodules, easy to mistake",
+                    "Needs chemical assay"
+                  ],
+                  ["Bone", "Obvious structure", "Reliable small source after safe processing"],
+                  [
+                    "Guano",
+                    "Accumulated bird or bat droppings",
+                    "Disease risk and protected habitats"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Field identification of phosphate rock is uncertain; use the testing skills of [[Assaying]] or prove the effect in crop plots."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Soil itself is evidence. Purplish or dull leaves and stunted roots can suggest phosphorus shortage, but cold, waterlogging and disease cause similar signs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_sulphur_and_phosphate_industry_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f62_sulphur_and_phosphate_industry_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "People often apply phosphate without knowing whether soil lacks it, or expect raw rock to act quickly. Excess phosphorus washed into ponds feeds algal blooms that later strip oxygen from water. Some phosphate rock carries cadmium, uranium or fluorine, which accumulate in soil and workers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sulphuric acid destroys skin and eyes and generates intense heat when diluted. Sulphur dioxide damages lungs and acidifies land. Sulphur dust can ignite and explode. White phosphorus is extremely dangerous, and this library gives no method for isolating it. Small workshops should obtain acid from salvage or a competent works, in modest labelled quantities."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not attempt to manufacture sulphuric acid by burning sulphur in improvised vessels. The gases can kill, and equipment corrodes and fails. Acid manufacture belongs in a designed, ventilated plant with trained operators."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Older works made acid in large lead lined chambers and often vented fumes over surrounding districts. This exposed people to lead and corrosive gases and is not a safe model."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Storage errors are also common: unvented containers, corroding shelves, faded labels and drinks bottles reused for chemicals have all caused serious injury."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f62_sulphur_and_phosphate_industry_build",
+    "floorId": "floor_62",
+    "subjectId": "f62_sulphur_and_phosphate_industry",
+    "shelf": "Build",
+    "title": "Building a phosphorus recovery and sulphur stewardship system from scratch",
+    "description": "How sulphur, sulphuric acid and phosphates are obtained, used and safely managed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f62_sulphur_and_phosphate_industry_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f62_sulphur_and_phosphate_industry_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need composting and manure handling from floor 14 ([[Composting]]), soil and plot trials from floor 12 and floor 32 ([[Experiment Records]]), kilns from floor 17 ([[Kiln Safety]]), milling from floor 16, sieves, balances, chemical safety from floor 46 and fertiliser ideas from floor 56 ([[Fertiliser Principles]]). Collect clean animal bones that are not from diseased animals, covered bins, a grinder or stamp mill, gloves, dust protection and a register of any salvaged chemicals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Your aim is to return phosphorus to fields without handling strong reagents."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Talk with butchers, cooks and farmers about how bones are handled now and who already uses them, for example for tools or glue. Agree a collection day. Site cleaning and heating work well away from dwellings and drinking water, and fence out dogs and scavengers. Learn from [[Animal Disease and Quarantine]] which carcasses must be buried or destroyed under supervision instead of recovered."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_sulphur_and_phosphate_industry_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f62_sulphur_and_phosphate_industry_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Map the flows",
+                    "detail": "Estimate how much food, feed and fertiliser enters your fields and where manure, bones, kitchen waste and crops leave. Mark losses to streams and rubbish pits."
+                  },
+                  {
+                    "title": "Collect bones",
+                    "detail": "Gather them within a day or two of butchering, in lidded containers. Exclude sick animals and follow local disease rules."
+                  },
+                  {
+                    "title": "Clean and heat",
+                    "detail": "Boil thoroughly, or heat outdoors in a kiln until fully dry and brittle. Strongly burned bone turns white and keeps phosphorus but loses its nitrogen. Heat with good draught, downwind of homes."
+                  },
+                  {
+                    "title": "Grind and sieve",
+                    "detail": "Crush cooled bone, then mill it, passing it through a sieve with openings of about 1 mm or less. Return coarse pieces. Damp lightly or work in open air with face protection to limit dust."
+                  },
+                  {
+                    "title": "Store dry",
+                    "detail": "Bag, label with date and source, and raise off the floor away from animals and food."
+                  },
+                  {
+                    "title": "Test in plots",
+                    "detail": "Lay out matched plots of at least a few square metres. Compare none, compost alone, and compost plus bone meal. Start with a modest dressing such as 50 to 100 grams per square metre, which is a trial figure, not a prescription."
+                  },
+                  {
+                    "title": "Observe through harvest",
+                    "detail": "Record emergence, leaf colour, flowering, root growth and weighed yield. Repeat plots at least three times and across two seasons, since bone releases slowly, especially in alkaline soils."
+                  },
+                  {
+                    "title": "Inventory sulphur and acids",
+                    "detail": "List salvaged containers by label, condition and location. Move nothing leaking without protection and trained help. Keep acids apart from alkalis, organics and metals, in secondary trays in a ventilated locked store."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "If acid contacts skin or eyes, flush at once with plenty of clean running water for at least 20 minutes, removing contaminated clothing, and seek skilled care. Never add water to concentrated acid."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Sulphur used as a crop dust or ground amendment can irritate eyes and lungs and burns readily. Keep it away from flame and spark, and handle small amounts in open air."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Weigh bones on arrival and meal after milling. The ratio tells you what supply to expect and shows whether material is being lost as dust or taken for other uses."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_sulphur_and_phosphate_industry_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f62_sulphur_and_phosphate_industry_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Meal should be dry, free of smell and mostly fine. Plot results are the real test: a useful treatment gains consistently over compost alone."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Likely meaning", "Action"],
+                "rows": [
+                  [
+                    "No yield difference",
+                    "Soil already sufficient, or release too slow",
+                    "Save material, retest other fields"
+                  ],
+                  ["Rancid smell, flies", "Fat or flesh remains", "Reheat and improve cleaning"],
+                  ["Heavy dust", "Dry open grinding", "Enclose mill, damp feed, change task rota"],
+                  [
+                    "Algae in ditches",
+                    "Nutrients washing off",
+                    "Reduce dressing, add buffer strips"
+                  ],
+                  [
+                    "Container sweating or crusted",
+                    "Corrosion or leak",
+                    "Isolate area and get skilled help"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Audit the chemical store monthly and the field phosphorus ledger each year. State that bone supply alone is unlikely to replace what large harvests remove, so manure and sanitation recovery matter too."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the work from the point of view of those doing it. Cough, skin sores or persistent smell call for better handling, washing facilities and covered storage. Clean tools and the mill after each session and keep them away from food milling. Check bags for damp, insects and rodents. When a plot shows benefit, expand gradually and keep an untreated strip, so you notice when soil reserves have risen enough that further dressing is wasted. If crops respond to nothing, test acidity and drainage, since strongly unsuitable conditions can hide a phosphorus effect. Alkaline soils release bone phosphorus very slowly; composting the meal with plant waste may help, though the size of this benefit is uncertain. In the chemical store, a trained person should decide whether unwanted containers are kept, used or sealed for specialist treatment. Never pour them into drains or soil."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_sulphur_and_phosphate_industry_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f62_sulphur_and_phosphate_industry_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Recovered phosphorus sustains yields described in [[Improved Agriculture]] topics such as [[Plant Breeding]], and closes loops later studied in [[Nutrient Cycles]]. A trustworthy acid inventory supports [[Electrorefining Principles]] and [[Batteries and Cells]]. If your region gains a chemical works, your flow map shows where its product is truly needed."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f62_nitrogen_fixation_principles_understand",
+    "floorId": "floor_62",
+    "subjectId": "f62_nitrogen_fixation_principles",
+    "shelf": "Understand",
+    "title": "How nitrogen fixation works",
+    "description": "Why usable nitrogen limits harvests, and how it is captured and conserved responsibly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f62_nitrogen_fixation_principles_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f62_nitrogen_fixation_principles_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Air is mostly nitrogen, yet crops cannot use it in that form. The two atoms in each molecule are held very tightly. Fixation converts this nitrogen into compounds such as ammonia that living things can build into protein. Certain bacteria do this at ordinary temperature, many of them inside root nodules of peas, beans, clovers and related plants. The plant feeds the bacteria sugar and receives nitrogen in return. Lightning fixes a small amount too."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Industrial synthesis joins nitrogen with hydrogen over a catalyst at high temperature and very high pressure, with unreacted gas recycled. It consumes large amounts of energy and underpins much modern food production. It illustrates equilibrium and rate trade-offs from [[Process Design]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The nitrogen cycle continually moves material between these forms. Soil microbes break protein into ammonium, others oxidise ammonium to nitrate, and still others return nitrate to the air where oxygen is scarce. Fixation only tops up a leaky store, so conserving what you already hold matters as much as adding more."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_nitrogen_fixation_principles_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f62_nitrogen_fixation_principles_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Active root nodules are pink or reddish inside when sliced. White, green or brown interiors suggest young, inactive or decaying nodules. Nitrogen shortage typically shows as pale, yellowing older leaves and weak growth, though drought, cold, disease and other shortages can look similar."
+              },
+              {
+                "kind": "table",
+                "columns": ["Source", "Release speed", "Main loss or risk"],
+                "rows": [
+                  ["Legume residue", "Weeks to months", "Leaching after early ploughing"],
+                  ["Compost", "Slow", "Losses if heap overheats or washes"],
+                  ["Fresh manure", "Moderate to fast", "Germs, scorch, ammonia loss"],
+                  ["Urine, properly managed", "Fast", "Salt, odour, hygiene"],
+                  ["Factory fertiliser", "Fast", "Runoff, toxicity, storage hazard"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Nodules are small rounded swellings that rub off with some effort. Knotted or galled roots caused by pests are part of the root itself and show no pink interior."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_nitrogen_fixation_principles_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f62_nitrogen_fixation_principles_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Nitrogen is easily lost. It escapes as ammonia gas from exposed manure, washes through sandy soil as nitrate, and returns to the air from waterlogged ground. Applying more than crops can take up wastes labour, causes soft growth that lodges and attracts pests, and pollutes wells. High nitrate in drinking water is particularly dangerous for infants."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Legumes do not enrich soil greatly if the whole plant is carried away, and nodules may not form without compatible bacteria. Concentrated ammonia injures eyes and lungs. Some manufactured nitrogen compounds can explode under fire, contamination or confinement. This section therefore covers synthesis only in outline and gives no production quantities or procedures for it."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not attempt to synthesise ammonia or nitrates, or to build high pressure reaction equipment. Salvaged fertiliser of unknown type must be kept cool, dry, unconfined, away from fuels, fire and other chemicals, and assessed by a competent person."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Manure pits and urine tanks can release gases that overcome people. Ventilate stores and never enter them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimates of nitrogen fixed by a legume crop vary widely with species, weather, soil and management, so a single published number should be treated as uncertain."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f62_nitrogen_fixation_principles_build",
+    "floorId": "floor_62",
+    "subjectId": "f62_nitrogen_fixation_principles",
+    "shelf": "Build",
+    "title": "Building a nitrogen conserving farm system from scratch",
+    "description": "Why usable nitrogen limits harvests, and how it is captured and conserved responsibly.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f62_nitrogen_fixation_principles_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f62_nitrogen_fixation_principles_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need seed saving and cultivation from floor 12, crop rotation and legumes from floor 14 ([[Crop Rotation]] and [[Legumes and Green Manure]]), manure handling from floor 14, latrine and water protection knowledge from floors 4 and 23 ([[Drinking Water Protection]]), mapping from floor 9, arithmetic from floor 27 and experiment records from floor 32. Assemble legume seed suited to the climate, stakes, a balance, a spade, a field map, covered manure space and a ledger."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather the people who tend animals, fields and sanitation, because nitrogen passes through all their work. Agree who records manure movements and who inspects wells. Draw up a simple calendar showing rainy periods, planting windows and the weeks when the ground floods. Identify which animals graze which plots, since grazing returns nitrogen unevenly, often concentrating it around water and shade. Choose a few comparison plots with similar soil, slope and sunlight so differences can be trusted. Set aside clean seed of each legume and test germination by sprouting a counted sample on a damp cloth; sow more thickly or find fresh seed if fewer than about three quarters sprout."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_nitrogen_fixation_principles_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f62_nitrogen_fixation_principles_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Map fields and water",
+                    "detail": "Mark soil types, slopes, wells, streams and flood areas. Draw a protective strip beside water where concentrated nutrients are not applied."
+                  },
+                  {
+                    "title": "Record past cropping",
+                    "detail": "List three years of crops, additions, yields and symptoms where known. Mark guesses as guesses."
+                  },
+                  {
+                    "title": "Choose legumes",
+                    "detail": "Pick at least one food legume and one cover legume. If a species is new to the land, mix in a little soil from a field where it nodulated well, only if that field is free of known crop disease."
+                  },
+                  {
+                    "title": "Plan the rotation",
+                    "detail": "Follow hungry crops such as cereals or leafy vegetables after a legume break. A four part cycle of legume, cereal, root crop and mixed or fodder crop is a useful starting pattern."
+                  },
+                  {
+                    "title": "Check nodules",
+                    "detail": "Around early flowering, lift five plants with soil, rinse gently and cut several nodules. Count pink ones and note the result."
+                  },
+                  {
+                    "title": "Return residue",
+                    "detail": "Cut green manure around flowering, leave it a short while to wilt, then mulch or shallowly incorporate it, timing the next sowing so young roots can use the released nutrients."
+                  },
+                  {
+                    "title": "Cover manure",
+                    "detail": "Pile it on an impermeable base with straw or other dry carbon material, shield from rain and capture runoff. Compost well before use near food."
+                  },
+                  {
+                    "title": "Apply to demand",
+                    "detail": "Spread near the time of active growth, work it in promptly where erosion allows, and avoid frozen, saturated or soon to be flooded ground."
+                  },
+                  {
+                    "title": "Compare strips",
+                    "detail": "Leave matched trial strips receiving less and more, then weigh harvests."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write each action on the field map with its date. At harvest, record both grain and residue removed, because straw and pods carried away take nitrogen with them. Where residue is fed to animals, collect their manure and return it to the land, preferably to the field that supplied the feed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_nitrogen_fixation_principles_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f62_nitrogen_fixation_principles_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Success means steady or rising yields per area with clean water and less purchased or hauled fertility."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Possible cause", "Response"],
+                "rows": [
+                  [
+                    "Pale legumes with no nodules",
+                    "Missing partner bacteria or poor soil",
+                    "Check drainage, acidity and inoculation"
+                  ],
+                  ["Lush leaves, little grain", "Surplus nitrogen", "Reduce additions"],
+                  ["Yellow old leaves", "Shortage", "Add composted source, adjust rotation"],
+                  ["Strong ammonia smell", "Loss from manure", "Add straw, cover, incorporate"],
+                  ["Dark runoff or algae", "Escape to water", "Move heap, enlarge buffer"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw a yearly balance estimating nitrogen sources and removals. Conversion figures from elsewhere are uncertain on your soils, so rely mainly on trends and plot results. Report suspected well contamination at once and supply another water source, especially for infants; boiling does not remove nitrate and concentrates it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Walk fields every week or two during growth. Photographs are helpful if available, but a written note comparing leaf colour, height and weeds between plots serves well. Cut a few nodules again if growth disappoints. Inspect the manure pad after heavy rain and confirm that runoff stayed contained. Check that the protective strip beside water remains planted and untrampled."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Judge a rotation over at least one full cycle. A legume year may produce less staple food than a cereal year, yet raise the total over four years and spread risk against pests and weather. If households cannot spare the land, try intercropping legumes between cereal rows, or growing a quick cover crop in the gap after harvest. Compare labour as well as yield. Share results openly, including failures, and retain seed from the plants that grew best without disease. Revisit the plan whenever animal numbers, rainfall or crops change substantially."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_nitrogen_fixation_principles_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f62_nitrogen_fixation_principles_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "This system feeds [[Improved Agriculture]] practices including [[Fertiliser Principles]], supports [[Community Nutrition]], and prepares the study of [[Nutrient Cycles]]. Understanding the industrial route helps leaders weigh energy, safety and food security before ever supporting a specialist plant."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f62_paints_and_pigments_understand",
+    "floorId": "floor_62",
+    "subjectId": "f62_paints_and_pigments",
+    "shelf": "Understand",
+    "title": "How paints and pigments work",
+    "description": "Making durable, low toxicity coatings from pigment, binder and carrier.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f62_paints_and_pigments_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f62_paints_and_pigments_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A paint has a pigment for colour and cover, a binder that forms a film and holds particles to the surface, and a carrier that makes it spread. Fillers add body, and driers or preservatives may modify behaviour. A dye dissolves, whereas a pigment stays as tiny solid particles, which links this topic to [[Dyes]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Binders set in different ways. Limewash hardens as lime reacts with carbon dioxide from air. Drying oils such as linseed combine with oxygen and slowly form a tough film. Casein, from milk curd, and animal glue dry by losing water, although lime can make casein more water resistant. Hiding power depends on particle size and on how strongly pigment bends light."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The proportion of pigment to binder controls gloss and breathability. Rich binder gives a glossier, more water resistant film, while lean mixtures look matte and let vapour pass but wear faster. Old practice for oil paint builds thin lean layers first and richer layers above, so that upper coats remain flexible and do not crack over slower drying material beneath."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Drying time depends on temperature, humidity, air movement and film thickness."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_paints_and_pigments_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f62_paints_and_pigments_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Colour", "Safer source", "Test or caution"],
+                "rows": [
+                  ["White", "Chalk, lime, selected white clay", "Chalk is weak in oil"],
+                  [
+                    "Yellow and brown",
+                    "Iron-bearing earth ochres",
+                    "Rub wet between fingers for rich stain"
+                  ],
+                  ["Red", "Red ochre or gently roasted yellow ochre", "Roasting changes colour"],
+                  ["Black", "Charcoal or soot", "Soot is hard to wet and dusty"],
+                  ["Green", "Green earth", "Often weak; identification uncertain"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good earth pigment is fine, strongly staining and settles slowly in water, leaving sand quickly at the bottom. Brilliant mineral colours deserve suspicion: many historical whites, reds, yellows and greens contained lead, mercury, arsenic or chromium. Do not use them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Linseed oil of good quality is clear, smells nutty and sets to a flexible skin on glass within several days."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_paints_and_pigments_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f62_paints_and_pigments_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Paint fails mostly because of the surface. Damp, dust, grease, loose old coating and rising salts prevent adhesion. Thick coats wrinkle or crack. Too little binder rubs off as powder; too much stays tacky or peels. Limewash adheres well to porous lime or earth surfaces but poorly to glossy ones. Oil films over damp walls trap moisture."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No coating cures structural leaks. Interior paint around food or children needs particular care. Old paint may contain lead even when it looks harmless, and dry sanding or burning it spreads poison."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Quicklime and fresh lime putty burn eyes and skin and slaking releases great heat. Wear eye protection and gloves, add lime to water slowly, never the reverse in a deep closed vessel, and flush splashes at length."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Oil soaked rags can ignite on their own. Dry them flat outdoors or submerge them in water in a closed metal container."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Binders attract mould and insects when made from milk or glue, so those paints should be mixed fresh and used within a short time."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f62_paints_and_pigments_build",
+    "floorId": "floor_62",
+    "subjectId": "f62_paints_and_pigments",
+    "shelf": "Build",
+    "title": "Building safe paint production from scratch",
+    "description": "Making durable, low toxicity coatings from pigment, binder and carrier.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f62_paints_and_pigments_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f62_paints_and_pigments_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need lime burning from floor 17 ([[Lime Burning]]), pressed oils from floor 22 ([[Oils and Fats]]), glues from floor 8 ([[Glues and Finishes]]), clay and sieving from floor 18, charcoal from floor 17, milling from floor 16 and quality control from floor 59. Collect buckets, woven sieves, a stone slab and muller, spatulas, brushes of bristle or fibre, sample boards, labels and dedicated utensils never reused for food."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide what each coating must do: reflect light indoors, shed rain from an earth wall, protect a wooden cart or mark a signal board. Examine the surface and repair leaks, rot and loose plaster first. If a building has old paint of unknown age, assume it may contain lead; leave sound areas undisturbed, and seek informed help before removing any. Work in shade in mild weather, avoiding frost, hot sun and strong drying wind. Matured putty comes from slaked lime stored under water for several weeks or longer."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_paints_and_pigments_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f62_paints_and_pigments_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Collect earths",
+                    "detail": "Take small samples from known uncontaminated banks, label location and depth, and avoid mine waste or industrial ground."
+                  },
+                  {
+                    "title": "Wash the pigment",
+                    "detail": "Stir one part earth into about five parts water. After about half a minute, pour off the cloudy upper liquid, leaving grit. Let the poured liquid settle for a day or more."
+                  },
+                  {
+                    "title": "Dry and sieve",
+                    "detail": "Decant clear water, spread the paste thinly to dry in shade, then crush gently while damp or in open air to limit dust, and sieve finely."
+                  },
+                  {
+                    "title": "Make limewash",
+                    "detail": "Use matured lime putty and thin with water to the consistency of thin cream, roughly one part putty to one or two parts water. Add lime-stable earth pigment up to about a tenth of the putty volume, mixed to a paste first."
+                  },
+                  {
+                    "title": "Apply limewash",
+                    "detail": "Brush on a damp, clean porous wall in thin coats, about three or more, letting each dry slowly. It looks translucent wet and brightens on drying."
+                  },
+                  {
+                    "title": "Make oil paint",
+                    "detail": "On the slab, grind pigment with drops of linseed oil using circular strokes until smooth, shiny and stiff. Work small batches of a few spoonfuls and add oil sparingly."
+                  },
+                  {
+                    "title": "Thin and coat",
+                    "detail": "Add a little more oil for a priming coat on dry wood, then thinner films of fuller paint. Allow days between coats until no longer tacky."
+                  },
+                  {
+                    "title": "Label and store",
+                    "detail": "Record recipe by volume, date and source. Keep lime covered under water and oil paint sealed with minimal air."
+                  },
+                  {
+                    "title": "Weather test",
+                    "detail": "Paint boards with each recipe, cover half of each, and expose them for at least a season."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make a test swatch of each batch before painting a whole surface and let it dry fully, because wet colour is a poor guide to the final shade. Mix enough for one complete wall at once, stirring limewash often so it does not settle. As a rough starting estimate, a litre of thin limewash may cover several square metres per coat, but porosity changes this greatly."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_paints_and_pigments_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f62_paints_and_pigments_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Rub a dry film lightly with a dark cloth; little should transfer. Scratch a small grid and press cloth tape or a damp pad to see whether squares lift."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Cause", "Remedy"],
+                "rows": [
+                  [
+                    "Powdering limewash",
+                    "Dried too fast or too thick",
+                    "Dampen wall, thinner coats"
+                  ],
+                  ["Peeling", "Dirty, glossy or damp surface", "Scrape wet, repair moisture"],
+                  ["Wrinkled oil paint", "Thick coat", "Thin films, wait longer"],
+                  ["Gritty finish", "Poor washing", "Resettle and sieve"],
+                  ["Colour fades or shifts", "Pigment unsuited to lime or light", "Replace pigment"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Smell and look for mould in water-based batches and discard spoiled ones. Wash hands before eating and keep a list of every pigment's source."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Look at test boards monthly and compare exposed with covered halves. Record chalking, cracks, mould, fading and water soaking. Sprinkle water on a coated sample: a good exterior limewash darkens and then dries evenly, while a sound oil film should shed most drops. For iron, remove loose rust, apply to a completely dry surface and watch edges and rivet heads, where failure usually starts. Recoat before bare material appears, which costs far less than later repair. If a recipe fails, change only one element, such as the binder proportion or surface preparation, and repeat the sample. Keep spent washes and sludge out of ditches; let lime waste harden in a lined pit and dispose of oily residue with other contained waste. Maintain a shelf of dated colour samples so repairs can be matched. Ask users whether any coating dusts onto clothing, smells for long periods or irritates skin, and withdraw it from living spaces if so."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Label every sample board on the back so results can be traced to a recipe."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_paints_and_pigments_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f62_paints_and_pigments_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Coatings protect timber, walls and iron, supporting [[Corrosion and Protection]], [[Steel Ships]] and [[Track and Signals]]. Consistent inks and colours improve [[Printing Presses]] and [[Technical Drawing]], while later [[Visual Arts]] draw on the same pigment knowledge."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f62_rubber_and_plastics_basics_understand",
+    "floorId": "floor_62",
+    "subjectId": "f62_rubber_and_plastics_basics",
+    "shelf": "Understand",
+    "title": "How rubber and plastics work",
+    "description": "Understanding, identifying, repairing and reusing rubber and plastic materials.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f62_rubber_and_plastics_basics_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f62_rubber_and_plastics_basics_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Rubber and plastics are polymers, very long molecules built from repeated small units. Chains that slide past each other when warm give thermoplastics, which can soften and be reshaped. Chains linked permanently into a network give thermosets, which char instead of melting. Rubber has coiled chains with occasional cross links, so it stretches and springs back."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Raw natural rubber is sticky when hot and stiff when cold. Heating it with sulphur and additives, called vulcanisation, forms cross links that make it far more useful. Too few links leave it gummy, and too many make it hard. Making new synthetic plastics requires purified monomers and tightly controlled reactors, often starting from petroleum."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Additives strongly affect behaviour. Plasticisers soften a stiff polymer, fillers such as carbon black strengthen rubber, and stabilisers slow damage from heat and light. These can migrate out over time, leaving old material brittle or sticky. Because additives are rarely marked, two items bearing the same code may behave differently."
+              },
+              {
+                "kind": "paragraph",
+                "text": "This difference decides what can be remade and what can only be cut, patched or ground into filler."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_rubber_and_plastics_basics_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f62_rubber_and_plastics_basics_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Natural latex is a milky sap from the rubber tree and a few other plants; some saps that look similar irritate skin or poison. Salvaged plastic often carries a stamped code, which is the best guide."
+              },
+              {
+                "kind": "table",
+                "columns": ["Code and family", "Clues", "Reuse"],
+                "rows": [
+                  [
+                    "1, polyester PET",
+                    "Clear bottles, sinks",
+                    "Containers, fibre; hard to remelt well"
+                  ],
+                  ["2, high density polyethylene", "Waxy, tough, floats", "Good for remoulding"],
+                  ["4, low density polyethylene", "Soft film, floats", "Sheet repair, remoulding"],
+                  ["5, polypropylene", "Stiffer, floats, hinge parts", "Good for remoulding"],
+                  ["3, PVC", "Often pipes, sinks", "Reuse whole; never heat"],
+                  ["6, polystyrene", "Brittle or foam", "Reuse whole; avoid heating"],
+                  ["Rubber tyres", "Black, reinforced", "Cut and reuse; never burn"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A float test in water helps but fillers can mislead. Burning samples to identify them releases toxic fumes and is not recommended."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Condition matters as much as family. Chalky surfaces, fine cracks, tackiness or crumbling show degradation. Good rubber stretches and recovers quickly without surface splitting. Flexible items that smell strongly of chemicals or fuel should be set aside, since they may have absorbed contaminants that cannot be washed out."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tapping a rigid piece and noting how it whitens when bent gives extra hints, though never certainty."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_rubber_and_plastics_basics_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f62_rubber_and_plastics_basics_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mixing plastics yields weak, layered products. Dirt and moisture cause bubbles. Overheating breaks chains and releases fumes. Each remelt usually lowers quality, and sunlight embrittles many plastics. Recycled material of unknown history should not touch drinking water, food or medical items."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Latex allergy can be severe. Chemical solvents for rubber cement are flammable and harmful to breathe. Compounding and vulcanising at scale uses accelerators that need specialist handling."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never heat PVC or unknown plastic, and never melt any plastic over open flame. PVC releases corrosive gas, and molten plastic sticks to skin and burns deeply."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plastics also creep, slowly deforming under steady load, and many weaken sharply with warmth or cold."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f62_rubber_and_plastics_basics_build",
+    "floorId": "floor_62",
+    "subjectId": "f62_rubber_and_plastics_basics",
+    "shelf": "Build",
+    "title": "Building a rubber and plastic repair and reuse shop from scratch",
+    "description": "Understanding, identifying, repairing and reusing rubber and plastic materials.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f62_rubber_and_plastics_basics_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f62_rubber_and_plastics_basics_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need cutting and shaping tools from floor 37, sheet metal from floor 38, simple presses from floor 39 and 57, thermometers from floor 44, adhesives and finishes from floor 8, ventilation and worker protection from floor 59 ([[Worker Safety]]), and record keeping from floor 32. A thermostatically controlled electric oven is ideal once floor 64 power is available; until then, limit yourself to mechanical reuse and gentle hot water forming."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set aside a dedicated, well ventilated workspace, sorting bins, wash tubs, a knife and awl, clamps, moulds and a controlled heater never used for food."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Survey what salvage actually offers and which repairs the community needs most, such as water containers, pump seals, boot soles or cart tyres. Estimate supply so you do not collect more than can be stored out of sun and away from fire. Keep a dry sand bucket and clear exit beside any heater. Decide a written rule that unidentified material is reused cold or stored, never heated."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_rubber_and_plastics_basics_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f62_rubber_and_plastics_basics_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Sort at collection",
+                    "detail": "Separate by stamped code and colour. Put unmarked, chemical-contaminated and medical waste aside. Keep pesticide containers out entirely."
+                  },
+                  {
+                    "title": "Wash and dry",
+                    "detail": "Remove labels and residue, then air dry completely."
+                  },
+                  {
+                    "title": "Reuse whole first",
+                    "detail": "Match intact containers, pipes and sheet to jobs. Mark non-food containers boldly."
+                  },
+                  {
+                    "title": "Cut and fasten",
+                    "detail": "Cut cleanly with blades moving away from the body. Join sheet with stitching, rivets with washers, or overlapping lashings; round all tear ends."
+                  },
+                  {
+                    "title": "Hot water form",
+                    "detail": "Soften suitable thin polyethylene or polypropylene pieces briefly in near boiling water, then shape with tongs and clamps until cool. Results vary, so test offcuts."
+                  },
+                  {
+                    "title": "Oven press when available",
+                    "detail": "With ventilation and a reliable control, trial clean polyethylene at the lowest temperature that softens it, commonly somewhere near 130 to 160 degrees Celsius, treated as uncertain. Use a metal mould, press with boards or a screw, and cool under pressure. Stop at any smoke, browning or sharp smell."
+                  },
+                  {
+                    "title": "Patch rubber",
+                    "detail": "Roughen the tube around the hole, clean it, apply salvaged rubber cement outdoors away from flame, wait until tacky, press the patch from the centre outward and roll firmly."
+                  },
+                  {
+                    "title": "Reuse tyres",
+                    "detail": "Cut strips for sandals, buffers or hinges, avoiding embedded wire unless you have gloves and suitable cutters."
+                  },
+                  {
+                    "title": "Label products",
+                    "detail": "State material, date and permitted uses."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Keep solvents capped and away from all flames and sparks. Work outdoors or with strong airflow, and stop if dizzy."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep offcuts from every identified batch and tag them. They serve as references for sorting and as test pieces before you risk a larger part. Weigh each moulding charge so thickness can be repeated."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_rubber_and_plastics_basics_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f62_rubber_and_plastics_basics_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A good moulded part is uniform, without voids, scorch or layers, and bends without cracking. Fill a patched tube moderately and hold it under water to watch for bubbles."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Cause", "Remedy"],
+                "rows": [
+                  ["Delamination", "Mixed types or too cool", "Sort better, adjust carefully"],
+                  ["Bubbles", "Water or overheating", "Dry stock, lower heat"],
+                  ["Brittle part", "Degraded material", "Reserve for low stress use"],
+                  [
+                    "Patch lifts",
+                    "Poor cleaning or early pressing",
+                    "Prepare again, wait for tack"
+                  ],
+                  ["Warping", "Fast uneven cooling", "Cool clamped and slowly"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Load test samples beyond expected service, with nobody underneath. Never rely on recycled plastic for lifting, pressure or structural safety. Track failures by batch and send unusable material to covered storage rather than burning it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For seals, assemble them in a test fitting and check for leaks with water at low head before service, then inspect after a day and after a week. For sandals and buffers, examine wear and fixing points. For remoulded sheet, flex a test strip many times and look for whitening or splits."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check the workshop itself. Odour, eye irritation or headache during pressing means stop, switch off heat, leave and ventilate; then lower temperature, remove doubtful stock or abandon the method. Confirm the heater cuts out as intended and never leave it switched on unattended. Clean moulds when cool to remove residue that could scorch. Count how much collected material becomes useful goods and how much accumulates unused. If waste grows faster than use, narrow what you accept. Mark repaired articles with a date and inspect those whose failure would cause harm, retiring them early. Report skin reactions to latex or cements and offer alternative materials and tasks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the sorting bins monthly with the whole crew. Mixed or doubtful material in a clean bin shows that labels, lighting or training need attention. Keep one rejected moulding of each fault type on a shelf, tagged with its cause, to teach newcomers what to look for. Compare the labour of remoulding with simpler substitutes such as wood, leather, clay or metal, and choose whichever serves longest for the effort."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_rubber_and_plastics_basics_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f62_rubber_and_plastics_basics_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Seals, belts, hoses and insulation support [[Pipes and Valves]], [[Maintenance Routines]] and especially [[Wire and Insulation]]. Careful sorting lays groundwork for [[Polymers]] and [[Material Recycling]], and your records help designers choose materials by evidence."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f62_pollution_control_understand",
+    "floorId": "floor_62",
+    "subjectId": "f62_pollution_control",
+    "shelf": "Understand",
+    "title": "How pollution control works",
+    "description": "Preventing, containing, treating and monitoring harmful releases from work and settlement.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f62_pollution_control_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f62_pollution_control_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Pollution is material or energy released where it causes harm. Risk depends on the substance, its amount and concentration, the path it travels, and who or what is exposed. Break any link and harm falls."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work down a ladder. First prevent the waste by changing materials or methods. Next reduce it, reuse it, recover useful matter, then treat what remains, and finally contain residues securely. Dilution may lower immediate effects but does not remove persistent metals or oily compounds. Treatment often moves pollution from one place to another: filtering water leaves contaminated sludge."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Concentration and load differ. Concentration is the amount in each unit of water or air; load is the total released over time. A weak but large discharge may deliver more harm than a small strong one, so measure flow along with appearance or test results. Some substances build up in organisms and sediments, rising along food chains even when water levels seem low."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Timing matters too, since a stream in the dry season carries less water and tolerates far less waste than the same stream in flood."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_pollution_control_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f62_pollution_control_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Release", "Warning signs", "Possible control"],
+                "rows": [
+                  [
+                    "Smoke and dust",
+                    "Visible plume, soot, cough",
+                    "Better combustion, settling chamber, cloth filter when cool"
+                  ],
+                  [
+                    "Acid or alkali water",
+                    "Corrosion, extreme indicator colour",
+                    "Separate, neutralise with trained care"
+                  ],
+                  ["Suspended solids", "Muddy outflow", "Settling pond, sand and vegetation"],
+                  [
+                    "Organic waste",
+                    "Smell, grey water, dead fish",
+                    "Aerated treatment, composting"
+                  ],
+                  ["Metals", "Often invisible, stained deposits", "Segregate, test, contain"],
+                  ["Oil and solvent", "Sheen, vapour", "Bunded storage, recovery"],
+                  ["Noise and heat", "Complaints, ringing ears", "Enclosure, distance, schedules"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plant dye indicators from [[Acids and Bases]] show gross acidity. Clear water may still carry dissolved poisons, and the nose is an unreliable detector."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Living things give clues. Healthy streams usually hold varied insects and small animals, while sudden loss, grey slimes or surfacing fish suggest trouble. These signs are useful warnings, not proof of a particular cause, and natural drought or heat can produce similar effects."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_pollution_control_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f62_pollution_control_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Frequent mistakes include mixing waste streams, burning rubbish, sending drains to porous pits near wells, building ponds that overflow in storms, and neglecting sludge and filters. Tall chimneys spread fumes farther but remove nothing. Constructed wetlands help with suitable organic water, not strong chemicals or unlimited metals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Simple field methods cannot prove safety. Where metals or persistent compounds are suspected, prevention and isolation are essential, and findings should be described as uncertain until competent analysis."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Mixing unknown wastes can release toxic gas or heat. Never combine containers to save space. Never enter sumps, tanks or settling pits without trained confined space procedures."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Responsibility is another limit. Those who gain from a process are often not those who breathe its smoke or drink downstream, so decisions need rules, records and a voice for affected people."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally, monitoring that nobody reviews protects nobody. Agree in advance what reading or sign will trigger action."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f62_pollution_control_build",
+    "floorId": "floor_62",
+    "subjectId": "f62_pollution_control",
+    "shelf": "Build",
+    "title": "Building a pollution control programme from scratch",
+    "description": "Preventing, containing, treating and monitoring harmful releases from work and settlement.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f62_pollution_control_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f62_pollution_control_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need mapping from floor 9, drainage and wells from floor 13, water protection from floor 23, sewer design from floor 41 ([[Sewer Design]]), concrete from floor 42, weather observation from floor 43, chemistry from floors 46 and 47, public records from floors 31 and 52, and [[Process Design]] flow diagrams. Provide labelled waste containers, a bunded store, clay or concrete lining, clean sample jars, a measuring bucket, a clock and a public logbook."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Obtain authority from the council to inspect works and to pause a dangerous release. Record present conditions before building controls: stream appearance, well locations, smoke complaints and common illnesses, taken with respect for privacy. Select sampling spots that can be reached safely in flood and winter. Never wade in fast or contaminated water; use a cup on a pole."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_pollution_control_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f62_pollution_control_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Inventory sources",
+                    "detail": "Walk each works and list every liquid, solid, gas, noise and heat release with quantity, timing and responsible person."
+                  },
+                  {
+                    "title": "Map pathways",
+                    "detail": "Mark wind directions, drains, groundwater direction where known, flood levels, homes, schools, fields and fisheries."
+                  },
+                  {
+                    "title": "Rank risks",
+                    "detail": "Address poisonous, persistent and near-drinking-water releases first. Suspend a process that cannot be contained."
+                  },
+                  {
+                    "title": "Prevent at source",
+                    "detail": "Cover stocks, fix leaks, substitute less harmful materials, reuse first rinse water and keep rain away from dirty areas."
+                  },
+                  {
+                    "title": "Segregate",
+                    "detail": "Give each waste its own sealed or lined route. Keep clean roof water separate."
+                  },
+                  {
+                    "title": "Build settling",
+                    "detail": "For muddy but otherwise nontoxic water, make two lined basins in series so one can be cleaned while the other works. Size them to hold at least a day of flow as a starting trial, with a longer than wide shape and a protected overflow."
+                  },
+                  {
+                    "title": "Add polishing",
+                    "detail": "Pass settled water through a gravel and sand bed or planted bed, away from wells. Measure flow in and out."
+                  },
+                  {
+                    "title": "Control smoke",
+                    "detail": "Improve fuel dryness and air supply, then direct cooled dusty gas through a settling chamber with a cleanout door, keeping adequate draught."
+                  },
+                  {
+                    "title": "Manage residues",
+                    "detail": "Dig out sludge with protection, drain it within containment, record its mass and store it covered in a lined, signed place pending assessment."
+                  },
+                  {
+                    "title": "Monitor and publish",
+                    "detail": "Sample above and below the outfall at consistent times, record appearance, indicator result, flow and complaints, and review monthly with affected people."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Settling basins can drown children and animals. Fence them, grade edges where possible and keep rescue equipment nearby."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimate flow by timing how long the outfall takes to fill a bucket of known volume, repeating three times. Divide the daily volume by the working volume of each basin to learn how long water stays there, and enlarge or reduce inflow if solids carry through."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_pollution_control_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f62_pollution_control_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Effective control produces visibly cleaner discharge, less waste per unit of output and fewer complaints."
+              },
+              {
+                "kind": "table",
+                "columns": ["Finding", "Cause", "Response"],
+                "rows": [
+                  ["Cloudy outflow", "Basin too small or full", "Desludge, add retention"],
+                  ["Overflow after rain", "Clean water entering", "Divert, raise lip"],
+                  ["Water loss", "Lining leak", "Stop inflow, reline"],
+                  ["Smoke after cleaning", "Poor combustion or draught", "Correct firing"],
+                  [
+                    "Downstream life declines",
+                    "Unremoved toxin or oxygen demand",
+                    "Suspend release and investigate"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Do a dye trace only with harmless food colour to learn flow routes, never as proof of treatment. Keep an incident plan naming who stops production and who warns water users. Protect those who report problems."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fill two identical clear jars from inlet and outlet, let them stand for an hour, and compare sediment depth. Hold a marked card behind each to judge cloudiness. Record results beside weather, production and flow, since rain or a stopped process can imitate success. Inspect banks for burrows, seepage and roots, and repair them before storms. Lift and look at a handful of upper sand when flow slows; scrape off the clogged skin and store it as residue."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For smoke, observe from the same place at the same times and ask neighbours to note smell and soot on washing. Open cleanout doors only with the fire out and surfaces cool, damping dust gently. Once a year, repeat the whole source walk. New materials and small workshop changes often introduce releases nobody has listed. Compare waste per unit of product across years and choose the next prevention project from the largest remaining risk. Where monitoring suggests harm you cannot explain, act cautiously: reduce or stop the release, protect water users and seek better testing. Praise early reporting so that spills are not hidden."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the logbook open to residents, answer each complaint in writing and note what was changed as a result."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f62_pollution_control_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f62_pollution_control_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You gain a responsible basis for running industry among neighbours. These controls underpin [[Public Works Administration]] decisions, future [[Waste Stewardship]], [[Ecology]] monitoring and [[Resilient Infrastructure]]. Keep records for decades, because buried pollution outlasts the people who made it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach children and new workers what the signs, fences and drain colours mean, so that watchfulness becomes an ordinary shared habit rather than the task of one inspector."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

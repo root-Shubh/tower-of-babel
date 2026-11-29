@@ -1,0 +1,1457 @@
+[
+  {
+    "id": "f85_feedback_and_control_understand",
+    "floorId": "floor_85",
+    "subjectId": "f85_feedback_and_control",
+    "shelf": "Understand",
+    "title": "How feedback control works",
+    "description": "Holding a quantity at a chosen value by measuring it, comparing it with the target and correcting the difference.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f85_feedback_and_control_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f85_feedback_and_control_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A control loop has four parts: a process you want to influence, a sensor that measures it, a controller that compares the measurement with a setpoint, and an actuator that acts on the process. The difference between setpoint and measurement is the error. Negative feedback acts to shrink the error, while positive feedback makes it grow until something saturates or breaks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "On-off control is the simplest scheme: a heater is fully on below the target and off above it. A gap between the switching points, called hysteresis or deadband, stops rapid chattering. Proportional control makes the correction larger when the error is larger, but usually leaves a small steady offset because some error is needed to sustain the output."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Integral action adds up error over time and removes the offset. Derivative action responds to how fast the measurement is changing and damps overshoot, but it amplifies noise. Together these form PID control, built on [[Calculus]] and now usually written as a short program, as in [[Programming Languages]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_feedback_and_control_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f85_feedback_and_control_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Mechanical regulators are real controllers. A float valve holds a tank level, a bimetal strip switches a heater, and a flyball governor on a [[Steam Engines]] shaft closes the throttle as speed rises. Each combines sensing, comparison and action in linkages you can inspect by hand."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Electronic controllers use a comparator or operational amplifier, as covered in [[Amplifiers]], or a small computer with analogue inputs. You recognise a process by its response: apply a sudden step to the actuator and record the measurement over time. Note the dead time before anything changes, the time constant taken to reach about two thirds of the final change, and the total change per unit of actuator movement."
+              },
+              {
+                "kind": "table",
+                "columns": ["Response seen", "Likely meaning"],
+                "rows": [
+                  ["Slow smooth approach", "Gain low or system well damped"],
+                  ["One small overshoot then settles", "Usually well tuned"],
+                  ["Repeated swings that shrink", "Gain a little high"],
+                  ["Swings that hold or grow", "Unstable: reduce gain at once"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_feedback_and_control_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f85_feedback_and_control_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The most frequent mistake is raising gain to get speed and ignoring dead time. A long pipe between a mixing valve and a temperature probe means the controller is always acting on old news, so it overcorrects and oscillates. Move the sensor closer or slow the controller."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Integral windup happens when the actuator is already fully open while the integral keeps growing, causing a large overshoot later. Stop integrating whenever the output is saturated. No controller can fix an undersized heater, a sticking valve or a sensor that lies."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A feedback loop trusts its sensor completely. A probe that falls out of a vessel reads cold and drives the heater to full power, so every heating loop needs an independent high-limit cut-out that does not share the controller or its sensor."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some processes are also coupled, so that correcting one quantity disturbs another. In a mixing tank, adding hot water raises both temperature and level. Control the faster loop first, tune it, then tune the slower one while watching both."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f85_feedback_and_control_build",
+    "floorId": "floor_85",
+    "subjectId": "f85_feedback_and_control",
+    "shelf": "Build",
+    "title": "Building a feedback loop from scratch",
+    "description": "Holding a quantity at a chosen value by measuring it, comparing it with the target and correcting the difference.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 5,
+    "chapters": [
+      {
+        "id": "f85_feedback_and_control_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f85_feedback_and_control_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Choose a forgiving first project: warming a 10 to 20 litre water tank from room temperature to about 40 degrees C, or holding the level in a rainwater header tank. Both change slowly and fail harmlessly if protected."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Low-voltage supply, wiring and fuses, from [[Batteries and Cells]] and [[Electrical Safety]] on floor 64",
+                  "A temperature sensor or float switch, covered in [[Sensors]] on this floor",
+                  "A relay or transistor switch from [[Transistors]] on floor 78",
+                  "A small programmable board or comparator circuit, from [[Circuit Boards]] on floor 78 and [[Programming Languages]] on floor 81",
+                  "A reference thermometer or marked level stick, from [[Measurement]] on floor 28",
+                  "A notebook for logs, following [[Experiment Records]] on floor 32"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Do not switch mains voltage with a home-made first controller. Use an extra-low-voltage heater and fuse the supply close to its source, because a failed relay near water can electrocute or start a fire."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before building anything, run the process by hand for a few days. Write down how often you adjust it, how large the changes are and what usually disturbs it. This record shows whether automation is worth the trouble and gives you a fair standard: the finished loop should hold the value at least as steadily as an attentive person, with less effort."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sketch a block diagram showing setpoint, controller, switch, heater, tank and sensor, and label every wire and every possible failure. Place the sensor on the sketch away from the heater but within the mixed water. A small circulating pump or a stirrer makes the process far easier to control."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_feedback_and_control_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f85_feedback_and_control_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Define the goal",
+                    "detail": "Write the quantity, setpoint, acceptable band (for example 40 degrees C plus or minus 2) and the worst thing that can happen. If the worst case is serious, design the independent protection before the controller."
+                  },
+                  {
+                    "title": "Fit the hard limit",
+                    "detail": "Install a mechanical thermostat or thermal fuse set about 15 degrees above the setpoint in series with the heater. Test that it opens the circuit with the controller forced on. If it does not trip, stop and fix it."
+                  },
+                  {
+                    "title": "Calibrate the sensor",
+                    "detail": "Compare it with the reference in stirred ice water and in warm water near the setpoint. Record both readings and correct in software. A disagreement that wanders by more than the allowed band means a bad connection or poor sensor."
+                  },
+                  {
+                    "title": "Record the open-loop response",
+                    "detail": "From a cold steady start, switch the heater fully on and log temperature every 30 seconds for at least 20 minutes. Find the dead time and slope. A jagged record suggests electrical noise or weak stirring."
+                  },
+                  {
+                    "title": "Add on-off control",
+                    "detail": "Switch off at 41 degrees and on at 39. Log for an hour and count switching events. If the relay clicks every few seconds, widen the deadband or average several readings."
+                  },
+                  {
+                    "title": "Upgrade to proportional timing",
+                    "detail": "Use a 10 second cycle and make the on fraction equal to gain times error, limited between 0 and 1. Start with a gain that gives full power when 10 degrees below target. Halve the band gradually until a small sustained swing appears, then back off by half."
+                  },
+                  {
+                    "title": "Add integral action",
+                    "detail": "Add a slowly accumulating term to remove the offset, starting with an integral time several times the dead time. Freeze it whenever output is at 0 or 1. If slow oscillation appears, lengthen the integral time."
+                  },
+                  {
+                    "title": "Define failure behaviour",
+                    "detail": "Make the program switch the heater off if the reading is out of the plausible range, unchanged for far too long, or the program restarts. Add a watchdog timer that resets a frozen program. Unplug the sensor to prove it works."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_feedback_and_control_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f85_feedback_and_control_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run for a full day. The temperature should stay in the band, recover after you add a jug of cold water, and show no growing swings. Repeat with the tank half full, since less mass makes the loop respond faster and may expose instability."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Check"],
+                "rows": [
+                  [
+                    "Constant offset below target",
+                    "Add or strengthen integral action; confirm heater power is adequate"
+                  ],
+                  ["Fast chatter", "Widen deadband, filter noise, tighten connections"],
+                  [
+                    "Slow large swings",
+                    "Lower gain, lengthen integral time, move sensor nearer the heat"
+                  ],
+                  ["Never reaches target", "Insulate the tank; check supply voltage under load"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally simulate each fault: open sensor, shorted sensor, stuck relay and power loss. Write what happened. The system passes only if every fault ends in a safe state and the failure is visible to a person."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Judge performance with numbers. Note the time taken to first reach the band, the largest overshoot, the time needed to recover from the added cold water, and the spread of readings over an hour. Change only one setting between trials and wait through at least three full responses before deciding, since a slow loop can look stable for a long while before oscillation appears."
+              },
+              {
+                "kind": "paragraph",
+                "text": "If the loop behaves differently at night, the surroundings are acting as a disturbance. Add insulation first. You may also measure room temperature and add a small advance correction, called feedforward, which acts before the error develops while feedback cleans up whatever remains."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_feedback_and_control_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f85_feedback_and_control_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A proven loop can hold incubator temperature, tank level, pump pressure or turbine speed. These skills feed directly into [[Industrial Controllers]], [[Grid Integration]] and the culture vessels of [[Fermentation Technology]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the logs and tuning values beside the machine. The next person must be able to understand why each number was chosen and how to return to manual operation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write a one-page operating card: normal readings, how to change the setpoint, what each warning lamp means, how to switch to manual and how often to test the high-limit device. Test that cut-out at fixed intervals, because protection that is never exercised may have failed silently."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f85_sensors_understand",
+    "floorId": "floor_85",
+    "subjectId": "f85_sensors",
+    "shelf": "Understand",
+    "title": "How sensors work",
+    "description": "Turning temperature, position, level, light, force and flow into trustworthy signals.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f85_sensors_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f85_sensors_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A sensor converts a physical quantity into a signal that can be read. Often the quantity changes an electrical property: resistance, voltage, capacitance, or the opening and closing of a contact. Others generate pulses whose frequency or count carries the information."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Range is the span a sensor can measure, resolution is the smallest change it can show, accuracy is closeness to the true value, and repeatability is agreement between repeated readings, as in [[Error and Repeatability]]. A sensor may be very repeatable yet wrong by a fixed amount, which calibration can remove. Random scatter can be reduced by averaging, at the price of slower response."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A voltage divider turns a changing resistance into a voltage: place the sensor in series with a fixed resistor across a stable supply and measure the junction. A bridge circuit compares two dividers and reveals very small changes. Both rely on [[Circuits]] and [[Electrical Measurement]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_sensors_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f85_sensors_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Sensor", "Principle", "Clue and use"],
+                "rows": [
+                  [
+                    "Thermocouple",
+                    "Two unlike metals make a small voltage",
+                    "Twin different wires joined at a tip; furnaces"
+                  ],
+                  [
+                    "Resistance thermometer",
+                    "Metal resistance rises with heat",
+                    "Fine platinum, nickel or copper winding; stable readings"
+                  ],
+                  [
+                    "Thermistor",
+                    "Semiconductor resistance changes strongly",
+                    "Small bead; sensitive over narrow range"
+                  ],
+                  [
+                    "Photoresistor or photodiode",
+                    "Light changes resistance or current",
+                    "Clear window; daylight and counting"
+                  ],
+                  [
+                    "Strain gauge",
+                    "Stretching changes resistance",
+                    "Zigzag foil bonded to a beam; weighing"
+                  ],
+                  [
+                    "Float or limit switch",
+                    "Movement closes contact",
+                    "Lever or float; level and end stops"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Salvaged appliances, vehicles and printers contain many sensors. Identify one by tracing its wires and measuring while you change only one condition, such as warming it by hand or covering its window. Label it with the measured values before storing it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Contactless position can be sensed with a magnet and Hall element or reed switch. Flow can be inferred from pressure difference across a narrow opening, described in [[Pressure and Flow]], or by counting turns of a small paddle wheel."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_sensors_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f85_sensors_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A sensor reports its own condition, not necessarily that of the thing you care about. A temperature probe in a still corner or touching a heater wall misleads. Mount it where fluid mixes and immerse it deeply enough that heat does not leak along the stem."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Long unshielded wires pick up noise from motors. Use twisted pairs, keep them away from power cables, and join thermocouples with matching extension wire. Current passed through a resistance sensor warms it slightly, so keep it small. Moisture creates leakage paths that look like real changes."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Some old instruments and switches contain mercury, and some gauges or smoke detectors contain radioactive sources. Do not open or break them. Isolate suspect parts, label them and follow [[Radioactivity and Protection]] and [[Chemical Safety]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Every sensor also has a response time. A heavy protective sheath may take minutes to follow a change that the bare element would show in seconds. State this delay on the sensor record, since a controller tuned for a fast probe may oscillate when a slower replacement is fitted."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f85_sensors_build",
+    "floorId": "floor_85",
+    "subjectId": "f85_sensors",
+    "shelf": "Build",
+    "title": "Building and calibrating sensors from scratch",
+    "description": "Turning temperature, position, level, light, force and flow into trustworthy signals.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f85_sensors_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f85_sensors_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Make three sensors that cover most early needs: a temperature divider, a float level switch and a light detector. Keep all circuits at a low voltage."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Stable low-voltage supply from [[Batteries and Cells]], floor 64",
+                  "Resistors, thermistors and photodiodes from salvage or [[Diodes]], floor 78",
+                  "Meter from [[Test Instruments]], floor 76",
+                  "Insulated copper wire from [[Wire and Insulation]], floor 65",
+                  "A sealed float, hinge arm and snap switch or reed switch with magnet, using [[Sheet Metal]], floor 38",
+                  "Reference thermometer, measuring cylinder and graduated stick from [[Length and Volume Standards]], floor 28"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Boiling water used for calibration scalds. Use a stable pot with a lid support, clamp the probe and never hold it over steam by hand."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide for each measurement what range and accuracy the job truly needs. A compost heap may only require a few degrees of accuracy, while an incubator needs better than one degree. This choice settles how carefully you must calibrate and which parts are good enough. Prepare a record sheet with columns for date, reference value, sensor reading, direction of change and notes on conditions."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_sensors_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f85_sensors_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Characterise the thermistor",
+                    "detail": "Wrap leads separately, measure resistance at room temperature, then warm the bead gently. Resistance should change smoothly. Sudden jumps mean a broken lead or contact fault."
+                  },
+                  {
+                    "title": "Waterproof the probe",
+                    "detail": "Seat the bead in the closed end of a thin metal tube with a little heat-conducting filler and seal the cable entry. Check with a meter that neither lead connects to the tube after soaking overnight."
+                  },
+                  {
+                    "title": "Build the divider",
+                    "detail": "Choose a fixed resistor close to the thermistor resistance at the middle of your working range, which gives good sensitivity there. Connect it in series across the supply and measure the junction voltage. Confirm it moves in one direction as temperature rises."
+                  },
+                  {
+                    "title": "Take calibration points",
+                    "detail": "In stirred baths at about 0, 20, 40, 60 and 80 degrees, wait until readings stop changing and record voltage against the reference. Take the points rising and then falling. A gap between the two runs means you did not wait long enough or water has entered."
+                  },
+                  {
+                    "title": "Make the lookup table",
+                    "detail": "Graph the points and let the program interpolate between neighbouring values. Reject readings beyond the ends of the table as faults. Test one temperature you did not use for calibration."
+                  },
+                  {
+                    "title": "Build the level switch",
+                    "detail": "Hinge the float on a corrosion-resistant arm so it operates the switch at the chosen water height, keeping the electrical contact outside and above the tank. Move it 20 times and confirm no binding."
+                  },
+                  {
+                    "title": "Build the light detector",
+                    "detail": "Put a photoresistor or photodiode in a divider, set inside a short black tube to limit stray light. Record voltages in darkness, shade and sunshine and choose switching points with a clear gap between them."
+                  },
+                  {
+                    "title": "Filter and document",
+                    "detail": "Average 10 quick readings, or require a switch to stay changed for a fraction of a second. Label each sensor with an identity number, wiring colours, range and calibration date."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_sensors_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f85_sensors_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "For temperature, aim for agreement within 1 degree at an unused test point. Disconnect and short the probe: the program must report a fault for both. Wiggle every connector while watching the reading."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause"],
+                "rows": [
+                  ["Reading drifts over days", "Water ingress, loose joint or unstable supply"],
+                  ["Noise when motor runs", "Shared supply or wires too close to power leads"],
+                  ["Slow response", "Air gap or thick tube around bead"],
+                  ["Level switch sticks", "Scale, algae or bent pivot"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Recheck calibration monthly at first. Lengthen the interval only after the records show that the sensor stays stable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test stability by leaving all three sensors installed for a week in their real locations. Compare each against a hand measurement at the same time every day. A constant difference can be corrected, but a growing or irregular one points to physical damage. Check the light detector after cleaning its tube, because dust and insect webs lower the reading gradually."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For the level switch, fill and drain the tank slowly and mark the exact water height at which it opens and closes. The difference between the two heights is its hysteresis. Waves may cause rapid switching, which a perforated stilling tube around the float or a short software delay will cure. Never remove the delay just to make a faulty switch appear responsive."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_sensors_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f85_sensors_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Calibrated signals make [[Feedback and Control]] dependable and let [[Industrial Controllers]] detect faults. They also serve weather stations in [[Meteorology]], water monitoring in [[Hydrology]] and incubators in [[Cell Culture Principles]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Build spares and keep a calibration kit. A modest sensor with a known error is more useful than a refined one that nobody has checked."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the calibration kit together: the reference thermometer, marked containers, spare resistors of known value and the written tables. Substituting a known resistor for the probe quickly shows whether a fault lies in the sensor or in the electronics."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f85_actuators_understand",
+    "floorId": "floor_85",
+    "subjectId": "f85_actuators",
+    "shelf": "Understand",
+    "title": "How actuators work",
+    "description": "Devices that turn control signals into movement, heat, flow or other physical action.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f85_actuators_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f85_actuators_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An actuator is the muscle of an automated system. It draws energy from electricity, compressed air, pressurised liquid or gravity and releases it under the direction of a small signal. The signal and the power path are normally separate, joined by a switch, relay, transistor or valve."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A solenoid pulls an iron plunger into a coil and gives a short, quick stroke. A motor gives rotation, which gears, screws, cams and linkages convert into the motion required. Force and speed trade against each other: a reduction of 20 to 1 gives roughly twenty times the torque at one twentieth of the speed, less friction losses."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A servo combines a motor with a position sensor and feedback. A stepper motor advances in fixed angular steps and can be positioned by counting, but loses its place without noticing if overloaded. Fluid cylinders produce force equal to pressure times piston area, following [[Pressure and Flow]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_actuators_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f85_actuators_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Salvaged wiper motors, window lifts and appliance pumps are rich sources. A wiper motor has a built-in worm reduction that resists being back-driven. A stepper usually has four or more leads and feels notched when turned unpowered. A solenoid valve carries a coil on a pipe body with a voltage marked on it."
+              },
+              {
+                "kind": "table",
+                "columns": ["Actuator", "Strength", "Weakness"],
+                "rows": [
+                  ["Brushed motor", "Simple to drive", "Brushes wear and spark"],
+                  ["Stepper", "Counts position", "Weak at speed; draws current at rest"],
+                  ["Solenoid", "Quick short stroke", "Heats if oversized or held long"],
+                  ["Hydraulic cylinder", "Very large force", "Leaks and stored pressure"],
+                  ["Pneumatic cylinder", "Fast and clean", "Springy position; stored energy"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Read any nameplate for voltage, current and duty cycle. Duty cycle states how much of the time the device may be energised before overheating. Stall current, drawn when movement is blocked, may be several times the running current, as explained in [[Electric Motors]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_actuators_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f85_actuators_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Switching off a coil creates a voltage spike that destroys transistors. Place a diode across each direct-current coil, reverse-biased in normal operation. Feed motors from their own supply path so their surges do not reset the controller, while keeping a shared signal reference where the circuit needs one."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Actuators are often oversized for safety and then become the danger. Choose enough force for the task with a modest margin, and add current limits, slipping clutches or shear pins. Never let a mechanism rely on software alone to stop at the end of travel."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Powered mechanisms crush fingers and catch hair and clothing. Pressurised air or oil can remain after power is off, and a fine oil jet can pierce skin. Isolate, release stored pressure, support raised loads mechanically and guard every pinch point."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Efficiency and heat set a further limit. Energy that does not become useful movement warms windings, gears or fluid. Check temperature after a long run, and allow rest periods if the maker or your tests show that continuous duty is unsafe."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f85_actuators_build",
+    "floorId": "floor_85",
+    "subjectId": "f85_actuators",
+    "shelf": "Build",
+    "title": "Building a driven linear actuator from scratch",
+    "description": "Devices that turn control signals into movement, heat, flow or other physical action.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f85_actuators_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f85_actuators_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The project is a small screw-driven pusher that opens a vent or sluice flap with a stroke of about 150 mm. It is slow, strong and holds position without power."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Geared low-voltage motor, from [[Electric Motors]], floor 66",
+                  "A threaded rod about 10 mm in diameter and matching nuts, from [[Screw Threads]], floor 37",
+                  "Wooden or steel frame, guide rails and shaft coupling made with [[The Lathe]], floor 37",
+                  "Two limit switches from [[Sensors]], this floor",
+                  "Relays or transistor bridge, diodes and fuse, from [[Transistors]], floor 78 and [[Protection and Earthing]], floor 67",
+                  "Spring balance for force tests, from [[Weights and Balances]], floor 28"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sketch the mechanism full size and move a cardboard model through its travel. Check that the pushing force acts nearly along the direction of motion throughout, and that nothing binds at either end. Decide what position the flap should take if power fails. For a storm vent or flood sluice, provide a manual or gravity method to reach that position, because a self-holding screw will stay wherever it stopped."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather a coupling, thrust collar and spare nut before assembly. Choose weather-resistant materials where rain or irrigation water can reach the parts."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_actuators_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f85_actuators_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Measure the load",
+                    "detail": "Pull the flap with a spring balance through its full travel, including wet and stiff conditions. Design for about twice the largest force. If it jams in places, repair the flap before motorising it."
+                  },
+                  {
+                    "title": "Estimate speed and power",
+                    "detail": "Multiply screw pitch by shaft turns per minute. A 1.5 mm pitch at 60 turns gives 90 mm per minute. Screw drives lose much power to friction, often more than half, so choose the motor generously and confirm by test."
+                  },
+                  {
+                    "title": "Build the frame",
+                    "detail": "Mount two parallel guides and a sliding carriage holding a captive nut. Slide it by hand along the whole length. Any tight spot indicates misalignment and must be shimmed away."
+                  },
+                  {
+                    "title": "Align and couple the motor",
+                    "detail": "Support screw thrust with a collar bearing against the frame so the motor shaft carries no axial load. Use a slightly flexible coupling. Turning by hand should feel even."
+                  },
+                  {
+                    "title": "Fit end protection",
+                    "detail": "Place a limit switch at each end to cut drive in that direction while allowing reversal. Add padded mechanical stops a few millimetres beyond. Press each switch by hand during a test run to prove it stops the correct direction."
+                  },
+                  {
+                    "title": "Wire the reversing drive",
+                    "detail": "Interlock the two direction relays so both cannot energise a short circuit. Fit a fuse sized a little above measured running current and able to protect the wire. Add suppression diodes appropriate to your circuit, noting that a reversing motor must not have a plain diode directly across its terminals."
+                  },
+                  {
+                    "title": "Program timeouts",
+                    "detail": "Measure full travel time and stop the drive if a limit is not reached within about 1.3 times that value. Pause at least half a second before reversing."
+                  },
+                  {
+                    "title": "Guard and lubricate",
+                    "detail": "Cover the screw and pinch points, protect the motor from spray, and grease the thread lightly. Provide a handwheel or release pin for manual operation, usable only after power is isolated."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_actuators_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f85_actuators_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run 50 full cycles with the real load. Measure current and feel motor temperature carefully; it should settle at a level you can touch briefly. Position at each end should repeat within a few millimetres."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Remedy"],
+                "rows": [
+                  ["Stalls partway", "Check alignment, lubrication and supply drop"],
+                  ["Controller resets", "Separate supply wiring and improve suppression"],
+                  ["Overshoots end", "Move switch earlier or brake the motor"],
+                  ["Nut wears fast", "Use longer nut, cleaner guard or different material pairing"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Block travel briefly in a controlled test and confirm the timeout or fuse acts before parts bend or wires warm."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure the delivered force with the spring balance by letting the carriage pull against it for a brief moment. Stop well before the motor overheats. Compare this with your load measurement: if the margin is less than about one and a half times, increase gear reduction or reduce friction instead of raising the supply voltage beyond the motor rating."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After the cycle test, retighten fasteners, look for metal dust or wood powder at sliding surfaces and check the cable where it flexes. Early wear patterns reveal misalignment long before failure."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_actuators_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f85_actuators_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "This pusher can run greenhouse vents, irrigation gates and feeders, linking back to [[Soil and Irrigation]]. The same principles drive joints in [[Robotics]] and outputs of [[Industrial Controllers]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Record force, current and travel time as a healthy baseline. A later rise in current or time gives early warning of wear."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a spare switch, nut and fuse with the machine, together with a drawing showing dimensions and wiring. A maintenance card should list weekly inspection, monthly lubrication and a quarterly test of both limit switches. Anyone servicing it must disconnect power and secure the flap so it cannot fall or swing."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f85_industrial_controllers_understand",
+    "floorId": "floor_85",
+    "subjectId": "f85_industrial_controllers",
+    "shelf": "Understand",
+    "title": "How industrial controllers work",
+    "description": "Rugged logic that runs machines in a predictable sequence with interlocks and safe failure.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f85_industrial_controllers_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f85_industrial_controllers_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An industrial controller reads inputs, evaluates logic and updates outputs in a repeating scan, often many times per second. Earlier systems did this with banks of relays; programmable logic controllers do it in software while keeping the same style of thinking. The scan makes behaviour predictable and easy to reason about."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Machines are best described as a set of states, such as idle, filling, heating, draining and fault, with clear conditions for each transition. This builds on [[Sequential Circuits]]. An interlock forbids an action unless conditions are safe, for example no pump start while the suction tank is empty."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fail-safe design means that a broken wire or lost power leads toward the least dangerous condition. Stop circuits therefore use normally closed contacts that must stay closed to permit running. Emergency stops act directly on power through hardware and do not depend on the program."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ladder diagrams show logic as rungs of contacts and coils, so an electrician familiar with relay panels can follow a program. Contacts in series mean that all conditions are required, while parallel contacts mean any one is enough. Whatever notation is used, readability matters more than brevity, because faults are often traced under pressure."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_industrial_controllers_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f85_industrial_controllers_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A salvaged controller is a rugged box with labelled input and output terminals, indicator lamps and a mounting rail. Relays show a coil rating and contact rating. Contactors are large relays for motors and often pair with an overload unit that trips on sustained excess current."
+              },
+              {
+                "kind": "table",
+                "columns": ["Part", "Job"],
+                "rows": [
+                  ["Isolator", "Removes all power and can be locked"],
+                  ["Overload relay", "Protects motor from overheating"],
+                  ["Opto-isolator", "Passes signals by light, separating circuits"],
+                  ["Safety relay", "Monitors stop devices with redundancy"],
+                  ["Timer", "Delays or limits an action"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "If no industrial unit survives, a small microcontroller board with isolated inputs and relay outputs can run modest processes. It is less tolerant of heat, damp and electrical noise, so enclose it, filter supplies and give it a watchdog."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_industrial_controllers_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f85_industrial_controllers_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Programs grow into tangles when outputs are set from many places. Decide each output once, from the current state and interlocks. Name signals by meaning, such as tank_low, and say which electrical state means true."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Automatic restart after a power cut can injure someone clearing a jam. Require a deliberate reset. Remote control hides the people near the machine, so provide warnings and local isolation. A networked controller also needs protection described in [[Authentication]]."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Control panels may contain mains and three-phase voltages that kill. Only trained people should work inside them. Isolate, lock off, test the meter on a known source, test the conductors, then test the meter again."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "A hobby-grade controller must never be the sole protection for boilers, lifts, presses or chemical vessels. Use independent mechanical and electrical safeguards designed by competent people."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Timers and counters deserve care. Define what happens to them when a state is left early or power returns, or stale values will cause surprising actions."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f85_industrial_controllers_build",
+    "floorId": "floor_85",
+    "subjectId": "f85_industrial_controllers",
+    "shelf": "Build",
+    "title": "Building a tank-filling controller from scratch",
+    "description": "Rugged logic that runs machines in a predictable sequence with interlocks and safe failure.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f85_industrial_controllers_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f85_industrial_controllers_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Automate a pump that fills a raised water tank from a lower source. Develop it first on a bench with lamps instead of the pump."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Programmable board or relay set, from [[Circuit Boards]], floor 78",
+                  "Three float switches: source low, tank low and tank full, from [[Sensors]], this floor",
+                  "Pump with contactor and overload protection, from [[Pumps]], floor 41 and [[Motor Maintenance]], floor 66",
+                  "Enclosure, fuses, earth and isolator, from [[Protection and Earthing]], floor 67",
+                  "Version-controlled program copies, from [[Version Control]], floor 82"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Have mains wiring done and inspected by the most competent electrician available, with residual-current protection near water."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Collect facts about the installation: pump running current from its nameplate, normal filling time measured by hand, the height of the intake and the volume between the two tank floats. A larger gap between those floats gives fewer starts and longer pump life. Prepare lamps and switches for a bench panel that mirrors the real wiring, with the same terminal numbers, so that the tested program can move across unchanged."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_industrial_controllers_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f85_industrial_controllers_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Write the description",
+                    "detail": "In plain sentences state when the pump starts, stops and faults. Include dry source, stuck float, power cut and manual mode. Have the daily operator agree it."
+                  },
+                  {
+                    "title": "List inputs and outputs",
+                    "detail": "Give each a number, wire colour, meaning and safe state. Arrange float contacts so that an open circuit prevents pumping wherever possible."
+                  },
+                  {
+                    "title": "Draw the states",
+                    "detail": "Use Off, Waiting, Filling and Fault. Start filling when tank low and source adequate; return to waiting at tank full. Any impossible combination, such as full but not above low, enters Fault."
+                  },
+                  {
+                    "title": "Add protections",
+                    "detail": "Set a maximum fill time about 1.3 times the measured normal time, a minimum rest of several minutes between starts, and a latched fault needing manual reset. Keep overload and emergency stop in the hardware path."
+                  },
+                  {
+                    "title": "Bench test",
+                    "detail": "Simulate floats with switches and the pump with a lamp. Try all eight input combinations in every state. Record expected and observed output, following [[Software Testing]]."
+                  },
+                  {
+                    "title": "Install tidily",
+                    "detail": "Separate signal and power wiring, label both ends, use cable glands and drip loops, and put a wiring drawing inside the door."
+                  },
+                  {
+                    "title": "Commission in stages",
+                    "detail": "With power isolated check continuity and earth. Then energise controls without the pump, verify each float in place, and finally run the pump while watching rotation, current and leaks. Stop at once for noise or heat."
+                  },
+                  {
+                    "title": "Hand over",
+                    "detail": "Teach operators the lamps, reset, manual mode and isolation. Store program, drawing and settings on paper and in backup."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_industrial_controllers_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f85_industrial_controllers_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Remove each float wire in turn and cut the power mid-fill. No case may overflow the tank or run the pump dry without a fault. Observe a week of cycles and compare fill times."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Investigate"],
+                "rows": [
+                  ["Frequent starts", "Float spacing too close or leak"],
+                  ["Timeout faults", "Blocked intake, lost prime or worn pump"],
+                  ["Random resets", "Noise, weak supply or damp"],
+                  ["Output on at boot", "Add hardware bias so relays default off"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fit a simple overflow pipe to a safe drain. It protects the tank even if every electrical measure fails."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review every fault message. Each should tell the operator which condition failed and what to inspect, not merely that something is wrong. Check that pressing reset while the cause remains does not restart the pump. Hold the reset button down and confirm this does not bypass the protection, since a jammed button is a realistic failure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count pump starts and total running hours in the program or on paper. A slow rise in running time for the same water use suggests a leak, clogged intake or worn impeller. Inspect terminals for heat marks and damp after the first week, with all power isolated and verified dead before opening the enclosure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Finally ask an operator who did not build it to run and reset the system using only the written card. Any hesitation shows where the labels or instructions need work."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before leaving the site, test the whole installation once from a completely cold start. Switch off the isolator, wait a minute, restore it and watch the lamps. The pump must stay off until the controller has read every input and a person has acknowledged any stored fault. Record the date, the tester and the result in the log."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_industrial_controllers_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f85_industrial_controllers_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "State-based control applies to kilns, mills, treatment plants and [[Fermentation Technology]]. It prepares you for coordinated machines in [[Robotics]] and load switching in [[Grid Integration]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the fault log monthly and improve the design from real events, keeping every change dated."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reuse the tested pattern of states, interlocks, timeouts and latched faults as a template for later machines. Keep a spare controller loaded with the current program, and verify now and then that the stored copy truly matches what is running."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Schedule a short monthly inspection of floats, glands, earth connection and overload setting. Replace worn parts with ones of matching rating, and update the drawing whenever any wire is moved."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f85_robotics_understand",
+    "floorId": "floor_85",
+    "subjectId": "f85_robotics",
+    "shelf": "Understand",
+    "title": "How robots work",
+    "description": "Combining sensing, computing and movement into machines that perform physical tasks.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f85_robotics_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f85_robotics_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A robot repeatedly senses, decides and acts. Its joints or wheels give degrees of freedom, each an independent way to move. Three can place a point in space, while six are normally needed to set both position and orientation of a tool."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Forward kinematics calculates where the tool is from joint angles using [[Trigonometry Basics]]. Inverse kinematics finds angles that reach a desired place, and may have several answers or none. A two-link arm can be solved with the cosine rule, and the choice of elbow up or elbow down must be made explicitly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mobile robots estimate position by counting wheel turns, called odometry. Slip makes the error accumulate, so they correct it against walls, markers or other references. Behaviour is usually layered, with immediate obstacle stops taking priority over route following from [[Search and Planning]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Timing links the parts together. A cart that reads its sensors only a few times each second travels some distance between readings, so top speed must suit the loop rate. Safety checks should run on every cycle and must not wait behind slow tasks such as writing a log."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_robotics_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f85_robotics_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Frames can be timber, aluminium or steel tube. Look for printers and scanners as sources of smooth rails, belts, steppers and end switches. Wheelchair and wiper motors suit larger bases, and bicycle parts provide bearings, chain and sprockets."
+              },
+              {
+                "kind": "table",
+                "columns": ["Mechanism", "Good for", "Watch for"],
+                "rows": [
+                  [
+                    "Differential drive",
+                    "Simple turning base",
+                    "Wheel mismatch causes curved travel"
+                  ],
+                  ["Cartesian gantry", "Accurate flat work", "Needs a large rigid frame"],
+                  ["Jointed arm", "Reaching around objects", "Leverage strains base joints"],
+                  [
+                    "Gripper with compliant pads",
+                    "Varied soft objects",
+                    "Crushing without force limit"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Torque at a shoulder equals the weight times its horizontal distance. A 1 kg object held 0.4 m out needs about 4 newton metres before counting the arm itself. Counterweights and springs reduce motor demand."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Encoders, made from slotted discs and light sensors, report wheel or joint movement. A limit switch at a known position lets a stepper find its starting point each time power returns."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_robotics_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f85_robotics_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Builders often make arms long and flexible, then try to fix wobble in software. Stiffness, short reach and small backlash matter more than clever code. Cables that bend sharply at joints eventually break and cause erratic faults."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A robot excels at repeated tasks in an arranged workspace. It struggles with clutter, mud, unusual objects and judgement. Compare cost, power and repair time with a jig or hand tool before building."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A robot can start moving without warning and can pin a person against a fixed object. Keep people outside its reach while powered, fit a reachable hardware emergency stop, limit speed and force, and never design robots to harm or confront people or animals."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan repair from the start. Use common fasteners and motors, make boards removable and keep drawings, so that one broken part does not retire the whole machine."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f85_robotics_build",
+    "floorId": "floor_85",
+    "subjectId": "f85_robotics",
+    "shelf": "Build",
+    "title": "Building a line-following cart from scratch",
+    "description": "Combining sensing, computing and movement into machines that perform physical tasks.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f85_robotics_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f85_robotics_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A slow cart that follows a dark line and carries small supplies teaches every part of robotics with little risk. Aim for walking pace or slower and a load under a few kilograms."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Two geared motors and drive wheels plus a caster, from [[Electric Motors]], floor 66 and [[Wheels and Axles]], floor 24",
+                  "Two or three downward light sensors and a bumper switch, from [[Sensors]]",
+                  "Motor drivers and fuse, from [[Actuators]]",
+                  "Controller board and program tools, from [[Programming Languages]], floor 81",
+                  "Rechargeable battery and charger suited to its chemistry, from [[Batteries and Cells]], floor 64",
+                  "Light floor with dark tape or paint"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Batteries can burn if shorted, crushed or wrongly charged. Fuse next to the terminal, secure the pack and charge on a non-flammable surface while attended."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Walk the intended route first. Remove steps, loose cables and puddles, and mark it as a shared area with a clear sign. Draw curves with a generous radius, at least two or three times the width of the cart. Decide who may start the machine and where it should stop for loading. Prepare a block under the chassis that holds the wheels off the bench during all early tests."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_robotics_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f85_robotics_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make the base",
+                    "detail": "Build a rigid plate about 25 by 20 cm. Mount motors square and parallel, with the battery low near the drive axle. Spin the wheels raised off the bench and check for wobble."
+                  },
+                  {
+                    "title": "Wire power",
+                    "detail": "Place fuse and main switch first, then drivers and controller. Add a clearly marked stop switch that cuts motor power. Verify polarity before connecting electronics."
+                  },
+                  {
+                    "title": "Test motors alone",
+                    "detail": "With wheels raised, command each forward and back at low power. Swap leads or correct code where direction is wrong. Check drivers stay cool."
+                  },
+                  {
+                    "title": "Mount line sensors",
+                    "detail": "Set them about 5 to 10 mm above floor, spaced slightly wider than the line, shaded from sunlight. Log readings over floor and tape; choose a threshold midway, with a clear difference."
+                  },
+                  {
+                    "title": "Program the bumper first",
+                    "detail": "Any bumper contact must stop both motors and require a reset. Prove this before writing navigation."
+                  },
+                  {
+                    "title": "Write steering control",
+                    "detail": "Compute error from left minus right sensor reading. Add a correction to one wheel and subtract it from the other, starting at low speed. Raise gain until weaving starts and then reduce it, as in [[Feedback and Control]]."
+                  },
+                  {
+                    "title": "Handle lost line",
+                    "detail": "Search gently toward the last seen side for about one second, then stop. Never let the cart continue indefinitely without a valid line."
+                  },
+                  {
+                    "title": "Increase capability gradually",
+                    "detail": "Add load in small amounts, then station markers that command a stop. Retest bumper and stop switch after each program change."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_robotics_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f85_robotics_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The cart should finish 20 laps with curves without losing the line or touching marked obstacles. Test under different daylight and with a low battery."
+              },
+              {
+                "kind": "table",
+                "columns": ["Behaviour", "Fix"],
+                "rows": [
+                  ["Zigzags strongly", "Lower gain or speed; move sensors forward"],
+                  ["Misses curves", "Increase gain slightly or widen curves"],
+                  ["Pulls to one side", "Check wheel diameter, friction and motor balance"],
+                  ["Fails in sunlight", "Improve shading and recalibrate at start"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure stopping distance when loaded. The bumper must protrude farther than that distance, or the speed must be reduced."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a trial log noting battery voltage, speed setting, gains, lap count and every stop. Change one thing at a time. Record sensor values at the places where errors happen, since glare, worn tape and floor joints often explain a fault that seems to lie in the program."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the unhappy cases deliberately: with power off, unplug one line sensor and restart, then cover a sensor, lay a gap in the line and press the stop switch during a turn. The cart should halt in each fault case and stay halted until a person resets it. Check motor and driver temperatures after the longest expected run."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repeat the full set of trials after a week of ordinary use. Loose wheel hubs, drooping sensor brackets and tired batteries appear with time and not on the first day. Tighten and recalibrate, then note what changed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ask a person unfamiliar with the cart to share the route while you supervise at the stop switch. Their reactions show whether its warnings, speed and turning behaviour are easy to predict."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f85_robotics_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f85_robotics_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The same sense-decide-act structure supports greenhouse carriers, inspection crawlers and sample handlers for [[Medical Biotechnology]]. Better perception leads toward [[Learning from Data]] and [[AI Safety]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write down the limits of the machine and who is responsible for it. Automation should relieve dangerous and dull work while people keep authority to stop it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the first cart working as a teaching platform. Learners can change gains and see the effect immediately, which makes control ideas concrete before they work on larger and more hazardous machinery."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Add a lamp or gentle buzzer that signals before movement. Store the program, wiring sketch and tuning values together so that another builder can reproduce the machine."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

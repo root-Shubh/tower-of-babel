@@ -1,0 +1,1791 @@
+[
+  {
+    "id": "f75_medical_imaging_understand",
+    "floorId": "floor_75",
+    "subjectId": "f75_medical_imaging",
+    "shelf": "Understand",
+    "title": "How medical imaging works",
+    "description": "Understand the main ways of seeing inside the body and how to run an imaging service safely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f75_medical_imaging_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f75_medical_imaging_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Medical imaging forms a picture from some form of energy that passes through, reflects from or comes out of the body. It helps a trained clinician answer a particular question, such as whether a bone is broken or how a baby is lying. It does not replace the history and examination taught in [[Clinical Observation]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "X-rays are high energy electromagnetic radiation. Dense materials such as bone absorb more of them than soft tissue or air, so they cast shadows on film or a digital detector. Computed tomography combines many X-ray views into slices, at a much higher radiation dose. X-rays ionise atoms and can damage cells."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ultrasound sends sound pulses above human hearing into the body and times the echoes, using ideas from [[Waves and Sound]]. It uses no ionising radiation and shows movement. Magnetic resonance uses a very strong magnetic field and radio signals to map tissue; it demands advanced engineering. Endoscopes look directly through slender optical instruments."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Every image should answer a stated question",
+                  "Use the method with the least risk that can answer it",
+                  "A normal picture does not rule out all disease"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Image quality and safety pull against each other. In radiography, too little exposure gives a grainy picture that may need repeating, while too much delivers unnecessary dose. The professional rule is to justify each examination and keep exposure as low as reasonably achievable while still answering the question."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_medical_imaging_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f75_medical_imaging_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Salvaged equipment includes ultrasound machines with hand-held probes, X-ray tubes and stands, lead aprons, film cassettes, processing tanks and viewing boxes. Equipment bearing a radiation warning sign, a trefoil on a contrasting background, must be treated with caution."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Some medical and industrial devices contain sealed radioactive sources. These are often small, heavy metal capsules in thick shielded housings. Do not open, move or recycle them; clear the area and obtain expert help, as covered under [[Radiation Protection]]."
+              },
+              {
+                "kind": "table",
+                "columns": ["Method", "Shows well", "Main limitation"],
+                "rows": [
+                  ["Plain X-ray", "Bones, chest", "Radiation, weak soft tissue detail"],
+                  [
+                    "Ultrasound",
+                    "Pregnancy, fluid, moving organs",
+                    "Operator skill, blocked by gas and bone"
+                  ],
+                  ["Computed tomography", "Detailed slices", "High dose and complex upkeep"],
+                  ["Magnetic resonance", "Soft tissues", "Strong magnet and great complexity"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Digital systems add computers, screens and storage. A file that cannot be opened, or a screen too dim to show faint detail, is as much a fault as a broken probe."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_medical_imaging_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f75_medical_imaging_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Poor positioning, movement and wrong settings produce misleading pictures. Shadows from clothing, jewellery or overlapping structures can mimic disease. Mixing up left and right or one patient with another leads to wrong treatment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Untrained scanning gives false reassurance. A person may find a heartbeat and miss a dangerous placental position. Images require both an operator and an interpreter who know their limits and record uncertainty."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Radiation cannot be seen or felt at harmful diagnostic levels, and repeated or faulty exposure raises cancer risk or causes burns. Do not power, build, repair or experiment with X-ray equipment without qualified radiation and electrical specialists. Its supplies use lethal high voltages."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Strong magnets in resonance scanners pull steel objects with deadly force and can disturb implants. The magnet may remain active when the machine appears off. Only trained staff control access."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Incidental findings are another limit. A scan may reveal something unrelated and harmless, leading to worry and further procedures. Agree in advance who explains such findings and how follow-up is decided, and tell patients that a picture can raise new questions as well as answer old ones."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f75_medical_imaging_build",
+    "floorId": "floor_75",
+    "subjectId": "f75_medical_imaging",
+    "shelf": "Build",
+    "title": "Building a safe imaging service from scratch",
+    "description": "Understand the main ways of seeing inside the body and how to run an imaging service safely.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f75_medical_imaging_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f75_medical_imaging_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need trained clinicians, which may take years of study through [[Apprenticeship]] and formal teaching. You need stable electricity from [[Distribution and Wiring]], protective earthing from [[Protection and Earthing]], secure records from [[Health Records]], and a clean private room built with knowledge from [[Building Services]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Begin with an inventory. Do not connect any salvaged machine to power until a competent technician has examined it. Where no qualified radiation protection person exists, X-ray equipment stays disconnected, secured and labelled."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Request forms and a bound register",
+                  "Cleaning materials suited to probes",
+                  "Warning signs and controlled keys"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimate demand before spending effort. Review clinic records for conditions that imaging could change, such as pregnancy complications or suspected fractures, and compare local imaging with transport to a better equipped centre. A well organised referral may help more patients than an unreliable machine nearby."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_medical_imaging_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f75_medical_imaging_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Appoint responsibility",
+                    "detail": "Name a clinical lead, a technician and, for ionising radiation, a qualified protection officer. Write who may request, perform and interpret examinations, and what each must have learned and demonstrated."
+                  },
+                  {
+                    "title": "Catalogue equipment",
+                    "detail": "Record maker, model, serial number, accessories, manuals and condition. Tag every item as in service, awaiting inspection or prohibited. Photograph or draw labels where possible."
+                  },
+                  {
+                    "title": "Prepare the room",
+                    "detail": "Provide privacy, a washable couch, handwashing, dim light for viewing and dry wiring. Shielding for X-ray rooms must be designed and measured by a specialist; thickness cannot safely be guessed."
+                  },
+                  {
+                    "title": "Define requests",
+                    "detail": "Each form states patient identity, age, possible pregnancy where relevant, the question, urgency and the requester. The clinical lead refuses examinations that will not change care."
+                  },
+                  {
+                    "title": "Confirm identity and consent",
+                    "detail": "Check two identifiers, explain what will happen in plain words and ask permission. Offer a chaperone for intimate examinations and allow refusal."
+                  },
+                  {
+                    "title": "Clean and record",
+                    "detail": "Follow the maker's disinfectant list for ultrasound probes, since some chemicals destroy them. Use clean covers where required. Clean between every patient as taught in [[Antisepsis and Hygiene]]."
+                  },
+                  {
+                    "title": "Report and act",
+                    "detail": "The interpreter writes findings, limits and recommended next steps, signs and dates. Send urgent findings directly to the clinician and note who received them and when."
+                  },
+                  {
+                    "title": "Review and audit",
+                    "detail": "Compare reports with later outcomes, count repeated images and examine disagreements as a learning exercise without blame."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Gel, cables and liquids cause slips and electric faults. Disconnect equipment before wet cleaning, inspect probe cables and withdraw any cracked probe immediately."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_medical_imaging_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f75_medical_imaging_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run a daily visual check and any maker-supplied test. For ultrasound, a trained operator can compare images of a stable test object over time; fading regions suggest damaged probe elements. X-ray performance and dose checks belong to specialists using calibrated instruments."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Likely cause", "Action"],
+                "rows": [
+                  [
+                    "Dark lines in ultrasound image",
+                    "Damaged probe element",
+                    "Remove probe from service and test"
+                  ],
+                  [
+                    "Repeated blurred images",
+                    "Movement or technique",
+                    "Retrain and support the patient"
+                  ],
+                  [
+                    "Report not matching patient",
+                    "Identity failure",
+                    "Stop, correct records, review process"
+                  ],
+                  ["Warm cable or smell", "Electrical fault", "Disconnect and tag"],
+                  ["Frequent unnecessary requests", "Unclear criteria", "Revise referral guidance"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Audit ten records each month. Each should show a reason, consent, identity, result and follow-up. Any missing element is a defect to correct."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Practise the whole pathway with a volunteer and a mock request, without any radiation exposure. Staff should confirm identity, explain, obtain consent, clean the equipment, record a result and send it to the right clinician. Time each stage and ask the volunteer what was unclear or undignified."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold regular joint review sessions. An experienced interpreter and the operator look at a small set of past cases whose outcomes are now known. They note what was seen, what was missed and whether the picture was adequate. Remove names from teaching copies and keep the discussion respectful, since staff who fear punishment hide errors."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Secure records against loss. Keep reports with the patient file, store a second protected copy and test monthly that a randomly chosen earlier image or report can be retrieved. Limit access to those involved in care and log removals of films."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the equipment list every quarter. A machine with failed checks stays tagged even when demand is high. Write to requesters at once so that they arrange another route, and record how long the service was unavailable, what failed and who certified it before return. Spare cables, fuses and probes must be of the specified type, fitted by someone competent to do so."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write down every correction that follows from these checks and confirm at the next review that it was made."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_medical_imaging_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f75_medical_imaging_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A disciplined service supports safer surgery under [[Surgery]], better pregnancy care in [[Maternal and Child Health]] and informed referral decisions."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Its need for calibration and electronics points toward [[Test Instruments]] and [[Spectroscopy]]. Its image records later benefit from [[Backups and Recovery]] while privacy remains protected."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A service that records its reasons and results can show whether imaging actually changed treatment. Use that evidence to plan training and future equipment."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f75_blood_and_transfusion_understand",
+    "floorId": "floor_75",
+    "subjectId": "f75_blood_and_transfusion",
+    "shelf": "Understand",
+    "title": "How blood and transfusion work",
+    "description": "Learn why transfusion is hazardous and how donor, storage and traceability systems protect patients.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f75_blood_and_transfusion_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f75_blood_and_transfusion_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Blood carries oxygen in red cells, defends the body with white cells, helps clotting with platelets and proteins, and moves nutrients and heat in its liquid, plasma. An adult has very roughly 70 millilitres per kilogram of body weight. Circulation is explained in [[Circulation and Breathing]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Red cells carry surface markers called antigens. The ABO and RhD systems are the most important, but many others matter. A person may have antibodies against markers they lack. Receiving incompatible red cells can destroy them rapidly, causing shock, kidney failure and death."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Transfusion replaces a component that the patient lacks and for which the benefit outweighs the risk. Bleeding control comes first: direct pressure and rapid referral as taught in [[Wound Care]] save more lives than a poorly organised blood supply. Oral fluids may help some patients who can drink, but are not a substitute for blood in major haemorrhage."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Compatibility must be tested by trained laboratory staff",
+                  "Donors need screening for infections carried in blood",
+                  "Every unit must be traceable from donor to recipient"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Group O red cells lack the A and B antigens, and AB plasma lacks the corresponding antibodies, but these simplified rules do not make any unit universally safe. RhD status, other antibodies, the component involved and clinical circumstances all affect the choice, which belongs to qualified staff."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_blood_and_transfusion_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f75_blood_and_transfusion_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Safe services use sterile closed collection bags containing measured anticoagulant and preservative, typing reagents from a controlled supply, monitored refrigerators and clearly labelled records. Packaging must be intact and in date. Improvised bottles, reused needles and homemade reagents are unacceptable."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Red cell units are normally stored at about 2 to 6 degrees Celsius for a limited period set by the preservative system. Platelets and plasma have different conditions. Clots, unusual darkness, gas, leaks or broken seals are reasons to quarantine a unit; a normal appearance does not prove safety."
+              },
+              {
+                "kind": "table",
+                "columns": ["Component", "Main purpose", "Storage idea"],
+                "rows": [
+                  ["Red cells", "Carry oxygen", "Controlled refrigeration"],
+                  ["Plasma", "Supply clotting proteins", "Usually frozen"],
+                  ["Platelets", "Help stop bleeding", "Special warm storage, short life"],
+                  [
+                    "Whole blood",
+                    "Mixed replacement in selected settings",
+                    "Strict time and temperature rules"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fresh water is not a safe test liquid for blood and no household method can confirm that a unit is free of infection. Where storage history is unknown, treat the unit as unsafe."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_blood_and_transfusion_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f75_blood_and_transfusion_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The most dangerous errors are often clerical: a mislabelled tube, a wrong bed or a unit not checked against the patient. Blood type from memory, an old card or family history must never replace current testing."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Even matched, screened blood can cause fever, allergy, fluid overload, lung injury or infection. Screening has a window period when a recent infection may not be detected. Donor honesty and repeated testing reduce risk but cannot remove it."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never attempt blood collection, typing or transfusion without trained clinical and laboratory staff, sterile certified supplies and screening. Person to person improvised transfusion can kill quickly or transmit lifelong infection."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Donors have limits too. Collection removes a meaningful volume and can cause fainting; frequent donation depletes iron. Trained staff assess weight, health, haemoglobin and the interval since the last donation according to current standards, and care for the donor afterwards."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f75_blood_and_transfusion_build",
+    "floorId": "floor_75",
+    "subjectId": "f75_blood_and_transfusion",
+    "shelf": "Build",
+    "title": "Building a donor and blood safety programme from scratch",
+    "description": "Learn why transfusion is hazardous and how donor, storage and traceability systems protect patients.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f75_blood_and_transfusion_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f75_blood_and_transfusion_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Obtain clinical leadership trained in transfusion, authority through [[Public Works Administration]], clean premises, safe sharps disposal, reliable refrigeration from [[Refrigeration]] and confidential registers from [[Health Records]]. Infection control follows [[Sterilisation]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Until testing and certified supplies are available, limit the programme to education, voluntary donor registration, referral planning and bleeding first aid. Do not draw blood merely to fill a register."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Calibrated thermometers",
+                  "Locked records and numbered forms",
+                  "Transport contact for the referral facility"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write the stages of readiness clearly: first education and referral, then a registered donor panel, then supervised testing and storage only after an external qualified assessor agrees that staff, supplies and equipment meet requirements. Progress may take years, and a failed requirement returns the service to the earlier stage."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_blood_and_transfusion_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f75_blood_and_transfusion_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Set ethical rules",
+                    "detail": "Donation is voluntary, informed and free from coercion. Patients are not required to purchase blood. Names and test results stay confidential and bad results are disclosed privately with support."
+                  },
+                  {
+                    "title": "Recruit and register",
+                    "detail": "Record contact, age category, general health, previous donation and consent to be contacted. Mark any remembered blood type as unverified. Aim for broad participation so no donor is pressured."
+                  },
+                  {
+                    "title": "Prepare screening questions",
+                    "detail": "With qualified staff, adopt current criteria covering illness, recent procedures, pregnancy, medicines and exposure risks. Ask privately and permit a donor to withdraw without explanation."
+                  },
+                  {
+                    "title": "Map referral",
+                    "detail": "Identify the nearest competent facility, transport methods, radio schedule and who decides to send a patient. Rehearse at night and in poor weather."
+                  },
+                  {
+                    "title": "Control the cold chain",
+                    "detail": "Reserve the monitored refrigerator for blood and approved related items. Read its temperature at least twice daily, record maximum and minimum and assign an alarm response. Prove performance over a week with water-filled test containers before storing units."
+                  },
+                  {
+                    "title": "Build traceability",
+                    "detail": "Use unique numbers on donor record, tubes, bag and issue form. Trained staff label at the donor's side. The record must answer in minutes where any unit went."
+                  },
+                  {
+                    "title": "Require independent bedside checks",
+                    "detail": "Qualified staff compare patient identity, unit number, group, compatibility result and expiry at the bedside. Any mismatch stops the process."
+                  },
+                  {
+                    "title": "Monitor and report reactions",
+                    "detail": "Clinical staff observe the patient before, early during and after transfusion. Suspected reaction means stopping the transfusion, keeping the patient under urgent care, preserving the unit and records and investigating."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Used needles and blood spills can transmit infection. Never recap needles by hand, place sharps in puncture-resistant containers and give anyone injured immediate washing and prompt medical assessment."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_blood_and_transfusion_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f75_blood_and_transfusion_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run a paper exercise: select a donor number and trace every step to disposal or recipient, then select a recipient and trace backward. Simulate a refrigerator failure and confirm that staff quarantine stock instead of guessing it is safe."
+              },
+              {
+                "kind": "table",
+                "columns": ["Failure", "Risk", "Response"],
+                "rows": [
+                  [
+                    "Unlabelled sample",
+                    "Wrong group assigned",
+                    "Discard according to rules and redraw if appropriate"
+                  ],
+                  ["Temperature gap", "Unknown product safety", "Quarantine and expert review"],
+                  [
+                    "Donor feels pressured",
+                    "False answers and harm",
+                    "Private consent and withdrawal option"
+                  ],
+                  ["Missing disposal record", "Lost traceability", "Investigate immediately"],
+                  [
+                    "Referral delay",
+                    "Death from bleeding",
+                    "Improve transport and early call rules"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count near misses as valuable warnings. A monthly review should assign each correction to a named person and verify that it was done."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Teach first aiders to act on bleeding while transport is arranged: firm direct pressure, keeping the patient lying down and warm, calling early and sending a written note with the time and estimated losses. Practise handover over radio using the priorities in [[Emergency Radio Nets]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the donor register every six months. Confirm that people still wish to be contacted, remove withdrawn names promptly and protect paper under lock. Never publish a list of blood groups or health reasons for refusing a donor. Invite community members to ask questions about how information is stored and who can see it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Where a competent service stores blood, reconcile every unit daily as received, available, issued, returned or discarded. Two people check the count. Disposal follows approved handling for infectious waste and is entered with date, reason and signature. A missing unit is investigated before the day ends."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Study each referral afterwards without blame. Note when bleeding was recognised, when the call was made, when transport left and arrived, and what delayed it. Improve road access, lamps, spare fuel or staffing accordingly. These changes protect patients even before any local transfusion service exists, and they remain essential once it does."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Share the findings with transport providers and the council so that fixes receive people and materials."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_blood_and_transfusion_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f75_blood_and_transfusion_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Reliable blood systems make [[Surgery]] and childbirth referral safer, though only where clinical competence exists."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Traceability, cold storage and donor consent also support [[Vaccine Manufacturing Principles]], [[Biosafety]] and later [[Medical Biotechnology]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The register also shows how many informed volunteers could travel to a qualified centre in a large emergency, provided they are called only through the agreed clinical route."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f75_immunology_understand",
+    "floorId": "floor_75",
+    "subjectId": "f75_immunology",
+    "shelf": "Understand",
+    "title": "How immunity works",
+    "description": "Understand how the body defends itself and how that knowledge guides care and public health.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f75_immunology_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f75_immunology_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The immune system protects against infection and removes damaged cells. The first barriers are skin, mucus, stomach acid and helpful resident microbes. Next, fast general responses bring white cells, fever and inflammation: redness, warmth, swelling and pain."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Slower adaptive immunity recognises specific molecular shapes called antigens. B cells give rise to cells that make antibodies. T cells help coordinate responses or destroy infected cells. After an encounter, memory cells can respond more quickly the next time. The germ ideas from [[Germ Theory]] explain why this matters."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Active immunity follows infection or vaccination. Passive immunity comes from ready-made antibodies, such as those passing from mother to baby, and fades. Immunity may be partial, may wane and may fail when a germ changes."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Allergy: harmful reaction to a usually harmless substance",
+                  "Autoimmunity: attack on the body's own tissues",
+                  "Immunodeficiency: weakened defence from illness, treatment, malnutrition or inheritance"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Defence depends on telling self from non-self and dangerous from harmless. The system is regulated by signals that switch responses on and later calm them. Too weak a response lets germs spread, while too strong or misdirected a response damages healthy tissue. Much of the discomfort of an infection comes from the response itself."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_immunology_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f75_immunology_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Most immune activity is invisible, so observe signs and keep records. Local redness and warmth with pain suggests inflammation. Spreading redness, high or persistent fever, confusion, difficulty breathing or a very ill appearance need skilled care urgently."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Laboratories may count blood cells under microscopes or detect antibodies and antigens with validated test kits. A kit is trustworthy only when stored correctly, in date and used with its controls."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Possible meaning", "Response"],
+                "rows": [
+                  ["Mild sore injection site", "Expected short reaction", "Observe and comfort"],
+                  ["Hives with breathing trouble", "Severe allergy", "Emergency help at once"],
+                  ["Repeated unusual infections", "Weak defences", "Clinical assessment"],
+                  [
+                    "Positive antibody test",
+                    "Past exposure or vaccination",
+                    "Interpret with expert context"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lymph nodes in the neck, armpits and groin often enlarge when they are active against a nearby infection. A hard, painless or persistent swelling needs assessment."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_immunology_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f75_immunology_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Fever is a response, not a diagnosis. Antibody presence does not always mean protection, and a negative test early in illness may miss infection. Antibiotics act against bacteria and do not treat viruses; see [[Antibiotic Principles]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Claims that foods or herbs dramatically boost immunity are usually unsupported. Adequate nutrition, sleep, clean water and vaccination are dependable foundations. Deliberately infecting people to produce immunity is dangerous and unethical."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Anaphylaxis can close the airway or collapse circulation within minutes. Call trained help immediately; staff with authorised emergency medicine and training should act without delay. Anyone with known severe allergy needs a written emergency plan."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Protection across a community can reduce spread when enough people are immune and the vaccine or infection prevents transmission. The required share differs widely among diseases, and some, such as tetanus, give no protection to others at all. Avoid quoting one universal figure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Individual responses vary with age, nutrition, illness and medicines, so a neighbour's experience is a poor guide."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f75_immunology_build",
+    "floorId": "floor_75",
+    "subjectId": "f75_immunology",
+    "shelf": "Build",
+    "title": "Building immune health education and monitoring from scratch",
+    "description": "Understand how the body defends itself and how that knowledge guides care and public health.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f75_immunology_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f75_immunology_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need basic knowledge from [[Microbes]], [[Antisepsis and Hygiene]] and [[Balanced Diets]], trained health workers, confidential records and graphs from [[Functions and Graphs]]. No microbe growing or deliberate exposure is part of this programme."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose limited goals: recognise danger signs, record vaccinations and severe allergies, protect vulnerable people and teach accurate ideas."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Pictorial teaching cards",
+                  "Individual health cards",
+                  "Referral list and communication plan"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Agree on approved teaching points with a clinician before holding sessions. Prepare a short question box so that people can ask privately, and answer in the local language. Record questions that nobody can answer yet and seek reliable guidance."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_immunology_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f75_immunology_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Teach the layers",
+                    "detail": "Use a village wall as skin, a watch as fast defence and a record book as memory. State where each comparison fails. Ask learners to explain it back."
+                  },
+                  {
+                    "title": "Protect barriers",
+                    "detail": "Clean wounds with safe water, cover them, prevent burns, encourage handwashing and care for dry cracked skin. Show signs of spreading infection that require help."
+                  },
+                  {
+                    "title": "Create immunity records",
+                    "detail": "Record each documented vaccine with date, product, batch if known and giver. Mark verbal reports separately. Note allergies with what happened, when and who assessed it."
+                  },
+                  {
+                    "title": "Identify vulnerable people",
+                    "detail": "With consent, list infants, pregnant people, older people and those with conditions or treatments that weaken defence. Limit access to those who need it for care."
+                  },
+                  {
+                    "title": "Prepare emergency plans",
+                    "detail": "For severe allergy, record triggers, avoidance, signs, authorised medicine location and transport. Rehearse who calls and who stays with the person."
+                  },
+                  {
+                    "title": "Monitor illness",
+                    "detail": "Count defined symptoms weekly, such as fever with rash. Notify the health lead when counts rise unexpectedly or any serious cluster appears. Do not announce a diagnosis without confirmation."
+                  },
+                  {
+                    "title": "Support recovery",
+                    "detail": "Encourage rest, fluids, food, comfort and hygiene. Do not force heavy blankets or cold baths for fever. Follow clinical guidance and escalate danger signs."
+                  },
+                  {
+                    "title": "Review lessons",
+                    "detail": "Test understanding with a few scenarios and correct rumours respectfully, naming what is certain and what remains uncertain."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Infected people may expose carers. Use hand hygiene, ventilation, appropriate covering and isolation guidance from [[Quarantine and Isolation]], while keeping the patient fed, warm and connected."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_immunology_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f75_immunology_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A learner should distinguish barriers, general responses and specific memory, and should name danger signs without prompting. Check record completeness against a random sample, obtaining consent."
+              },
+              {
+                "kind": "table",
+                "columns": ["Gap", "Consequence", "Correction"],
+                "rows": [
+                  ["Allergy lacks description", "Wrong avoidance", "Reassess with clinician"],
+                  ["Vaccine date missing", "Dose timing unclear", "Mark unknown and seek guidance"],
+                  ["Rumour spreads", "Delayed care", "Trusted face to face explanation"],
+                  ["Surveillance definition changes", "False trend", "Keep versioned definitions"],
+                  ["Isolated patient neglected", "Deterioration", "Daily named support visit"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review illness graphs with local events and season. A rise may reflect improved reporting, so verify before acting broadly."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Use scenarios to test judgement. Examples include a small clean cut, a red area that has widened since morning, a baby who feeds poorly with fever, swelling of the lips after food and a person who insists antibiotics cure a cold. Learners choose home care, same-day assessment or emergency help and explain why."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep surveillance definitions on the form itself. Count new cases by week and age group, avoid names on summary charts and compare with the same season earlier. When a sudden increase appears, check for duplicate reports, contact the health lead and follow outbreak plans. Do not collect specimens or investigate by exposing people."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check that health cards survive real use. Provide water resistant covers, keep a clinic copy with protected access and update both after each event. Once a year, invite holders to correct errors. Make unknown entries visible, since a guessed vaccination or allergy can cause harm."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Evaluate teaching after a month, not only the same day. Ask households to demonstrate handwashing, describe one danger sign and show where to seek help. If recall is poor, shorten the message and use trusted local teachers. Record outcomes as taught in [[Recording Observations]] without exposing personal results."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan a yearly review with the health lead. Compare recorded illnesses, vaccine coverage on the cards and reported allergic events with the previous year. State which changes may reflect better recording. Choose one weakness to improve, such as missing infant entries or slow referral for spreading infection, assign it to a named worker and agree how success will be measured. Share only combined figures with the public, and ask households whether the process felt respectful and useful."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Replace outdated cards and posters promptly when clinical guidance changes, and date every version."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_immunology_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f75_immunology_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Immunology explains [[Vaccination Principles]], response to [[Epidemics]] and the safety of transfusion."
+              },
+              {
+                "kind": "paragraph",
+                "text": "It prepares learners to understand [[Vaccine Manufacturing Principles]], [[Cell Culture Principles]] and [[Medical Biotechnology]] without treating laboratory work as household craft."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Clear shared language helps families act early and gives health workers better reports."
+              },
+              {
+                "kind": "paragraph",
+                "text": "They also give planners a basis for deciding which households need visits first and which teaching topics to repeat in the coming season."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f75_immunology_foundations",
+    "floorId": "floor_75",
+    "subjectId": "f75_immunology",
+    "shelf": "Foundations",
+    "title": "Immunology: Foundations",
+    "description": "The innate and adaptive parts of the immune system and how they work together.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f75_immunology_foundations_c1",
+        "title": "Innate and adaptive immunity",
+        "pages": [
+          {
+            "id": "f75_immunology_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The innate immune system responds quickly and in general ways to invaders, using barriers, white blood cells and chemical signals. The adaptive system responds more slowly but learns to recognise specific targets.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lymphocytes called B cells and T cells carry receptors that recognise particular molecules, and this specificity underlies immune memory.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Innate defences include skin and inflammation.",
+                  "Adaptive defences include antibodies and killer T cells.",
+                  "Memory cells allow faster responses to later encounters."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The immune system also helps repair tissue and clear damaged cells. Inflammation, though sometimes uncomfortable, is part of the process that heals wounds and fights infection. Understanding this dual role helps explain why immune responses are both necessary and potentially harmful."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_immunology_foundations_c2",
+        "title": "Vaccines and memory",
+        "pages": [
+          {
+            "id": "f75_immunology_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Vaccines expose the immune system to harmless forms or parts of a pathogen so that memory cells form without causing the disease. Edward Jenner's work with cowpox in the 1790s is an early example of this principle.",
+                "evidence": "historical-evidence"
+              },
+              {
+                "kind": "historical-note",
+                "text": "The term vaccine comes from the Latin for cow, reflecting the origin of the early smallpox vaccine. Immunology has grown into a large field that connects laboratory research, clinical practice and public health policy. Advances in understanding immune cells have led to new treatments for some cancers and inflammatory conditions. Many of these developments were built on decades of basic research."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Immune responses vary between people because of age, genetics and other health conditions.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Immune responses are shaped by many factors, including age, nutrition, sleep and infection history. Children and older adults may respond differently to the same exposure. Clinical care takes these differences into account when judging a person's risk."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f75_immunology_practice",
+    "floorId": "floor_75",
+    "subjectId": "f75_immunology",
+    "shelf": "Practice",
+    "title": "Immunology: Practice",
+    "description": "Understanding how immune responses are measured and why some people respond differently.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 10,
+    "chapters": [
+      {
+        "id": "f75_immunology_practice_c1",
+        "title": "Measuring response",
+        "pages": [
+          {
+            "id": "f75_immunology_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Clinicians and researchers often measure antibody levels, cell counts and markers of inflammation. Each measure gives a partial picture and must be interpreted with care.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Antibody levels show past or recent exposure.",
+                  "Cell counts show the state of white blood cells.",
+                  "Inflammation markers show ongoing activity.",
+                  "Results should be read alongside symptoms and history."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "No single test defines immune health for every person.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Learning about immunity can start with everyday examples, such as why a cold leaves some immunity behind or why a rash can appear after an infection. Noting these patterns builds intuition about memory and specificity. Such examples connect the science to everyday experience."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_immunology_practice_c2",
+        "title": "Variation and allergy",
+        "pages": [
+          {
+            "id": "f75_immunology_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Allergies are immune responses to harmless substances, and autoimmune diseases occur when the immune system attacks the body's own tissues. Both show that immune activity can cause harm as well as protection.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Severe allergic reactions can be life threatening. Anyone with a history of anaphylaxis should follow the plan set by their doctor and carry any prescribed emergency medicine."
+              },
+              {
+                "kind": "historical-note",
+                "text": "The study of immune tolerance, which keeps the body from attacking itself, has been recognised as a major advance in the last few decades. People with immune conditions should work closely with their clinical team and follow the advice given for their situation. Information from reliable health services can support those discussions, but it does not replace individual care."
+              },
+              {
+                "kind": "paragraph",
+                "text": "This content is general education and is not a substitute for medical advice.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Public health programmes rely on immune science to plan vaccination campaigns and monitor disease. Surveillance systems track cases, and laboratories check immune markers in study groups. The combined evidence guides recommendations for whole populations."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f75_vaccine_manufacturing_principles_understand",
+    "floorId": "floor_75",
+    "subjectId": "f75_vaccine_manufacturing_principles",
+    "shelf": "Understand",
+    "title": "How vaccine manufacturing works",
+    "description": "Understand the quality systems behind vaccines and prepare a community to receive, protect and monitor them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f75_vaccine_manufacturing_principles_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f75_vaccine_manufacturing_principles_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A vaccine presents the immune system with a safe form or part of a disease agent, or instructions for making a part, so that memory forms without suffering the disease. Broad types include weakened, inactivated, toxoid, subunit and genetic instruction vaccines. Each has distinct benefits, risks and storage needs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Manufacture is a controlled chain: defined starting materials, production in a specialised contained facility, purification, formulation, filling into sterile containers and release after testing. Quality must be built into every step. Testing a few final containers cannot reveal every contamination or process failure."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Independent oversight checks that identity, purity, potency, sterility and safety meet specifications. Every batch has complete records. Clinical trials establish evidence before broad use, followed by continued monitoring."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Consistency: each batch must match what was proven",
+                  "Separation: production and quality review have independent authority",
+                  "Containment: protect workers, community and product"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A batch passes through several independent decisions. Materials are approved before use, each stage is checked against limits, deviations are investigated and a quality authority decides on release. Production staff cannot overrule that decision simply because demand is high. Changes to equipment, suppliers or methods require evidence that the product remains comparable."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_vaccine_manufacturing_principles_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f75_vaccine_manufacturing_principles_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "This guide deliberately gives no recipes, organisms, growth methods or inactivation procedures. Recognise a legitimate product by intact packaging, traceable source, batch number, expiry date, approved instructions and temperature history. A label alone does not prove authenticity."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Cold chain tools include monitored refrigerators, insulated carriers, conditioned cool packs, thermometers and vaccine temperature indicators where supplied. Follow the product's range; many need 2 to 8 degrees Celsius and some must never freeze, while others require frozen storage."
+              },
+              {
+                "kind": "table",
+                "columns": ["Warning", "Meaning", "Action"],
+                "rows": [
+                  ["Broken seal", "Sterility unknown", "Quarantine"],
+                  ["Missing batch", "No traceability", "Do not use until verified"],
+                  ["Temperature excursion", "Potency uncertain", "Hold and consult authority"],
+                  [
+                    "Unusual appearance",
+                    "Possible damage",
+                    "Follow product instructions and report"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Instructions supplied with the product are part of its quality. They state storage, handling, age limits and warnings. Keep the current version with the stock, in a language that staff understand, and have translations checked by a competent person."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_vaccine_manufacturing_principles_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f75_vaccine_manufacturing_principles_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Improvised manufacture can leave a disease agent active, introduce dangerous contaminants or create a useless dose that gives false protection. Possessing glassware and microscopes is nowhere near sufficient."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A mature facility depends on trained teams, clean air and water, validated equipment, specialised testing, regulation, safe waste treatment and stable power. Small communities should cooperate to obtain products from qualified producers and focus on distribution and records. Uncertainty about a product means it remains quarantined."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never culture, modify, concentrate or inject disease organisms as an attempt to make a vaccine. Such work can start outbreaks, poison recipients and kill workers. It belongs only in lawful, expert, contained facilities with independent oversight."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Quality also depends on culture. Staff must be able to report a spill, missed reading or wrong label immediately without fear. A hidden minor error can turn into a harmful batch or session. Honest records may delay supply, but delay is preferable to releasing a product whose safety is unknown."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f75_vaccine_manufacturing_principles_build",
+    "floorId": "floor_75",
+    "subjectId": "f75_vaccine_manufacturing_principles",
+    "shelf": "Build",
+    "title": "Building vaccine quality and distribution readiness from scratch",
+    "description": "Understand the quality systems behind vaccines and prepare a community to receive, protect and monitor them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f75_vaccine_manufacturing_principles_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f75_vaccine_manufacturing_principles_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You need health leadership, immunisation workers, records, transport from [[Logistics]], power or approved portable cold storage, and statistics from [[Statistics]]. Review [[Vaccination Principles]], [[Biosafety]] (covered later, on floor 89) concepts at an educational level and clean handling."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The goal is to receive trusted products safely and to build the culture of quality needed for any larger health manufacturing in the future. No laboratory production occurs."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Calibrated temperature monitor",
+                  "Stock ledger and quarantine labels",
+                  "Backup carrier and emergency power plan"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Write short procedures for receipt, storage, issue, power failure, quarantine, recall and adverse events. Each procedure names who acts, which form is completed and whom to contact. Have a new worker follow it in rehearsal and revise unclear steps."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_vaccine_manufacturing_principles_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f75_vaccine_manufacturing_principles_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Appoint accountable roles",
+                    "detail": "Name a supply officer, an independent record checker, a trained vaccinator and a deputy. Give any one of them authority to hold doubtful stock."
+                  },
+                  {
+                    "title": "Qualify the storage",
+                    "detail": "Place the monitor in an approved location, load with water containers as appropriate and observe for several days. Record warm periods, door openings and freezing spots before accepting products."
+                  },
+                  {
+                    "title": "Arrange supply",
+                    "detail": "Verify the source and delivery documents. Agree dates, quantities, product handling, emergency contacts and who accepts the shipment. Plan demand with local population records and a stated margin."
+                  },
+                  {
+                    "title": "Receive carefully",
+                    "detail": "Inspect seals, quantity, batch, expiry and temperature indicators immediately. Sign the record, move accepted items into storage and clearly separate quarantine."
+                  },
+                  {
+                    "title": "Monitor daily",
+                    "detail": "Read current, minimum and maximum temperatures at least twice daily, including closed days where a monitor stores them. Investigate gaps and alarms instead of resetting without record."
+                  },
+                  {
+                    "title": "Control issue",
+                    "detail": "Use first-expiring stock first when quality is equal. Record issue to a named session and reconcile used, returned and discarded containers."
+                  },
+                  {
+                    "title": "Prepare sessions",
+                    "detail": "Trained staff follow current screening, consent, preparation and administration guidance. Keep emergency readiness for allergy and dispose of sharps safely."
+                  },
+                  {
+                    "title": "Monitor safety",
+                    "detail": "Record adverse events with timing and product batch. Seek urgent care for serious events, report patterns to qualified authorities and communicate openly without assuming cause."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Power backup using fuel engines creates carbon monoxide and fire risks. Operate generators outdoors away from doors and vents, and never refuel while hot."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_vaccine_manufacturing_principles_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f75_vaccine_manufacturing_principles_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Conduct a recall drill: choose a batch and locate every received container and recipient promptly. Totals must reconcile. Simulate a power cut and verify that staff keep doors closed, activate backup within the proven holding time and label affected stock."
+              },
+              {
+                "kind": "table",
+                "columns": ["Failure", "Likely cause", "Improvement"],
+                "rows": [
+                  ["Freezing alarm", "Product near cold surface", "Reposition after review"],
+                  ["Warm excursion", "Door or power fault", "Repair, rehearse backup"],
+                  ["Stock mismatch", "Delayed entries", "Record at point of movement"],
+                  ["Missed session", "Poor transport plan", "Add alternate schedule"],
+                  ["Reporting silence", "Fear or unclear form", "Blame-free simple reporting"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep records long term and secure copies elsewhere. Review all excursions and near misses with the independent checker."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the thermometer against a trusted reference at the intervals required for the service, using a stable water container and trained technique. Record the difference and withdraw a device that falls outside tolerance. Place sensors where they reflect product temperature, away from walls and cooling surfaces."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure cold box holding time under realistic conditions with water containers, not vaccine stock. Record outside temperature, number of cool packs, opening frequency and the point at which the monitor leaves range. Repeat in hot weather and set the permitted journey well below the shortest result."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold a monthly record review. The independent checker selects entries and follows them from delivery to storage and session. Missing signatures, impossible temperatures, repeated identical readings and corrections without reasons deserve attention. Agree a corrective action, assign a deadline and check that it works."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plan public communication before a problem arises. State what happened, which batches or dates are involved, who is affected, what is unknown and when the next update will come. Offer private follow-up and avoid exposing names. This restores trust more effectively than confident claims made before an investigation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rehearse the whole receipt process with empty, clearly marked practice cartons that cannot be confused with real stock. Include one with a damaged seal, one past its date and one with no batch number. Workers should place each in quarantine, write the reason, notify the supply officer and leave the accepted count correct. Destroy or lock away practice labels afterwards, and record what confused the team so that the written procedure can be improved before the next real delivery arrives."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_vaccine_manufacturing_principles_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f75_vaccine_manufacturing_principles_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Readiness protects vaccine potency and builds confidence for [[Epidemics]] work such as [[Maternal and Child Health]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The separation of production, checking and traceability prepares communities for [[Fermentation Technology]], [[Cell Culture Principles]] and careful [[Medical Biotechnology]] under expert oversight."
+              },
+              {
+                "kind": "paragraph",
+                "text": "These habits give qualified regional producers useful demand forecasts and safety reports, helping future supply improve."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep the procedures, drill results and temperature histories together, so that a visiting inspector or a new supply officer can judge quickly whether the service is ready."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f75_clinical_trials_understand",
+    "floorId": "floor_75",
+    "subjectId": "f75_clinical_trials",
+    "shelf": "Understand",
+    "title": "How clinical trials work",
+    "description": "Test health interventions ethically, with fair comparisons and trustworthy reporting.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f75_clinical_trials_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f75_clinical_trials_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A clinical trial deliberately assigns or provides an intervention to people to learn its effects. It is needed because people often recover naturally, expectations affect symptoms and clinicians remember striking successes more readily than failures."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fair studies define a question, participants, intervention, comparison and outcome beforehand. Random assignment balances known and unknown factors on average. Concealing the next assignment stops recruiters choosing who gets what. Blinding, where possible, reduces biased behaviour and assessment."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Ethics comes before convenience. Participants need understandable information, voluntary consent, freedom to withdraw, privacy and care if harmed. The study should ask a genuinely uncertain and useful question and must be reviewed independently."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Phases commonly progress from early safety to larger effectiveness studies and long-term monitoring",
+                  "Harm must be recorded as carefully as benefit",
+                  "Report negative and inconclusive results"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The comparison should reflect current acceptable care. A placebo, an inert imitation, may be justified only when it does not deprive participants of necessary treatment and when ethics review agrees. Often the fairest comparison is the best established practice against a proposed addition."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Before any trial starts, someone must also be able to say what finding would make the team abandon the idea. A question that cannot produce a disappointing answer is not a fair test."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_clinical_trials_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f75_clinical_trials_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A credible trial has a dated protocol, ethics approval, consent forms, an allocation list, data forms, adverse event procedures, an analysis plan and a final report. Source records preserve the original observation."
+              },
+              {
+                "kind": "table",
+                "columns": ["Design", "Strength", "Limit"],
+                "rows": [
+                  [
+                    "Randomised comparison",
+                    "Best protection from selection bias",
+                    "Requires careful conduct"
+                  ],
+                  [
+                    "Crossover",
+                    "Each person compares conditions",
+                    "Unsuitable for cures or lasting effects"
+                  ],
+                  ["Observation only", "Useful for patterns and rare effects", "Confounding"],
+                  ["Single case story", "Raises a question", "Cannot establish benefit"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Registration records the question and planned outcomes before results are known. A public notice board and dated archive copy can serve where no wider registry exists."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_clinical_trials_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f75_clinical_trials_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common flaws include changing the main outcome after seeing data, excluding people who drop out, stopping early because early results look exciting and promising certain benefit. Small studies give wide uncertainty and may miss rare harms."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A result may apply only to people resembling participants. Local trials cannot safely evaluate a new medicine, invasive procedure or vaccine without broader expert preclinical and regulatory evidence. Begin with low-risk questions, such as whether a clearer reminder improves attendance, and stop if risk exceeds what was approved."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never experiment on people without informed consent and independent review. Do not withhold known essential care, recruit under pressure or test unverified substances. Children and people who cannot consent require extra legal and ethical safeguards."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Researchers can feel strong pressure to find benefit because they invented the idea, supplied the product or promised improvement. Declare these interests and assign allocation, safety monitoring and analysis to people who can challenge them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Trials describe average effects and uncertainty. They do not guarantee that each individual will benefit."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Local circumstances such as season or a staff change may also alter results, so note them as they happen."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f75_clinical_trials_build",
+    "floorId": "floor_75",
+    "subjectId": "f75_clinical_trials",
+    "shelf": "Build",
+    "title": "Building an ethical low-risk trial from scratch",
+    "description": "Test health interventions ethically, with fair comparisons and trustworthy reporting.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f75_clinical_trials_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f75_clinical_trials_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Choose a minor service question, for example whether a picture reminder increases return visits compared with a spoken reminder. Gather a health lead, an independent ethics group formed under [[Councils and Voting]], a statistician or trained analyst, and methods from [[Probability]] and [[Statistics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Search the archive for earlier studies. Write what is already known and why the question is uncertain. Do not use a study to postpone obvious improvements or urgent treatment."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Locked identity list",
+                  "Coded paper forms",
+                  "Sealed numbered allocation envelopes"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Consult representatives of the participants while the question is still flexible. Ask whether the chosen outcome matters, whether visits cost time or income and whether wording invites misunderstanding. Record their suggestions and the response."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_clinical_trials_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f75_clinical_trials_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "State the question",
+                    "detail": "Name eligible people, new action, current action, main outcome and observation window. Example: attendance within 14 days after reminder. Choose one primary outcome."
+                  },
+                  {
+                    "title": "Estimate sample size",
+                    "detail": "With the analyst, state expected current rate, smallest useful improvement and acceptable uncertainty. If too few people are available, call it a feasibility study and avoid claims of effectiveness."
+                  },
+                  {
+                    "title": "Write the protocol",
+                    "detail": "Include recruitment, exclusions, consent, assignments, data, harms, stopping rules, analysis and roles. Date every version and keep old versions."
+                  },
+                  {
+                    "title": "Seek independent review",
+                    "detail": "People not benefiting from the result examine value, fairness, risk and wording. Revise until approved; rejection ends the plan unless a materially safer proposal is reviewed again."
+                  },
+                  {
+                    "title": "Obtain consent",
+                    "detail": "Explain verbally and in writing, allow questions and time, check understanding and state that refusal will not affect care. Record consent without pressure and support interpreters as needed."
+                  },
+                  {
+                    "title": "Randomise and conceal",
+                    "detail": "An independent person shuffles equal assignments into opaque numbered envelopes, using small blocks if balance is needed. Open the next envelope only after enrollment."
+                  },
+                  {
+                    "title": "Collect and monitor",
+                    "detail": "Record outcomes at set times, all missing data, deviations and harms. A safety monitor reviews predefined checks and may stop the work."
+                  },
+                  {
+                    "title": "Analyse and report",
+                    "detail": "Analyse participants in their assigned groups, state counts, difference and uncertainty, then publish a plain-language summary for participants including limitations."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Health data can expose people to shame or violence. Separate names from results, restrict keys, destroy or retain identity links according to the approved plan and never publish identifying small details."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_clinical_trials_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f75_clinical_trials_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An auditor should reproduce eligibility, allocation order and totals from the records. Compare consent forms against enrolled codes and check that deviations are disclosed. Confirm the reported outcome matches the original protocol."
+              },
+              {
+                "kind": "table",
+                "columns": ["Issue", "Meaning", "Response"],
+                "rows": [
+                  ["Predictable allocation", "Selection bias", "Halt and secure allocation"],
+                  ["Uneven dropout", "Hidden burden or harm", "Investigate and report"],
+                  ["Missing outcome", "Weak follow-up", "Prespecify handling and sensitivity"],
+                  [
+                    "Unexpected complaint",
+                    "Possible ethical failure",
+                    "Pause as required and inform review group"
+                  ],
+                  ["Impressive subgroup", "May be chance", "Treat as a new question"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test forms with several volunteers before enrollment and correct ambiguities. After completion, store protocol, de-identified data and report in the library, and verify that participants received the summary."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Rehearse enrollment with volunteers whose practice data are clearly marked and excluded. Each volunteer should be able to explain that participation is voluntary, what assignments are possible, what will be collected, risks, withdrawal and whom to contact. If they cannot, simplify the explanation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Set data checks before the first participant. Entries need study code, date, assigned group, outcome and collector. A second person compares a portion with source records. Correct errors by crossing once, adding reason and initials, preserving the original. Back up records securely at a second site."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Treat adverse events and complaints as information requiring action. Record when they began, severity, care provided and whether investigators suspect a link, while recognising uncertainty. A serious event goes promptly to the safety reviewer. The trial pauses under its written stopping rules, even if a deadline will be missed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "At close, report the flow of people from eligibility through consent, assignment, withdrawal and analysis. Give actual numbers, for example 18 of 40 versus 24 of 41 attending, alongside the difference and interval. Such sample numbers illustrate presentation only. State whether the original plan changed and whether the result is useful enough to alter practice."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold a closing meeting with staff and participants who wish to attend. Present the combined result in everyday words, explain what remains uncertain and invite criticism. Record agreed follow-up actions and the person responsible for each one."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Check afterwards that any change adopted still helps in ordinary practice."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f75_clinical_trials_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f75_clinical_trials_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Trustworthy testing improves care and prevents harmful customs from becoming policy. It supports [[Pharmacology]], vaccine evaluation by expert institutions and [[Epidemics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The habits of consent, registration and transparent analysis also serve [[Genetic Ethics]] and responsible work in any science."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A small trustworthy trial teaches procedures and builds public confidence, but it does not authorise higher-risk research. Each new question needs fresh review."
+              },
+              {
+                "kind": "paragraph",
+                "text": "File the consent wording and review comments as models for later teams, while checking each against current requirements before reuse."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

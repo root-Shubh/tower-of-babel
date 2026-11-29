@@ -1,0 +1,1599 @@
+[
+  {
+    "id": "f60_railways_understand",
+    "floorId": "floor_60",
+    "subjectId": "f60_railways",
+    "shelf": "Understand",
+    "title": "How railways work",
+    "description": "Guided transport on rails, from route choice to track construction.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f60_railways_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f60_railways_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Resistance on a climb adds directly to rolling resistance. On a rise of 1 in 100, an engine must supply an extra pull of one hundredth of the train's weight, which may be as large as or larger than the pull needed on the level. The steepest section, called the ruling gradient, therefore sets the load for the whole route. Spending more on cuttings and embankments to ease one hill can raise the capacity of every train for as long as the line exists."
+              },
+              {
+                "kind": "paragraph",
+                "text": "An iron or steel wheel on a steel rail meets far less rolling resistance than a cart wheel on a road, often by a factor of ten or more. A single engine or team of animals can therefore move a very heavy load on level track. The same slippery contact limits grip, so gradients that are easy on a road are severe on a railway, and stopping distances are long."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Wheelsets are two wheels fixed to one axle. Treads are slightly coned and flanges sit inside the rails. When the set drifts to one side, the wheel there runs on a larger radius and the other on a smaller one, steering it back toward the centre. Flanges are a safeguard on sharp curves, not the main guide."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gauge is the distance between the inner faces of the rail heads. A widely used standard is 1435 mm; narrow gauges of about 600 to 1000 mm cost less and follow hills more easily but carry less. Choose once, since changing gauge later means rebuilding track and vehicles."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_railways_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f60_railways_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Rails of rolled steel resist wear and cracking far better than cast iron, which breaks suddenly under shock. Light industrial lines use rails of roughly 7 to 15 kg per metre; heavier main lines use several times that. Early strap rails of iron on timber wear fast and can curl up."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sleepers hold gauge and spread load. Dense seasoned hardwood is good; treated softwood serves with plates beneath the rails. Ballast should be hard angular broken stone, about 25 to 60 mm, which locks together and drains. Rounded river gravel rolls, and clayey material holds water."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sound formation is firm, shaped to shed water, and flanked by clear ditches. Warning signs include pumping mud around sleepers, cracks or slips in embankments and standing water."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_railways_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f60_railways_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Builders often spend on rails and neglect drainage, then fight settlement forever. Sharp curves combined with steep climbs limit loads more than either alone. Joints are weak places; battered rail ends and loose fishplates start many failures. Rails expand with heat, about 12 mm per 100 m for a 10 degree rise, so gaps must suit laying temperature or track may buckle sideways."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early lines mixed gauges, used brittle cast rails and relied on flagmen alone. Derailments and costly transfers between systems followed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A railway is a fixed investment that pays only with heavy regular traffic and permanent maintenance. For light or scattered loads, a good road from [[Roads and Bridges]] may serve better. Hand-built estimates of bridge strength are uncertain, so large spans need experienced engineers and proof loading."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f60_railways_build",
+    "floorId": "floor_60",
+    "subjectId": "f60_railways",
+    "shelf": "Build",
+    "title": "Building a railway from scratch",
+    "description": "Guided transport on rails, from route choice to track construction.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f60_railways_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f60_railways_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Walk the proposed route in the wet season as well as the dry, since springs, soft ground and flood marks hide in summer. Ask residents how high water has reached. Estimate materials per kilometre: with sleepers at 650 mm centres you need about 1540 sleepers, 2000 m of rail, four fastenings or more per sleeper and several hundred cubic metres of broken stone. Add spares. Check that quarry, forge and sawmill can supply these steadily and that crews can be fed and housed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count the goods and journeys expected in a year to justify the work and choose the gauge."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Survey, levels and drawings, from [[Surveying]] and [[Levelling]] (floor 29)",
+                  "Embankments, bridges and retaining walls, from [[Roads and Bridges]] and [[Retaining Structures]] (floor 42)",
+                  "Rails or bar from [[Carbon and Steel]] (floor 36) and rolled or forged sections, with spikes and bolts from [[Nails and Rivets]] (floor 38)",
+                  "Seasoned sleepers from [[Seasoning Timber]] (floor 8)",
+                  "Broken stone from [[Quarrying Stone]] (floor 20)",
+                  "Templates and track gauge made with [[Gauges and Jigs]] (floor 39)",
+                  "Land agreements and public approval, from [[Public Works Administration]] (floor 31)"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Moving wagons are silent, heavy and slow to stop. A person caught between buffers or under wheels is killed or maimed. Block or brake every standing wagon, never ride on couplings and never step between moving vehicles."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_railways_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f60_railways_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Build a short level trial length of at least 100 m before committing to the full route."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Survey the route",
+                    "detail": "Peg the centre line every 20 m. As cautious starting limits for a small line, keep climbs gentler than 1 in 50 and curve radius at least 50 to 100 m on narrow gauge, far larger for fast or heavy traffic. Record ground type and water."
+                  },
+                  {
+                    "title": "Prepare the formation",
+                    "detail": "Strip turf and soft soil. Place fill in layers about 200 to 300 mm thick and ram each until footprints barely show. Crown the surface to fall about 1 in 25 to side ditches."
+                  },
+                  {
+                    "title": "Drain",
+                    "detail": "Dig ditches below formation level, install culverts under every watercourse with generous size, and line outfalls with stone. Watch after the first heavy rain."
+                  },
+                  {
+                    "title": "Lay bottom ballast and sleepers",
+                    "detail": "Spread 100 to 150 mm of broken stone. Set sleepers square at about 600 to 700 mm centres, closer at joints and curves."
+                  },
+                  {
+                    "title": "Fix rails",
+                    "detail": "Lay one rail to the line, spike or bolt it, then set the other with the track gauge at every sleeper. Leave expansion gaps suited to temperature, using a steel spacer, and fasten fishplates firmly."
+                  },
+                  {
+                    "title": "Set curves",
+                    "detail": "Raise the outer rail a modest amount according to speed and radius, introducing it gradually along a transition. Widen gauge very slightly on sharp curves if the wheelsets bind."
+                  },
+                  {
+                    "title": "Lift and pack",
+                    "detail": "Raise track with levers, tamp stone under sleeper ends and rail seats, check cross level with a spirit level, and sight along the rail for kinks. Fill between sleepers, leaving rails clear."
+                  },
+                  {
+                    "title": "Proof run",
+                    "detail": "Push an empty wagon by hand, then loaded, watching rails and sleepers from a safe distance. Check gauge again before any locomotive runs, and raise speed gradually over several days."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_railways_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f60_railways_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Measure the trial length again after fifty loaded passes. Settlement should be slowing; continued sinking at one place calls for digging out soft ground and improving drainage. Test rolling resistance by letting a loaded wagon coast on a gentle measured fall, with a brakesman and chocked stop ready at the end. A wagon that needs a much steeper fall than expected to keep moving points to tight bearings, bent axles or poor track, all of which waste engine power daily."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good track holds gauge within a few millimetres, shows no rocking sleepers and drains within hours of rain. Wagons roll quietly without hunting violently or climbing at curves."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Mud pumping up",
+                    "Poor drainage or dirty ballast",
+                    "Clear ditches, replace stone"
+                  ],
+                  [
+                    "Flange squeal and bright scraping",
+                    "Tight gauge or sharp curve",
+                    "Re-gauge, ease curve, lubricate gauge face lightly"
+                  ],
+                  ["Low joint with banging", "Loose plate, poor packing", "Tighten, tamp"],
+                  [
+                    "Sideways kink on hot day",
+                    "No expansion room",
+                    "Stop traffic, reset when safe"
+                  ],
+                  ["Rail crack or chip", "Fatigue or flaw", "Close line, replace"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Appoint a walker to inspect each section daily at first and after every storm, flood or tremor. The walker carries a gauge, level, spanner and red flag, and has authority to stop traffic. Enter each defect with its marker post, date and repair. Repeated faults at one place mean the cause lies below the track and patching will not cure it."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_railways_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f60_railways_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Write a maintenance calendar with the seasons: clear drains before rains, adjust joints before the hottest months, cut back vegetation, and inspect timber for rot yearly. Train gangs with a leader who decides when traffic must stop. Stations, sidings and crossings shape settlement, so plan them with the council and keep homes at a safe distance with clear places to cross."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A dependable line enables [[Locomotives]], needs [[Track and Signals]] and transforms [[Logistics]] by carrying ore, fuel, grain and building stone in bulk. It also carries post, as in [[Postal Systems]], and later hosts telegraph wires along its route. Mark distance posts, archive the survey and bridge drawings, and set aside a fixed share of earnings for renewal, because rails, sleepers and ballast all wear out on a schedule that planners can predict."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f60_railways_foundations",
+    "floorId": "floor_60",
+    "subjectId": "f60_railways",
+    "shelf": "Foundations",
+    "title": "Railways: Foundations",
+    "description": "The parts of a railway line, how track gauge and signals work, and why the railway environment is dangerous to untrained people.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 8,
+    "chapters": [
+      {
+        "id": "f60_railways_foundations_c1",
+        "title": "Track and Gauge",
+        "pages": [
+          {
+            "id": "f60_railways_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A railway guides wheeled vehicles along a fixed path with very low friction. The distance between the inner faces of the two rails is called the track gauge.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Rails carry the load and guide the wheels.",
+                  "Sleepers, also called ties, hold the rails at a fixed spacing.",
+                  "Ballast of crushed stone spreads the load and drains water.",
+                  "Points, or switches, let a train move from one track to another."
+                ]
+              },
+              {
+                "kind": "historical-note",
+                "text": "The locomotive Rocket won the Rainhill Trials in 1829, showing that steam locomotives could haul passengers reliably. Its success helped establish the model for many later railways."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_railways_foundations_c2",
+        "title": "Signals and Safety",
+        "pages": [
+          {
+            "id": "f60_railways_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Signals tell drivers whether the track ahead is clear, restricted or closed. Signalling systems are designed so that a fault defaults to the safer state.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "A fully loaded train may need well over a kilometre to stop, so drivers cannot react quickly to someone on the line. Safe railway practice depends on keeping people off the track entirely.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Electrified lines carry lethal voltage from the third rail or overhead wires, and trains can approach silently. Never walk on tracks, cross lines except at authorised crossings, or climb on rolling stock."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f60_railways_practice",
+    "floorId": "floor_60",
+    "subjectId": "f60_railways",
+    "shelf": "Practice",
+    "title": "Railways: Practice",
+    "description": "How to read a timetable and the inspection habits used to keep track and equipment in good condition.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f60_railways_practice_c1",
+        "title": "Reading a Timetable",
+        "pages": [
+          {
+            "id": "f60_railways_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A timetable lists the planned times at which trains depart and arrive at each station. Reading one correctly is the basis for planning any railway journey.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Find your station",
+                    "detail": "Locate the row or column for the station you depart from."
+                  },
+                  {
+                    "title": "Check the direction",
+                    "detail": "Confirm which way the service is travelling."
+                  },
+                  {
+                    "title": "Note the service pattern",
+                    "detail": "Some trains run only on certain days or skip stops."
+                  },
+                  {
+                    "title": "Allow a margin",
+                    "detail": "Plan to arrive early, since delays are common."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Timetables are usually shown in the twenty-four-hour clock, and footnotes often explain special conditions. Checking the latest published version avoids errors from old printed copies.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_railways_practice_c2",
+        "title": "Maintenance and Inspection",
+        "pages": [
+          {
+            "id": "f60_railways_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Track inspection looks for wear, loose fastenings, cracks and drainage problems. Regular inspection finds faults before they can cause a derailment.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Measure rail wear and gauge at set intervals.",
+                  "Check sleepers and fastenings for looseness or decay.",
+                  "Clear drains and ballast blockages after heavy rain.",
+                  "Record defects so repairs are tracked to completion."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Records of defects over many years help engineers decide where to renew track most urgently. Trends often matter more than any single inspection.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Trackside work requires protection from approaching trains and must be done only under authorised supervision. Do not enter the railway boundary, even for a quick look at a fault."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f60_locomotives_understand",
+    "floorId": "floor_60",
+    "subjectId": "f60_locomotives",
+    "shelf": "Understand",
+    "title": "How locomotives work",
+    "description": "Self-propelled engines that pull trains, and the discipline needed to run them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f60_locomotives_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f60_locomotives_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The firebox, boiler, engine and running gear must be matched. A large cylinder on a small boiler starts well but soon runs short of steam. Small driving wheels give more pull for each push of the piston and suit heavy slow work, while large wheels cover more ground per turn and suit speed. Water and fuel carried on board add useful weight at first but are used up on the way, so stops for replenishment must be planned along the route."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A steam locomotive is a boiler on wheels driving cylinders. Fire heats water in a tube-filled boiler; steam passes through a regulator to cylinders, where pistons move rods turning the driving wheels. Exhaust steam blasted up the chimney draws air through the fire, so the harder the engine works, the harder the fire burns."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pull is limited by two things. At starting, it cannot exceed the grip between driving wheels and rail, often roughly a fifth to a quarter of the weight on them when dry and much less when wet or greasy. At speed, it is limited by how fast the boiler can make steam. Heavy engines pull well but need heavy track."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Valves admit and release steam in time with piston movement. Cutting off admission early lets steam expand and saves fuel; long admission gives greater starting force. Reversing gear changes the valve timing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_locomotives_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f60_locomotives_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Boiler plate must be tough, tested steel of known origin, joined by certified riveting or welding. Tubes, stays and a firebox complete the pressure parts. Frames carry loads to axle boxes through springs. Tyres are shrunk onto wheel centres and must be watched for looseness and cracks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A sound engine has a clear water gauge, working safety valves, an accurate pressure gauge, two independent means of feeding water, an effective brake and intact fusible plug. Warning signs are weeping seams, white crusts from leaks, bulged plates, knocking rods, hot bearings and cracked springs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fuel and water matter. Clean hard coal or dry wood fires evenly; wood needs far more bulk and throws sparks. Hard or dirty water deposits scale that overheats metal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_locomotives_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f60_locomotives_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The gravest error is letting water fall below the safe level, exposing the firebox crown, which weakens and may burst. Others are tampering with safety valves, adding cold water to overheated plates, running with poor brakes and moving without a clear look around."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A locomotive boiler failure is an explosion. Never design, repair or run pressure vessels without qualified makers, hydraulic testing, regular independent inspection and licensed operators, as set out in [[Boiler Safety]]. Never screw down or block a safety valve."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Steam locomotives are thermally inefficient, usually turning well under a tenth of fuel energy into pull, need hours to raise steam and demand much labour. Animal or cable haulage may suit a short mine line better. Later engines covered in [[Engine Cycles]] and [[Electric Motors]] change these trade-offs. Home calculations of boiler strength carry high uncertainty and are never sufficient alone."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f60_locomotives_build",
+    "floorId": "floor_60",
+    "subjectId": "f60_locomotives",
+    "shelf": "Build",
+    "title": "Building locomotive capability from scratch",
+    "description": "Self-propelled engines that pull trains, and the discipline needed to run them.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f60_locomotives_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f60_locomotives_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Check that the whole support system exists: a shed with open ventilation, an inspection pit with drainage and lighting, a clean water tank, dry fuel storage, lifting gear rated for the heaviest part and a workshop able to turn wheels. Name the qualified inspector before the boiler is ordered, because the inspector's requirements shape its design. Choose trainee drivers who are steady and willing to stop, and have them serve first as firemen or attendants under experienced operators."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gain experience with stationary engines first, over at least a full season."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Proven boiler making and testing, from [[Boilers]] and [[Boiler Safety]] (floor 58)",
+                  "Engine design and fitting, from [[Steam Engines]] and [[Mechanisms]] (floor 58)",
+                  "Wheel turning and boring, from [[Machine Tools]] (floor 39)",
+                  "Springs and fasteners, from [[Springs]] and [[Welding and Soldering]] (floor 38)",
+                  "Tested track and brakes on wagons, from [[Railways]] (this floor)",
+                  "Routine inspection sheets, from [[Maintenance Routines]] (floor 58)"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Fire, scalding steam, carbon monoxide in sheds and tunnels, and moving rods kill. Run engines in open air or with strong ventilation, wear close-fitting heavy cotton or leather, and never go underneath unless the engine is secured, blocked and tagged."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_locomotives_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f60_locomotives_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Progress from a pushed frame to powered running under qualified supervision."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Specify the duty",
+                    "detail": "State load, steepest gradient, distance and speed. Estimate resistance as train weight times a small rolling fraction, perhaps 0.5 to 1 per cent for rough wagons, plus the gradient fraction, and add a wide margin."
+                  },
+                  {
+                    "title": "Prove the running gear",
+                    "detail": "Roll the bare frame with equal weights over the whole line. Check that flanges stay inside, springs share load and axle boxes run cool."
+                  },
+                  {
+                    "title": "Fit brakes",
+                    "detail": "Provide a hand brake that holds the loaded engine on the steepest grade, tested with a chock in reserve. Do this before any power is fitted."
+                  },
+                  {
+                    "title": "Obtain a certified boiler",
+                    "detail": "Require records of material and a witnessed cold water pressure test by the inspector, who sets working pressure and safety valve setting. Mount it so it can expand."
+                  },
+                  {
+                    "title": "Align the motion",
+                    "detail": "Set cylinders parallel to the frame, quarter the cranks on the two sides at 90 degrees so it can start from any position, and turn wheels by hand through many revolutions to find binding."
+                  },
+                  {
+                    "title": "Time the valves",
+                    "detail": "With the boiler cold, mark piston end positions and adjust until valve openings are equal at both ends, in forward and reverse."
+                  },
+                  {
+                    "title": "Raise first steam",
+                    "detail": "Check water level and gauge cocks, light a small fire and warm slowly over several hours. Watch for leaks, test both feeds and confirm the safety valve lifts at its setting."
+                  },
+                  {
+                    "title": "Trial run",
+                    "detail": "With drain cocks open, move a few metres on level track with a clear signal, test brakes, then lengthen runs and add wagons in stages while logging pressure, water, fuel and bearing warmth."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_locomotives_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f60_locomotives_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Weigh or measure fuel and water for each run and note load, weather and delays. Consumption per tonne carried over each kilometre allows fair comparison between runs. A steady rise at similar loads often reveals scale, leaking valves, blocked tubes or tight bearings before they stop the engine. Wash out the boiler on the schedule set for your water and examine what comes out; thick hard flakes mean treatment or washing intervals need attention."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The engine should start its rated load smoothly, hold pressure on the steepest section and stop within the distance planned. Bearings should be warm to a cautious touch at most."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Likely cause", "Action"],
+                "rows": [
+                  [
+                    "Wheels spin on starting",
+                    "Wet rail or too much steam",
+                    "Open gently, apply dry sand"
+                  ],
+                  [
+                    "Pressure falls on climbs",
+                    "Poor fire, air leak or overload",
+                    "Clean grate, seal smokebox, reduce load"
+                  ],
+                  ["Uneven exhaust beats", "Valve timing or leak", "Reset and inspect"],
+                  ["Hot axle box", "No oil, dirt or tight fit", "Stop, cool naturally, repair"],
+                  [
+                    "Water glass reads oddly",
+                    "Blocked passages",
+                    "Test glass; if level unsure, make fire safe and stop"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a logbook for every engine listing runs, water treatment, washouts, repairs and inspections. The driver examines the engine before each shift and may refuse an unfit one. Boiler inspections happen at the intervals fixed by the inspector, regardless of traffic pressure."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_locomotives_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f60_locomotives_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The engine also teaches crews to work as a pair with agreed calls for moving, stopping, water level and danger. Write these calls down and use them every time. Rest rules matter, since a tired crew misreads gauges and signals. Retire parts on evidence of wear or cracking, label them so that they are not reused by mistake, and study them to improve the next design."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mechanical haulage supplies [[Logistics]] with regular heavy movement and trains fitters whose skills serve pumps, ships and later [[Vehicle Maintenance]]. Careful measurement of fuel per tonne carried provides real data for [[Heat Engines]] and [[Energy Efficiency]]. Maintain a spare parts store and drawings for every wearing component, so that a broken spring or valve part can be remade without guessing from the damaged piece."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f60_track_and_signals_understand",
+    "floorId": "floor_60",
+    "subjectId": "f60_track_and_signals",
+    "shelf": "Understand",
+    "title": "How track control works",
+    "description": "Points, signals and rules that keep trains from colliding or derailing.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f60_track_and_signals_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f60_track_and_signals_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Good rules share three features. Authority to move comes from one source at a time, so two people cannot give conflicting permission. Every message that affects safety is repeated back word for word before anyone acts. Any doubt, missing record or broken device means stop and establish the facts. These features cost minutes on ordinary days and prevent catastrophe on the rare day when assumptions are wrong, which nobody can identify in advance."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A train cannot steer around trouble and may need hundreds of metres to stop, often farther than the driver can see. Safety therefore comes from giving each train a protected length of line. In block working, the line is divided into sections and only one train may occupy a section at a time."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Time intervals alone are unsafe, because a stopped train gives no sign to the one following. Positive proof is needed: confirmation that the previous train has left, complete with its last vehicle."
+              },
+              {
+                "kind": "paragraph",
+                "text": "On single lines, a unique physical token or staff for each section authorises entry. Only the holder may proceed. Passing loops at token stations let trains meet. Signals show stop or proceed, and must fail to the stop position: a broken wire should let a weighted arm fall to danger."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_track_and_signals_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f60_track_and_signals_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Points use movable tapered switch rails to guide wheels onto one of two routes, with a crossing, called a frog, where rails intersect and check rails to hold wheelsets in line. Safe points fit tightly against the stock rail with no gap at the tip, are locked for passenger or heavy movements and show their position by an indicator."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Semaphore arms on posts, worked by wires from levers, can be read at long distance. Paired lamps with red and green glasses serve at night; glass colours must be tested for recognition, and some people cannot distinguish them, so position and shape should also carry meaning. Check staff eyesight."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Interlocking is a set of mechanical bars that stops a signal clearing unless the points are set and locked, and prevents conflicting routes. Wear, bent rods and removed locking pins are dangerous defects."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_track_and_signals_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f60_track_and_signals_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Disasters often follow from assumption: that a train has arrived complete, that a message was understood, that points were reset. Verbal permissions without exact wording and repeat-back invite error. Fatigue, fog and informal shortcuts defeat good rules."
+              },
+              {
+                "kind": "historical-note",
+                "text": "Early lines dispatched trains by timetable and waiting minutes. Following and opposing trains collided when one was delayed or stalled."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never defeat, wedge or bypass a signal, token system or interlock to save time. If equipment fails, stop movements and use the written failure procedure with a responsible person in charge."
+              },
+              {
+                "kind": "paragraph",
+                "text": "No simple system protects against every error. Brakes that fail, runaway wagons and road users at crossings need their own safeguards. Telegraph and electric detection, covered later in [[Telegraphy]], improve reliability but need skilled maintenance."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f60_track_and_signals_build",
+    "floorId": "floor_60",
+    "subjectId": "f60_track_and_signals",
+    "shelf": "Build",
+    "title": "Building track control from scratch",
+    "description": "Points, signals and rules that keep trains from colliding or derailing.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f60_track_and_signals_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f60_track_and_signals_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Count the expected trains and note where they must meet or wait. The simplest safe system that carries this traffic is the best one. Choose one person at each station to be responsible on every shift, and decide how handover occurs: both signallers inspect the register, tokens and lever positions together and sign. Prepare lamps, flags and spare parts, and agree one set of signals that every driver, shunter and track walker uses."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Draw the whole line with every siding, loop, crossing and gradient."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Working track, from [[Railways]] (this floor)",
+                  "Levers and counterweights, from [[Levers and Pulleys]] (floor 24)",
+                  "Rods, wire and locks, from [[Wire Drawing]] (floor 38) and [[Blacksmith Tools]] (floor 35)",
+                  "Coloured glass and lamps, from [[Glassmaking]] (floor 45)",
+                  "Accurate shared clocks, from [[Timekeeping]] (floor 28)",
+                  "Message codes and runners or semaphore, from [[Signalling and Navigation]] (floor 1) and [[Postal Systems]] (floor 57)",
+                  "Printed rule books, from [[Printing Presses]] (floor 57)"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Points moving under hand or foot crush. Staff keep clear of the switch rails, call before operating levers and never stand foot in the gap."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_track_and_signals_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f60_track_and_signals_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Start with one train in steam on the whole line, then add complexity only when rules are mastered."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Write the rules",
+                    "detail": "Define who authorises movement, hand signals, speed limits, protection of a stopped train, shunting and what to do when anything is unclear. The standing answer to doubt is stop."
+                  },
+                  {
+                    "title": "Define sections",
+                    "detail": "Mark section boundaries at stations and loops, spaced to suit traffic. Post boards showing them."
+                  },
+                  {
+                    "title": "Make tokens",
+                    "detail": "Forge one distinct staff per section, shaped and stamped so it cannot be confused with another. No copies exist. A driver must see and hold it before entering."
+                  },
+                  {
+                    "title": "Build points",
+                    "detail": "Machine or file switch rails to lie close, connect them with stretcher bars, fit a weighted lever and a padlocked locking pin, and test by pushing a wagon through both routes slowly."
+                  },
+                  {
+                    "title": "Erect signals",
+                    "detail": "Place stop signals where drivers can see them for the full braking distance, with a distant warning signal where sight is short. Check wires so a break returns the arm to stop."
+                  },
+                  {
+                    "title": "Interlock",
+                    "detail": "Link bars so that the signal lever cannot move until the point lever is fully set and locked. Try every wrong sequence deliberately; all must be physically blocked."
+                  },
+                  {
+                    "title": "Protect stopped trains",
+                    "detail": "A guard walks back at least the braking distance with a red flag or lamp, farther on falling grades and in fog."
+                  },
+                  {
+                    "title": "Keep a train register",
+                    "detail": "Record time each train enters and leaves each section, the token and the signaller's initials. Confirm the tail marker before reporting a section clear."
+                  },
+                  {
+                    "title": "Examine staff",
+                    "detail": "Test rules by spoken cases and field drills before anyone works alone, and again yearly."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_track_and_signals_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f60_track_and_signals_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test sighting from the cab or an equivalent eye height in dawn glare, rain and darkness. A signal hidden by growth, smoke or a new building must be moved or the obstruction removed. Check that shunters and drivers see the same hand signal the same way from the full working distance. After any repair to points or interlocks, a second competent person repeats the wrong-sequence tests before trains are allowed over them."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Walk a drill with a trolley playing the train and introduce failures: a broken wire, missing token, points half set or a divided train. Staff should stop movement and restore control in the written way."
+              },
+              {
+                "kind": "table",
+                "columns": ["Weakness", "Risk", "Remedy"],
+                "rows": [
+                  [
+                    "Spare token kept",
+                    "Two trains in one section",
+                    "Destroy or seal under strict procedure"
+                  ],
+                  [
+                    "Signal arm sticks at proceed",
+                    "False clearance",
+                    "Reweight, clean, test daily"
+                  ],
+                  ["Point gap at tip", "Derailment", "Close line until adjusted"],
+                  ["Register filled later", "Wrong section state", "Write at the moment"],
+                  ["No tail marker", "Detached wagons unnoticed", "Fix marker and checking rule"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure real stopping distances for the heaviest train on dry and wet rail, from the highest permitted speed, working up from low speeds. Set speed limits and signal positions from the worst result plus a generous margin. Review all irregularities monthly, including those that caused no harm, and change equipment where the same slip recurs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_track_and_signals_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f60_track_and_signals_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Publish a short plain version of the rules for people living beside the line: how to cross, what warnings mean and whom to tell about damage. Reports from neighbours often catch broken rails or open gates first. Keep each edition of the rule book numbered, collect the old copies when issuing a new one and record that every worker has read the change, so that two versions never govern the same train."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reliable control allows more trains, passengers and night working, and feeds precise movement data to [[Logistics]]. Its principles of exclusive authority and failing safe return in [[Feedback and Control]], [[Industrial Controllers]] and traffic design in [[Road Safety Engineering]]. Level crossings deserve special care: provide clear sight, warnings and gates or attendants where use is heavy."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f60_steel_ships_understand",
+    "floorId": "floor_60",
+    "subjectId": "f60_steel_ships",
+    "shelf": "Understand",
+    "title": "How steel ships work",
+    "description": "Large riveted or welded hulls, and the principles of floating, stability and strength.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f60_steel_ships_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f60_steel_ships_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Speed through water costs power steeply. Beyond a modest pace set largely by hull length, extra speed demands far more fuel and mostly builds larger waves. Cargo vessels therefore gain by moving heavy loads slowly. Longer, finer hulls slip through water more easily but cost more to build and turn less readily, while short broad barges carry much on little depth and suit sheltered rivers. Each design trades capacity, draught, stability, strength and handling against one another."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A ship floats because it displaces a weight of water equal to its own total weight. Steel is much denser than water, but a hollow hull encloses enough volume to displace the load with part of the side still above water. That reserve, the freeboard, protects against waves and leaks."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stability depends on how the centre of weight and the shape of the immersed hull act when the vessel heels. If weight is low and the beam adequate, buoyancy shifts to the lower side and pushes the ship upright. High cargo, loose liquids that slosh and water on deck reduce this restoring tendency and can cause sudden capsize."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Waves support a hull unevenly, bending it like a beam, sometimes held at the middle and sometimes at the ends. Keel, deck, side plates and frames together resist this. Fresh water is less dense than sea water, so a ship sits deeper in rivers."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_steel_ships_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f60_steel_ships_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Hull steel must be tough, ductile and weldable or suited to riveting. Brittle plate may crack suddenly in cold water. Test coupons from each batch by bending and pulling, using [[Quality Testing]], and keep records. High carbon, high sulphur or high phosphorus steels are poor choices."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Frames give shape, plating keeps water out and watertight bulkheads divide the length so one hole floods only part. Rudder, propeller or paddles, anchors, pumps and drains complete the working ship."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Signs of trouble include flaking rust, deep pits, thinned plate that sounds dull to a hammer, weeping rivets, cracked welds, wasted metal near copper or bronze fittings and distorted frames. Paint, drainage and sacrificial zinc blocks slow corrosion, as explained in [[Corrosion and Protection]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_steel_ships_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f60_steel_ships_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Common faults are adding weight high up, cutting holes through bulkheads, neglecting hidden bilges and overloading. Small-scale models predict floating depth well but not wave resistance or structural stress without further calculation."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Enclosed holds, tanks and bilges may lack oxygen or hold toxic or flammable gas, especially where rust has consumed oxygen. Never enter without ventilation, testing by a competent person, an attendant and a rescue plan."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Large steel ships require trained naval architects, certified welders and independent survey. The community should progress from small boats through modest barges, because errors in stability or strength drown whole crews. Statements here about proportions are rough guides only, and a design must be checked by calculation and trial."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f60_steel_ships_build",
+    "floorId": "floor_60",
+    "subjectId": "f60_steel_ships",
+    "shelf": "Build",
+    "title": "Building a small steel vessel from scratch",
+    "description": "Large riveted or welded hulls, and the principles of floating, stability and strength.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f60_steel_ships_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f60_steel_ships_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "State the duty precisely: cargo mass and volume, water depth in the driest season, bridge clearance, current, distance and means of propulsion. These limit draught, height and beam before any drawing starts. Prepare a level yard above flood height with launching access. Qualify riveters or welders by having each make test joints that are then bent and broken for inspection, and keep the results under their names."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a modest first task, such as a river barge under 15 m, and engage the most experienced boatbuilders."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Hull sense from [[Rafts and Boats]] (floor 25)",
+                  "Rolled plate and quality records, from [[Carbon and Steel]] (floor 36) and [[Sheet Metal]] (floor 38)",
+                  "Riveting or welding by trained workers, from [[Nails and Rivets]] and [[Welding and Soldering]] (floor 38)",
+                  "Drawings and geometry, from [[Technical Drawing]] (floor 57)",
+                  "Area and volume calculation, from [[Geometry]] (floor 29)",
+                  "Pumps, from [[Pumps]] (floor 41)",
+                  "Safe lifting with [[Ropes and Cranes]] (floor 24)"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Welding fumes, hot rivets, falling plates and an unsupported hull can kill. Brace the hull at every stage, ventilate, protect eyes, keep a fire watch and never stand beneath a suspended load."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_steel_ships_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f60_steel_ships_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Hold points are worth setting before work starts: weight estimate, model trial, framing check, tightness test and first loading. At each one, a named experienced person reviews the evidence and either signs or stops the work. Schedule pressure never replaces that signature."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prove each idea on a model before cutting steel."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Estimate weights",
+                    "detail": "List plate, frames, engine, fittings, crew, fuel and cargo with positions. Add a margin of at least 10 per cent for omissions."
+                  },
+                  {
+                    "title": "Compute draught",
+                    "detail": "One cubic metre of fresh water supports about 1000 kg, sea water about 1025 kg. A box barge 12 m by 3 m carrying a total of 14,400 kg in fresh water sinks about 0.4 m."
+                  },
+                  {
+                    "title": "Test a model",
+                    "detail": "Build to scale 1 in 10, ballast to scaled weight, which is one thousandth of full weight, at scaled heights. Incline it with a known small weight moved sideways and measure the angle. Try the worst loading."
+                  },
+                  {
+                    "title": "Loft the lines",
+                    "detail": "Draw frames full size on a flat floor, check fairness with a thin batten, and make templates."
+                  },
+                  {
+                    "title": "Lay keel and frames",
+                    "detail": "Set the keel straight on level blocks. Erect frames and bulkheads square to it, brace firmly and check by plumb line and diagonals."
+                  },
+                  {
+                    "title": "Fit plating",
+                    "detail": "Add plates in balanced order from bottom upward and alternately on both sides, staggering joints. Riveted seams are closed and caulked; welds follow a sequence that limits distortion."
+                  },
+                  {
+                    "title": "Test tightness",
+                    "detail": "Examine every seam, apply soapy water or chalk methods, and hose test or partly fill compartments with the hull fully supported, since water is very heavy. Mark and repair leaks."
+                  },
+                  {
+                    "title": "Coat and launch",
+                    "detail": "Clean to bright metal, paint in several layers, check all openings closed, and move down prepared ways under controlled restraint with the area clear."
+                  },
+                  {
+                    "title": "Prove afloat",
+                    "detail": "Measure draught, repeat the inclining test with a qualified person, load in stages and make short trials in calm water with a rescue boat."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_steel_ships_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f60_steel_ships_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Record the final empty weight from measured draught and compare it with the weight list, item by item where possible, to improve the next estimate. After the first voyages, empty and dry every compartment and look for weeping seams, cracked coating and deformed frames. Exercise pumps weekly and carry hand bailers. Crews should practise leak control, abandoning the vessel and recovering a person from the water, wearing buoyant aids."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Observed draught should agree closely with the estimate; a large difference shows wrong weights or unnoticed water. A stable vessel returns promptly after a gentle heel. A slow, lazy roll can warn of dangerously low stability."
+              },
+              {
+                "kind": "table",
+                "columns": ["Observation", "Cause", "Action"],
+                "rows": [
+                  ["Lists to one side", "Uneven load or leak", "Sound bilges, redistribute"],
+                  [
+                    "Water rising",
+                    "Seam, fitting or hull damage",
+                    "Pump, find source, return to shore"
+                  ],
+                  [
+                    "Sluggish return from heel",
+                    "Weight too high or free water",
+                    "Lower cargo, drain, stop sailing"
+                  ],
+                  [
+                    "Cracks at hatch corners",
+                    "Stress concentration",
+                    "Withdraw and have redesigned"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Paint a load line on both sides and forbid loading beyond it. Survey the hull out of water at set intervals and after any grounding, recording plate thickness at marked places."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_steel_ships_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f60_steel_ships_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A vessel needs a keeper after launch. Assign one person to hold its logbook of cargo, draught, repairs and surveys, and to refuse unsafe loading. Build a slipway or grid on which hulls can be lifted for painting and repair, since a fleet without that facility decays out of sight. Share lessons with those designing docks, locks and bridges so that new works fit the vessels in use."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Sound hulls open river and coastal trade, support [[Fisheries Management]] and extend [[Trade Networks]]. They connect with railways at wharves, a central subject of [[Logistics]]. Training in watertight division and stability also informs tanks, caissons and floating plant. Keep drawings, weight lists and trial results so that each later vessel starts from measured experience."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f60_logistics_understand",
+    "floorId": "floor_60",
+    "subjectId": "f60_logistics",
+    "shelf": "Understand",
+    "title": "How logistics works",
+    "description": "Planning the movement and storage of goods so the right things arrive in usable condition when needed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f60_logistics_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f60_logistics_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Capacity, stock and time can substitute for one another within limits. A faster or more frequent service allows smaller reserves; a slow seasonal route demands large stores and good preservation. Bulk transport is cheap for each tonne but arrives in big lots that must be received and housed. Small frequent loads respond quickly but spend much labour on handling. The right choice depends on the value, weight, shelf life and urgency of each good, so one rule rarely suits all."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Logistics matches supply with need across distance and time. Each movement costs fuel, labour, equipment and risk, and each stored item ties up materials that may spoil. The aim is enough stock to absorb delays without waste."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A transport chain is only as strong as its slowest link, often loading and unloading. A wagon standing three days to move for three hours is mostly a shed on wheels. Cutting turnaround time can add more capacity than buying vehicles."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Lead time is the delay between asking and receiving. A useful reorder level equals expected daily use multiplied by lead time in days, plus a safety stock for variation. If 20 sacks are used daily and delivery takes 5 days, with 60 kept in reserve, reorder at 160."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_logistics_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f60_logistics_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The places where goods change hands are materials of the system too. A good transfer point has firm ground, shelter, a platform level with wagon floors, a weighing machine, clear numbered bays and space for vehicles to turn. Mud, shared narrow entrances and goods set down wherever there is room point to delay, damage and loss. A simple board showing which consignments occupy which bay often saves more searching than extra labour would."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The working materials are information and containers. Information includes what exists, where, how much, its condition and who has agreed to receive it. A waybill travels with goods; copies stay with sender and receiver."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Standard boxes, sacks, barrels and pallets of known size and weight stack securely and transfer quickly between cart, wagon and ship. Mark contents, weight, owner, destination and hazards. Dense goods such as ore reach the weight limit first, light goods such as wool reach the space limit first."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Signs of a failing system are goods piled in yards, urgent shortages beside surplus elsewhere, empty vehicles passing in both directions, unlabelled parcels and records that disagree with shelves. Spoilage shows as damp, heat, odour, insects or damage."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_logistics_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f60_logistics_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Planners often assume average conditions and neglect floods, breakdowns, harvest peaks and illness. Removing all spare stock looks efficient until one bridge closes. Central control without local information reacts slowly, while uncoordinated local decisions compete for the same vehicles."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Mixed loads can start fire or poisoning: oxidising chemicals, fuels, acids, alkalis, damp lime and food must be separated and labelled. Quicklime heats violently when wet."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Forecasts are uncertain, especially for new products and after shocks. Records show what was written, so physical counts remain necessary. Mathematical methods can improve routing but cannot repair false data or absent maintenance. Fairness also matters: essentials such as medicine, seed and fuel need agreed priority before a crisis forces the choice. These priorities belong to public decision, informed by [[Shared Stores]] and open accounts."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f60_logistics_build",
+    "floorId": "floor_60",
+    "subjectId": "f60_logistics",
+    "shelf": "Build",
+    "title": "Building a logistics system from scratch",
+    "description": "Planning the movement and storage of goods so the right things arrive in usable condition when needed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f60_logistics_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f60_logistics_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Agree common units, names and codes for goods and places so that every clerk writes the same thing. List storage capacity at each point, usable seasons for each route and the people authorised to order and receive. Gather past shortages and gluts from memory and accounts, labelled as reports where unrecorded. Prepare ruled stock cards with columns for date, received, issued, balance, source or destination and initials, and a large route board visible to carriers."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Map who produces and who needs the main goods."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Maps and distances, from [[Mapping the Area]] (floor 9) and [[Surveying]] (floor 29)",
+                  "Stock lists and double-entry records, from [[Supply Inventory]] (floor 2) and [[Accounting]] (floor 30)",
+                  "Roads, boats and carts, from [[Paths and Roads]], [[Rafts and Boats]] (floor 25) and [[Carts]] (floor 24)",
+                  "Rail service and timetables, from [[Railways]] (this floor)",
+                  "Message carriage, from [[Postal Systems]] (floor 57)",
+                  "Weighing equipment, from [[Weights and Balances]] (floor 28)",
+                  "Dry guarded storehouses, from [[Food Storage]] (floor 16) and [[Walls]] (floor 20)"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Loading yards crush people between vehicles, under shifting loads and falling stacks. Set one signaller per lift or shunt, chock wheels, keep walking routes separate and limit stack heights."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_logistics_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f60_logistics_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Run the new paper routine beside the old habit for two or three weeks before relying on it. Carriers and storekeepers will find boxes that nobody can fill in and steps that take too long. Shorten the forms, keep only entries that someone actually uses and issue the corrected version with a date."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Start with five essential goods and one route, then expand."
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Measure demand",
+                    "detail": "Record weekly use of each good for at least eight weeks, or use past accounts. Note average, highest week and seasonal peaks."
+                  },
+                  {
+                    "title": "Measure journeys",
+                    "detail": "Time each leg including loading, waiting, travel and return over several trips. Record the typical and the worst cases."
+                  },
+                  {
+                    "title": "Set stock levels",
+                    "detail": "Calculate reorder point from daily use, lead time and safety stock. Cap maximum stock by storage space and shelf life."
+                  },
+                  {
+                    "title": "Size the fleet",
+                    "detail": "Divide weekly tonnage by load per trip to get trips, multiply by round-trip hours and divide by working hours per vehicle. Add spare capacity, perhaps a fifth, for repair and delay."
+                  },
+                  {
+                    "title": "Standardise packing",
+                    "detail": "Choose two or three container sizes that fit wagon and cart floors with little waste. Keep sacks light enough for safe handling, around 25 kg where hand carried."
+                  },
+                  {
+                    "title": "Write documents",
+                    "detail": "Number each consignment. Sender, carrier and receiver sign for count and condition at every handover."
+                  },
+                  {
+                    "title": "Publish a timetable",
+                    "detail": "Fix departure days, cut-off times and priorities. Plan return loads before dispatch."
+                  },
+                  {
+                    "title": "Count and reconcile",
+                    "detail": "Count a few items weekly and everything periodically, with someone other than the storekeeper. Investigate differences."
+                  },
+                  {
+                    "title": "Plan disruption",
+                    "detail": "List weak links, name an alternative route or reserve for each, and rehearse one scenario each year."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_logistics_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f60_logistics_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Visit receivers at the far end of the route in person from time to time, since problems with condition, timing or paperwork often never travel back up the chain on their own."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Test the paper system by asking where a particular consignment is right now and how long current stock of an essential good will last. Both answers should be available within minutes and confirmed by physical count. Review the assumptions behind reorder levels each season, because harvests, new industries and weather shift demand and lead time. When a measure improves suddenly, check that the way it is recorded has not simply changed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Track four measures monthly: share of orders delivered complete and on time, average vehicle turnaround, loss and spoilage, and days on which essentials ran out."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Frequent shortages",
+                    "Reorder point too low",
+                    "Recalculate with real lead time"
+                  ],
+                  [
+                    "Spoilage in store",
+                    "Excess stock or poor rotation",
+                    "Issue oldest first, order less"
+                  ],
+                  [
+                    "Queues at wharf or siding",
+                    "Too few handlers or poor timing",
+                    "Stagger arrivals, add ramps or cranes"
+                  ],
+                  ["Empty return trips", "No coordination", "Share booking board"],
+                  ["Disputed quantities", "Unsigned handovers", "Weigh and sign at each transfer"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Follow one numbered consignment end to end, comparing actual times with the timetable and looking for idle days. Fix the largest delay first and measure again after a month. Ask receivers whether goods arrived usable, since a delivery on time but wet or broken has failed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f60_logistics_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f60_logistics_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Share monthly summaries with growers, workshops and the council so that production can follow need. Open figures reduce hoarding born of rumour and expose favouritism. Keep reserves for the most critical goods in more than one place, rotate them through normal use so that they stay fresh, and record who may release them in an emergency and how that decision is later reviewed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Organised movement supports [[Process Design]] and fuel supply from [[Coal]], enables [[Disaster Preparedness]] and strengthens [[Banking and Public Finance]] through reliable trade documents. Routing and queue problems later become subjects for [[Probability]] and [[Search and Planning]]. Keep the system understandable enough to run on paper when instruments or wires fail, and train relief clerks who can take it over at short notice."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

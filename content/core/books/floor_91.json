@@ -1,0 +1,1625 @@
+[
+  {
+    "id": "f91_geology_understand",
+    "floorId": "floor_91",
+    "subjectId": "f91_geology",
+    "shelf": "Understand",
+    "title": "How geology works",
+    "description": "Reading the history and properties of the ground from rocks, layers and structures, and turning that reading into a usable map.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f91_geology_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f91_geology_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Geology rests on the idea that processes you can watch today, such as rivers dropping sand, mud settling in still water and lava cooling, also operated in the past. A rock therefore records the conditions that made it. Beginners met the practical side of this in [[Reading Rocks]]; here you assemble single observations into a history of an area."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A few ordering rules do most of the work. In an undisturbed stack of sediments the lower layer is older than the one above it. Layers were laid down close to flat, so a steep tilt means something moved them later. Anything that cuts across a rock, such as a fault, a crack filled with minerals or a sheet of once molten rock, is younger than what it cuts. A pebble inside a layer comes from a rock that already existed."
+              },
+              {
+                "kind": "paragraph",
+                "text": "These rules give relative age, meaning what came first. Ages in years need measurement of radioactive decay, described in [[Radioactivity and Protection]], and specialised instruments. Without them, state only the order of events and never guess a number."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_geology_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f91_geology_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Rocks fall into three families. Igneous rocks froze from melt and show interlocking crystals, large if cooling was slow and deep, fine or glassy if it was fast at the surface. Sedimentary rocks are built from grains, shells or chemical precipitates, and usually show layers. Metamorphic rocks were changed by heat and pressure without fully melting, and often show aligned flaky minerals or banding."
+              },
+              {
+                "kind": "table",
+                "columns": ["Test", "How to do it", "What it tells you"],
+                "rows": [
+                  [
+                    "Scratch hardness",
+                    "Try a fingernail, copper, steel and quartz in turn",
+                    "Calcite yields to steel, quartz scratches steel"
+                  ],
+                  [
+                    "Dilute acid",
+                    "One drop of vinegar or weak acid on a fresh surface",
+                    "Fizzing indicates carbonate such as limestone, faster on powder"
+                  ],
+                  [
+                    "Streak",
+                    "Rub on unglazed tile",
+                    "Powder colour is steadier than surface colour"
+                  ],
+                  [
+                    "Cleavage or fracture",
+                    "Break a small piece",
+                    "Flat repeated faces versus curved or irregular breaks"
+                  ],
+                  [
+                    "Grain size",
+                    "Compare with a sorted sand card under a hand lens",
+                    "Energy of the water that carried the grains"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hand lenses come from [[Lenses and Mirrors]], and a thin section under a microscope, ground until light passes through, reveals minerals that are invisible by eye."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_geology_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f91_geology_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Loose boulders are the commonest trap. Ice, rivers, landslides and people move rock far from its source, so map only outcrops that are clearly attached to bedrock, and mark loose material separately. Weathered surfaces also disguise rock, so break a fresh face before naming it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Do not draw continuous lines across ground you never saw. Solid lines mean observed contacts and dashed lines mean inference. A map shows the surface; what lies at depth is a hypothesis until a well, tunnel or boring tests it, and surprises are normal. Soil cover, forests and towns can hide whole structures."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Colour alone is a poor identifier. Iron staining can make very different rocks look alike, so combine at least three properties before naming a specimen."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f91_geology_build",
+    "floorId": "floor_91",
+    "subjectId": "f91_geology",
+    "shelf": "Build",
+    "title": "Building geology from scratch",
+    "description": "Reading the history and properties of the ground from rocks, layers and structures, and turning that reading into a usable map.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f91_geology_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f91_geology_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Assemble the following kit and knowledge."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Compass from [[The Compass]] (floor 43) and a clinometer made from a protractor and plumb line using [[Levelling]] (floor 29)",
+                  "Base map from [[Surveying]] and [[Scale Drawing]] (floor 29)",
+                  "Steel hammer from [[Forging]] (floor 35), chisel from [[Files and Chisels]] (floor 37)",
+                  "Hand lens from [[Lenses and Mirrors]] (floor 45)",
+                  "Weak acid in a dropper bottle from [[Acids and Bases]] (floor 47)",
+                  "Bound notebook, pencil, cloth sample bags and labels, as set out in [[Experiment Records]] (floor 32)",
+                  "Hard hat, eye protection, sturdy boots, water and a partner"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Rock faces, quarry walls and mine entrances collapse without warning. Never stand under an overhang or a freshly blasted or rain-soaked face, never enter old workings, and follow [[Mine Safety]]. Wear eye protection whenever you strike rock, and never hit one hammer face with another."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_geology_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f91_geology_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose the area",
+                    "detail": "Pick about 4 square kilometres with stream banks, road cuts and hillsides. Ask landholders for permission and note where older people report springs, clay pits or sinking ground."
+                  },
+                  {
+                    "title": "Prepare the base",
+                    "detail": "Copy the base map at 1:10,000 so that 1 cm equals 100 m. Add streams, paths and contour lines. Make a field copy and keep the master indoors."
+                  },
+                  {
+                    "title": "Locate each outcrop",
+                    "detail": "Walk streams first, then ridges. Fix your position by pacing and bearings to two known points; the two lines should cross within about 20 m on the ground. Number each station."
+                  },
+                  {
+                    "title": "Describe the rock",
+                    "detail": "On a fresh face record colour, grain size, hardness, acid reaction, layering, fossils and layer thickness. Sketch it with a scale object. Vague words such as hard grey stone mean you need to test further."
+                  },
+                  {
+                    "title": "Measure the layer attitude",
+                    "detail": "Hold the compass level along the line where the bed meets a horizontal plane to get the strike. At right angles to that line, lay the clinometer on the bed to get the dip angle and direction. Take three readings; if they differ by more than about 10 degrees, look for a better surface."
+                  },
+                  {
+                    "title": "Collect a reference set",
+                    "detail": "Take one fist-sized sample of each distinct rock type, label it with station number and date before leaving the spot, and wrap it. Leave rare fossils and fine natural features in place."
+                  },
+                  {
+                    "title": "Draw contacts",
+                    "detail": "Each evening colour the outcrops on the master map, then join boundaries between rock types, using dip to predict where a contact crosses valleys. Dash every inferred stretch."
+                  },
+                  {
+                    "title": "Build a cross section",
+                    "detail": "Draw a profile along a line across the dip, transfer contacts and dips, and extend layers downward with equal vertical and horizontal scale so angles stay true."
+                  },
+                  {
+                    "title": "Write the history",
+                    "detail": "List events from oldest to youngest, with the field evidence for each, and note which steps are uncertain."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Work in short field days of four to six hours with an agreed return time left with someone at home. A realistic pace is ten to twenty well described stations a day; rushing produces notes that cannot be checked later. Write observations and interpretations in separate columns, so that a later reader can accept what you saw while disagreeing with what you concluded. For example, rounded pebbles in a bed is an observation, while old river channel is an interpretation."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_geology_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f91_geology_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A sound map makes predictions. Choose a spot you have not visited, predict the rock there, then walk to it. Record hits and misses; repeated misses suggest a missed fault or fold."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Two people mapping the same traverse independently should name most rocks the same way",
+                  "Strike and dip should change gradually unless a fault or fold explains the jump",
+                  "Well diggers' reports from [[Wells]] should agree with the depths in your cross section",
+                  "A layer repeated in mirror order points to a fold; a layer abruptly offset points to a fault"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "If predictions fail, return to the stations near the error, break fresh faces and check whether any outcrop was really a loose block. Confirm that you corrected compass readings for the local difference between magnetic and true north."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Have a second person audit a sample of ten station cards against the rocks in your reference set. Where names differ, agree a written description for that rock unit and apply it everywhere. Give each unit a local name tied to a place where it is well exposed, record the exact position of that type outcrop, and revisit it whenever a new mapper joins. Date every version of the master map and keep the superseded copies, since an old line may later prove to have been right."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_geology_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f91_geology_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A geological map directs the search for building stone in [[Quarrying Stone]], clay in [[Finding Clay]] and ore in [[Prospecting for Ores]], without random digging. It shows which layers carry water for [[Hydrology]] and which slopes or soft sediments raise the danger studied in [[Natural Hazards]]. The longer story of why rocks sit where they do continues in [[Plate Tectonics]]. Deposit the master map, notebooks and sample set in [[Libraries and Archives]] so that the next mapper can correct and extend them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f91_plate_tectonics_understand",
+    "floorId": "floor_91",
+    "subjectId": "f91_plate_tectonics",
+    "shelf": "Understand",
+    "title": "How plate tectonics works",
+    "description": "Understanding the moving plates of the outer Earth that explain where earthquakes, volcanoes and mountains occur.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f91_plate_tectonics_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f91_plate_tectonics_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The outer shell of the Earth is broken into a small number of large rigid plates and many smaller ones. They ride on hotter rock that is solid but creeps slowly over long periods. Plates move a few centimetres a year, about the rate at which fingernails grow, so the effect is invisible day to day and enormous over millions of years."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Most earthquakes, volcanoes and young mountain belts lie along plate edges. Where plates pull apart, hot rock rises, partly melts and forms new crust, mostly along ridges on the ocean floor. Where they push together, denser ocean plate sinks beneath another plate, producing deep trenches, strong earthquakes and chains of volcanoes. Where two continents meet, neither sinks easily and the crust thickens into high ranges. Where plates slide past each other, stress builds on faults and releases in jolts."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The driving forces are mainly the pull of cold sinking plate and the push of raised ridges, powered by heat escaping from the interior. The detailed balance among these forces is still studied, so treat precise claims with caution. The ideas of heat flow come from [[Heat and Temperature]] and the behaviour of earthquake shaking from [[Waves and Sound]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_plate_tectonics_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f91_plate_tectonics_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "You cannot see a plate, but you can recognise its fingerprints in rocks and records."
+              },
+              {
+                "kind": "table",
+                "columns": ["Setting", "Field signs", "Main danger"],
+                "rows": [
+                  [
+                    "Spreading zone",
+                    "Open fissures, young dark volcanic rock, hot springs",
+                    "Moderate quakes, lava"
+                  ],
+                  [
+                    "Sinking zone",
+                    "Steep volcanoes, ash layers, raised or drowned shorelines",
+                    "Great quakes, tsunami, explosive eruption"
+                  ],
+                  [
+                    "Collision zone",
+                    "Folded and thrust-stacked layers, marine fossils high up",
+                    "Large shallow quakes, landslides"
+                  ],
+                  [
+                    "Sliding fault",
+                    "Offset streams, ridges and fences along a line",
+                    "Strong shallow quakes"
+                  ],
+                  [
+                    "Stable interior",
+                    "Old flat or deeply worn rocks, few recent faults",
+                    "Rare but possible quakes"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Marine fossils found high on a mountain show that seabed was lifted. Matching rock sequences and fossils on coasts now separated by ocean show that land masses were once joined. Magnetic minerals preserve the direction of the field when they formed, and stripes of alternating direction beside ocean ridges record spreading, though measuring them needs ships and a magnetometer based on [[Magnetism]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_plate_tectonics_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f91_plate_tectonics_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Plates are not continents; most carry both continental and ocean crust. The interior below them is not a sea of liquid magma, since melt forms only in particular places. A quiet fault is not necessarily a dead one, because the interval between large earthquakes can far exceed the span of written records."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Tectonic theory tells you where and roughly how large the hazard may be over long periods. It does not give the day of an earthquake. No method is currently known to predict earthquakes reliably in the short term, and anyone claiming a precise date should not be believed."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not declare an area safe only because no quake is remembered there. Check old chronicles, damaged ancient structures, faulted young sediments and oral accounts before relaxing building rules."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f91_plate_tectonics_build",
+    "floorId": "floor_91",
+    "subjectId": "f91_plate_tectonics",
+    "shelf": "Build",
+    "title": "Building plate tectonics from scratch",
+    "description": "Understanding the moving plates of the outer Earth that explain where earthquakes, volcanoes and mountains occur.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f91_plate_tectonics_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f91_plate_tectonics_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "This is mainly a mapping and record project that builds a regional picture."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "World and regional maps from [[Charts]] and [[Latitude and Longitude]] (floor 43)",
+                  "Your geological map from [[Geology]] (this floor)",
+                  "Accurate clocks from [[Timekeeping]] (floor 28), ideally set by radio time signals using [[Radio Waves]] (floor 69)",
+                  "Wire, magnets and coils from [[Coils and Transformers]] (floor 65)",
+                  "Amplifier and recorder from [[Amplifiers]] (floor 76) and [[Storage]] (floor 80)",
+                  "A heavy mass of 1 to 5 kg, a rigid frame, thin flexible strip hinges, and a vessel of oil for damping",
+                  "A quiet site on bedrock, away from roads, mills and trees"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_plate_tectonics_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f91_plate_tectonics_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Compile the catalogue",
+                    "detail": "Gather every account of shaking, eruption or sudden sea change. Record date, place, effects and source reliability on one card each. Mark doubtful items rather than discarding them."
+                  },
+                  {
+                    "title": "Plot the pattern",
+                    "detail": "Put each event on a regional map with symbols for date and damage. Lines or clusters often trace faults; compare them with your mapped structures."
+                  },
+                  {
+                    "title": "Pier the instrument",
+                    "detail": "Cast a small concrete block, about 50 cm square, directly on cleaned bedrock inside an insulated shed. Keep it separate from the floor by a gap of 2 to 3 cm so footsteps do not travel into it."
+                  },
+                  {
+                    "title": "Build the pendulum",
+                    "detail": "Hang the mass as a nearly horizontal swinging boom with a natural period of 2 seconds or more. Time twenty swings and divide by twenty. Tilt of the hinge line adjusts the period; too little tilt makes it wander and not return to centre."
+                  },
+                  {
+                    "title": "Add the sensor and damping",
+                    "detail": "Fix a magnet to the boom and a fine-wire coil to the frame so that motion induces a voltage. Add a small paddle in oil until a push dies away after about one overshoot."
+                  },
+                  {
+                    "title": "Record continuously",
+                    "detail": "Amplify the signal and log it with time stamps, or use a pen on a slowly turning paper drum. Check clock error daily and write it on the record."
+                  },
+                  {
+                    "title": "Learn the signatures",
+                    "detail": "A distant quake shows a first sharp arrival, a second larger one, then long rolling waves. A passing cart makes brief irregular bursts. Keep an example book."
+                  },
+                  {
+                    "title": "Link several stations",
+                    "detail": "Place at least three, tens of kilometres apart. The time gap between first and second arrivals grows with distance; circles of those distances intersect near the source. The conversion factor depends on local rock, so calibrate it on events whose location is known."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Instrument sheds need dry, safe wiring with earthing as described in [[Protection and Earthing]]. Lift heavy masses with two people and secure the boom with a stop so it cannot fall."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide who reads the records. One keeper per station changes the drum or saves the data file at a fixed hour, writes the station name, date and clock correction, and reports anything unusual the same day. Keep felt reports flowing as well: a short question card asking where a person was, what moved, whether sleepers woke and what was damaged gives intensity information that an instrument alone cannot supply. Collect cards from many villages and shade the map by strength of effects."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_plate_tectonics_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f91_plate_tectonics_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Tap the floor gently near the shed and confirm the trace responds weakly compared with a tap on the frame, then restore the isolation gap if needed. Stamp one foot at 10 m and note the size, to track sensitivity month by month."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely cause", "Remedy"],
+                "rows": [
+                  [
+                    "Trace drifts to one side",
+                    "Pier tilting or temperature change",
+                    "Improve insulation, relevel"
+                  ],
+                  ["Constant fast wiggle", "Wind, water or machinery", "Move site or bury sensor"],
+                  [
+                    "No response to taps",
+                    "Broken coil wire or dead amplifier",
+                    "Check continuity and supply"
+                  ],
+                  ["Rings for a long time", "Too little damping", "Lower paddle further into oil"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Events recorded at all stations at consistent time differences are real; events on one station only are probably local noise."
+              },
+              {
+                "kind": "paragraph",
+                "text": "After six months, review how many events were recorded, how many were explained by quarry work, storms or traffic, and how long each station was out of service. A station that is silent more than a few days a month needs a simpler design or a closer keeper. Repeat the period timing of the pendulum and the tap test at each review, and note changes in the log, because a record is only comparable across years if the instrument response is known. State location estimates with an error circle, which will often be tens of kilometres for a small amateur network."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_plate_tectonics_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f91_plate_tectonics_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A catalogue and a small seismic network give builders evidence for choosing the shaking levels used in [[Earthquake Resistance]] and tell planners which valleys and coasts need the measures in [[Natural Hazards]]. The tectonic picture narrows the search for metal deposits in [[Prospecting for Ores]] and for natural heat. Exchange arrival times with other settlements through [[Emergency Radio Nets]], and later compare the Earth with other worlds in [[Planetary Science]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The habit of long, timed, shared records is itself valuable, because the next generation inherits evidence about rare events that no single lifetime could gather."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f91_plate_tectonics_foundations",
+    "floorId": "floor_91",
+    "subjectId": "f91_plate_tectonics",
+    "shelf": "Foundations",
+    "title": "Plate Tectonics: Foundations",
+    "description": "Plate Tectonics: core ideas, vocabulary and the reasoning behind the main results.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f91_plate_tectonics_foundations_c1",
+        "title": "Lithosphere and Plate Boundaries",
+        "pages": [
+          {
+            "id": "f91_plate_tectonics_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The lithosphere is the rigid outer layer of the Earth, made of crust and uppermost mantle. It is divided into plates that move relative to one another at rates typically a few centimetres per year.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plate boundaries are classed as divergent, convergent or transform. Divergent boundaries form new lithosphere, convergent boundaries consume it at subduction zones, and transform boundaries slide past each other.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Most earthquakes and volcanoes concentrate along plate boundaries. This pattern is one of the strongest clues that the surface is organised into discrete moving pieces.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plate boundaries can be identified on a map by tracing the locations of earthquakes and volcanoes. The pattern forms belts that outline the plates, and their shapes reveal whether neighbouring plates are pulling apart, pushing together or sliding past each other.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Map scales matter when plotting boundaries, since fine details disappear at coarse scales. Choosing the right scale helps readers see the pattern that the data support.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_plate_tectonics_foundations_c2",
+        "title": "Evidence for Plate Motion",
+        "pages": [
+          {
+            "id": "f91_plate_tectonics_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Magnetic striping on the seafloor records reversals of the geomagnetic field as new crust cooled. Symmetric patterns on either side of ridges show that the seafloor spreads away from them.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fossils of similar organisms and matching rock sequences on continents now separated by oceans support the idea that landmasses were once joined. Paleomagnetic data give further constraints on past positions.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Geodetic measurements, including satellite ranging and GNSS positioning, now measure present-day motion directly. These observations confirm that the plates move at measurable rates.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Magnetic striping is easy to model with a simple sketch. Draw a ridge, add bands of normal and reversed magnetism on each side, and compare the pattern with observed profiles. The symmetry of the bands is the clue that the seafloor spreads away from the ridge.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plate names and boundary types should be checked against a standard reference before publication. Consistent naming avoids confusion between sources.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f91_plate_tectonics_practice",
+    "floorId": "floor_91",
+    "subjectId": "f91_plate_tectonics",
+    "shelf": "Practice",
+    "title": "Plate Tectonics: Practice",
+    "description": "Plate Tectonics: applied methods, worked reasoning and common pitfalls.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 9,
+    "chapters": [
+      {
+        "id": "f91_plate_tectonics_practice_c1",
+        "title": "Driving Forces",
+        "pages": [
+          {
+            "id": "f91_plate_tectonics_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Slab pull, where a sinking plate drags its attached lithosphere downward, is widely considered a major driver of plate motion. Ridge push from elevated, hot lithosphere also contributes to the forces.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Mantle convection supplies stresses that couple the plates to deeper flow. The relative importance of these forces is still debated, and different models emphasise different contributions.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimating these forces requires density, viscosity and temperature structures that are only partly constrained. Models therefore carry uncertainty that should be reported with their results.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Estimating plate forces starts with rough numbers for density and depth. Compare the buoyancy of a cold, dense slab with the surrounding mantle to see why it sinks. Such order-of-magnitude reasoning gives insight before detailed models are built.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Force estimates should be compared with measured plate velocities to test whether the proposed balance is plausible. Mismatches guide which assumptions to revisit.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_plate_tectonics_practice_c2",
+        "title": "Plate Models and Reconstruction",
+        "pages": [
+          {
+            "id": "f91_plate_tectonics_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Plate reconstructions use rotation poles to describe motion between plates over geological time. Each pole is a point and an angle that moves one plate relative to another.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Combining seafloor ages, magnetic anomalies and hotspot tracks produces reconstructions of ocean basins. Gaps and ambiguities appear where data are sparse, especially in old or subducted crust.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reconstructions are interpretations rather than direct observations. Good practice is to state the data used and the assumptions behind each model version.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reconstructions can be checked by comparing predicted ages of oceanic crust with drilled samples. Consistent agreement across many sites builds confidence in the model. Discrepancies point to areas where the reconstruction needs revision.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reconstruction files should record the rotation poles and their sources. A reader who cannot trace the inputs cannot evaluate the result.",
+                "evidence": "established"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f91_hydrology_understand",
+    "floorId": "floor_91",
+    "subjectId": "f91_hydrology",
+    "shelf": "Understand",
+    "title": "How hydrology works",
+    "description": "Measuring how water moves from rain to rivers and underground stores so that supplies and floods can be managed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f91_hydrology_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f91_hydrology_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Water circulates without end: it evaporates from sea, soil and leaves, condenses into cloud, falls, and returns by surface flow or underground paths. For any area over any period, the water that enters equals the water that leaves plus the change in storage. This water balance is the central tool. Rain is the usual input; evaporation, plant use, river outflow, groundwater leakage and human withdrawal are outputs."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The area that drains to a chosen point is its catchment, bounded by ridges. One millimetre of rain on one square metre is one litre, so 10 mm on one square kilometre is ten million litres. Only part of it runs off. Forest soil may swallow most of a gentle shower, while paving, bare compacted ground or saturated soil sheds nearly all of it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Groundwater fills pores and cracks below the water table. Layers that pass water readily, such as clean sand, gravel or fractured rock, are aquifers; clay slows it. Water moves from higher to lower hydraulic head, often only metres or less per day, which means pollution can travel unseen and linger for years. Flow in channels and pipes follows the principles in [[Pressure and Flow]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_hydrology_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f91_hydrology_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "The field evidence is plentiful. Springs often appear where a permeable layer rests on a tight one. Water-loving plants, damp patches in dry season and early morning mist in hollows suggest shallow water, though none is proof. Old flood levels show as lines of debris, silt on walls, scars on trunks and sorted gravel terraces."
+              },
+              {
+                "kind": "table",
+                "columns": ["Instrument", "Measures", "Simple construction"],
+                "rows": [
+                  ["Rain gauge", "Depth of rain", "Straight-sided can with funnel, read daily"],
+                  ["Staff gauge", "River level", "Painted post marked in centimetres"],
+                  [
+                    "Dip tape",
+                    "Depth to well water",
+                    "Marked cord with a weighted float or sounder"
+                  ],
+                  ["Weir", "Small stream flow", "Notched plate in a sealed barrier"],
+                  [
+                    "Float and tape",
+                    "Rough river speed",
+                    "Bottle part filled with water, timed over a marked reach"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_hydrology_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f91_hydrology_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A single year tells you little; wet and dry years differ widely, and records of ten years or more are far more trustworthy than one season. Surface water divides and underground divides may not coincide, especially in limestone where water takes hidden channels. Clear water is not necessarily safe water, so testing belongs with [[Food and Water Microbiology]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Pumping more than recharge lowers water tables, dries springs and neighbouring wells, and near coasts can draw salt water inland, sometimes with very slow recovery. Flood estimates beyond the length of your record are extrapolations and carry large uncertainty."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Never assume that a river reflects only local weather. Heavy rain far upstream can raise the level under a clear sky."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Units cause many errors. Keep depth in millimetres, area in square metres, volume in cubic metres and flow in cubic metres per second, and write the unit beside every column. Check each result for plausibility: a small stream cannot carry more water in a month than fell on its whole catchment unless storage or underground inflow supplies it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f91_hydrology_build",
+    "floorId": "floor_91",
+    "subjectId": "f91_hydrology",
+    "shelf": "Build",
+    "title": "Building hydrology from scratch",
+    "description": "Measuring how water moves from rain to rivers and underground stores so that supplies and floods can be managed.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f91_hydrology_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f91_hydrology_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Levels and maps from [[Levelling]] and [[Surveying]] (floor 29)",
+                  "Standard containers from [[Length and Volume Standards]] (floor 28) and clocks from [[Timekeeping]]",
+                  "Sheet metal for gauges and weir plates from [[Sheet Metal]] (floor 38)",
+                  "Concrete or clay for sealing from [[Concrete and Cement]] (floor 42)",
+                  "Existing wells from [[Wells]] (floor 13)",
+                  "Graphs and averages from [[Statistics]] (floor 74)",
+                  "Waders or rope, a staff for probing, a partner on the bank"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Fast water above the knee can sweep an adult off their feet. Never wade in flood, never tie a rope around your waist in current, and measure floods only from a safe bank or bridge. Gas can collect in wells and pits; do not climb down them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_hydrology_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f91_hydrology_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Outline the catchment",
+                    "detail": "Starting at your gauging point, trace ridges on the contour map until the line closes. Measure its area by counting grid squares, counting half squares as one half."
+                  },
+                  {
+                    "title": "Install rain gauges",
+                    "detail": "Set at least three at different heights, rim level and about 1 m above ground, with distance from any obstacle at least twice its height. Read at the same hour daily and empty them."
+                  },
+                  {
+                    "title": "Set a staff gauge",
+                    "detail": "Fix a graduated post firmly where the channel is stable, with zero below the lowest expected level. Record level daily and hourly during floods."
+                  },
+                  {
+                    "title": "Build a V-notch weir",
+                    "detail": "For streams up to a few tens of litres per second, mount a thin plate with a 90 degree notch, sharp on the upstream edge, in a watertight barrier, with a calm pool upstream and free fall below. Measure the height of water above the notch tip a short distance upstream, at least four times that height away."
+                  },
+                  {
+                    "title": "Calculate weir flow",
+                    "detail": "For a 90 degree notch, flow in cubic metres per second is roughly 1.4 times head in metres raised to the power 2.5. A 10 cm head gives about 4.4 litres per second. Verify by timing the filling of a known container at low flow."
+                  },
+                  {
+                    "title": "Measure larger rivers",
+                    "detail": "Divide the cross section into strips, record depth in each, time a float over 10 to 20 m, multiply surface speed by about 0.8 for the average, and sum area times speed."
+                  },
+                  {
+                    "title": "Draw the rating curve",
+                    "detail": "Measure flow at many different levels and plot flow against staff reading. Afterwards the daily level gives estimated flow. Redraw after floods reshape the bed."
+                  },
+                  {
+                    "title": "Monitor groundwater",
+                    "detail": "Dip selected wells weekly before morning pumping, convert depth to height above a common datum, and contour the water table. Water moves roughly down its slope."
+                  },
+                  {
+                    "title": "Close the balance",
+                    "detail": "Monthly, compare rain over the catchment with outflow and withdrawals. The remainder is evaporation plus storage change and error; state it honestly."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Assign each gauge to a named reader with a substitute. Missed readings should be written as missing, never filled from memory. Where a rain total accumulates over two days, record it as a two-day total with both dates. Copy field books into a master ledger weekly, and plot daily rain as bars above the stream level on one time axis so that the delay between a storm and the river peak becomes visible. In small steep catchments that delay may be under an hour; on broad flat ones it may be days. That measured delay is the warning time available to people downstream."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_hydrology_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f91_hydrology_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Compare weir flow with the bucket method; agreement within about 10 percent is good. A larger gap suggests leaks, a submerged notch, debris or head measured too close to the plate. Rain gauges close together should agree in monthly totals; one that reads low may be sheltered or leaking."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Outflow greater than rainfall for long periods points to a wrong catchment boundary or inflow from underground",
+                  "Well levels should respond to wet seasons, usually with a delay",
+                  "Sudden jumps in the record often mean a misread, a moved post or an altered channel"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Salt taste or rising solids in a coastal well calls for reduced pumping at once."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Inspect each site monthly. Clear leaves from funnels, scrape silt from the weir pool, confirm with a level that the notch tip and staff zero have not moved relative to a fixed benchmark, and repaint faded marks. Keep a maintenance line in the ledger so that a later analyst can explain a step in the data. After one full year, total the water balance and discuss it openly: an unexplained remainder of a fifth or more is common in simple networks and should prompt better measurement before any large allocation of water is decided."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_hydrology_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f91_hydrology_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Flow records size the reservoirs of [[Dams and Millraces]], the supply systems in [[Water Works]] and the turbines in [[Micro Hydro]]. Flood marks and rating curves set safe building heights for [[Natural Hazards]]. Groundwater contours show where latrines and waste must be kept away under [[Drinking Water Protection]], and long series feed the climate work of [[Climate Systems]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Shared, public water records also give neighbouring communities a factual basis for agreeing who may withdraw how much in dry months, which is far easier to settle before a drought than during one."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f91_meteorology_understand",
+    "floorId": "floor_91",
+    "subjectId": "f91_meteorology",
+    "shelf": "Understand",
+    "title": "How meteorology works",
+    "description": "Observing the atmosphere systematically and making short-range weather forecasts with honest uncertainty.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f91_meteorology_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f91_meteorology_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Weather is driven by uneven heating of the Earth by the Sun. Warm air is less dense and rises, cools as it expands, and when cooled below its saturation point forms cloud. Air flows from higher toward lower pressure, but the rotation of the Earth turns it, so away from the equator wind circles pressure systems and does not blow straight into them. In the northern hemisphere air circles a low anticlockwise; in the southern it circles clockwise."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Fronts are boundaries between air masses of different temperature and moisture. A warm front typically brings thickening cloud and long steady rain; a cold front brings a narrower band of showers, gusts, a wind shift and cooling. Mountains force air upward, giving wet windward slopes and dry lee sides. Near coasts, land and sea heat at different rates and produce daily breezes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "These ideas extend [[Weather Observation]] and use the gas behaviour explained in [[Kinetic Theory]] and [[Laws of Thermodynamics]]. In the tropics, fronts matter less and daily heating, monsoon wind shifts and tropical storms matter more."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_meteorology_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f91_meteorology_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Cloud or sign", "Appearance", "Common meaning"],
+                "rows": [
+                  ["Cirrus", "High thin streaks", "Possible front approaching if thickening"],
+                  ["Cirrostratus", "Thin veil with halo", "Rain may follow within a day"],
+                  ["Nimbostratus", "Dark uniform layer", "Steady rain"],
+                  ["Fair cumulus", "Small flat-based heaps", "Settled conditions"],
+                  ["Towering cumulus", "Tall growing cauliflower tops", "Showers, possible storm"],
+                  [
+                    "Cumulonimbus",
+                    "Very tall with flattened anvil",
+                    "Lightning, hail, violent gusts"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The key measurements are pressure, air temperature, humidity, wind direction and speed, rain and cloud. A barometer shows the weight of the air above, and its change over three hours is usually more informative than the value itself. A wet-bulb thermometer, wrapped in a wet wick, reads lower than a dry one when air can still take up moisture."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_meteorology_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f91_meteorology_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Thermometers in sunlight or beside walls measure the Sun and the wall. Pressure must be corrected to a common height, about 1 hPa for every 8 to 9 metres near sea level, before stations are compared. Observations taken at irregular hours cannot be fairly compared."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The atmosphere is sensitive to small differences, so detailed forecasts lose skill after some days even with large computers. Local forecasts from one station are useful mainly for the next several hours to a day. Folk rules vary in value and must be tested against records. Say how likely an event is, using the ideas in [[Probability]]."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Lightning strikes tall and exposed objects and can kill at a distance through the ground. Never fly kites, hold masts or repair antennas during a storm. Shelter in a substantial building or metal-bodied vehicle, and avoid lone trees, hilltops and water."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep observation and forecast distinct. A log should say what was measured, by whom and with which instrument, so that a faulty thermometer can be traced and its readings corrected or set aside later."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f91_meteorology_build",
+    "floorId": "floor_91",
+    "subjectId": "f91_meteorology",
+    "shelf": "Build",
+    "title": "Building meteorology from scratch",
+    "description": "Observing the atmosphere systematically and making short-range weather forecasts with honest uncertainty.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f91_meteorology_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f91_meteorology_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Thermometers made with glass from [[Glassmaking]] (floor 45) and calibrated against ice and boiling water",
+                  "A mercury-free aneroid barometer from [[Springs]] and [[Precision Measurement]] (floors 38 and 39)",
+                  "Rain gauge from [[Hydrology]] (this floor), wind vane and cup anemometer on bearings from [[Wheels and Axles]] and [[The Lathe]]",
+                  "A louvred white screen from [[Sawing and Joinery]] (floor 8)",
+                  "North reference from [[The Compass]], clocks from [[Timekeeping]]",
+                  "Radio or telegraph links from [[Emergency Radio Nets]] (floor 69) and [[Telegraphy]]"
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Avoid mercury instruments: spilled mercury gives off toxic vapour. If you inherit one, keep it sealed upright, and do not open or heat it."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare a bound observation book with ruled columns and a printed or hand-copied code sheet, so that two observers describe cloud and visibility in the same words. Choose landmarks at known distances, for example 100 m, 1 km, 5 km and 20 km, and define visibility as the furthest one that can be distinguished."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_meteorology_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f91_meteorology_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Choose the site",
+                    "detail": "Use level short grass away from buildings and trees, at least twice their height distant, with safe access in darkness and storm."
+                  },
+                  {
+                    "title": "Build the screen",
+                    "detail": "Make a ventilated double-louvred box painted white, door facing away from the midday Sun, with thermometers 1.25 to 2 m above ground."
+                  },
+                  {
+                    "title": "Calibrate thermometers",
+                    "detail": "Mark readings in stirred ice and water and in steam over boiling water, correcting the boiling point for altitude, which falls roughly 1 degree for each 300 m. Check against a second instrument yearly."
+                  },
+                  {
+                    "title": "Mount wind instruments",
+                    "detail": "Raise the vane and anemometer well clear of obstacles, ideally near 10 m, on a guyed and earthed mast. Calibrate the anemometer by carrying it on a vehicle along a straight, closed track on a calm day, averaging both directions."
+                  },
+                  {
+                    "title": "Fix observation times",
+                    "detail": "Observe at least at the same morning and evening hours. Record pressure, three-hour pressure change, dry and wet bulb, wind, cloud type and amount in eighths, visibility, rain and notes."
+                  },
+                  {
+                    "title": "Form a network",
+                    "detail": "Agree on units, hours and codes with stations 50 to 300 km apart. Send a short fixed-order message so errors stand out."
+                  },
+                  {
+                    "title": "Draw the chart",
+                    "detail": "Plot each station on a base map, then draw lines of equal pressure every 4 hPa. Closed centres are highs and lows; sharp changes in wind and temperature suggest fronts."
+                  },
+                  {
+                    "title": "Forecast",
+                    "detail": "Move systems along their recent track, compare with similar past charts, add local effects, and issue a short statement for the next 12 and 24 hours with likelihood words defined in advance."
+                  },
+                  {
+                    "title": "Warn",
+                    "detail": "Set clear triggers, such as rapid pressure fall with rising wind, and a fixed signal everyone knows."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A good observation takes under ten minutes. Read the thermometers first, before your body warms the screen, with your eye level with the top of the liquid. Tap the barometer lightly, then read it. Average the wind over about ten minutes if you can, noting the strongest gust separately. Estimate cloud amount from an open spot, then write the rain total and empty the gauge. For humidity, subtract the wet-bulb reading from the dry-bulb reading and look the difference up in a table built for your screen ventilation and altitude; copy such a table from a reliable printed source in the archive, and mark it uncertain until checked against a second method."
+              },
+              {
+                "kind": "paragraph",
+                "text": "For a worked reading, suppose pressure has fallen 5 hPa in three hours, high cloud has thickened to a dark layer, and the wind has shifted and freshened. Neighbouring stations upwind report rain. The reasonable statement is that rain and strong wind are very likely within twelve hours, with an instruction to secure harvested crops and keep small boats ashore."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_meteorology_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f91_meteorology_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Score every forecast the next day: rain predicted and observed, predicted but absent, missed, or correctly absent. Compare your score with persistence, the guess that tomorrow will repeat today. A method that does not beat persistence adds no value yet."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Check"],
+                "rows": [
+                  ["One station always warmer", "Screen siting, ventilation, calibration"],
+                  ["Pressure pattern looks jagged", "Height correction and clock times"],
+                  ["Wet bulb equals dry bulb in dry weather", "Wick dry, dirty or salt-crusted"],
+                  [
+                    "Wind direction contradicts neighbours",
+                    "Vane north alignment or local sheltering"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review scores monthly by season, since a method that works in settled months may fail in stormy ones. Count false alarms and misses separately for warnings, because a missed storm usually costs far more than an unneeded precaution. When two observers disagree on cloud or visibility, stand together at the site and settle the definition in writing. Compare barometers whenever one can be carried between stations, and enter any correction with its date, never rewriting earlier entries."
+              },
+              {
+                "kind": "table",
+                "columns": ["Likelihood word", "Meaning to publish"],
+                "rows": [
+                  ["Unlikely", "About 1 chance in 5 or less"],
+                  ["Possible", "Between about 1 in 5 and 1 in 2"],
+                  ["Likely", "Between about 1 in 2 and 4 in 5"],
+                  ["Very likely", "About 4 in 5 or more"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_meteorology_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f91_meteorology_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Daily observations protect farmers planning [[Harvesting]], sailors and builders, and supply the inputs for flood warnings in [[Hydrology]]. Decades of consistent records become the foundation of [[Climate Systems]], show the wind resource for [[Wind Turbines]], and drive the warning arrangements of [[Disaster Preparedness]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reliable bulletins also build public trust in measurement: people who see forecasts scored openly learn what uncertainty means and act on warnings with better judgement."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f91_natural_hazards_understand",
+    "floorId": "floor_91",
+    "subjectId": "f91_natural_hazards",
+    "shelf": "Understand",
+    "title": "How natural hazards works",
+    "description": "Identifying, mapping and reducing the harm from earthquakes, floods, storms, landslides, volcanoes and wildfire.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f91_natural_hazards_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f91_natural_hazards_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A hazard is a natural event that can cause harm. Risk arises only when the hazard meets people or property that are vulnerable. A useful way to think is that risk grows with the likelihood and strength of the event, the number of people and assets exposed, and how easily they are damaged. A society usually cannot stop the event, but it can change exposure and vulnerability."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Frequency and size are linked: small floods and tremors are common, great ones rare. A flood with a one percent chance in any year is often called a hundred-year flood, yet two can occur in successive years, and the chance of at least one in thirty years is about one in four. The arithmetic belongs to [[Probability]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hazards chain together. An earthquake may start landslides, which dam a river, which later bursts. Fire follows broken stoves and wires. Disease follows spoiled water, as described in [[Epidemics]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reducing risk is a continuing job shared among households, builders, observers and councils, and it competes with other urgent needs. Cheap measures taken early, such as choosing a higher plot, often protect more than costly works added later."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_natural_hazards_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f91_natural_hazards_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Hazard", "Warning signs", "Immediate action"],
+                "rows": [
+                  ["Earthquake", "Usually none", "Drop, cover, hold on"],
+                  [
+                    "Tsunami",
+                    "Strong or long coastal shaking, sea withdrawing, roar",
+                    "Go at once to high ground"
+                  ],
+                  [
+                    "River flood",
+                    "Upstream rain, rising brown water, debris",
+                    "Move up early, never cross"
+                  ],
+                  [
+                    "Landslide",
+                    "New cracks, tilting posts, sticking doors, muddy springs",
+                    "Leave the slope and runout path"
+                  ],
+                  [
+                    "Volcano",
+                    "Swarms of small quakes, new steam, ground swelling, ash",
+                    "Follow exclusion zones, protect lungs"
+                  ],
+                  ["Wildfire", "Smoke, hot dry wind, embers", "Leave early by planned route"],
+                  [
+                    "Severe storm",
+                    "Falling pressure, towering cloud, swell",
+                    "Shelter in strong building"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Signs are not guaranteed. Some events arrive with none, and some signs fade without an event. The past leaves records in layered flood silt, charcoal in soil, tilted trees, old slide scars and ash beds, all read with [[Geology]]."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_natural_hazards_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f91_natural_hazards_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Defences can create false confidence: a levee keeps out ordinary floods but, when overtopped, may release water suddenly onto new houses built behind it. Memory fades within a generation, so rebuild on the same dangerous plot is common. Warnings that cry wolf get ignored, while warnings delayed for certainty arrive too late."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Maps carry uncertainty, and a line between zones is not a physical wall. Review them after every event and when land use changes."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Most flood deaths involve people entering moving water on foot or in vehicles. Shallow fast water can carry away a vehicle, and roads beneath may already be gone. Turn back."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Plans that assume everyone is awake, healthy and at home also fail. People travel, sleep deeply, cannot hear, or care for others. Animals, tools and stored food pull people back into danger, so decide in advance what is left behind and where livestock can be driven early. A plan must work when the usual leader is absent, which means a named deputy and written instructions at the meeting place."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f91_natural_hazards_build",
+    "floorId": "floor_91",
+    "subjectId": "f91_natural_hazards",
+    "shelf": "Build",
+    "title": "Building natural hazards from scratch",
+    "description": "Identifying, mapping and reducing the harm from earthquakes, floods, storms, landslides, volcanoes and wildfire.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f91_natural_hazards_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f91_natural_hazards_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Geological map from [[Geology]], seismic catalogue from [[Plate Tectonics]], flood records from [[Hydrology]] and forecasts from [[Meteorology]] (this floor)",
+                  "Settlement map from [[Settlement Planning]] (floor 11) and surveying skill from [[Surveying]] (floor 29)",
+                  "Alarm signals from [[Signalling and Navigation]] (floor 1) and radio from [[Emergency Radio Nets]] (floor 69)",
+                  "Authority to set rules through [[Councils and Voting]] (floor 31)",
+                  "First aid training from [[Wound Care]] and [[Fractures and Immobilisation]] (floor 10)"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather a team that includes a surveyor, a builder, a health worker, a farmer and at least two long-settled residents. Agree beforehand how disagreements about zone boundaries will be settled and who may declare an evacuation, so that nobody argues about authority while water is rising."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_natural_hazards_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f91_natural_hazards_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "List the hazards",
+                    "detail": "With elders and records, write each event type, places affected, season, dates and reliability. Include rare events found only in sediments or old accounts."
+                  },
+                  {
+                    "title": "Map extents",
+                    "detail": "Walk flood debris lines and survey their heights. Outline slide scars, fault traces, fire-prone slopes and coastal ground low enough for waves. Use one map layer per hazard."
+                  },
+                  {
+                    "title": "Count exposure",
+                    "detail": "For each zone record homes, residents, those needing help to move, schools, clinics, water works, power and bridges."
+                  },
+                  {
+                    "title": "Rank risk",
+                    "detail": "Score likelihood and consequence from 1 to 5 with written definitions, multiply for a first ordering, then review by hand so that rare catastrophic cases are not buried."
+                  },
+                  {
+                    "title": "Choose measures",
+                    "detail": "Prefer avoiding danger, then reducing it, then protecting buildings, then warning and evacuating. Examples are no sleeping buildings in flood channels, drainage and planting on slopes, braced walls and cleared strips around homes."
+                  },
+                  {
+                    "title": "Design warnings",
+                    "detail": "For each hazard name who observes, what threshold triggers, who decides, the signal, the backup signal and the action. Allow anyone to raise the alarm for fast hazards."
+                  },
+                  {
+                    "title": "Mark routes",
+                    "detail": "Choose two routes to safe ground that avoid bridges where possible, sign them, and walk them with children and elders, timing the slowest group."
+                  },
+                  {
+                    "title": "Drill and revise",
+                    "detail": "Practise at least twice a year, including once at night with supervision. Record time taken and what failed, then fix it."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Volcanic ash can collapse roofs when it accumulates and becomes heavier when wet. Clear it only if the structure is sound, with fall protection and a close-fitting dust mask, and never during an active eruption phase."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a one-page card for each hazard with the same headings: how it begins, areas affected, signs, signal, action, route, refuge, who checks on whom, and when it is safe to return. Return rules matter. After earthquakes expect further shocks and stay out of cracked buildings. After floods assume water and food are contaminated, check wiring before restoring power, and watch for weakened banks. After fire watch for smouldering roots and falling limbs. After a landslide stay off the debris, because further movement is common."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Stock each refuge before it is needed with covered water, dry food for several days, blankets, lamps, first aid supplies, a radio and a register of names, and assign a household to check the stock every season."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_natural_hazards_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f91_natural_hazards_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "After any event compare the area actually affected with the mapped zone and survey the new limits promptly, before rain or cleanup erases them."
+              },
+              {
+                "kind": "list",
+                "items": [
+                  "Every household can state its signal, route and meeting place",
+                  "Alarms are audible or reach by runner in every dwelling, tested on a quiet and a windy day",
+                  "Slowest evacuees reach safety within the warning time available",
+                  "Critical services lie outside the worst zones or have a stated fallback"
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "If the evacuation time exceeds the warning time, move the residents, build raised refuges or place observers further upstream. If drills attract few people, ask why and adjust the hour, signal or route."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold a short review within a week of any drill or real event, while memories are fresh. Ask what was expected, what happened, why it differed and what will change, naming a person and a date for each fix. Praise honest reports of failure, because blame teaches people to hide problems. Compare the hazard register with new building permissions each year and raise any home or store placed inside a mapped danger zone."
+              },
+              {
+                "kind": "table",
+                "columns": ["Weak point found", "Possible fix"],
+                "rows": [
+                  ["Signal not heard indoors", "Add relay runners or more sounding points"],
+                  ["Bridge on the only route", "Cut a second path to different high ground"],
+                  ["Night drill much slower", "Mark route with pale posts, keep lamps by doors"],
+                  ["Observer unreachable", "Appoint deputy and second communication method"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f91_natural_hazards_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f91_natural_hazards_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A shared hazard register guides [[Adaptation Planning]] and [[Disaster Preparedness]] on the next floor, and sets design demands for [[Resilient Infrastructure]] and [[Earthquake Resistance]]. It informs lending and pooling arrangements studied in [[Insurance and Risk]]. Keep the maps public and archived so that knowledge outlives the people who lived through the events."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Experience in ranking and reducing hazards teaches a community to invest before loss, a habit that carries into public works, health planning and the stewardship of dams and industrial sites, where a single failure can affect everyone downstream."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]

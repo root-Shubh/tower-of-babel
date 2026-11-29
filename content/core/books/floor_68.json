@@ -1,0 +1,1687 @@
+[
+  {
+    "id": "f68_telegraphy_understand",
+    "floorId": "floor_68",
+    "subjectId": "f68_telegraphy",
+    "shelf": "Understand",
+    "title": "How telegraphy works",
+    "description": "Sending coded messages along a wire by making and breaking an electric current.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f68_telegraphy_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f68_telegraphy_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A telegraph is a very long switched circuit. At one end a key closes the circuit; at the other an electromagnet pulls down an iron strip each time current flows. The pattern of short and long pulses, or the direction of a deflected needle, carries the message. Because the receiver only needs to tell current from no current, the system tolerates weak and distorted signals far better than speech does."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Only one insulated line wire is strictly necessary, since the earth can serve as the return path through buried metal plates or rods at each end. This halves the wire needed, but it picks up natural and power system disturbances. A two-wire line is quieter and safer where electric supply lines are nearby."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Over distance, wire resistance and leakage through damp insulators weaken the current. A relay solves this: a sensitive electromagnet closes a fresh local circuit powered by its own battery, which can drive a loud sounder or send the signal onward into the next section of line. Each relay station therefore renews the message."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_telegraphy_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f68_telegraphy_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Part", "Suitable material", "Signs of quality"],
+                "rows": [
+                  [
+                    "Line wire",
+                    "Hard-drawn copper or galvanised iron or steel, about 2.5 to 4 mm for iron",
+                    "Unkinked, continuous zinc coat, no deep rust"
+                  ],
+                  ["Insulators", "Glazed porcelain or glass", "Smooth, uncracked, deep rain skirt"],
+                  [
+                    "Electromagnet core",
+                    "Soft annealed iron",
+                    "Releases the armature at once when current stops"
+                  ],
+                  [
+                    "Coil wire",
+                    "Fine insulated copper, many turns",
+                    "Continuity without shorts to core"
+                  ],
+                  ["Power", "Primary or rechargeable cells in series", "Steady voltage under load"],
+                  ["Contacts", "Clean brass, silver or copper", "Bright surfaces that close firmly"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Many turns of fine wire make a sensitive magnet suited to a long line carrying little current. Fewer turns of thicker wire suit a local sounder fed from a nearby battery. Test an iron core by energising and releasing it: if the strip sticks, the iron has been work-hardened and should be annealed, or a paper shim fitted to keep a small gap."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_telegraphy_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f68_telegraphy_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Joints made by merely twisting corroded wire cause intermittent faults that are hard to find. Clean to bright metal, make a tight wrapped joint, and solder where practical. Leaves, wet branches and dirty insulators leak current to earth, so a line that works in dry weather may fail in rain."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Another error is a receiver adjusted for one condition only. The spring tension and gap of a relay must be reset as line leakage changes. Cells that sit on a closed circuit for long periods run down; choose a cell type suited to the arrangement and keep the key open when idle in an open circuit system."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "A telegraph wire that touches a power line becomes a power line. Keep routes well apart, cross only at right angles with generous vertical clearance, fit fuses and lightning arrestors where the wire enters buildings, and never handle a line during thunderstorms."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Speed is limited by the operator and by the line itself. A skilled operator may send twenty to thirty words a minute by ear. Very long buried or submarine cables smear pulses together and force slower sending."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f68_telegraphy_build",
+    "floorId": "floor_68",
+    "subjectId": "f68_telegraphy",
+    "shelf": "Build",
+    "title": "Building a telegraph from scratch",
+    "description": "Sending coded messages along a wire by making and breaking an electric current.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 4,
+    "chapters": [
+      {
+        "id": "f68_telegraphy_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f68_telegraphy_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Cells from [[Batteries and Cells]] (floor 64).",
+                  "Insulated and bare wire from [[Wire and Insulation]] (floor 65) and [[Wire Drawing]] (floor 38).",
+                  "Electromagnets as described in [[Electromagnetism]] (floor 65).",
+                  "Springs and fine fittings from [[Springs]] (floor 38).",
+                  "Poles, route and stays as in [[Transmission]] (floor 67).",
+                  "Glass or ceramic insulators from [[Pottery and Kilns]] (floor 18) or [[Glassmaking]] (floor 45).",
+                  "An agreed alphabet from [[Signal Codes]] (this floor)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Build a pair of identical stations and test them side by side on a table before putting any wire on poles. Each station needs a key, a sounder, a battery and a terminal block. Choose a route along paths where it can be inspected, and obtain permission from those whose land it crosses."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Gather tools: pliers, a file, a soldering iron heated in the fire or electrically, a continuity lamp, a galvanometer and a notebook for resistances."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_telegraphy_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f68_telegraphy_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make the key",
+                    "detail": "Fix a springy brass strip on a dry hardwood base above a metal contact stud, leaving a gap of about 1 mm. Add an insulating knob and a back contact if the circuit design needs the key to connect the receiver when released."
+                  },
+                  {
+                    "title": "Wind the sounder coils",
+                    "detail": "Make two soft iron cores about 8 mm across and 40 mm long joined by an iron yoke. Wind several hundred turns on each, in opposite senses as seen from the open ends so that they form unlike poles."
+                  },
+                  {
+                    "title": "Mount the armature",
+                    "detail": "Pivot an iron bar above the pole faces with a light return spring and two stop screws. The upper and lower stops should give distinct clicks, with travel around 1 to 2 mm and no contact between armature and cores."
+                  },
+                  {
+                    "title": "Wire the stations",
+                    "detail": "For a simple closed circuit, connect battery, both keys and both sounders in series, with each key fitted with a shorting switch kept closed except while that station sends. For an open circuit, use keys with front and back contacts so that the line normally rests on the receivers."
+                  },
+                  {
+                    "title": "Make the earth connections",
+                    "detail": "Bury a metal plate or drive a rod into permanently damp soil at each end, with a bolted and protected joint. Keep it separate from power system electrodes."
+                  },
+                  {
+                    "title": "Erect the line",
+                    "detail": "Set poles 40 to 60 m apart, fix insulators, pay wire out without kinks, tension to an even sag and tie in. Keep the lowest wire clear of carts and animals."
+                  },
+                  {
+                    "title": "Add arrestors and fuses",
+                    "detail": "At each building entry fit a small spark gap to earth, a fuse and a switch that disconnects and earths the line during storms."
+                  },
+                  {
+                    "title": "Adjust and send",
+                    "detail": "Send a steady string of dots. Loosen or tighten the spring and gap until every dot at the far end is crisp, then exchange test messages in both directions."
+                  },
+                  {
+                    "title": "Add relays if needed",
+                    "detail": "Where signals become weak, insert a sensitive relay whose contact switches a local battery into the next section."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Cell electrolytes can burn skin and eyes, and rechargeable lead cells give off flammable gas. Use eye protection and ventilate battery cupboards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_telegraphy_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f68_telegraphy_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Measure line resistance with the far end earthed and compare with the figure calculated from length and wire size. Then open the far end and test for leakage to earth. Do this in dry and in wet weather and write both down."
+              },
+              {
+                "kind": "table",
+                "columns": ["Symptom", "Likely fault", "How to locate"],
+                "rows": [
+                  [
+                    "No current",
+                    "Break or open switch",
+                    "Earth the line at midpoints and test from one end"
+                  ],
+                  [
+                    "Current but no click",
+                    "Spring or gap wrong, shorted coil",
+                    "Test sounder on local cell"
+                  ],
+                  [
+                    "Weak only in rain",
+                    "Leaky insulators or foliage",
+                    "Walk the route, clean and trim"
+                  ],
+                  [
+                    "Sounder stays down",
+                    "Line touching earth or magnetised core",
+                    "Open line; adjust shim"
+                  ],
+                  [
+                    "Random clicks",
+                    "Loose joint, wind contact, storm or power interference",
+                    "Inspect joints and clearances"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Halving the line repeatedly is the quickest way to find a fault. Number every pole and mark test points so that a repair party can be sent to an exact place."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Climbing poles carries a serious risk of falls. Check the pole for rot, use a secured belt, never climb in storms, and keep a second person on the ground. Do not work on any route where a power wire has fallen or may be touching."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Run a daily test call at a fixed hour. A line that is used only in emergencies is usually found broken in an emergency."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_telegraphy_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f68_telegraphy_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A telegraph carries flood and storm warnings ahead of the water, summons medical help, coordinates trade and allows [[Weather Observation]] reports from several places to be compared on one map."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The skills lead directly to [[Telephones]], which use the same poles and batteries, and to the line engineering of [[Cables]]. Electromagnetic keys, relays and timed codes also underlie the signalling of [[Track and Signals]] and the automatic switching used in [[Exchanges]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep a message book at every station with time received, sender, recipient, text and delivery. It protects the operator and shows how heavily the line is used."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f68_telegraphy_foundations",
+    "floorId": "floor_68",
+    "subjectId": "f68_telegraphy",
+    "shelf": "Foundations",
+    "title": "Telegraphy: Foundations",
+    "description": "How messages were sent as pulses along wires, from early electric telegraphs to undersea cables.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 6,
+    "chapters": [
+      {
+        "id": "f68_telegraphy_foundations_c1",
+        "title": "The Electric Telegraph",
+        "pages": [
+          {
+            "id": "f68_telegraphy_foundations_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An electric telegraph sends short and long pulses of current along a wire. An operator at the far end turns those pulses into letters or words.",
+                "evidence": "established"
+              },
+              {
+                "kind": "historical-note",
+                "text": "Samuel Morse and Alfred Vail developed a code of dots and dashes in the 1830s and 1840s, which became widely used for telegraph messages."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Relays boosted weak signals so messages could travel long distances. Each relay used a small electromagnet to switch a fresh local circuit.",
+                "evidence": "established"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Telegraph batteries and relays can get hot when shorted. Disconnect power before adjusting any contact."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_telegraphy_foundations_c2",
+        "title": "Cables Under the Sea",
+        "pages": [
+          {
+            "id": "f68_telegraphy_foundations_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Undersea cables linked continents from the 1850s onward. Early attempts often failed because the signal weakened and smeared over long distances.",
+                "evidence": "established"
+              },
+              {
+                "kind": "paragraph",
+                "text": "Engineers learned to improve insulation and to use sensitive detectors. Their work showed how capacitance and resistance limit signal speed.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": false,
+                "items": [
+                  "Insulation protects the conductor from water.",
+                  "Armour wires resist damage from anchors.",
+                  "Repeaters restore weakened signals."
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Cable breaks and their high-voltage power feeds can be dangerous. Do not handle recovered cable without training."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f68_telegraphy_practice",
+    "floorId": "floor_68",
+    "subjectId": "f68_telegraphy",
+    "shelf": "Practice",
+    "title": "Telegraphy: Practice",
+    "description": "Introduces building a simple sounder circuit and encoding messages with a timed pulse code.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 7,
+    "chapters": [
+      {
+        "id": "f68_telegraphy_practice_c1",
+        "title": "A Simple Sounder Circuit",
+        "pages": [
+          {
+            "id": "f68_telegraphy_practice_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A sounder circuit uses a battery, a key switch and an electromagnet that clicks when current flows. Pressing the key for a short or long time produces the two signal types.",
+                "evidence": "established"
+              },
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Connect the battery",
+                    "detail": "Use a low-voltage cell in a holder."
+                  },
+                  {
+                    "title": "Add the key",
+                    "detail": "Wire a switch in series with the electromagnet."
+                  },
+                  {
+                    "title": "Test the click",
+                    "detail": "Press briefly and then longer to hear the difference."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Do not leave the key pressed, since the coil will heat up and drain the cell."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_telegraphy_practice_c2",
+        "title": "Encoding Messages",
+        "pages": [
+          {
+            "id": "f68_telegraphy_practice_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A timed code assigns each letter a pattern of short and long signals. Operators learned common patterns so that they could send and receive quickly.",
+                "evidence": "established"
+              },
+              {
+                "kind": "list",
+                "ordered": true,
+                "items": [
+                  "Write the message in plain letters.",
+                  "Translate each letter into its code pattern.",
+                  "Send the pattern with steady pauses between letters."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Receiving operators check the spacing as well as the signal length. Mistakes often come from uneven pauses rather than the pulses themselves.",
+                "evidence": "scholarly-interpretation"
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Keep the circuit small and low-voltage. Do not connect the sounder to mains wiring or to any car battery."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f68_signal_codes_understand",
+    "floorId": "floor_68",
+    "subjectId": "f68_signal_codes",
+    "shelf": "Understand",
+    "title": "How signal codes work",
+    "description": "Agreed systems that turn letters, numbers and urgent meanings into signals any trained person can read.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f68_signal_codes_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f68_signal_codes_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A code is an agreement that particular signals stand for particular meanings. It works on any channel that can show at least two distinguishable states, or two lengths of one state: clicks, tones, lamp flashes, flags, smoke or taps on a pipe. The same learned code can therefore move between technologies."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Morse code builds letters from short and long elements. A dash lasts three times as long as a dot. The gap inside a letter equals one dot, the gap between letters three dots, and the gap between words seven dots. Common letters have short codes, which saves time. Rhythm, more than counting, is how experienced operators recognise letters."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Reliable communication adds procedure to the alphabet: a call, an identification, a start, a way to ask for repeats, an acknowledgement and an end. Without procedure, two stations talk over each other and nobody knows whether a message arrived."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_signal_codes_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f68_signal_codes_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Letter", "Code", "Letter", "Code"],
+                "rows": [
+                  ["A", ".-", "N", "-."],
+                  ["B", "-...", "O", "---"],
+                  ["C", "-.-.", "P", ".--."],
+                  ["D", "-..", "Q", "--.-"],
+                  ["E", ".", "R", ".-."],
+                  ["F", "..-.", "S", "..."],
+                  ["G", "--.", "T", "-"],
+                  ["H", "....", "U", "..-"],
+                  ["I", "..", "V", "...-"],
+                  ["J", ".---", "W", ".--"],
+                  ["K", "-.-", "X", "-..-"],
+                  ["L", ".-..", "Y", "-.--"],
+                  ["M", "--", "Z", "--.."]
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Digit", "Code", "Digit", "Code"],
+                "rows": [
+                  ["1", ".----", "6", "-...."],
+                  ["2", "..---", "7", "--..."],
+                  ["3", "...--", "8", "---.."],
+                  ["4", "....-", "9", "----."],
+                  ["5", ".....", "0", "-----"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "This is the widely used international form; older regional variants differ, so settle on one and post it at every station. Practice equipment needs only a key and buzzer or sounder, or a shuttered lamp."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_signal_codes_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f68_signal_codes_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Beginners often learn by looking at dots and dashes on a chart and translating in their heads, which creates a ceiling on speed. Teach each letter as a sound. Send individual letters at a brisk speed with long gaps between them, and shorten the gaps as skill grows."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Uneven spacing is the commonest sending fault: letters run together or split apart. Numbers are easily corrupted, so repeat them or send them twice. Abbreviations save time only if every station knows the same list."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The three dots, three dashes, three dots distress signal, sent as one unbroken group, is reserved for grave and immediate danger to life. False use destroys trust and diverts help."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Codes are not secrecy. Anyone who learns the alphabet can read the line, so sensitive medical or personal matters should be brief, discreet and handled only by sworn operators."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f68_signal_codes_build",
+    "floorId": "floor_68",
+    "subjectId": "f68_signal_codes",
+    "shelf": "Build",
+    "title": "Building a code and operator service from scratch",
+    "description": "Agreed systems that turn letters, numbers and urgent meanings into signals any trained person can read.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f68_signal_codes_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f68_signal_codes_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "A working practice circuit from [[Telegraphy]] (this floor), or lamps from [[Lighting]] (floor 67).",
+                  "Writing materials from [[Ink and Pens]] and [[Papermaking]] (floor 26).",
+                  "A common clock from [[Timekeeping]] (floor 28).",
+                  "Teaching methods from [[Teaching and Memory]] (floor 9) and [[Schooling Children]] (floor 32).",
+                  "Older signalling habits from [[Signalling and Navigation]] (floor 1)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Call together everyone who will send or receive and adopt one written code book. It should contain the alphabet, digits, punctuation actually needed, procedure signals, station call signs, standard abbreviations and the emergency rules. Date each edition and withdraw old copies."
+              },
+              {
+                "kind": "table",
+                "columns": ["Signal", "Meaning"],
+                "rows": [
+                  ["Station letters repeated", "Calling that station"],
+                  ["DE", "This is (the sender follows)"],
+                  ["K", "Over, you may send"],
+                  ["R", "Received"],
+                  ["?", "Say again or repeat"],
+                  ["AR", "End of message"],
+                  ["SK", "End of contact"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_signal_codes_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f68_signal_codes_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Assign call signs",
+                    "detail": "Give each station two or three letters that sound unlike one another. Include them on a posted map."
+                  },
+                  {
+                    "title": "Set the message form",
+                    "detail": "Number, priority, station of origin, date and time, addressee, text, signature and a word count. Keep text short."
+                  },
+                  {
+                    "title": "Define priorities",
+                    "detail": "Use perhaps three: emergency for life and safety, urgent for matters within hours, and ordinary. Emergency traffic interrupts all else."
+                  },
+                  {
+                    "title": "Teach in small groups",
+                    "detail": "Introduce two letters at a time, starting with very different sounds such as E, T, then A, N. Add new ones when learners copy about nine in ten correctly."
+                  },
+                  {
+                    "title": "Practise daily",
+                    "detail": "Short sessions of 15 to 30 minutes work better than rare long ones. Move from letters to groups, words and full messages."
+                  },
+                  {
+                    "title": "Add visual sending",
+                    "detail": "Train the same code with a shuttered lamp or flag, using a slower speed and an observer to write down what the reader calls."
+                  },
+                  {
+                    "title": "Examine operators",
+                    "detail": "Require accurate copying at an agreed speed, for example 10 words a minute to qualify, plus correct procedure in a simulated emergency."
+                  },
+                  {
+                    "title": "Run scheduled calls",
+                    "detail": "Set times when every station listens and reports. Missed calls trigger a stated response such as a second call and then a runner."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Repeat back critical items. For a medical request, the receiver returns names, numbers and places, and the sender confirms before the message is acted upon."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Operators who work long shifts make serious errors. Rotate duty, allow rest, and have a second person check emergency messages."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_signal_codes_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f68_signal_codes_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Test the service by sending a prepared passage with mixed letters and numbers between two operators who have not seen it. Count errors and time. Then run a relay through every station and compare the final text with the original."
+              },
+              {
+                "kind": "table",
+                "columns": ["Error pattern", "Cause", "Training remedy"],
+                "rows": [
+                  [
+                    "Dots miscounted in S, H and 5",
+                    "Sending too fast or uneven",
+                    "Slow down; drill these as sounds"
+                  ],
+                  ["Letters merged", "Short gaps", "Count a clear three-unit pause"],
+                  ["Numbers wrong", "No repetition", "Repeat and read back"],
+                  ["Both stations sending", "Procedure ignored", "Rehearse calls and turn signals"],
+                  [
+                    "Messages lost between stations",
+                    "No log or acknowledgement",
+                    "Number and sign every message"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Review the logbooks weekly. If a message took too long from sender to recipient, look at every stage, including delivery on foot, since the slowest part is often away from the wire."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Hold an unannounced emergency drill each season, clearly prefaced and ended as a drill so that no one mistakes it for a real event. Measure the time until the right helper receives the request."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_signal_codes_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f68_signal_codes_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A disciplined code service lets any signal channel carry exact meaning. It supports wired telegraphy, lamp links between hills, ship signals and the weak-signal radio contacts of [[Emergency Radio Nets]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The logic of fixed symbols and agreed procedures prepares learners for [[Logic and Reasoning]] applications, automatic switching and later digital coding."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep operator training attached to the school so that new operators appear every year. A network that depends on one expert fails when that person is ill, and the code book itself should be copied through [[Movable Type]] or by hand and stored at more than one station."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f68_telephones_understand",
+    "floorId": "floor_68",
+    "subjectId": "f68_telephones",
+    "shelf": "Understand",
+    "title": "How telephones work",
+    "description": "Instruments that carry speech as a varying electric current.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f68_telephones_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f68_telephones_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Sound is a pressure wave, described in [[Waves and Sound]]. A telephone transmitter turns that pressure into a matching variation of electric current, and a receiver turns the current back into air movement. Intelligible speech needs mainly the frequencies from about 300 to 3400 cycles per second."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The simplest instrument uses the same device at both ends: a thin iron diaphragm close to a magnet wrapped in a coil. Speech moves the diaphragm, which changes the magnetic flux and induces a tiny current. At the other end that current strengthens and weakens the magnet, moving its diaphragm. No battery is needed, but the signal is faint and range is short."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A carbon transmitter is much stronger. The diaphragm squeezes loose carbon granules; their resistance falls and rises with pressure, so it modulates a steady current from a battery. An induction coil passes only the changing part to the line, usually at higher voltage."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_telephones_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f68_telephones_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Diaphragm: thin flat tinned iron or steel for magnetic types; thin stiff disc of metal, card or mica for carbon types.",
+                  "Magnet: a strong permanent bar or horseshoe with soft iron pole pieces.",
+                  "Coil: very fine enamelled copper, many hundreds of turns.",
+                  "Carbon granules: hard, shiny, evenly sized grains from selected anthracite or well-fired carbon, free of dust.",
+                  "Induction coil: primary of a few hundred turns of thicker wire under a secondary of more turns of fine wire, on a bundle of soft iron wires.",
+                  "Magneto: a hand-cranked generator with magnets, used to ring the other end."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["Instrument", "Strength", "Battery", "Typical use"],
+                "rows": [
+                  ["Magnetic pair", "Faint", "None", "Short links, building to building"],
+                  ["Carbon with magnetic receiver", "Strong", "Yes", "Village and trunk lines"],
+                  ["Salvaged handset", "Strong", "Often from line", "Reuse where intact"]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_telephones_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f68_telephones_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A diaphragm touching the pole will give no useful sound, while one too far away is very weak. A gap of a few tenths of a millimetre is a useful starting point. Granules that are damp or packed tight produce hiss or silence."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Connecting the transmitter and receiver straight to a long line wastes signal and causes a loud echo of one's own voice, called sidetone. A modest amount is reassuring; balancing windings on the induction coil reduce excess."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Hand-cranked and exchange ringing voltages can give a sharp shock, commonly several tens of volts or more of alternating current. Cover all terminals and warn the far end before ringing while anyone works on the line."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Never use a wired telephone during a lightning storm when the line runs outdoors. Fit arrestors and fuses, and disconnect if a storm is close."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Without amplifiers, range is limited to perhaps tens of kilometres on good lines, and much less on thin or leaky ones. Treat any figure as uncertain until tested."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f68_telephones_build",
+    "floorId": "floor_68",
+    "subjectId": "f68_telephones",
+    "shelf": "Build",
+    "title": "Building a telephone from scratch",
+    "description": "Instruments that carry speech as a varying electric current.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f68_telephones_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f68_telephones_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Magnet and coil skills from [[Magnetism]] and [[Coils and Transformers]] (floor 65).",
+                  "Cells from [[Batteries and Cells]] (floor 64).",
+                  "Diaphragm stock from [[Sheet Metal]] (floor 38).",
+                  "Wooden cases from [[Sawing and Joinery]] (floor 8).",
+                  "Line wire and earthing from [[Telegraphy]] (this floor).",
+                  "A galvanometer from [[Electrical Measurement]] (floor 64)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make the simplest magnetic pair first. It demonstrates the principle with few parts and also serves as a sensitive test earpiece. Work in a quiet room, with the two instruments connected by a long pair of wires running into another room."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Prepare small screws, felt or paper washers for gaskets, varnish, fine solder and a clean covered dish for carbon granules."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_telephones_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f68_telephones_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Make the receiver body",
+                    "detail": "Turn or carve a shallow wooden cup about 60 to 70 mm across with a raised rim to support the diaphragm evenly."
+                  },
+                  {
+                    "title": "Fit magnet and coil",
+                    "detail": "Fix the magnet along the axis with a soft iron tip carrying a bobbin wound with fine wire until it is well filled. Bring leads to two terminals."
+                  },
+                  {
+                    "title": "Mount the diaphragm",
+                    "detail": "Clamp the thin iron disc between rim and earpiece with paper washers. Adjust the magnet position until the disc is close to but never snaps onto the tip."
+                  },
+                  {
+                    "title": "Test the pair",
+                    "detail": "Connect two receivers with two wires. Tap one and listen at the other; then speak slowly and close. Refine the gap."
+                  },
+                  {
+                    "title": "Make the carbon transmitter",
+                    "detail": "Fix a carbon block at the back of a small insulated chamber, place granules loosely to fill most of it, and close the front with a second carbon disc attached to the diaphragm, with a soft ring to stop leakage."
+                  },
+                  {
+                    "title": "Wire the local circuit",
+                    "detail": "Join a cell or two, the transmitter, the induction coil primary and a hook switch in series. Connect the secondary in series with the receiver and the line."
+                  },
+                  {
+                    "title": "Add the hook switch",
+                    "detail": "Arrange a sprung lever so that hanging up disconnects the speech circuit and connects the bell, and lifting does the reverse. This saves the battery."
+                  },
+                  {
+                    "title": "Add signalling",
+                    "detail": "Fit a magneto and a polarised bell, or at minimum a buzzer with a push button on a separate code, such as one long ring for one station and two for another."
+                  },
+                  {
+                    "title": "Enclose and label",
+                    "detail": "Mount the parts in a box with strain relief for cords, a wiring diagram inside the lid and the station name outside."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Handle carbon dust with a damp cloth and avoid breathing it. Keep soldering fumes away from your face."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_telephones_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f68_telephones_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Read a list of similar-sounding words across the line and have the listener write them without prompting. Aim for nearly all correct in a quiet room. Test again over the full line length and in wet weather."
+              },
+              {
+                "kind": "table",
+                "columns": ["Problem", "Cause", "Remedy"],
+                "rows": [
+                  [
+                    "No sound at all",
+                    "Broken wire, hook switch open",
+                    "Check continuity step by step"
+                  ],
+                  [
+                    "Click but no speech",
+                    "Transmitter circuit fault or dead cell",
+                    "Test cell and carbon chamber"
+                  ],
+                  ["Faint speech", "Wide gap, weak magnet, leaky line", "Adjust and inspect"],
+                  ["Crackling", "Damp or packed granules, loose terminal", "Dry, tap, tighten"],
+                  [
+                    "Voices from another line",
+                    "Wires close and parallel",
+                    "Twist or transpose the pair"
+                  ],
+                  [
+                    "Hum",
+                    "Nearby power line or earth return",
+                    "Use a two-wire circuit and increase separation"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Measure transmitter circuit current at rest and while speaking; the needle should quiver. If current is steady and silent, the granules are jammed. If it is zero, there is a break."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Establish a calling routine: ring, wait, answer with the station name, state your own, speak slowly, repeat critical facts, and ring off when finished so that the other bell is released."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_telephones_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f68_telephones_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Speech links require no code training, so a parent can describe a sick child directly to a distant nurse and a foreman can discuss a fault with an expert. This is a large gain for [[Nursing Care]] already established in the settlement."
+              },
+              {
+                "kind": "paragraph",
+                "text": "The instruments connect to the paired conductors of [[Cables]] and then to [[Exchanges]], which allow any user to reach any other. The microphone and earpiece also become the input and output of radio equipment in [[Transmitters and Licensing]] and [[Crystal Receivers]]."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Keep spare diaphragms, cells, cords and coils in a labelled box at the exchange, with a repair log for each instrument."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f68_cables_understand",
+    "floorId": "floor_68",
+    "subjectId": "f68_cables",
+    "shelf": "Understand",
+    "title": "How cables work",
+    "description": "Insulated conductors bundled and protected to carry signals reliably through air, ground and water.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f68_cables_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f68_cables_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "A signal cable must keep its conductors apart, keep water out, resist mechanical damage and keep one circuit from disturbing another. Its electrical behaviour depends on conductor resistance, capacitance between conductors, inductance and leakage through the insulation."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Over long runs, capacitance and resistance together weaken high pitches more than low ones, so speech becomes muffled. Thicker conductors and wider spacing help. Historically, added coils at regular intervals, called loading, improved speech on long lines; the required spacing and size must be calculated, so treat this as an advanced refinement."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Twisting the two wires of a circuit makes interference affect both almost equally, so it largely cancels. Different pairs are given different twist lengths to reduce crosstalk. A coaxial cable surrounds a central conductor with a tubular shield and is suited to high frequencies."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_cables_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f68_cables_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "table",
+                "columns": ["Material", "Use", "Notes"],
+                "rows": [
+                  ["Dry paper", "Insulates pairs inside sealed sheath", "Fails at once if wet"],
+                  [
+                    "Natural rubber",
+                    "Flexible insulation and jacket",
+                    "Perishes in sunlight and oil"
+                  ],
+                  [
+                    "Gutta-percha",
+                    "Historical underwater insulation",
+                    "Stable under water; availability uncertain"
+                  ],
+                  [
+                    "Salvaged plastics",
+                    "Durable insulation and jacket",
+                    "Check for brittleness and cracks"
+                  ],
+                  ["Pitch or wax compound", "Sealing and impregnation", "Softens with heat"],
+                  [
+                    "Steel wire armour",
+                    "Protection in ground and water",
+                    "Must be coated against rust"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Good telephone cable shows colour or marker coding that identifies each pair. Record any scheme you find before cutting. Bend a sample: insulation should not crack or show bare metal, and a sealed length should feel and smell dry inside."
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Old cable sheaths may be lead. Do not sand, grind or burn them. Wash hands before eating, keep children away, and never melt lead indoors."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_cables_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f68_cables_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Water entry is the chief enemy. One pinhole lets moisture creep along paper insulation for many metres. Cable ends must be sealed whenever left, even for a night. Sharp bends crack sheaths; keep the bend radius generous, at least about ten times the cable diameter as a general guide."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Splitting a pair, by joining one wire from each of two pairs into a circuit, passes a continuity test yet produces severe crosstalk. Keep pairs together through every joint."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Burning insulation to bare a conductor releases harmful smoke and weakens the metal. Strip mechanically."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Buried and ducted routes may share trenches or pits with power cables, gas or foul air. Locate services before digging, hand dig near them, never cut an unidentified cable, and never enter a pit without ventilation and a watcher outside."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f68_cables_build",
+    "floorId": "floor_68",
+    "subjectId": "f68_cables",
+    "shelf": "Build",
+    "title": "Making and laying cable from scratch",
+    "description": "Insulated conductors bundled and protected to carry signals reliably through air, ground and water.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f68_cables_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f68_cables_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Drawn copper from [[Wire Drawing]] (floor 38).",
+                  "Insulating methods from [[Wire and Insulation]] (floor 65) and [[Rubber and Plastics Basics]] (floor 62).",
+                  "Pitch from [[Tar and Pitch]] (floor 17).",
+                  "Twisting and laying skills from [[Fibre and Cordage]] (floor 7).",
+                  "Route mapping from [[Mapping the Area]] (floor 9) and [[Surveying]] (floor 29).",
+                  "Soldering from [[Welding and Soldering]] (floor 38)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Decide between overhead, buried and underwater routes. Overhead is cheapest to repair; buried is protected from wind but harder to fault-find; underwater is the most demanding and should be tried only on short crossings after land cable works well."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Count the circuits needed now and add spare pairs, perhaps a quarter more, since adding pairs later is far costlier than including them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_cables_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f68_cables_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Prepare conductors",
+                    "detail": "Cut equal lengths of clean annealed wire. Test each for continuity and measure its resistance."
+                  },
+                  {
+                    "title": "Insulate",
+                    "detail": "Wrap each wire with two overlapping layers of paper or cloth tape in opposite directions, or coat by drawing through compound. Check for bare spots by running the wire through a damp pad connected to a battery and indicator against the conductor, at low voltage."
+                  },
+                  {
+                    "title": "Twist pairs",
+                    "detail": "Use a simple twisting frame to give one full turn every 5 to 15 cm, varying the length between pairs. Tag both ends with matching labels."
+                  },
+                  {
+                    "title": "Lay up the bundle",
+                    "detail": "Gather pairs in a gentle spiral and bind with tape. Add a spare marker thread to help identification."
+                  },
+                  {
+                    "title": "Dry and seal",
+                    "detail": "Warm gently until paper is thoroughly dry, then impregnate or enclose in a continuous waterproof jacket. Cap ends at once."
+                  },
+                  {
+                    "title": "Test before laying",
+                    "detail": "Check every wire for continuity, and every wire against all others and the outer covering for leakage. Soak the sealed length in water and test again."
+                  },
+                  {
+                    "title": "Lay the cable",
+                    "detail": "Trench to at least half a metre, deeper where ploughed, bed on stone-free soil, snake it slightly to allow movement, cover with soil, place a warning layer and finish filling. For overhead use, hang from a separate supporting steel wire with rings or lashing."
+                  },
+                  {
+                    "title": "Joint",
+                    "detail": "Stagger the joints of separate wires, twist and solder, slide insulating sleeves over each, bind, enclose in a sealed box and label."
+                  },
+                  {
+                    "title": "Record",
+                    "detail": "Draw the route with distances from fixed landmarks and note every joint, pair assignment and resistance."
+                  }
+                ]
+              },
+              {
+                "kind": "warning",
+                "level": "caution",
+                "text": "Hot pitch and wax cause deep burns and can ignite. Heat gently over a controlled source, never with water nearby, and keep a lid and sand ready."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_cables_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f68_cables_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "For each pair, short the far end and measure loop resistance; it should match calculation and agree with the other pairs. Open the far end and measure insulation. Finally, send speech or tone on one pair and listen on its neighbours for crosstalk."
+              },
+              {
+                "kind": "table",
+                "columns": ["Reading", "Meaning", "Next action"],
+                "rows": [
+                  ["Infinite loop resistance", "Break", "Check joints; localise by section"],
+                  [
+                    "Loop resistance too low",
+                    "Short before the far end",
+                    "Estimate distance from resistance per metre"
+                  ],
+                  ["Low insulation", "Water or damaged covering", "Disconnect sections to isolate"],
+                  ["Crosstalk", "Split or untwisted pair", "Trace colour order at joints"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "A short circuit can often be located by arithmetic: divide measured loop resistance by the resistance per metre of two wires to find the distance. The estimate is only as good as your records and meter, so dig with margin on both sides."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Patrol the route after floods, ploughing and building work. Put marker stones at bends and joints so that the next worker can find them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_cables_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f68_cables_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Sound cable allows many private circuits to run together into a central office, which makes [[Exchanges]] practical. It also connects instruments in power stations, railway signal posts and clinics."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Coaxial and carefully balanced lines later feed [[Antennas]] with high frequency power. The discipline of sealed joints, pair records and distance measurement carries into every later network."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Store spare cable on drums, ends sealed, out of sunlight and off damp floors, with a tag giving length, pair count and last test date."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f68_exchanges_understand",
+    "floorId": "floor_68",
+    "subjectId": "f68_exchanges",
+    "shelf": "Understand",
+    "title": "How exchanges work",
+    "description": "Central points that connect any telephone line to any other on request.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "beginner",
+    "readingMinutes": 2,
+    "chapters": [
+      {
+        "id": "f68_exchanges_understand_c1",
+        "title": "Core principles",
+        "pages": [
+          {
+            "id": "f68_exchanges_understand_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "If every user had a direct line to every other, ten users would need forty-five lines and a hundred would need nearly five thousand. An exchange brings one line from each user to a central point and joins two of them only while they talk, so a hundred users need just a hundred lines."
+              },
+              {
+                "kind": "paragraph",
+                "text": "In a manual exchange each line ends in a socket with a signal that shows when the user is calling. The operator answers, learns who is wanted, rings that line and links the two sockets with a flexible cord. When the call ends, a clearing signal tells the operator to remove the cord."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Not everyone talks at once, so an exchange needs far fewer connecting paths than half its lines. Traffic engineers measure load as the average number of calls in progress. Observe your own busy hour and add a margin."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_exchanges_understand_c2",
+        "title": "Materials and how to recognise them",
+        "pages": [
+          {
+            "id": "f68_exchanges_understand_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Jacks and plugs: salvaged sets are ideal; otherwise sturdy brass pins and spring sockets with a consistent layout.",
+                  "Drop indicators: a small electromagnet releases a hinged flap that shows the line number.",
+                  "Connecting cords: very flexible stranded pairs with strong ends and counterweights.",
+                  "Keys or switches: connect the operator set or ringing generator to a chosen cord.",
+                  "Distribution frame: a rack where outside lines are terminated, protected and cross-connected to the board."
+                ]
+              },
+              {
+                "kind": "table",
+                "columns": ["System", "How it switches", "Suits"],
+                "rows": [
+                  ["Party line", "All hear; coded rings", "A few nearby users"],
+                  ["Simple switch panel", "Hand switches join pairs", "Under about ten lines"],
+                  ["Cord switchboard", "Plugs and sockets", "Tens to hundreds of lines"],
+                  [
+                    "Automatic step switching",
+                    "Dial pulses drive selectors",
+                    "Large systems with precision workshops"
+                  ]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Automatic electromechanical switches count pulses from a dial and step a contact arm to the chosen line. They require great precision and many identical parts, so treat them as a later project."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_exchanges_understand_c3",
+        "title": "Common mistakes and limits",
+        "pages": [
+          {
+            "id": "f68_exchanges_understand_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Poor labelling is the most frequent source of wrong connections. Number lines identically at the user's instrument, the pole route, the frame and the switchboard. Untidy wiring on the frame makes every fault slower to find."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A single operator without relief, a board with too few cords or no night alarm all cause emergencies to be missed. Operators hear private conversations and must be bound by clear rules of confidentiality and fair service."
+              },
+              {
+                "kind": "warning",
+                "level": "danger",
+                "text": "Outside lines can bring lightning or accidental power voltage into the exchange. Every line needs a fuse and arrestor on the frame, a good earth, and a disconnecting method. Operators should not handle the board during close lightning."
+              },
+              {
+                "kind": "paragraph",
+                "text": "A central exchange is a single point of failure. Fire, flood or loss of battery can silence everyone, so plan backup power, a protected room and at least one direct emergency line between critical sites."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  },
+  {
+    "id": "f68_exchanges_build",
+    "floorId": "floor_68",
+    "subjectId": "f68_exchanges",
+    "shelf": "Build",
+    "title": "Building a manual exchange from scratch",
+    "description": "Central points that connect any telephone line to any other on request.",
+    "editorial": {
+      "authors": ["Tower of Babel editorial team"],
+      "revised": "2026-11-29"
+    },
+    "difficulty": "intermediate",
+    "readingMinutes": 3,
+    "chapters": [
+      {
+        "id": "f68_exchanges_build_c1",
+        "title": "Before you start",
+        "pages": [
+          {
+            "id": "f68_exchanges_build_c1_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "list",
+                "items": [
+                  "Working instruments from [[Telephones]] and tested pairs from [[Cables]] (this floor).",
+                  "Protective earthing from [[Protection and Earthing]] (floor 67).",
+                  "Batteries with charging from [[Batteries and Cells]] (floor 64) and station power from [[Electrical Power]] (floor 67).",
+                  "Joinery from [[Sawing and Joinery]] (floor 8).",
+                  "Rules for public service agreed through [[Public Works Administration]] (floor 31)."
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Choose a dry, central, secure room above flood level with light, ventilation and space behind the board for repairs. Count the first users and design for about twice that number in the frame, even if the board starts small."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Make a wiring plan on paper showing every terminal from user line to jack. Do not cut wire until the plan has been checked by a second person."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_exchanges_build_c2",
+        "title": "Step by step",
+        "pages": [
+          {
+            "id": "f68_exchanges_build_c2_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "steps",
+                "steps": [
+                  {
+                    "title": "Build the distribution frame",
+                    "detail": "Mount numbered terminal pairs on an upright rack. Bring outside cables to one side and board wiring to the other, joined by short labelled jumpers."
+                  },
+                  {
+                    "title": "Protect each line",
+                    "detail": "Fit a fuse in series and a small gap arrestor to a heavy earth bar for both wires where lines come from outdoors."
+                  },
+                  {
+                    "title": "Make line units",
+                    "detail": "For each user fit a jack and a drop indicator across the line so that the user's magneto releases the flap. Inserting a plug should disconnect the indicator."
+                  },
+                  {
+                    "title": "Make cord circuits",
+                    "detail": "Each consists of two plugs, a flexible pair, a clearing indicator across it, and keys to switch the operator set or ringer to either end. Start with at least one cord circuit for every five to eight lines, then adjust to observed traffic."
+                  },
+                  {
+                    "title": "Build the operator position",
+                    "detail": "Fit headset or handset, ringing magneto, a clock, the directory and the log within easy reach."
+                  },
+                  {
+                    "title": "Add the night alarm",
+                    "detail": "Arrange a contact on each flap to sound a bell from a local battery when switched on."
+                  },
+                  {
+                    "title": "Test line by line",
+                    "detail": "Have an assistant ring from each instrument. Confirm the correct flap falls, speak, ring back and clear."
+                  },
+                  {
+                    "title": "Write procedures",
+                    "detail": "Specify the answering phrase, emergency priority, what to do for no answer, confidentiality and shift handover."
+                  },
+                  {
+                    "title": "Link other exchanges",
+                    "detail": "Run trunk lines between exchanges, label them separately and agree who calls whom and how a connection is released."
+                  }
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "Give emergency lines a distinct colour and position, and answer them first even if it means politely interrupting an ordinary operator task."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_exchanges_build_c3",
+        "title": "Check your work",
+        "pages": [
+          {
+            "id": "f68_exchanges_build_c3_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "Place several simultaneous calls and see whether the operator can manage them without crossing cords or losing track. Time the delay from ringing to answer in the busy hour. If callers often find every cord in use, add cord circuits."
+              },
+              {
+                "kind": "table",
+                "columns": ["Fault", "Where to look", "Action"],
+                "rows": [
+                  [
+                    "Flap does not fall",
+                    "Indicator coil, fuse or line",
+                    "Test at frame toward both sides"
+                  ],
+                  ["Flap falls by itself", "Short or damp line", "Remove jumper and isolate"],
+                  ["Silent connection", "Broken cord", "Swap cord and repair"],
+                  ["Faint on all calls", "Operator set or battery", "Test with known instrument"],
+                  ["Cross connection", "Labelling or insulation fault", "Trace against the plan"]
+                ]
+              },
+              {
+                "kind": "paragraph",
+                "text": "The frame is the natural test point: lifting a jumper splits the circuit into outside and inside halves, so one measurement shows where the fault lies."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Each week test every emergency line, the night alarm and the backup battery. Record results and have a second person sign them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f68_exchanges_build_c4",
+        "title": "What this unlocks",
+        "pages": [
+          {
+            "id": "f68_exchanges_build_c4_p1",
+            "type": "text",
+            "blocks": [
+              {
+                "kind": "paragraph",
+                "text": "An exchange turns separate wires into a public network in which any household, clinic, school or station can reach any other. Fire alarms, flood warnings and requests for a midwife can be handled within minutes."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Exchange work builds expertise in relays, organised wiring and logical switching, which later supports railway interlocking in [[Track and Signals]] and ideas used in computing. Where wire cannot reach, [[Radio Waves]] on the next floor provide the link, often terminating at the same operator's desk."
+              },
+              {
+                "kind": "paragraph",
+                "text": "Print a directory on the equipment of [[Printing Presses]] and reissue it when numbers change. Pair every operator with a trainee so that service continues day and night through illness and harvest."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bibliography": [],
+    "license": {
+      "name": "Proprietary (Tower of Babel)",
+      "attribution": "Tower of Babel editorial team",
+      "publicDomain": false
+    }
+  }
+]
