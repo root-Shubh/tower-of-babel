@@ -660,3 +660,19 @@ button {
   font-size: 0.9rem;
   opacity: 0.85;
 }
+
+/* Screen gutters (SVTOB-86). The top padding keeps titles clear of the Search button. */
+.subject,
+.book,
+.search {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: calc(var(--space-5) * 2) var(--space-3) var(--space-4);
+}
+
+.notes {
+  max-width: 720px;
+  margin-inline: auto;
+  padding-inline: var(--space-3);
+  padding-bottom: var(--space-5);
+}
