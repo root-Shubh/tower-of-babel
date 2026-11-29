@@ -3,8 +3,16 @@ import { App } from "../app/App";
 import { archiveFiles, readFiles, readResults, searchUrl } from "./archive";
 import { type Net, OnlineError, secure } from "./net";
 import { OnlineLibrary } from "./OnlineLibrary";
+import { candidates, useDownloads } from "./useDownloads";
 import { parseOpds } from "./opds";
 import { fileName, MAX_DOWNLOAD } from "./types";
+
+function Screen(props: { net: Net; onAdd: (files: File[]) => Promise<string[]> }) {
+  const downloads = useDownloads(props.onAdd, props.net);
+  return (
+    <OnlineLibrary net={props.net} downloads={downloads} onOpen={() => {}} onBack={() => {}} />
+  );
+}
 
 const results = JSON.stringify({
   response: {
@@ -103,43 +111,59 @@ describe("the online library screen", () => {
     fireEvent.click(screen.getByRole("button", { name: "Find" }));
   };
 
+  const add = async () =>
+    fireEvent.click(await screen.findByRole("button", { name: "Add Bees to your bookshelf" }));
+
   it("sends nothing until asked", () => {
     const asked: string[] = [];
-    render(<OnlineLibrary net={fakeNet(asked)} onAdd={async () => []} onBack={() => {}} />);
+    render(<Screen net={fakeNet(asked)} onAdd={async () => []} />);
     expect(asked).toEqual([]);
   });
 
-  it("searches, fetches a book and puts it on the shelf", async () => {
+  it("puts a book on the shelf with one tap", async () => {
     const added: string[] = [];
     render(
-      <OnlineLibrary
+      <Screen
         net={fakeNet()}
         onAdd={async (files) => {
           added.push(...files.map((f) => f.name));
           return ["own_1"];
         }}
-        onBack={() => {}}
       />,
     );
     search();
-    fireEvent.click(await screen.findByRole("button", { name: "Show files for Bees" }));
-    fireEvent.click(await screen.findByRole("button", { name: "Get Bees as EPUB" }));
-    expect(await screen.findByText(/On your shelf/)).toBeInTheDocument();
+    await add();
+    expect(await screen.findByText(/On your bookshelf/)).toBeInTheDocument();
     expect(added).toEqual(["Bees.epub"]);
+    expect(screen.getByRole("button", { name: "Read Bees" })).toBeInTheDocument();
   });
 
-  it("refuses a file that is too large before fetching it", async () => {
+  it("never fetches a file that is too large", async () => {
     const asked: string[] = [];
-    render(<OnlineLibrary net={fakeNet(asked)} onAdd={async () => ["x"]} onBack={() => {}} />);
+    render(<Screen net={fakeNet(asked)} onAdd={async () => ["x"]} />);
     search();
-    fireEvent.click(await screen.findByRole("button", { name: "Show files for Bees" }));
-    fireEvent.click(await screen.findByRole("button", { name: "Get Bees as PDF" }));
-    expect(await screen.findByRole("alert")).toHaveTextContent("larger than 60 MB");
-    expect(asked.some((url) => url.includes("/download/"))).toBe(false);
+    await add();
+    await screen.findByText(/On your bookshelf/);
+    expect(asked.filter((url) => url.endsWith(".pdf"))).toEqual([]);
+  });
+
+  it("tries the other format when one cannot be read, and says when none can", async () => {
+    const files = [
+      { format: "epub" as const, url: "https://a.test/a.epub", size: 9 },
+      { format: "pdf" as const, url: "https://a.test/a.pdf", size: 5 },
+    ];
+    expect(candidates(files).map((f) => f.format)).toEqual(["pdf", "epub"]);
+    render(<Screen net={fakeNet()} onAdd={async () => []} />);
+    search();
+    await add();
+    expect(await screen.findByRole("alert")).toHaveTextContent("could not be read");
+    expect(screen.getByRole("button", { name: "Add Bees to your bookshelf" })).toHaveTextContent(
+      "Try again",
+    );
   });
 
   it("remembers a catalogue and opens it", async () => {
-    render(<OnlineLibrary net={fakeNet()} onAdd={async () => []} onBack={() => {}} />);
+    render(<Screen net={fakeNet()} onAdd={async () => []} />);
     fireEvent.click(screen.getByRole("button", { name: "Other catalogues" }));
     fireEvent.change(screen.getByLabelText("Catalogue address"), {
       target: { value: "https://books.example.test/opds" },

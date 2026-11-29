@@ -6,6 +6,12 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- Larger books from an online library failed without a message, because the phone ran out of
+  memory. They now arrive in pieces, with progress, one tap adds them to the bookshelf, and
+  the download goes on if you leave the screen (SVTOB-99).
+
 ### Added
 
 - Find books online: search public-domain books on the Internet Archive or browse an OPDS

@@ -1,13 +1,15 @@
 import { useState } from "react";
-import { archiveFiles, searchArchive } from "./archive";
+import { searchArchive } from "./archive";
 import { loadCatalogs, storeCatalogs } from "./catalogs";
 import { deviceNet, type Net, OnlineError, secure } from "./net";
 import { parseOpds } from "./opds";
-import { type Download, fileName, type Listing, MAX_DOWNLOAD } from "./types";
+import { Progress, running } from "./Progress";
+import type { Listing } from "./types";
+import type { Downloads } from "./useDownloads";
 
 interface Props {
-  /** Puts a fetched file on the shelf; returns the new book's id, or nothing if refused. */
-  onAdd: (files: File[]) => Promise<string[]>;
+  downloads: Downloads;
+  onOpen: (place: string) => void;
   onBack: () => void;
   net?: Net;
 }
@@ -24,14 +26,12 @@ interface Results {
  * Finds books in open libraries and brings them to the bookshelf (SVTOB-98). Nothing is
  * requested until the explorer presses a button.
  */
-export function OnlineLibrary({ onAdd, onBack, net = deviceNet }: Props) {
+export function OnlineLibrary({ downloads, onOpen, onBack, net = deviceNet }: Props) {
   const [source, setSource] = useState<Source>("archive");
   const [words, setWords] = useState("");
   const [address, setAddress] = useState("");
   const [catalogs, setCatalogs] = useState(loadCatalogs);
   const [results, setResults] = useState<Results>();
-  const [files, setFiles] = useState<Record<string, Download[]>>({});
-  const [shelved, setShelved] = useState<ReadonlySet<string>>(new Set());
   const [busy, setBusy] = useState("");
   const [problem, setProblem] = useState("");
 
@@ -82,24 +82,6 @@ export function OnlineLibrary({ onAdd, onBack, net = deviceNet }: Props) {
     setAddress("");
     void browse(url);
   };
-
-  const showFiles = (entry: Listing) =>
-    run("Looking for files…", async () => {
-      const found = await archiveFiles(net, entry.id);
-      setFiles((all) => ({ ...all, [entry.id]: found }));
-      if (!found.length) throw new OnlineError("This book has no file that can be downloaded.");
-    });
-
-  const download = (entry: Listing, file: Download) =>
-    run(`Downloading ${entry.title}…`, async () => {
-      const tooBig = "That file is larger than 60 MB. Try the other format.";
-      if ((file.size ?? 0) > MAX_DOWNLOAD) throw new OnlineError(tooBig);
-      const data = await net.bytes(file.url);
-      if (data.length > MAX_DOWNLOAD) throw new OnlineError(tooBig);
-      const added = await onAdd([new File([data.slice()], fileName(entry.title, file.format))]);
-      if (!added.length) throw new OnlineError("The file arrived but could not be read.");
-      setShelved((all) => new Set(all).add(entry.id));
-    });
 
   const choose = (next: Source) => {
     setSource(next);
@@ -237,16 +219,14 @@ export function OnlineLibrary({ onAdd, onBack, net = deviceNet }: Props) {
           {results.entries.length === 0 ? <p className="card__empty">Nothing found.</p> : null}
           <ul className="online__results">
             {results.entries.map((entry) => {
-              const offered = entry.downloads.length ? entry.downloads : files[entry.id];
+              const job = downloads.jobs[entry.id];
               return (
                 <li key={entry.id} className="online__book">
                   <p className="online__title">{entry.title}</p>
                   <p className="online__detail">
                     {[entry.author, entry.detail].filter(Boolean).join(" · ")}
                   </p>
-                  {shelved.has(entry.id) ? (
-                    <p className="online__done">✓ On your shelf, under Unsorted</p>
-                  ) : entry.open ? (
+                  {entry.open ? (
                     <button
                       type="button"
                       className="name-form__button"
@@ -255,32 +235,36 @@ export function OnlineLibrary({ onAdd, onBack, net = deviceNet }: Props) {
                     >
                       Open
                     </button>
-                  ) : offered ? (
+                  ) : job && running(job) ? (
+                    <Progress job={job} />
+                  ) : job?.phase === "done" ? (
                     <div className="online__files">
-                      {offered.map((file) => (
-                        <button
-                          key={file.format}
-                          type="button"
-                          className="name-form__button"
-                          disabled={!!busy}
-                          aria-label={`Get ${entry.title} as ${file.format.toUpperCase()}`}
-                          onClick={() => void download(entry, file)}
-                        >
-                          Get {file.format.toUpperCase()}
-                          {file.size ? ` · ${(file.size / 1048576).toFixed(1)} MB` : ""}
-                        </button>
-                      ))}
+                      <p className="online__done">✓ On your bookshelf</p>
+                      <button
+                        type="button"
+                        className="name-form__button"
+                        aria-label={`Read ${entry.title}`}
+                        onClick={() => onOpen("own:" + job.bookId)}
+                      >
+                        Read
+                      </button>
                     </div>
                   ) : (
-                    <button
-                      type="button"
-                      className="name-form__button"
-                      disabled={!!busy}
-                      aria-label={`Show files for ${entry.title}`}
-                      onClick={() => void showFiles(entry)}
-                    >
-                      Show files
-                    </button>
+                    <>
+                      {job?.message ? (
+                        <p className="shelves__problems" role="alert">
+                          {job.message}
+                        </p>
+                      ) : null}
+                      <button
+                        type="button"
+                        className="name-form__button"
+                        aria-label={`Add ${entry.title} to your bookshelf`}
+                        onClick={() => downloads.start(entry)}
+                      >
+                        {job ? "Try again" : "Add to bookshelf"}
+                      </button>
+                    </>
                   )}
                 </li>
               );

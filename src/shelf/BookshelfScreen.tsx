@@ -1,4 +1,6 @@
 import { useRef, useState } from "react";
+import { Progress, running } from "../online/Progress";
+import type { Job } from "../online/useDownloads";
 import { ACCEPT } from "./importFile";
 import {
   addGenre,
@@ -23,6 +25,8 @@ interface Props {
   onOpen: (place: string) => void;
   onBack: () => void;
   onFindOnline?: () => void;
+  /** Books on their way from an online library. */
+  downloads?: Readonly<Record<string, Job>>;
 }
 
 /**
@@ -111,6 +115,14 @@ export function BookshelfScreen(props: Props) {
       ) : null}
 
       {shelf.adding ? <p role="status">Adding {shelf.adding}…</p> : null}
+      {Object.values(props.downloads ?? {})
+        .filter(running)
+        .map((job) => (
+          <div key={job.id} className="online__book">
+            <p className="online__title">{job.title}</p>
+            <Progress job={job} />
+          </div>
+        ))}
       {shelf.problems.length ? (
         <ul className="shelves__problems" role="alert">
           {shelf.problems.map((problem) => (

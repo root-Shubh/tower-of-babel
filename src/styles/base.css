@@ -1689,3 +1689,15 @@ button {
   color: var(--color-accent);
   font-weight: 600;
 }
+
+/* Downloads on their way to the shelf (SVTOB-99) */
+.download {
+  display: grid;
+  gap: var(--space-1);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.online__files {
+  align-items: center;
+}
