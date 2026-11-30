@@ -165,7 +165,7 @@ describe("reading helpers", () => {
     expect(loadStop("b")).toBe(0.42);
     localStorage.setItem("tob.readerStops.v1", "{oops");
     expect(loadStop("b")).toBe(0);
-    saveSettings({ theme: "pink" as never, font: "serif", spacing: "normal", size: 99 });
+    saveSettings({ ...loadSettings(), theme: "pink" as never, size: 99 });
     expect(loadSettings()).toMatchObject({ theme: "light", size: 2 });
   });
 });
