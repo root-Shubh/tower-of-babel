@@ -1,5 +1,6 @@
 import { useId } from "react";
 import type { DiagramBlock, Shape } from "../content/schema";
+import { Zoomable } from "../reader/ZoomView";
 
 export const DIAGRAM_WIDTH = 320;
 
@@ -12,29 +13,31 @@ export function Diagram({ block }: { block: DiagramBlock }) {
   return (
     <figure className="diagram">
       <figcaption className="diagram__title">{block.title}</figcaption>
-      <svg
-        className="diagram__art"
-        viewBox={`0 0 ${DIAGRAM_WIDTH} ${block.height}`}
-        role="img"
-        aria-label={`Diagram: ${block.title}`}
-      >
-        <defs>
-          <marker
-            id={arrow}
-            viewBox="0 0 10 10"
-            refX="8"
-            refY="5"
-            markerWidth="5"
-            markerHeight="5"
-            orient="auto-start-reverse"
-          >
-            <path className="diagram__head" d="M0 0 10 5 0 10z" />
-          </marker>
-        </defs>
-        {block.shapes.map((shape, i) => (
-          <Drawn key={i} shape={shape} arrow={arrow} />
-        ))}
-      </svg>
+      <Zoomable label={block.title}>
+        <svg
+          className="diagram__art"
+          viewBox={`0 0 ${DIAGRAM_WIDTH} ${block.height}`}
+          role="img"
+          aria-label={`Diagram: ${block.title}`}
+        >
+          <defs>
+            <marker
+              id={arrow}
+              viewBox="0 0 10 10"
+              refX="8"
+              refY="5"
+              markerWidth="5"
+              markerHeight="5"
+              orient="auto-start-reverse"
+            >
+              <path className="diagram__head" d="M0 0 10 5 0 10z" />
+            </marker>
+          </defs>
+          {block.shapes.map((shape, i) => (
+            <Drawn key={i} shape={shape} arrow={arrow} />
+          ))}
+        </svg>
+      </Zoomable>
       {block.caption ? <p className="diagram__caption">{block.caption}</p> : null}
     </figure>
   );

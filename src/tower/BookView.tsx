@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 import type { Block, Book } from "../content/schema";
 import { Diagram } from "./Diagram";
+import { Illustration } from "./Illustration";
 import { blockTexts, type LinkGraph, ownPlaces, type Part } from "../links/graph";
 import { TextSize, useTextSize } from "../reader/textSize";
 
@@ -154,6 +155,8 @@ function BlockView({ block, text }: { block: Block; text: (item: number) => Reac
   switch (block.kind) {
     case "diagram":
       return <Diagram block={block} />;
+    case "illustration":
+      return <Illustration block={block} />;
     case "heading":
       return <h3 className="book__heading">{block.text}</h3>;
     case "paragraph":

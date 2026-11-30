@@ -203,6 +203,17 @@ export type Shape = z.infer<typeof Shape>;
 export const Block = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("heading"), text: Text }),
   z.object({
+    kind: z.literal("illustration"),
+    /** A picture shipped inside the app. */
+    file: z.string().regex(/^illustrations\/[a-z0-9_-]+\.(jpg|png)$/),
+    alt: Text,
+    caption: Text.optional(),
+    author: Text,
+    licence: Text,
+    /** The file's name on Wikimedia Commons. Shown as text; never loaded. */
+    source: Text,
+  }),
+  z.object({
     kind: z.literal("diagram"),
     title: Text,
     caption: Text.optional(),
@@ -248,6 +259,7 @@ export const Block = z.discriminatedUnion("kind", [
 ]);
 export type Block = z.infer<typeof Block>;
 export type DiagramBlock = Extract<Block, { kind: "diagram" }>;
+export type IllustrationBlock = Extract<Block, { kind: "illustration" }>;
 
 export const Page = z.object({
   id: Id,
