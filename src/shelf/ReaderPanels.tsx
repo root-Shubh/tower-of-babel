@@ -1,7 +1,17 @@
 import { useEffect, useMemo, useState } from "react";
 import { findInBook, MOST } from "../reader/find";
+import type { Highlight } from "../reader/highlights";
 import type { Bookmark } from "../reader/marks";
-import { FONTS, READER_SIZES, type ReaderSettings, SPACINGS, THEMES } from "../reader/settings";
+import {
+  ALIGNS,
+  DIMS,
+  MARGINS,
+  FONTS,
+  READER_SIZES,
+  type ReaderSettings,
+  SPACINGS,
+  THEMES,
+} from "../reader/settings";
 import { type OutlineEntry, pdfOutline } from "./pdf";
 import type { OwnContent } from "./types";
 
@@ -176,7 +186,7 @@ export function Appearance(props: {
   zoom?: { value: number; onChange: (zoom: number) => void };
 }) {
   const { settings, onChange, zoom } = props;
-  const choices = <K extends "theme" | "font" | "spacing">(
+  const choices = <K extends "theme" | "font" | "spacing" | "margin" | "align" | "dim">(
     label: string,
     key: K,
     options: Record<string, string>,
@@ -199,6 +209,7 @@ export function Appearance(props: {
   return (
     <>
       {choices("Colours", "theme", THEMES)}
+      {choices("Shade the screen", "dim", DIMS)}
       {zoom ? (
         <fieldset className="reader__choice">
           <legend>Page size (or pinch with two fingers)</legend>
@@ -239,8 +250,46 @@ export function Appearance(props: {
           </fieldset>
           {choices("Lettering", "font", FONTS)}
           {choices("Line spacing", "spacing", SPACINGS)}
+          {choices("Margins", "margin", MARGINS)}
+          {choices("Edges", "align", ALIGNS)}
         </>
       )}
     </>
+  );
+}
+
+export function Highlights(props: {
+  highlights: Highlight[];
+  onJump: Jump;
+  onRemove: (highlight: Highlight) => void;
+}) {
+  if (!props.highlights.length) {
+    return (
+      <p className="card__empty">Press and hold on words to select them, then tap Highlight.</p>
+    );
+  }
+  return (
+    <ol className="reader__list">
+      {props.highlights.map((h) => (
+        <li key={`${h.position}:${h.block}:${h.text}`} className="saved__row">
+          <button
+            type="button"
+            className="reader__entry"
+            onClick={() => props.onJump(h.position, { block: h.block })}
+          >
+            <mark>{h.text}</mark>
+            <span className="trail__meta"> chapter {h.position + 1}</span>
+          </button>
+          <button
+            type="button"
+            className="text-action"
+            aria-label={`Remove highlight ${h.text}`}
+            onClick={() => props.onRemove(h)}
+          >
+            Remove
+          </button>
+        </li>
+      ))}
+    </ol>
   );
 }

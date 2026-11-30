@@ -8,10 +8,18 @@ import {
   saveStop,
   toggleBookmark,
 } from "../reader/marks";
-import { loadSettings, type ReaderSettings, saveSettings } from "../reader/settings";
+import {
+  addHighlight,
+  type Highlight,
+  loadHighlights,
+  removeHighlight,
+  saveHighlights,
+} from "../reader/highlights";
+import { loadSettings, READER_SIZES, type ReaderSettings, saveSettings } from "../reader/settings";
+import { ZOOMS } from "../reader/ZoomView";
 import { Chapter } from "./Chapter";
 import { PdfPage } from "./PdfPage";
-import { Appearance, Contents, Find, type Jump, Marks } from "./ReaderPanels";
+import { Appearance, Contents, Find, Highlights, type Jump, Marks } from "./ReaderPanels";
 import { getContent, getFile } from "./store";
 import type { OwnContent, OwnMeta } from "./types";
 
@@ -27,6 +35,7 @@ const PANELS = {
   contents: "Contents",
   find: "Search",
   marks: "Bookmarks",
+  lights: "Highlights",
   look: "Appearance",
   notes: "Notes",
 } as const;
@@ -34,6 +43,13 @@ type Panel = keyof typeof PANELS;
 
 /** A finger must travel this far sideways to turn the page. */
 const SWIPE = 60;
+/** Pixels moved at each step of automatic scrolling, slow to fast. */
+const SPEEDS = [0.6, 1.2, 2.4];
+const SPEED_NAMES = ["Slow", "Medium", "Fast"];
+const WORDS_A_MINUTE = 200;
+
+const spread = (touches: React.TouchList) =>
+  Math.hypot(touches[0]!.clientX - touches[1]!.clientX, touches[0]!.clientY - touches[1]!.clientY);
 
 /**
  * Reads one of the explorer's own books, full screen (SVTOB-102): tap the sides or swipe to
@@ -51,6 +67,12 @@ export function OwnReader({ book, onBack, onPosition, notes }: Props) {
   const [zoom, setZoom] = useState(1);
   const [query, setQuery] = useState("");
   const [jumps, setJumps] = useState(0);
+  const [highlights, setHighlights] = useState(() => loadHighlights(book.id));
+  /** Words selected on the page, ready to be highlighted. */
+  const [selection, setSelection] = useState<Highlight>();
+  /** Speed of automatic scrolling, or nothing when it is off. */
+  const [auto, setAuto] = useState<number>();
+  const pinch = useRef<number | null>(null);
   const page = useRef<HTMLDivElement>(null);
   /** Where to scroll once the chapter or page is on screen. */
   const target = useRef<{ offset?: number; block?: number }>({ offset: loadStop(book.id) });
@@ -78,6 +100,40 @@ export function OwnReader({ book, onBack, onPosition, notes }: Props) {
       void lock?.then((held) => held?.release()).catch(() => {});
     };
   }, []);
+
+  // Follows what is selected, so it can be highlighted.
+  useEffect(() => {
+    if (pdf) return;
+    const follow = () => {
+      const chosen = window.getSelection();
+      const text = chosen?.toString().trim() ?? "";
+      const node = chosen?.anchorNode;
+      const element = node instanceof Element ? node : node?.parentElement;
+      const block = element?.closest("[data-block]");
+      if (!text || !block || !page.current?.contains(block)) return setSelection(undefined);
+      // A selection running over several paragraphs keeps its first.
+      const first = text.split(String.fromCharCode(10))[0]!.trim();
+      setSelection({ position, block: Number(block.getAttribute("data-block")), text: first });
+    };
+    document.addEventListener("selectionchange", follow);
+    return () => document.removeEventListener("selectionchange", follow);
+  }, [pdf, position]);
+
+  useEffect(() => {
+    if (auto === undefined) return;
+    // Fractions of a pixel are saved up, since a page scrolls by whole ones.
+    let owed = 0;
+    const timer = setInterval(() => {
+      const view = page.current;
+      if (!view) return;
+      owed += SPEEDS[auto]!;
+      const whole = Math.floor(owed);
+      owed -= whole;
+      view.scrollTop += whole;
+      if (view.scrollTop >= view.scrollHeight - view.clientHeight - 1) setAuto(undefined);
+    }, 40);
+    return () => clearInterval(timer);
+  }, [auto, position]);
 
   useLayoutEffect(() => {
     const view = page.current;
@@ -121,6 +177,25 @@ export function OwnReader({ book, onBack, onPosition, notes }: Props) {
   };
 
   const content = loaded && loaded !== "missing" ? loaded.content : undefined;
+  const words = (content?.chapters[position]?.blocks ?? []).reduce(
+    (sum, block) => sum + ("text" in block ? block.text.split(/\s+/).length : 0),
+    0,
+  );
+  const minutes = Math.ceil((words * (1 - offset)) / WORDS_A_MINUTE);
+  const light = (next: Highlight[]) => {
+    setHighlights(next);
+    saveHighlights(book.id, next);
+  };
+  // Enlarges a PDF page, or the lettering of other books.
+  const canShrink = pdf ? zoom > 1 : settings.size > 0;
+  const canGrow = pdf ? zoom < 4 : settings.size < READER_SIZES - 1;
+  const enlarge = (way: 1 | -1) => {
+    if (pdf) {
+      const next =
+        way === 1 ? ZOOMS.find((z) => z > zoom) : [...ZOOMS].reverse().find((z) => z < zoom);
+      if (next) setZoom(next);
+    } else if (way === 1 ? canGrow : canShrink) change({ size: settings.size + way });
+  };
   const chapterName = content?.chapters[position]?.title;
   const here: Bookmark = {
     position,
@@ -156,6 +231,8 @@ export function OwnReader({ book, onBack, onPosition, notes }: Props) {
         `reader--${settings.font}`,
         `reader--${settings.spacing}`,
         `reader--size${settings.size}`,
+        `reader--margin-${settings.margin}`,
+        `reader--${settings.align}`,
       ].join(" ")}
       aria-labelledby="own-title"
     >
@@ -173,7 +250,7 @@ export function OwnReader({ book, onBack, onPosition, notes }: Props) {
         </p>
         <nav className="reader__tools" aria-label="Reading tools">
           {(Object.keys(PANELS) as Panel[])
-            .filter((name) => name !== "notes" || notes)
+            .filter((name) => (name !== "notes" || notes) && (name !== "lights" || !pdf))
             .map((name) => (
               <button
                 key={name}
@@ -211,6 +288,7 @@ export function OwnReader({ book, onBack, onPosition, notes }: Props) {
           saveStop(book.id, down);
         }}
         onClick={(event) => {
+          if (auto !== undefined) return setAuto(undefined);
           if ((event.target as Element).closest("button, a, input, select")) return;
           if (window.getSelection()?.toString()) return;
           const box = event.currentTarget.getBoundingClientRect();
@@ -221,13 +299,24 @@ export function OwnReader({ book, onBack, onPosition, notes }: Props) {
         }}
         onTouchStart={(event) => {
           const finger = event.touches[0]!;
+          pinch.current = !pdf && event.touches.length === 2 ? spread(event.touches) : null;
           // Two fingers enlarge, and an enlarged page is dragged about: neither turns.
           touch.current =
             event.touches.length === 1 && zoom === 1
               ? { x: finger.clientX, y: finger.clientY }
               : null;
         }}
+        onTouchMove={(event) => {
+          // Two fingers moving apart or together change the size of the words.
+          if (pinch.current === null || event.touches.length !== 2) return;
+          const ratio = spread(event.touches) / pinch.current;
+          if (ratio > 1.2 || ratio < 0.83) {
+            enlarge(ratio > 1 ? 1 : -1);
+            pinch.current = spread(event.touches);
+          }
+        }}
         onTouchEnd={(event) => {
+          pinch.current = null;
           const from = touch.current;
           touch.current = null;
           if (!from) return;
@@ -249,7 +338,7 @@ export function OwnReader({ book, onBack, onPosition, notes }: Props) {
               <PdfPage file={loaded.file} page={position + 1} zoom={zoom} onZoom={setZoom} />
             ) : null
           ) : (
-            <Chapter content={content} index={position} />
+            <Chapter content={content} index={position} highlights={highlights} />
           )
         ) : null}
       </div>
@@ -281,6 +370,13 @@ export function OwnReader({ book, onBack, onPosition, notes }: Props) {
               onRemove={(mark) => keep(toggleBookmark(marks, mark))}
             />
           ) : null}
+          {panel === "lights" ? (
+            <Highlights
+              highlights={highlights}
+              onJump={jump}
+              onRemove={(h) => light(removeHighlight(highlights, h))}
+            />
+          ) : null}
           {panel === "look" ? (
             <Appearance
               settings={settings}
@@ -292,7 +388,63 @@ export function OwnReader({ book, onBack, onPosition, notes }: Props) {
         </section>
       ) : null}
 
+      {settings.dim !== "0" ? (
+        <div className={`reader__shade reader__shade--${settings.dim}`} aria-hidden="true" />
+      ) : null}
+
+      {selection && !panel ? (
+        <button
+          type="button"
+          className="reader__highlight"
+          // Pressing must not clear the selection first.
+          onPointerDown={(event) => event.preventDefault()}
+          onClick={() => {
+            light(addHighlight(highlights, selection));
+            window.getSelection()?.removeAllRanges();
+            setSelection(undefined);
+          }}
+        >
+          Highlight
+        </button>
+      ) : null}
+
       <footer className="reader__bottom" hidden={!bars}>
+        <div className="reader__quick">
+          <button
+            type="button"
+            className="reader__tool"
+            aria-label="Zoom out"
+            disabled={!content || !canShrink}
+            onClick={() => enlarge(-1)}
+          >
+            {pdf ? "− Zoom" : "A−"}
+          </button>
+          <button
+            type="button"
+            className="reader__tool"
+            aria-label="Zoom in"
+            disabled={!content || !canGrow}
+            onClick={() => enlarge(1)}
+          >
+            {pdf ? "+ Zoom" : "A+"}
+          </button>
+          <button
+            type="button"
+            className="reader__tool"
+            aria-pressed={auto !== undefined}
+            disabled={!content}
+            onClick={() => setAuto(auto === undefined ? 0 : auto < 2 ? auto + 1 : undefined)}
+          >
+            {auto === undefined ? "▶ Auto scroll" : `❚❚ ${SPEED_NAMES[auto]}`}
+          </button>
+          <span className="reader__left">
+            {pdf
+              ? `${Math.round(zoom * 100)}%`
+              : content && words > 0
+                ? `${Math.max(1, minutes)} min left in chapter`
+                : ""}
+          </span>
+        </div>
         <input
           className="reader__slider"
           type="range"

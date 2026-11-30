@@ -17,7 +17,8 @@ describe("reading times", () => {
     const wrong = loadCorePack()
       .books.map((book) => {
         const pages = book.chapters.flatMap((chapter) => chapter.pages);
-        const prose = pages.flatMap((p) => p.blocks).filter((block) => block.kind !== "diagram");
+        const drawn = new Set(["diagram", "illustration"]);
+        const prose = pages.flatMap((p) => p.blocks).filter((block) => !drawn.has(block.kind));
         const expected = Math.max(1, Math.round(words(prose) / 200));
         return { id: book.id, says: book.readingMinutes, expected };
       })
