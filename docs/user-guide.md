@@ -127,6 +127,12 @@ Twelve of the building guides open their steps with a labelled drawing, among th
 filter, pit latrine, well, kilns and splint. A drawing shows the arrangement, not exact
 scale: follow the written measurements.
 
+## Illustrations
+
+Seventeen of the Understand guides carry a picture from Wikimedia Commons, such as the
+skeleton, the hand pump and the rock cycle. Each shows its author and licence; the full list
+is in [illustration-credits.md](illustration-credits.md). Tap **Enlarge** to look closer.
+
 ## The Tower
 
 The Tower has 100 floors. Tap any floor to enter it. Floors you have visited are marked.
