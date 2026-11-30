@@ -67,6 +67,14 @@ Your books open full screen and remember where you stopped.
 - **Appearance:** light, sepia or dark, text size, lettering and line spacing. For a PDF,
   pinch with two fingers or choose a page size.
 - **Notes** keeps your notes on the book.
+- **Zoom:** the buttons at the bottom enlarge a PDF page, or the words of other books; two
+  fingers do the same.
+- **Highlights:** press and hold on words to select them, then tap **Highlight**.
+  **Highlights** lists them. Not available for PDFs.
+- **Auto scroll** moves the page for you; tap it again for faster speeds, or the page to stop.
+- **Appearance** can also shade the screen, change margins and justify the text. The bar
+  shows about how long is left in the chapter.
+- Pictures and diagrams have **Enlarge**, then zoom in and out and drag.
 
 ## Find books online
 
@@ -118,6 +126,12 @@ beyond. Every section has two guides on the path: **Understand**, then **Build**
 Twelve of the building guides open their steps with a labelled drawing, among them the water
 filter, pit latrine, well, kilns and splint. A drawing shows the arrangement, not exact
 scale: follow the written measurements.
+
+## Illustrations
+
+Seventeen of the Understand guides carry a picture from Wikimedia Commons, such as the
+skeleton, the hand pump and the rock cycle. Each shows its author and licence; the full list
+is in [illustration-credits.md](illustration-credits.md). Tap **Enlarge** to look closer.
 
 ## The Tower
 
