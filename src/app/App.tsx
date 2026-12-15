@@ -7,7 +7,6 @@ import {
   useRef,
   useState,
 } from "react";
-import { App as NativeApp } from "@capacitor/app";
 import { floorsInOrder, loadCorePack, subjectsOnFloor } from "../content/library";
 import { HomeBase } from "../homebase/HomeBase";
 import { addNote, deleteNote, editNote, loadNotes, type Note, saveNotes } from "../notes/notes";
@@ -26,6 +25,7 @@ import { doneSections, guidePath, loadDone, neighbours, saveDone } from "../prog
 import { useShelf } from "../shelf/useShelf";
 import { useShelfView } from "../shelf/view";
 import { loadSaved, storeSaved, toggleSaved } from "../progress/saved";
+import { platform } from "../platform";
 import { OnlineLibrary } from "../online/OnlineLibrary";
 import { useDownloads } from "../online/useDownloads";
 import { SearchView } from "../search/SearchView";
@@ -155,18 +155,14 @@ export function App() {
 
   // Android hardware back button walks the history instead of closing the app.
   useEffect(() => {
-    const listener = NativeApp.addListener("backButton", () => navigate({ type: "back" }));
-    return () => {
-      void listener.then((handle) => handle.remove());
-    };
+    return platform.onBack(() => navigate({ type: "back" }));
   }, [navigate]);
 
   useEffect(() => {
     if (!state.exitRequested) return;
     dispatch({ type: "exitHandled" });
-    NativeApp.exitApp().catch(() => {
-      // Not available on the web build; staying on the Home Base is the right outcome.
-    });
+    // Where the platform cannot close the app, staying on the Home Base is the right outcome.
+    void platform.exit();
   }, [state.exitRequested]);
 
   const location = entry.location;

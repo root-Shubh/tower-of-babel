@@ -22,6 +22,12 @@ All notable changes to The Tower of Babel are recorded here. The format follows
   several sort orders and filters, undo, and one tap back to your own arrangement, which is
   never changed (SVTOB-101).
 
+### Changed
+
+- All device access (the Android back button and closing the app) now goes through one
+  platform module, so Android, iOS and the web build behave the same and a new platform
+  needs changes in one folder only (SVTOB-106).
+
 ### Security
 
 - Downloaded books are checked before they are added: secure addresses and redirects, the

@@ -66,6 +66,10 @@ branch.
 - **Offline only.** No network calls at runtime, no remote fonts, images, map
   tiles, analytics or APIs. A unit test fails the build if the app source
   references a remote URL.
+- **One doorway to the device.** Screens and logic never import Capacitor plugins
+  directly. They use `src/platform` (back button, exit, platform name). Network
+  access stays in `src/online`. Android and iOS must behave the same, so add a
+  test in `src/platform` for every new device feature.
 - **Floor dependencies.** A topic may only depend on topics on its own floor or
   lower floors. `npm run validate:content` enforces this and runs in CI.
 - **Content is data.** Knowledge content lives in `content/`, never in
