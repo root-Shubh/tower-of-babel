@@ -61,6 +61,28 @@ branch.
 9. **Update Jira:** comment with the summary and the PR link, then move the
    ticket to Done.
 
+## Building for iOS
+
+You need a Mac with Xcode 26.0 or later (including the Command Line Tools) and Node 22 or
+later. The app targets iOS 15.0 or later and uses Swift Package Manager, so CocoaPods is
+not needed.
+
+```bash
+npm ci
+npm run build
+npx cap sync ios
+npx cap open ios
+```
+
+In Xcode, choose a simulator and press **Run**. To run on an iPhone, first select your
+team under **Signing & Capabilities** for the `App` target. Do not commit your team or
+certificate settings.
+
+Run `npm run build` and `npx cap sync ios` again after changing the web code.
+
+CI builds for the iOS simulator without signing. The app has not yet been verified on a
+physical iPhone (SVTOB-76).
+
 ## Rules that never bend
 
 - **Offline only.** No network calls at runtime, no remote fonts, images, map
