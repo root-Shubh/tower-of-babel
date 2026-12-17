@@ -61,11 +61,37 @@ branch.
 9. **Update Jira:** comment with the summary and the PR link, then move the
    ticket to Done.
 
+## Building for iOS
+
+You need a Mac with Xcode 26.0 or later (including the Command Line Tools) and Node 22 or
+later. The app targets iOS 15.0 or later and uses Swift Package Manager, so CocoaPods is
+not needed.
+
+```bash
+npm ci
+npm run build
+npx cap sync ios
+npx cap open ios
+```
+
+In Xcode, choose a simulator and press **Run**. To run on an iPhone, first select your
+team under **Signing & Capabilities** for the `App` target. Do not commit your team or
+certificate settings.
+
+Run `npm run build` and `npx cap sync ios` again after changing the web code.
+
+CI builds for the iOS simulator without signing. The app has not yet been verified on a
+physical iPhone (SVTOB-76).
+
 ## Rules that never bend
 
 - **Offline only.** No network calls at runtime, no remote fonts, images, map
   tiles, analytics or APIs. A unit test fails the build if the app source
   references a remote URL.
+- **One doorway to the device.** Screens and logic never import Capacitor plugins
+  directly. They use `src/platform` (back button, exit, platform name). Network
+  access stays in `src/online`. Android and iOS must behave the same, so add a
+  test in `src/platform` for every new device feature.
 - **Floor dependencies.** A topic may only depend on topics on its own floor or
   lower floors. `npm run validate:content` enforces this and runs in CI.
 - **Content is data.** Knowledge content lives in `content/`, never in
