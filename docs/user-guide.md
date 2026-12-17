@@ -3,6 +3,9 @@
 The Tower of Babel is an offline knowledge archive. It uses the internet only when you
 search or download on the **Find books online** screen.
 
+The app is built for Android and iOS. The iOS version has not yet been checked on a
+physical iPhone. To build it yourself, see **Building for iOS** in `contributing.md`.
+
 ## Home Base
 
 Your study. The window shows the Tower, and its windows light up as you explore. Below it:
