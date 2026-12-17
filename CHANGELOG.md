@@ -8,6 +8,7 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ### Added
 
+- Instructions for building the iOS app, in the contributing guide (SVTOB-106).
 - Seventeen openly licensed illustrations from Wikimedia Commons in the guides, shipped with
   the app and credited (SVTOB-105).
 - Zoom buttons and pinch in your books, enlargeable pictures and diagrams, highlights, auto
@@ -21,6 +22,12 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 - Sort and filter your bookshelf: automatic shelves by file type, progress, author or source,
   several sort orders and filters, undo, and one tap back to your own arrangement, which is
   never changed (SVTOB-101).
+
+### Changed
+
+- All device access (the Android back button and closing the app) now goes through one
+  platform module, so Android, iOS and the web build behave the same and a new platform
+  needs changes in one folder only (SVTOB-106).
 
 ### Security
 
