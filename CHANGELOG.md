@@ -8,6 +8,7 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ### Added
 
+- Instructions for building the iOS app, in the contributing guide (SVTOB-106).
 - Seventeen openly licensed illustrations from Wikimedia Commons in the guides, shipped with
   the app and credited (SVTOB-105).
 - Zoom buttons and pinch in your books, enlargeable pictures and diagrams, highlights, auto
