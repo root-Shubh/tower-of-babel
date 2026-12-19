@@ -1,6 +1,6 @@
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { loadCorePack, subjectsOnFloor } from "../content/library";
-import { FloorPie, splitLabel } from "./FloorPie";
+import { FloorPie, SLOTS, slotOf, splitLabel } from "./FloorPie";
 
 const pack = loadCorePack();
 const floor1Subjects = subjectsOnFloor(pack, "floor_01");
@@ -35,6 +35,28 @@ describe("FloorPie", () => {
     render(<FloorPie subjects={[floor1Subjects[0]!]} onOpenSubject={() => {}} />);
     const path = document.querySelector(".pie__wedge");
     expect(path?.getAttribute("d")).toContain("A");
+  });
+});
+
+describe("slice colour slots (SVTOB-107)", () => {
+  it("never gives two neighbouring slices the same slot, including the wrap", () => {
+    for (let count = 2; count <= 20; count++) {
+      for (let index = 0; index < count; index++) {
+        expect(slotOf(index, count)).not.toBe(slotOf((index + 1) % count, count));
+      }
+    }
+  });
+
+  it("uses only the six validated slots", () => {
+    for (let index = 0; index < 30; index++) {
+      expect(slotOf(index, 30)).toBeLessThan(SLOTS);
+    }
+  });
+
+  it("draws a texture over every slice, so colour is never the only cue", () => {
+    render(<FloorPie subjects={floor1Subjects} onOpenSubject={() => {}} />);
+    expect(document.querySelectorAll(".pie__texture")).toHaveLength(floor1Subjects.length);
+    expect(document.querySelectorAll("pattern")).toHaveLength(SLOTS);
   });
 });
 

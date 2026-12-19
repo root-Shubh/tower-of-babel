@@ -1,0 +1,8 @@
+/* Screen gutters (SVTOB-86). The top bar takes its own space. */
+.subject,
+.book,
+.search {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: var(--space-3) var(--space-3) var(--space-4);
+}
