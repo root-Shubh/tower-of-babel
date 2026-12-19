@@ -21,7 +21,7 @@
     "check:changelog": "node scripts/check-changelog.mjs",
     "validate:content": "vitest run src/content tests/curriculum",
     "cap:sync": "npm run build && cap sync",
-    "android:debug": "npm run cap:sync && cd android && ./gradlew assembleDebug"
+    "android:debug": "npm run cap:sync && node scripts/android-gradle.mjs assembleDebug"
   },
   "dependencies": {
     "@capacitor/android": "8.6.2",

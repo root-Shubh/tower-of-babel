@@ -1,0 +1,127 @@
+/* Find books online (SVTOB-98) */
+.online__sources,
+.online__files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.online__sources {
+  margin-block: var(--space-3);
+}
+
+.online__warning {
+  border-left: 4px solid var(--color-danger);
+  padding-left: var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.online__catalogs,
+.online__results {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.online__catalogs {
+  overflow-wrap: anywhere;
+}
+
+.online__book {
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  overflow-wrap: anywhere;
+}
+
+.online__title {
+  margin: 0;
+  font-weight: 700;
+}
+
+.online__detail {
+  margin: var(--space-1) 0 var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--color-ink-muted);
+}
+
+.online__done {
+  margin: 0;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+/* Downloads on their way to the shelf (SVTOB-99) */
+.download {
+  display: grid;
+  gap: var(--space-1);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.online__files {
+  align-items: center;
+}
+
+/* Sources and safety checks (SVTOB-100) */
+.online__source {
+  margin: var(--space-1) 0;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.online__host {
+  padding: 1px 6px;
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-pill);
+}
+
+.online__checks {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: "✓ " inside;
+  font-size: var(--text-xs);
+  color: var(--color-ink-muted);
+}
+
+.online__safety {
+  margin-bottom: var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.online__safety summary {
+  cursor: pointer;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+/* Many open libraries (SVTOB-103) */
+.online__choice {
+  margin-bottom: var(--space-2);
+}
+
+.online__reports {
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-xs);
+  color: var(--color-ink-muted);
+}
+
+.online__reports li[data-state="failed"] {
+  color: var(--color-danger);
+}
+
+.online__link {
+  display: inline-block;
+  min-height: var(--tap-compact);
+  font-weight: 700;
+  color: var(--color-accent);
+}
