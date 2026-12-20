@@ -1,11 +1,15 @@
-import { readFileSync } from "node:fs";
-import { resolve } from "node:path";
+import { readdirSync, readFileSync } from "node:fs";
+import { join, resolve } from "node:path";
 
 /**
  * Regression test for SVTOB-86: screens shipped with no side padding. jsdom does no layout,
  * so this checks that the stylesheet gives each screen a gutter.
  */
-const css = readFileSync(resolve(process.cwd(), "src/styles/base.css"), "utf8");
+const styles = resolve(process.cwd(), "src/styles");
+const css = (readdirSync(styles, { recursive: true }) as string[])
+  .filter((f) => f.endsWith(".css"))
+  .map((f) => readFileSync(join(styles, f), "utf8"))
+  .join("\n");
 
 function declarationsFor(selector: string): string {
   const rules = css.replace(/\/\*[\s\S]*?\*\//g, "").matchAll(/([^{}]+)\{([^{}]*)\}/g);

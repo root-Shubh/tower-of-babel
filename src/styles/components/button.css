@@ -1,0 +1,30 @@
+/* Buttons. 48px is the tap size; 40px is the one compact step, used in dense rows only. */
+
+.primary-action {
+  padding: 0 var(--space-4);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--color-accent-ink);
+  background: var(--color-accent);
+  border: 0;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-1);
+  transition:
+    box-shadow var(--dur-2) var(--ease),
+    transform var(--dur-1) var(--ease);
+}
+
+.primary-action:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+.text-action {
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  font-weight: 600;
+  color: var(--color-accent);
+  background: none;
+  border: 0;
+}

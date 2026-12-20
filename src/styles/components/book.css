@@ -1,0 +1,143 @@
+.book__chapter {
+  margin-block: var(--space-4);
+}
+
+.book__para {
+  line-height: 1.6;
+}
+
+.book__warning {
+  border-left: 4px solid var(--color-danger);
+  padding-left: var(--space-3);
+  font-weight: 600;
+}
+
+.book__historical {
+  font-style: italic;
+  border-left: 3px solid var(--color-line);
+  padding-left: var(--space-3);
+}
+
+.book__table-wrap {
+  overflow-x: auto;
+}
+
+.book__table-wrap table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.book__table-wrap th,
+.book__table-wrap td {
+  border: 1px solid var(--color-line);
+  padding: var(--space-1) var(--space-2);
+  text-align: left;
+}
+
+.book__colophon {
+  margin-top: var(--space-5);
+  font-size: var(--text-sm);
+  color: var(--color-ink-muted);
+}
+
+/* Wiki links and connections (SVTOB-80, added by SVTOB-87) */
+.wiki-link {
+  display: inline;
+  min-height: 0;
+  line-height: inherit;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.links {
+  margin-block: var(--space-4);
+}
+
+.links__title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: 0 0 var(--space-3);
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+}
+
+.links__title::after {
+  content: "";
+  flex: 1;
+  height: var(--hairline);
+  background: linear-gradient(to right, var(--color-gold), transparent);
+}
+
+.links__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: var(--space-2);
+}
+
+.links__detail {
+  font-size: var(--text-xs);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-ink-muted);
+}
+
+.book__tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-block: var(--space-3);
+}
+
+.text-size {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.text-size__button {
+  min-width: 48px;
+  min-height: var(--tap-compact);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-ink);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+}
+
+.text-size__button--large {
+  font-size: var(--text-md);
+}
+
+.text-size__button:disabled {
+  opacity: 0.4;
+}
+
+.reading--size0 :is(.book__chapter, .own__chapter) {
+  font-size: var(--read-0);
+}
+
+.reading--size2 :is(.book__chapter, .own__chapter) {
+  font-size: var(--read-3);
+}
+
+.reading--size3 :is(.book__chapter, .own__chapter) {
+  font-size: var(--read-4);
+}
+
+.reading--size1 :is(.book__chapter, .own__chapter) {
+  font-size: var(--text-md);
+}

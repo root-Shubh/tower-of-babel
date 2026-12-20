@@ -48,7 +48,8 @@ branch.
    npm run build
    ```
    For Android changes also run `npx cap sync android` and
-   `cd android && ./gradlew assembleDebug`.
+   `node scripts/android-gradle.mjs assembleDebug` (or `npm run android:debug`, which does
+   both; the script runs `gradlew.bat` on Windows).
 5. **Commit** with the Jira key, `#comment` and a short summary:
    ```
    SVTOB-<n> #comment <short change summary>
@@ -98,6 +99,15 @@ physical iPhone (SVTOB-76).
   application code. Every object has a stable id that is never reused.
 - **User data is separate.** Notes, bookmarks and other personal data never
   change library content, and an update never silently deletes them.
+- **Design tokens only.** Colours, font sizes, spacing, radii, tap sizes and motion come from
+  `src/styles/tokens.css`. Component styles live in `src/styles/components/*.css` and use
+  `var(--...)`: no hex colour, no off-scale font size and no raw radius outside the tokens.
+  `tests/tokens.test.ts` fails the build when one slips in, when a colour token has no dark
+  value, or when a text or control colour drops below 4.5:1 (text) or 3:1 (shapes) in either
+  mode. A new colour token needs both a light and a dark value, or a `--fixed-` name if it
+  is meant to stay the same in both modes. Chart colours must pass the dataviz
+  `validate_palette.js` check; the values and results are recorded beside them in
+  `tokens.css`.
 - **Licensing.** Every book, illustration and map records its source and licence.
   Use original, public-domain or openly licensed material only.
 

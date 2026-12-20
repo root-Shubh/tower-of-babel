@@ -1,0 +1,179 @@
+/*
+ * A floor as a pie chart of subjects. Six validated colour slots (tokens.css), each with its
+ * own texture, so a slice is told apart by number, texture and colour rather than colour alone.
+ */
+
+.pie {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: center;
+  margin-block: var(--space-4);
+}
+
+.pie__chart {
+  width: min(100%, 320px);
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 6px 18px var(--color-shadow));
+}
+
+.pie__slice {
+  cursor: pointer;
+  outline: none;
+}
+
+.pie__slice:focus-visible .pie__wedge {
+  stroke: var(--color-focus);
+  stroke-width: 4;
+}
+
+.pie__wedge {
+  stroke: var(--color-bg);
+  stroke-width: 2.5;
+  transition: filter var(--dur-2) var(--ease);
+}
+
+.pie__slice:hover .pie__wedge {
+  filter: brightness(1.1);
+}
+
+.pie__texture {
+  pointer-events: none;
+}
+
+.pie__texture-line {
+  stroke: var(--color-cat-texture);
+  stroke-width: 1.6;
+}
+
+.pie__texture-dot {
+  fill: var(--color-cat-texture);
+}
+
+.pie__wedge--0 {
+  fill: var(--color-cat-0);
+}
+.pie__wedge--1 {
+  fill: var(--color-cat-1);
+}
+.pie__wedge--2 {
+  fill: var(--color-cat-2);
+}
+.pie__wedge--3 {
+  fill: var(--color-cat-3);
+}
+.pie__wedge--4 {
+  fill: var(--color-cat-4);
+}
+.pie__wedge--5 {
+  fill: var(--color-cat-5);
+}
+
+.pie__label {
+  fill: var(--color-cat-label);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  paint-order: stroke;
+  stroke: var(--color-cat-halo);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.pie__label--number {
+  font-size: var(--text-lg);
+}
+
+.pie__legend {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  display: grid;
+  gap: var(--space-2);
+}
+
+/* .pie__item takes the shared tile look (card.css); here it only lays out its contents. */
+.pie__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.pie__swatch {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 28px;
+  height: 28px;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-cat-label);
+  text-shadow: 0 0 3px var(--color-cat-halo);
+  border-radius: var(--radius-sm);
+}
+
+.pie__swatch.pie__wedge--0 {
+  background-color: var(--color-cat-0);
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent 0 4px,
+    var(--color-cat-texture) 4px 5px
+  );
+}
+.pie__swatch.pie__wedge--1 {
+  background-color: var(--color-cat-1);
+  background-image: radial-gradient(var(--color-cat-texture) 1.2px, transparent 1.7px);
+  background-size: 6px 6px;
+}
+.pie__swatch.pie__wedge--2 {
+  background-color: var(--color-cat-2);
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent 0 4px,
+    var(--color-cat-texture) 4px 5px
+  );
+}
+.pie__swatch.pie__wedge--3 {
+  background-color: var(--color-cat-3);
+  background-image:
+    repeating-linear-gradient(45deg, transparent 0 5px, var(--color-cat-texture) 5px 6px),
+    repeating-linear-gradient(-45deg, transparent 0 5px, var(--color-cat-texture) 5px 6px);
+}
+.pie__swatch.pie__wedge--4 {
+  background-color: var(--color-cat-4);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent 0 4px,
+    var(--color-cat-texture) 4px 5px
+  );
+}
+.pie__swatch.pie__wedge--5 {
+  background-color: var(--color-cat-5);
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0 4px,
+    var(--color-cat-texture) 4px 5px
+  );
+}
+
+.pie__done {
+  font-size: var(--text-xs);
+  color: var(--color-accent);
+}
+
+/* With room, the chart and its list sit side by side. */
+@media (min-width: 720px) {
+  .pie {
+    grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+    align-items: center;
+    justify-items: stretch;
+    gap: var(--space-5);
+  }
+
+  .pie__chart {
+    justify-self: center;
+  }
+}

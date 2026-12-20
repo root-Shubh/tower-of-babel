@@ -33,7 +33,7 @@ import { loadVisitedFloors, saveVisitedFloors } from "../progress/visitedFloors"
 import { FloorView } from "../tower/FloorView";
 import { BookView } from "../tower/BookView";
 import { SubjectView } from "../tower/SubjectView";
-import { TowerView } from "../tower/TowerView";
+import { TowerView, type FloorProgress } from "../tower/TowerView";
 import { EraJump } from "../tower/EraJump";
 import { EnvironmentSwitch } from "./EnvironmentSwitch";
 import { TopBar } from "./TopBar";
@@ -56,6 +56,16 @@ export function App() {
   const [done, setDone] = useState(loadDone);
   const guides = useMemo(() => guidePath(pack), [pack]);
   const finished = useMemo(() => doneSections(guides, done), [guides, done]);
+  const floorProgress = useMemo(() => {
+    const byFloor = new Map<string, FloorProgress>();
+    for (const guide of guides) {
+      const entry = byFloor.get(guide.floorId) ?? { done: 0, total: 0 };
+      entry.total += 1;
+      if (done.has(guide.id)) entry.done += 1;
+      byFloor.set(guide.floorId, entry);
+    }
+    return byFloor;
+  }, [guides, done]);
   const toggleDone = useCallback((id: string) => {
     setDone((prev) => {
       const next = new Set(prev);
@@ -271,7 +281,12 @@ export function App() {
           }
         />
       ) : (
-        <TowerView floors={floors} visited={visited} onEnterFloor={enterFloor} />
+        <TowerView
+          floors={floors}
+          visited={visited}
+          progress={floorProgress}
+          onEnterFloor={enterFloor}
+        />
       );
   } else if (location.screen === "floor" || location.screen === "subject") {
     const floor = floors.find((f) => f.id === location.floorId);
@@ -279,7 +294,14 @@ export function App() {
     const subject =
       location.screen === "subject" ? subjects.find((s) => s.id === location.subjectId) : undefined;
     if (!floor) {
-      screen = <TowerView floors={floors} visited={visited} onEnterFloor={enterFloor} />;
+      screen = (
+        <TowerView
+          floors={floors}
+          visited={visited}
+          progress={floorProgress}
+          onEnterFloor={enterFloor}
+        />
+      );
     } else if (subject) {
       screen = (
         <SubjectView
@@ -313,7 +335,14 @@ export function App() {
       );
     }
   } else {
-    screen = <TowerView floors={floors} visited={visited} onEnterFloor={enterFloor} />;
+    screen = (
+      <TowerView
+        floors={floors}
+        visited={visited}
+        progress={floorProgress}
+        onEnterFloor={enterFloor}
+      />
+    );
   }
 
   // Notes attach to the floor, subject or book on screen (SVTOB-84).
