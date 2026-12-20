@@ -6,7 +6,23 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-20
+
+First release: the tower of subjects and books, reader, search, personal shelf (PDF and EPUB),
+Home Base journal and optional online book search, on Android and iOS.
+
 ### Added
+
+- A design system in `src/styles/tokens.css`: a seven step type scale, a 4px and 8px spacing
+  scale, three radii, one 48px tap size with one smaller 40px step, elevation, glass and
+  motion tokens, and a dark value for every colour. A test fails the build when a raw
+  colour, an off-scale font size or a raw radius appears outside the tokens, or when text
+  and control colours lose their contrast in light or dark (SVTOB-107).
+- Every floor card in the Tower shows a state chip: New, Visited, In progress or Complete
+  (SVTOB-107).
+- Safe-area insets on every edge, tablet and landscape layouts, and visible focus rings
+  (SVTOB-107).
+- `scripts/android-gradle.mjs`, so `npm run android:debug` also works on Windows (SVTOB-107).
 
 - Instructions for building the iOS app, in the contributing guide (SVTOB-106).
 - Seventeen openly licensed illustrations from Wikimedia Commons in the guides, shipped with
@@ -25,6 +41,12 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ### Changed
 
+- A night-sky and gold redesign: a luminous tower with a lit spire, a refined study, frosted
+  glass top bar and tab bar, and one tile style shared by books, links, path steps, search
+  results and subjects. `base.css` is now split into one file per component under
+  `src/styles/components` (SVTOB-107).
+- The six slice colours of a floor now pass the colour-blind and contrast checks, and each
+  slice also has its own texture. The old set failed all three (SVTOB-107).
 - All device access (the Android back button and closing the app) now goes through one
   platform module, so Android, iOS and the web build behave the same and a new platform
   needs changes in one folder only (SVTOB-106).
@@ -38,6 +60,8 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ### Fixed
 
+- On the Tower, a floor name no longer sits over the door in its picture, and the Visited
+  marker no longer appears on only some cards (SVTOB-107).
 - Larger books from an online library failed without a message, because the phone ran out of
   memory. They now arrive in pieces, with progress, one tap adds them to the bookshelf, and
   the download goes on if you leave the screen (SVTOB-99).

@@ -1,7 +1,7 @@
 {
   "name": "tower-of-babel",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "The Tower of Babel: offline-first civilization knowledge archive",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
@@ -21,7 +21,8 @@
     "check:changelog": "node scripts/check-changelog.mjs",
     "validate:content": "vitest run src/content tests/curriculum",
     "cap:sync": "npm run build && cap sync",
-    "android:debug": "npm run cap:sync && cd android && ./gradlew assembleDebug"
+    "android:debug": "npm run cap:sync && node scripts/android-gradle.mjs assembleDebug",
+    "android:release": "npm run cap:sync && node scripts/android-gradle.mjs bundleRelease assembleRelease"
   },
   "dependencies": {
     "@capacitor/android": "8.6.2",

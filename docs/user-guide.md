@@ -138,12 +138,18 @@ is in [illustration-credits.md](illustration-credits.md). Tap **Enlarge** to loo
 
 ## The Tower
 
-The Tower has 100 floors. Tap any floor to enter it. Floors you have visited are marked.
+The Tower has 100 floors, each drawn as a building with its number, name and era above it.
+Tap any floor to enter it. Every floor carries a chip showing where you stand: **New** (not
+entered yet), **Visited**, **In progress** (some of its guides are marked done) or
+**Complete** (all of them are). The top bar and the Home Base / The Tower tabs float over the
+page as frosted glass, so the page scrolls beneath them. The app follows the light or dark
+setting of your phone, and fits tablets and a phone turned on its side.
 
 ## A floor
 
 Each floor is drawn as a pie chart with one slice for each section, four to six of them,
-numbered in reading order. Tap a slice, or its name in the list under the chart, to open it.
+numbered in reading order. Each slice has its own colour and texture, so you can tell
+them apart without relying on colour. Tap a slice, or its name in the list under the chart, to open it.
 A tick shows a section whose guides are done. **Connected floors** links to floors that share
 ideas with this one. The floor's description is under **About this floor**.
 

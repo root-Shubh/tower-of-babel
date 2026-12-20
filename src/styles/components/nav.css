@@ -1,0 +1,119 @@
+/* The glass top bar and tab bar. Both float over the page and respect the safe areas. */
+
+.topbar,
+.env-switch {
+  position: absolute;
+  inset-inline: 0;
+  z-index: 10;
+  background: var(--color-glass);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+
+@supports not (backdrop-filter: blur(1px)) {
+  .topbar,
+  .env-switch {
+    background: var(--color-surface);
+  }
+}
+
+/* ---- Top bar: search, and the screen's own control ---- */
+
+.topbar {
+  top: 0;
+  display: flex;
+  gap: var(--space-2);
+  padding: calc(env(safe-area-inset-top) + var(--space-2))
+    max(var(--gutter), env(safe-area-inset-right)) var(--space-2)
+    max(var(--gutter), env(safe-area-inset-left));
+  border-bottom: var(--hairline) solid var(--color-glass-edge);
+}
+
+.topbar__control {
+  box-sizing: border-box;
+  flex: 1 1 0;
+  min-width: 0;
+  height: var(--tap);
+  min-height: var(--tap);
+  padding: 0 var(--space-3);
+  font: inherit;
+  font-size: var(--text-md);
+  color: var(--color-ink);
+  background: var(--color-surface);
+  border: var(--hairline) solid var(--color-line-strong);
+  border-radius: var(--radius-pill);
+  transition: border-color var(--dur-1) var(--ease);
+}
+
+.topbar__control:active {
+  background: var(--color-surface-2);
+}
+
+.topbar__search {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-ink-muted);
+  text-align: left;
+}
+
+.topbar__icon {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: var(--color-accent);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.topbar__era {
+  flex-grow: 1.4;
+}
+
+/* ---- Tab bar: Home Base and the Tower ---- */
+
+.env-switch {
+  bottom: 0;
+  display: flex;
+  padding: var(--space-1) max(var(--space-2), env(safe-area-inset-right))
+    calc(env(safe-area-inset-bottom) + var(--space-1))
+    max(var(--space-2), env(safe-area-inset-left));
+  border-top: var(--hairline) solid var(--color-glass-edge);
+}
+
+.env-switch__button {
+  position: relative;
+  flex: 1;
+  font-size: var(--text-sm);
+  letter-spacing: 0.02em;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-sm);
+  color: var(--color-ink-muted);
+}
+
+.env-switch__button[aria-pressed="true"] {
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+/* The active tab is marked by a short bar of gold light, not by colour alone. */
+.env-switch__button[aria-pressed="true"]::before {
+  content: "";
+  position: absolute;
+  top: calc(-1 * var(--space-1));
+  left: 50%;
+  width: 32px;
+  height: 3px;
+  transform: translateX(-50%);
+  background: var(--color-gold);
+  border-radius: var(--radius-pill);
+  box-shadow: 0 0 10px var(--color-glow);
+}
+
+@media (min-width: 900px) {
+  .topbar {
+    padding-inline: max(var(--gutter), calc((100% - 960px) / 2), env(safe-area-inset-left));
+  }
+}
