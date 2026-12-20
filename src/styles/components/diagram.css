@@ -1,0 +1,119 @@
+/* Diagrams in guides (SVTOB-97). The drawing keeps its own paper in both themes. */
+.diagram {
+  margin: var(--space-3) 0;
+  padding: var(--space-3) var(--space-2);
+  background: var(--fixed-paper);
+  color: var(--fixed-paper-ink);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+}
+
+.diagram__title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.diagram__art {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-block: var(--space-2);
+}
+
+.diagram__caption {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: 1.4;
+}
+
+.diagram__label {
+  fill: var(--fixed-paper-ink-strong);
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: var(--fixed-paper);
+  stroke-width: 2.5px;
+  stroke-linejoin: round;
+}
+
+.diagram__head {
+  fill: var(--fixed-paper-ink);
+}
+
+.tone {
+  stroke: var(--fixed-paper-ink);
+  stroke-width: 1;
+}
+
+.tone--ink {
+  fill: var(--fixed-paper-ink);
+}
+
+.tone--none {
+  fill: none;
+}
+
+.tone--air {
+  fill: var(--fixed-paper);
+}
+
+.tone--soil {
+  fill: var(--fixed-tone-soil);
+}
+
+.tone--sand {
+  fill: var(--fixed-tone-sand);
+}
+
+.tone--stone {
+  fill: var(--fixed-tone-stone);
+}
+
+.tone--wood {
+  fill: var(--fixed-tone-wood);
+}
+
+.tone--plant {
+  fill: var(--fixed-tone-plant);
+}
+
+.tone--water {
+  fill: var(--fixed-tone-water);
+}
+
+.tone--fire {
+  fill: var(--fixed-tone-fire);
+}
+
+.tone--charcoal {
+  fill: var(--fixed-tone-charcoal);
+}
+
+.tone--cloth {
+  fill: var(--fixed-tone-cloth);
+}
+
+.diagram__line {
+  fill: none;
+  stroke: var(--fixed-paper-ink);
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.diagram__line--water {
+  stroke: var(--fixed-line-water);
+}
+
+.diagram__line--wood {
+  stroke: var(--fixed-line-wood);
+}
+
+.diagram__line--fire {
+  stroke: var(--fixed-line-fire);
+}
+
+.diagram__line--dashed {
+  stroke-dasharray: 5 4;
+}

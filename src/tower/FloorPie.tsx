@@ -8,6 +8,19 @@ interface Props {
   done?: ReadonlySet<string>;
 }
 
+/** Colour slots, each with its own texture. Six pass the colour checks (see tokens.css). */
+export const SLOTS = 6;
+
+/**
+ * The colour slot of slice `index` out of `count`. Slots run in order and repeat after six, but
+ * a last slice that would share a slot with the first (seven, thirteen ... slices) skips ahead
+ * so neighbours never match.
+ */
+export function slotOf(index: number, count: number): number {
+  const slot = index % SLOTS;
+  return count > 1 && index === count - 1 && slot === 0 ? 3 : slot;
+}
+
 const SIZE = 320;
 const CENTRE = SIZE / 2;
 const RADIUS = SIZE / 2 - 4;
@@ -32,10 +45,17 @@ export function FloorPie({ subjects, onOpenSubject, done }: Props) {
         role="group"
         aria-label={`Subjects on this floor: ${count}`}
       >
+        <defs aria-hidden="true">
+          {Array.from({ length: SLOTS }, (_, slot) => (
+            <Texture key={slot} slot={slot} />
+          ))}
+        </defs>
         {subjects.map((subject, index) => {
           const start = -Math.PI / 2 + index * slice;
           const end = start + slice;
           const mid = start + slice / 2;
+          const slot = slotOf(index, count);
+          const outline = count === 1 ? circlePath() : wedgePath(start, end);
           const labelX = CENTRE + LABEL_RADIUS * Math.cos(mid);
           const labelY = CENTRE + LABEL_RADIUS * Math.sin(mid);
           return (
@@ -54,9 +74,12 @@ export function FloorPie({ subjects, onOpenSubject, done }: Props) {
                 }
               }}
             >
+              <path d={outline} className={`pie__wedge pie__wedge--${slot}`} />
               <path
-                d={count === 1 ? circlePath() : wedgePath(start, end)}
-                className={`pie__wedge pie__wedge--${index % 8}`}
+                d={outline}
+                className="pie__texture"
+                fill={`url(#pie-texture-${slot})`}
+                aria-hidden="true"
               />
               <text
                 x={labelX}
@@ -82,7 +105,10 @@ export function FloorPie({ subjects, onOpenSubject, done }: Props) {
         {subjects.map((subject, index) => (
           <li key={subject.id}>
             <button type="button" className="pie__item" onClick={() => onOpenSubject(subject.id)}>
-              <span className={`pie__swatch pie__wedge--${index % 8}`} aria-hidden="true">
+              <span
+                className={`pie__swatch pie__wedge--${slotOf(index, count)}`}
+                aria-hidden="true"
+              >
                 {index + 1}
               </span>
               <span className="pie__item-title">
@@ -94,6 +120,31 @@ export function FloorPie({ subjects, onOpenSubject, done }: Props) {
         ))}
       </ol>
     </div>
+  );
+}
+
+/** One texture per slot: stripes both ways, dots, rules and a cross-hatch. */
+function Texture({ slot }: { slot: number }) {
+  const id = `pie-texture-${slot}`;
+  if (slot === 1) {
+    return (
+      <pattern id={id} width="8" height="8" patternUnits="userSpaceOnUse">
+        <circle cx="4" cy="4" r="1.4" className="pie__texture-dot" />
+      </pattern>
+    );
+  }
+  const angle = [45, 0, 0, 45, -45, 90][slot] ?? 45;
+  return (
+    <pattern
+      id={id}
+      width="7"
+      height="7"
+      patternUnits="userSpaceOnUse"
+      patternTransform={`rotate(${angle})`}
+    >
+      <line x1="0" y1="0" x2="7" y2="0" className="pie__texture-line" />
+      {slot === 3 ? <line x1="0" y1="0" x2="0" y2="7" className="pie__texture-line" /> : null}
+    </pattern>
   );
 }
 
