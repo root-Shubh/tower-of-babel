@@ -6,6 +6,11 @@ All notable changes to The Tower of Babel are recorded here. The format follows
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-20
+
+First release: the tower of subjects and books, reader, search, personal shelf (PDF and EPUB),
+Home Base journal and optional online book search, on Android and iOS.
+
 ### Added
 
 - A design system in `src/styles/tokens.css`: a seven step type scale, a 4px and 8px spacing
