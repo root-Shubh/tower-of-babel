@@ -1,7 +1,7 @@
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { floorsInOrder, loadCorePack, subjectsOnFloor } from "../content/library";
 import { FloorView } from "./FloorView";
-import { TowerView } from "./TowerView";
+import { floorState, TowerView } from "./TowerView";
 
 const pack = loadCorePack();
 const floors = floorsInOrder(pack);
@@ -51,6 +51,48 @@ describe("TowerView", () => {
     );
     expect(container.querySelectorAll("svg.facade")).toHaveLength(floors.length);
     expect(container.querySelectorAll("img")).toHaveLength(0);
+  });
+});
+
+describe("floor state chips (SVTOB-107)", () => {
+  it("puts a state chip on every card", () => {
+    const { container } = render(
+      <TowerView floors={floors} visited={new Set(["floor_01"])} onEnterFloor={() => {}} />,
+    );
+    expect(container.querySelectorAll(".storey__state")).toHaveLength(floors.length);
+    const chips = [...container.querySelectorAll(".storey__state")].map((chip) => chip.textContent);
+    expect(chips.filter((text) => text === "Visited")).toHaveLength(1);
+    expect(chips.filter((text) => text === "New")).toHaveLength(floors.length - 1);
+  });
+
+  it("derives new, visited, in progress and complete", () => {
+    expect(floorState(false)).toBe("new");
+    expect(floorState(true)).toBe("visited");
+    expect(floorState(true, { done: 0, total: 4 })).toBe("visited");
+    expect(floorState(true, { done: 1, total: 4 })).toBe("progress");
+    expect(floorState(true, { done: 4, total: 4 })).toBe("complete");
+    expect(floorState(false, { done: 0, total: 0 })).toBe("new");
+  });
+
+  it("shows progress from the guides done on each floor", () => {
+    const progress = new Map([
+      ["floor_01", { done: 1, total: 4 }],
+      ["floor_02", { done: 3, total: 3 }],
+    ]);
+    render(
+      <TowerView
+        floors={floors}
+        visited={new Set(["floor_01", "floor_02"])}
+        progress={progress}
+        onEnterFloor={() => {}}
+      />,
+    );
+    expect(
+      screen.getByRole("button", { name: /^Floor 1: .*, visited, in progress$/ }),
+    ).toHaveAttribute("data-state", "progress");
+    expect(
+      screen.getByRole("button", { name: /^Floor 2: .*, visited, complete$/ }),
+    ).toHaveAttribute("data-state", "complete");
   });
 });
 

@@ -1,44 +1,297 @@
-/* Design tokens. Full design language in SVTOB-16. System fonts only: no remote fonts. */
+/*
+ * Design tokens for the illuminated archive (SVTOB-107).
+ *
+ * Rules (checked by tests/tokens.test.ts):
+ *   - This is the ONLY stylesheet that may contain a raw colour (hex). Components use var(--...).
+ *   - Font sizes come from the type scale below (--text-*) or the reading ladder (--read-*).
+ *   - Every --color-* token has a dark value in the prefers-color-scheme block. Colours that are
+ *     deliberately the same in both modes (printed paper, book cloth, reader themes) are named
+ *     --fixed-* and are exempt.
+ *   - System fonts only: no remote or bundled fonts.
+ */
+
 :root {
-  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif", serif;
+  color-scheme: light dark;
+
+  /* ---- Type: two system families and a seven step scale ---- */
+  --font-serif:
+    "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Noto Serif", serif;
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.875rem;
+  --text-display: clamp(2rem, 7.5vw, 2.75rem);
+  --leading-tight: 1.2;
+  --leading-body: 1.55;
+  --tracking-caps: 0.08em;
 
-  --color-bg: #f4efe4;
-  --color-surface: #ebe3d2;
-  --color-ink: #231d16;
-  --color-ink-muted: #5c5144;
-  --color-accent: #8a5a2b;
-  --color-accent-ink: #fffaf0;
-  --color-line: #c9bca4;
+  /* Reader text sizes. These are the reader's own ladder, chosen by the person reading. */
+  --read-0: 0.9rem;
+  --read-1: 1rem;
+  --read-2: 1.125rem;
+  --read-3: 1.3rem;
+  --read-4: 1.5rem;
+  --read-5: 1.8rem;
 
+  /* ---- Space: a 4px / 8px scale ---- */
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 16px;
   --space-4: 24px;
   --space-5: 40px;
+  --space-6: 64px;
 
-  --text-body: 1.0625rem;
-  --text-title: clamp(1.75rem, 6vw, 2.75rem);
-  --radius: 6px;
+  /* ---- Radii: three shapes ---- */
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-pill: 999px;
+
+  /* ---- Tap sizes. 48px for every primary control. 40px is the one smaller step, for dense
+     rows of secondary controls (chips, reader tools, text size). Nothing else. ---- */
   --tap: 48px;
+  --tap-compact: 40px;
+
+  /* ---- Bars. The glass top bar and tab bar float over the scrolling page. ---- */
+  --bar-top: calc(var(--tap) + 2 * var(--space-2));
+  --bar-bottom: calc(var(--tap) + var(--space-2));
+  --gutter: var(--space-3);
+  --measure: 720px;
+
+  /* ---- Elevation, hairlines and glass ---- */
+  --hairline: 1px;
+  --shadow-1: 0 1px 2px var(--color-shadow);
+  --shadow-2: 0 8px 24px var(--color-shadow);
+  --shadow-3: 0 -8px 30px var(--color-shadow);
+  --glass-blur: blur(16px) saturate(1.4);
+
+  /* ---- Motion ---- */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-1: 120ms;
+  --dur-2: 200ms;
+  --dur-3: 420ms;
+
+  /* ---- Colour, light: parchment and ink with gold leaf ---- */
+  --color-bg: #f5efe2;
+  --color-surface: #fbf7ec;
+  --color-surface-2: #ece4d2;
+  --color-ink: #1f1a14;
+  --color-ink-muted: #5a4f40;
+  --color-accent: #7b4f12;
+  --color-accent-ink: #fffaf0;
+  --color-gold: #b8862b;
+  --color-line: #d6c9ae;
+  --color-line-strong: #8c7e63;
+  --color-focus: #1b5fc4;
+  --color-danger: #a8261c;
+  --color-danger-surface: #f7e1dc;
+  --color-shadow: rgba(60, 40, 10, 0.16);
+  --color-glass: rgba(251, 247, 236, 0.9);
+  --color-glass-edge: rgba(123, 79, 18, 0.22);
+  --color-scrim: rgba(20, 14, 6, 0.55);
+  --color-highlight: rgba(255, 205, 40, 0.5);
+
+  /* Night sky behind the Tower. It is a night sky in both modes; dark mode deepens it. */
+  --color-sky-top: #070b18;
+  --color-sky-mid: #172544;
+  --color-sky-low: #b98c52;
+  --color-sky-ink: #f5ecdc;
+  --color-sky-ink-muted: #d3d7e4;
+  --color-star: rgba(255, 244, 214, 0.85);
+  --color-spire: #7d94b3;
+  --color-glow: rgba(255, 205, 120, 0.55);
+  --color-ground-top: #5a4733;
+  --color-ground-bottom: #2b2118;
+
+  /* Plaque under each storey: always dark glass, so its ink is the same in both modes. */
+  --color-plaque: rgba(8, 12, 26, 0.9);
+  --color-plaque-ink: #f6efe2;
+  --color-plaque-muted: #c9cedd;
+  --color-plaque-line: rgba(246, 239, 226, 0.34);
+  --color-chip-gold: #e6b85c;
+  --color-chip-gold-ink: #15100a;
+  --color-chip-done: #8fd3a0;
+  --color-chip-done-ink: #0b2314;
+
+  /* Floor and subject slices. Six validated slots (see the note at the foot of this block). */
+  --color-cat-0: #1762b6;
+  --color-cat-1: #8b3f03;
+  --color-cat-2: #439458;
+  --color-cat-3: #93285c;
+  --color-cat-4: #8c6ebd;
+  --color-cat-5: #977e0d;
+  --color-cat-label: #ffffff;
+  --color-cat-halo: rgba(8, 12, 26, 0.7);
+  --color-cat-texture: rgba(255, 255, 255, 0.32);
+  /*
+   * Slice colours checked with the dataviz skill's validate_palette.js (OKLab x100, adjacent pairs
+   * on the chart surface, including the wrap from slot 5 back to slot 0):
+   *   light, surface #f5efe2: lightness band, chroma floor, contrast >= 3:1 pass; worst adjacent
+   *     CVD dE 13.9 (>= 8); worst adjacent normal vision dE 19.0 (>= 15).
+   *   dark, surface #0d1220: same checks pass; worst adjacent CVD dE 12.4; normal vision dE 16.7.
+   * The old set (#8a6d3b #4f7a5a #3d6b8c #9c4f4f #6b5b8f #7a7a3d) failed the chroma floor, CVD dE 4.1
+   * and normal vision dE 8.7. Identity is also carried by the slice number and a texture per slot.
+   * Past six slices the slots repeat in order; neighbours never share a slot (see FloorPie).
+   */
+
+  /* ---- Fixed colours: the same in both modes on purpose ---- */
+  --fixed-paper: #f7f1e1;
+  --fixed-paper-bar: #e6d8b6;
+  --fixed-paper-white: #ffffff;
+  --fixed-paper-ink: #2b2218;
+  --fixed-paper-ink-strong: #1d160d;
+  --fixed-paper-ink-muted: #6a5f50;
+  --fixed-paper-line: #8a6a3a;
+  --fixed-pill: #f1e4c6;
+  --fixed-highlighter: #ffd84d;
+  --fixed-highlighter-ink: #2b1d0c;
+  --fixed-label-gold: #d9b56a;
+  --fixed-label-ink: #2b1d0c;
+  --fixed-ribbon: #e8c15a;
+  --fixed-cloth-ink: #fff8ea;
+  --fixed-bookcase: #6b4a2b;
+  --fixed-plank-top: #8b6038;
+  --fixed-plank-bottom: #5a3b20;
+  --fixed-spine-default: #8a5a2b;
+  --fixed-spine-epub: #3f6f4d;
+  --fixed-spine-pdf: #8c3b3b;
+  --fixed-spine-text: #2f5a7a;
+  --fixed-spine-markdown: #5a4a80;
+  --fixed-spine-html: #6d6a2c;
+  --fixed-shade: #000000;
+  --fixed-edge-dark: rgba(0, 0, 0, 0.35);
+  --fixed-edge-dark-soft: rgba(0, 0, 0, 0.16);
+  --fixed-edge-light: rgba(255, 255, 255, 0.16);
+  --fixed-clear: rgba(255, 255, 255, 0);
+  --fixed-tone-soil: #b98f63;
+  --fixed-tone-sand: #ead29b;
+  --fixed-tone-stone: #b9b6ac;
+  --fixed-tone-wood: #a9713f;
+  --fixed-tone-plant: #8fae6b;
+  --fixed-tone-water: #8fc3e0;
+  --fixed-tone-fire: #ee8a3a;
+  --fixed-tone-charcoal: #6a635b;
+  --fixed-tone-cloth: #d9cdb4;
+  --fixed-line-water: #2f7fae;
+  --fixed-line-wood: #7d4f27;
+  --fixed-line-fire: #c8481c;
+
+  /* ---- Reader themes (the reader's own choice, independent of the system mode) ---- */
+  --fixed-reader-light-bg: #fbf8f1;
+  --fixed-reader-light-surface: #efe8d8;
+  --fixed-reader-light-ink: #201a12;
+  --fixed-reader-light-muted: #5c5144;
+  --fixed-reader-light-line: #d3c7ac;
+  --fixed-reader-light-accent: #7b4f12;
+  --fixed-reader-light-accent-ink: #fffaf0;
+  --fixed-reader-sepia-bg: #f1e2c0;
+  --fixed-reader-sepia-surface: #e5d2a8;
+  --fixed-reader-sepia-ink: #3a2a14;
+  --fixed-reader-sepia-muted: #66532f;
+  --fixed-reader-sepia-line: #c8b17f;
+  --fixed-reader-sepia-accent: #7a481c;
+  --fixed-reader-sepia-accent-ink: #fff6e2;
+  --fixed-reader-dark-bg: #0f131f;
+  --fixed-reader-dark-surface: #1a2133;
+  --fixed-reader-dark-ink: #dcd6c6;
+  --fixed-reader-dark-muted: #a3a9bb;
+  --fixed-reader-dark-line: #343d57;
+  --fixed-reader-dark-accent: #e6b85c;
+  --fixed-reader-dark-accent-ink: #15100a;
 }
 
+/* ---- Colour, dark: a night sky with gold leaf ---- */
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-bg: #1c1712;
-    --color-surface: #29221a;
-    --color-ink: #efe6d6;
-    --color-ink-muted: #b5a891;
-    --color-accent: #d39a5c;
-    --color-accent-ink: #1c1712;
-    --color-line: #4a3f31;
+    --color-bg: #0d1220;
+    --color-surface: #141b30;
+    --color-surface-2: #1c2644;
+    --color-ink: #ece6d6;
+    --color-ink-muted: #aab0c2;
+    --color-accent: #e6b85c;
+    --color-accent-ink: #15100a;
+    --color-gold: #e6b85c;
+    --color-line: #27314f;
+    --color-line-strong: #6a7596;
+    --color-focus: #8db8ff;
+    --color-danger: #ff9a8c;
+    --color-danger-surface: #3a1a1c;
+    --color-shadow: rgba(0, 0, 0, 0.55);
+    --color-glass: rgba(13, 18, 32, 0.86);
+    --color-glass-edge: rgba(230, 184, 92, 0.24);
+    --color-scrim: rgba(0, 0, 0, 0.65);
+    --color-highlight: rgba(255, 205, 40, 0.38);
+
+    --color-sky-top: #04060f;
+    --color-sky-mid: #0f1a33;
+    --color-sky-low: #4a3820;
+    --color-sky-ink: #f5ecdc;
+    --color-sky-ink-muted: #c9cedd;
+    --color-star: rgba(255, 244, 214, 0.9);
+    --color-spire: #8aa2c4;
+    --color-glow: rgba(255, 200, 110, 0.6);
+    --color-ground-top: #2e2519;
+    --color-ground-bottom: #130f0a;
+
+    --color-plaque: rgba(6, 9, 20, 0.9);
+    --color-plaque-ink: #f6efe2;
+    --color-plaque-muted: #c9cedd;
+    --color-plaque-line: rgba(246, 239, 226, 0.34);
+    --color-chip-gold: #e6b85c;
+    --color-chip-gold-ink: #15100a;
+    --color-chip-done: #8fd3a0;
+    --color-chip-done-ink: #0b2314;
+
+    --color-cat-0: #4087de;
+    --color-cat-1: #a7611b;
+    --color-cat-2: #5dad70;
+    --color-cat-3: #b54879;
+    --color-cat-4: #c171e3;
+    --color-cat-5: #a28218;
+    --color-cat-label: #ffffff;
+    --color-cat-halo: rgba(4, 6, 15, 0.75);
+    --color-cat-texture: rgba(255, 255, 255, 0.3);
   }
 }
 
-:root {
-  --color-sky-high: #0f1a2b;
-  --color-sky-mid: #3b5576;
-  --color-sky-low: #d7b98e;
-  --color-sky-ink: #f5ecdc;
-  --color-sky-ink-muted: #d3c7b2;
+/* ---- Reader themes: the same custom properties the rest of the app reads ---- */
+.reader--light {
+  --color-bg: var(--fixed-reader-light-bg);
+  --color-surface: var(--fixed-reader-light-surface);
+  --color-surface-2: var(--fixed-reader-light-surface);
+  --color-ink: var(--fixed-reader-light-ink);
+  --color-ink-muted: var(--fixed-reader-light-muted);
+  --color-line: var(--fixed-reader-light-line);
+  --color-accent: var(--fixed-reader-light-accent);
+  --color-accent-ink: var(--fixed-reader-light-accent-ink);
+  --color-focus: var(--fixed-reader-light-accent);
+  --color-line-strong: var(--fixed-reader-light-muted);
+}
+
+.reader--sepia {
+  --color-bg: var(--fixed-reader-sepia-bg);
+  --color-surface: var(--fixed-reader-sepia-surface);
+  --color-surface-2: var(--fixed-reader-sepia-surface);
+  --color-ink: var(--fixed-reader-sepia-ink);
+  --color-ink-muted: var(--fixed-reader-sepia-muted);
+  --color-line: var(--fixed-reader-sepia-line);
+  --color-accent: var(--fixed-reader-sepia-accent);
+  --color-accent-ink: var(--fixed-reader-sepia-accent-ink);
+  --color-focus: var(--fixed-reader-light-accent);
+  --color-line-strong: var(--fixed-reader-sepia-muted);
+}
+
+.reader--dark {
+  --color-bg: var(--fixed-reader-dark-bg);
+  --color-surface: var(--fixed-reader-dark-surface);
+  --color-surface-2: var(--fixed-reader-dark-surface);
+  --color-ink: var(--fixed-reader-dark-ink);
+  --color-ink-muted: var(--fixed-reader-dark-muted);
+  --color-line: var(--fixed-reader-dark-line);
+  --color-accent: var(--fixed-reader-dark-accent);
+  --color-accent-ink: var(--fixed-reader-dark-accent-ink);
+  --color-focus: var(--fixed-reader-dark-accent);
+  --color-line-strong: var(--fixed-reader-dark-muted);
 }

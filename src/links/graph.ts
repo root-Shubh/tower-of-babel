@@ -175,11 +175,6 @@ export function blockTexts(block: Block): string[] {
   }
 }
 
-/** Text with the [[ ]] around authored link names removed. */
-export function plainText(text: string): string {
-  return text.replace(/\[\[([^\]]+)\]\]/g, "$1");
-}
-
 function addName(map: Map<string, PlaceId>, title: string, place: PlaceId) {
   const name = title.trim().toLowerCase();
   if (name.length >= MIN_TITLE && !map.has(name)) map.set(name, place);

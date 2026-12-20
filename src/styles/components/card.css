@@ -1,0 +1,95 @@
+/* Cards, chips, and the shared tile: one look for every tappable row. */
+
+.card {
+  margin-top: var(--space-4);
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border: var(--hairline) solid var(--color-line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-1);
+}
+
+.card__title {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-lg);
+}
+
+.card__empty {
+  margin: 0;
+  color: var(--color-ink-muted);
+}
+
+/*
+ * The tile. Book cards, links to other places, path steps, search hits and subject rows all
+ * share it: a surface with a hairline, a gold edge, and the same tap size.
+ */
+.book-spine,
+.links__item,
+.path-nav__step,
+.rebuild__next,
+.search__hit,
+.pie__item {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  min-height: var(--tap);
+  padding: var(--space-2) var(--space-3);
+  font: inherit;
+  color: var(--color-ink);
+  text-align: left;
+  background: var(--color-surface);
+  border: var(--hairline) solid var(--color-line);
+  border-left: 3px solid var(--color-gold);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-1);
+  transition: background-color var(--dur-1) var(--ease);
+}
+
+.book-spine:active,
+.links__item:active,
+.path-nav__step:active,
+.rebuild__next:active,
+.search__hit:active,
+.pie__item:active {
+  background: var(--color-surface-2);
+}
+
+.chips,
+.home__notes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.chip {
+  min-height: var(--tap-compact);
+  padding: 0 var(--space-3);
+  font: inherit;
+  color: var(--color-ink);
+  background: var(--color-surface-2);
+  border: var(--hairline) solid var(--color-line-strong);
+  border-radius: var(--radius-pill);
+}
+
+.chip__count {
+  font-size: var(--text-xs);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-ink-muted);
+}
+
+.note-card {
+  border-bottom: var(--hairline) solid var(--color-line);
+}
+
+.note-card__body {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
