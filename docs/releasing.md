@@ -6,7 +6,7 @@
    with `storeFile`, `storePassword`, `keyAlias`, `keyPassword`. **Back up the key and this file.**
 2. Raise `versionCode` and `versionName` in `android/app/build.gradle` and `package.json`.
 3. `npm run android:release`. The bundle is in `android/app/build/outputs/bundle/release/`.
-4. In Play Console: create the app `com.towerofbabel`, enrol in Play App Signing, upload the
+4. In Play Console: create the app `com.rootshubh.towerofbabel`, enrol in Play App Signing, upload the
    bundle and use [store-listing.md](store-listing.md).
 
 ## iOS (App Store)
