@@ -1,4 +1,4 @@
-package com.towerofbabel;
+package com.rootshubh.towerofbabel;
 
 import com.getcapacitor.BridgeActivity;
 
